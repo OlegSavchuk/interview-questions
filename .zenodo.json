@@ -1,0 +1,25 @@
+{
+  "title": "Interview Questions with Sample Answers: 3,001 questions by company and topic (Prepin)",
+  "upload_type": "dataset",
+  "description": "<p>3,001 real interview questions with short sample answers (40–60 words), grouped by company (Google, Meta, Amazon, Microsoft, LinkedIn, Apple and others) and by topic: behavioral, product design, product strategy, execution, system design, algorithms, estimation, analytical, SQL and machine learning.</p><p>Files: data/questions.csv and data/questions.json with the fields slug, title, question, short_answer, category, companies and url; plus Markdown lists by company and by topic. Each record links to a page with two longer sample answers and what the interviewer is looking for.</p><p>Published by Prepin LLC (https://prepin.ai/), an AI hiring platform. Web version: https://prepin.ai/questions/</p>",
+  "creators": [
+    { "name": "Savchuk, Oleh", "affiliation": "Prepin LLC" }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": [
+    "interview questions",
+    "job interview",
+    "interview preparation",
+    "behavioral interview",
+    "system design",
+    "product management",
+    "coding interview",
+    "dataset"
+  ],
+  "related_identifiers": [
+    { "identifier": "https://prepin.ai/questions/", "relation": "isSupplementTo", "resource_type": "other" },
+    { "identifier": "https://github.com/OlegSavchuk/interview-questions", "relation": "isSupplementTo", "resource_type": "software" }
+  ],
+  "language": "eng"
+}
