@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "Interview Questions with Sample Answers: 3,001 questions by company and topic (Prepin)"
+authors:
+  - family-names: Savchuk
+    given-names: Oleh
+    affiliation: Prepin LLC
+license: CC-BY-4.0
+url: "https://prepin.ai/questions/"
+repository-code: "https://github.com/OlegSavchuk/interview-questions"
+keywords:
+  - interview questions
+  - interview preparation
+  - dataset
