@@ -1,5 +1,7 @@
 # Interview Questions with Answers
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24909845.svg)](https://doi.org/10.5281/zenodo.24909845)
+
 3,001 real interview questions with short sample answers: behavioral, product, system design, algorithms, SQL, machine learning and more, grouped by company (Google, Meta, Amazon, Microsoft…) and by topic.
 
 Every answer is 40–60 words and was checked for accuracy. Each question links to a full page with two longer sample answers and what the interviewer is looking for. Want to practice saying them out loud? [Prepin](https://prepin.ai/ai-mock-interview/) has a free AI interviewer that gives written feedback on each answer.
@@ -80,3 +82,7 @@ Found a mistake or got asked a question that's missing? [Open an issue](../../is
 The questions and answers are licensed under [CC BY 4.0](LICENSE): free to use, share and adapt, including commercially, with attribution to "Prepin (prepin.ai)" and a link to the question's page.
 
 Maintained by [Prepin](https://prepin.ai), a free AI career team for candidates.
+
+## How to cite
+
+Savchuk, O. (2026). Interview Questions with Sample Answers: 3,001 questions by company and topic (Prepin) [Data set]. Prepin LLC. https://doi.org/10.5281/zenodo.24909845
