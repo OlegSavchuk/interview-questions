@@ -2,7 +2,7 @@
 
 Product design and product sense questions from product manager interviews: design or improve a product for a clear user and goal, and explain the trade-offs.
 
-**640 questions.** Each has a short answer here; the full page on Prepin has two sample answers and what the interviewer is checking. Browse them all on [Product Design Interview Questions](https://prepin.ai/questions/topic/product-design/).
+**640 questions.** Each has a short answer here; the full page on Prepin has longer sample answers and what the interviewer is checking. Browse them all on [Product Design Interview Questions](https://prepin.ai/questions/topic/product-design/).
 
 Practice them out loud with a free AI interviewer: [prepin.ai/ai-mock-interview](https://prepin.ai/ai-mock-interview/)
 
@@ -14,7 +14,7 @@ I would build a scalable distributed computing platform for large-scale data ana
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-design-engineering-project/)
 
-<sub>Asked at: Oath, Yahoo · Topic: product design</sub>
+<sub>Company: Oath, Yahoo · Topic: product design</sub>
 
 ### A Bad Experience With a Simple Tech Product
 
@@ -22,7 +22,7 @@ I once struggled with a basic stapler that frequently jammed and misaligned stap
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/negative-experience-technology-product/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### A Non-Tech Product You Love and What You'd Change
 
@@ -30,7 +30,7 @@ I recently bought a high-quality chef’s knife and love its balance, sharpness,
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/non-tech-product-enjoyment-feedback/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### A Non-Tech Product You Use Often: How Would You Improve It?
 
@@ -38,7 +38,7 @@ A non-technical product I use often is my umbrella. While it works well for rain
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/non-technical-product-enhancements/)
 
-<sub>Asked at: Google, Waymo · Topic: product design</sub>
+<sub>Company: Google, Waymo · Topic: product design</sub>
 
 ### A Poorly Designed Product and How You'd Fix It
 
@@ -46,7 +46,7 @@ A poorly designed product is the traditional microwave interface, which often fe
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/poorly-designed-product-examples/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### A Popular App You Dislike and Why
 
@@ -54,7 +54,7 @@ Facebook is a popular app I dislike due to its cluttered interface and overwhelm
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/popular-apps-disliked-by-users/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### A Popular Product With Untapped Potential: Add 3 Features
 
@@ -62,7 +62,7 @@ I would choose smartwatches, which are popular but underutilized. Three new feat
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-design-potential-features/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### A Product That Doesn't Live Up to Its Promise
 
@@ -70,7 +70,7 @@ Google Buzz is an example of a product that failed to deliver on its promise of 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-design-failure-analysis/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### A Product With Exceptional Design and Why It's Great
 
@@ -78,7 +78,7 @@ The Nest Learning Thermostat stands out for its exceptional design, blending int
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/exceptional-product-design-example/)
 
-<sub>Asked at: Frame.io · Topic: product design</sub>
+<sub>Company: Frame.io · Topic: product design</sub>
 
 ### A Product With Poor Accessibility: How Would You Fix It?
 
@@ -86,7 +86,7 @@ An example is a smart thermostat that lacks screen reader compatibility and tact
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-design-accessibility-improvements/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### A Prospect Wants a Feature Guaranteed by a Deadline
 
@@ -94,7 +94,7 @@ I would first clarify the client's needs and explain that we need to assess feas
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-design-client-feature-deadline/)
 
-<sub>Asked at: Paxos · Topic: product design</sub>
+<sub>Company: Paxos · Topic: product design</sub>
 
 ### A Recent Time Technology Frustrated You
 
@@ -102,7 +102,7 @@ I recently found it frustrating when a mobile banking app repeatedly crashed dur
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/frustrating-technology-experience-product-design/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### A Supermarket Chain's Same-Store Sales Are Falling
 
@@ -110,7 +110,7 @@ I would start by analyzing customer feedback and sales data to identify reasons 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-supermarket-sales-strategy/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### A Time You Redesigned Clinical Trial Software for Usability
 
@@ -118,7 +118,7 @@ I led a redesign of our clinical trial software interface by conducting user int
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/revamping-clinical-trial-software-usability/)
 
-<sub>Asked at: IQVIA · Topic: product design</sub>
+<sub>Company: IQVIA · Topic: product design</sub>
 
 ### A Website You Use Often and How You'd Improve It
 
@@ -126,7 +126,7 @@ I frequently use YouTube for educational and entertainment content. One improvem
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/waymo-website-enhancements-feedback/)
 
-<sub>Asked at: Waymo · Topic: product design</sub>
+<sub>Company: Waymo · Topic: product design</sub>
 
 ### Airbnb PM: How Would You Design Furniture?
 
@@ -134,7 +134,7 @@ I would focus on designing furniture that enhances guest comfort, reflects local
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-furniture-design-airbnb/)
 
-<sub>Asked at: LinkedIn · Topic: product design</sub>
+<sub>Company: LinkedIn · Topic: product design</sub>
 
 ### Alaska Airlines PM: Improve the In-Flight Experience
 
@@ -142,7 +142,7 @@ I would start by gathering passenger feedback to identify key pain points, then 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-inflight-experience-alaska-airlines/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Amazon Fulfillment PM: Cut SKUs to Save Warehouse Space
 
@@ -150,7 +150,7 @@ I would use data analysis to identify interchangeable SKUs and leverage Amazon P
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-amazon-fulfillment-skus/)
 
-<sub>Asked at: Amazon · Topic: product design</sub>
+<sub>Company: Amazon · Topic: product design</sub>
 
 ### Apple Maps: Grow Engagement With Small Business Owners
 
@@ -158,7 +158,7 @@ I would launch an Apple Maps business dashboard where small business owners can 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/apple-maps-engagement-small-businesses/)
 
-<sub>Asked at: Stripe · Topic: product design</sub>
+<sub>Company: Stripe · Topic: product design</sub>
 
 ### Apple vs Google Design Principles: Which Is Better?
 
@@ -166,7 +166,7 @@ Apple's design principles focus on simplicity, seamless integration, and user-ce
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/apple-google-design-principles/)
 
-<sub>Asked at: Frame.io · Topic: product design</sub>
+<sub>Company: Frame.io · Topic: product design</sub>
 
 ### As CEO of a Healthtech Startup, What Would You Build?
 
@@ -174,7 +174,7 @@ I would create an AI-powered platform for personalized chronic disease managemen
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/healthtech-startup-product-creation/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Beacon PM: The CEO Wants In-App Chat. What Do You Do?
 
@@ -182,7 +182,7 @@ I would clarify the CEO’s objectives and user pain points, then analyze how in
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-in-app-chat-feature/)
 
-<sub>Asked at: Beacon · Topic: product design</sub>
+<sub>Company: Beacon · Topic: product design</sub>
 
 ### Booking.com: Add Crypto as a Payment Option
 
@@ -190,7 +190,7 @@ I would start by validating customer demand for crypto payments and assessing re
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-cryptocurrency-integration/)
 
-<sub>Asked at: Booking.com · Topic: product design</sub>
+<sub>Company: Booking.com · Topic: product design</sub>
 
 ### Brainstorm Ways to Cut Wait Times at an Amusement Park
 
@@ -198,7 +198,7 @@ Implement a virtual queue system via a mobile app, allowing guests to reserve ri
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/reduce-wait-times-amusement-park/)
 
-<sub>Asked at: Lyft, Yelp · Topic: product design</sub>
+<sub>Company: Lyft, Yelp · Topic: product design</sub>
 
 ### Bring Amazon Alexa to Cars Without Software Integration
 
@@ -206,7 +206,7 @@ I would design a standalone Alexa device powered by the car’s 12V outlet, posi
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/amazon-alexa-vehicle-positioning-strategy/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Can you describe your design process to me?
 
@@ -214,7 +214,7 @@ My design process is user-focused and iterative. I start with research to define
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/design-process-interview-capital-one/)
 
-<sub>Asked at: Capital One · Topic: product design</sub>
+<sub>Company: Capital One · Topic: product design</sub>
 
 ### CPO of a Declining Offline Supermarket Chain: Your Plan
 
@@ -222,7 +222,7 @@ I would start by analyzing the reasons for revenue decline and assessing custome
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/chief-product-officer-supermarket-strategy/)
 
-<sub>Asked at: Stripe · Topic: product design</sub>
+<sub>Company: Stripe · Topic: product design</sub>
 
 ### Create a "Facebook email."
 
@@ -230,7 +230,7 @@ Design Facebook email as an integrated service within the Facebook platform, lev
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-email-product-design/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Create a bathroom tailored for a single mother
 
@@ -238,7 +238,7 @@ Design a bathroom for a single mother by prioritizing a functional layout, abund
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/bathroom-design-single-mother/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Create a bike-sharing program for your city
 
@@ -246,7 +246,7 @@ I would design a city-wide bike-sharing system with strategically placed hubs ne
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/bike-sharing-program-design/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Create a birthday-related product
 
@@ -254,7 +254,7 @@ I would design a customizable Birthday Box kit, allowing users to select party e
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/birthday-product-design-thumtack/)
 
-<sub>Asked at: Thumbtack · Topic: product design</sub>
+<sub>Company: Thumbtack · Topic: product design</sub>
 
 ### Create a bookshelf intended for children
 
@@ -262,7 +262,7 @@ I would design a low, stable bookshelf with rounded edges and non-toxic material
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/children-bookshelf-product-design/)
 
-<sub>Asked at: Spotify · Topic: product design</sub>
+<sub>Company: Spotify · Topic: product design</sub>
 
 ### Create a bookshelf tailored for senior citizens
 
@@ -270,7 +270,7 @@ Design a bookshelf with adjustable shelf heights, integrated LED lighting, and l
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/bookshelf-design-senior-citizens/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Create a borrowing and lending solution for Facebook
 
@@ -278,7 +278,7 @@ Design a Facebook feature called Lend & Borrow that connects users for item or m
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/borrowing-lending-solution-facebook/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Create a camera specifically for seniors
 
@@ -286,7 +286,7 @@ Design a camera for seniors with large, clearly labeled buttons, a simple interf
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/camera-design-for-seniors/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Create a classical music offering for Apple Music
 
@@ -294,7 +294,7 @@ I would design a dedicated classical music section within Apple Music, featuring
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/classical-music-offering-apple-music/)
 
-<sub>Asked at: Apple · Topic: product design</sub>
+<sub>Company: Apple · Topic: product design</sub>
 
 ### Create a coding game suitable for a 5-year-old
 
@@ -302,7 +302,7 @@ A suitable coding game for a 5-year-old is a drag-and-drop puzzle where kids gui
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/coding-game-for-five-year-olds/)
 
-<sub>Asked at: Roblox · Topic: product design</sub>
+<sub>Company: Roblox · Topic: product design</sub>
 
 ### Create a companion application for a zoo
 
@@ -310,7 +310,7 @@ I would design a modular zoo companion app focused on user personas like familie
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/zoo-companion-app-design/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Create a cookbook application
 
@@ -318,7 +318,7 @@ To design a cookbook app, start by identifying the target users and their main p
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/cookbook-application-product-design/)
 
-<sub>Asked at: Microsoft · Topic: product design</sub>
+<sub>Company: Microsoft · Topic: product design</sub>
 
 ### Create a cutting-edge car wash concept
 
@@ -326,7 +326,7 @@ My cutting-edge car wash concept features a fully automated, AI-driven system ut
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/cutting-edge-car-wash-concept/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Create a design for a car door handle
 
@@ -334,7 +334,7 @@ I would design a car door handle with an ergonomic grip, using weather-resistant
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/car-door-handle-design/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Create a design for the United States flag
 
@@ -342,7 +342,7 @@ The United States flag design consists of thirteen alternating red and white hor
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/design-united-states-flag/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Create a device for monitoring animal movements
 
@@ -350,7 +350,7 @@ I would design a lightweight GPS-enabled collar with long battery life and durab
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/animal-movement-monitoring-device/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Create a digital marketplace for fruits and vegetables
 
@@ -358,7 +358,7 @@ I would design a user-friendly digital marketplace connecting local farmers and 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/digital-marketplace-fruits-vegetables/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Create a direct rival to your preferred product
 
@@ -366,7 +366,7 @@ To create a direct rival to my preferred product, I would first analyze its stre
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-design-competitor-analysis/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Create a fashion product for Facebook
 
@@ -374,7 +374,7 @@ I would design a Facebook Fashion Hub where users can discover, try on virtually
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/fashion-product-design-facebook/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Create a financial planning tool on Facebook
 
@@ -382,7 +382,7 @@ Design a Facebook-integrated financial planning tool that educates users or help
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/financial-planning-tool-facebook/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Create a financial product aimed at children
 
@@ -390,7 +390,7 @@ Design a digital financial app for children that combines interactive savings, s
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/financial-product-design-for-children/)
 
-<sub>Asked at: Microsoft, Affable · Topic: product design</sub>
+<sub>Company: Microsoft, Affable · Topic: product design</sub>
 
 ### Create a fitness application
 
@@ -398,7 +398,7 @@ Design a fitness app by first identifying your target users, such as busy profes
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/fitness-application-product-design/)
 
-<sub>Asked at: Capital One · Topic: product design</sub>
+<sub>Company: Capital One · Topic: product design</sub>
 
 ### Create a fitness application for Facebook
 
@@ -406,7 +406,7 @@ I would design a fitness app that leverages Facebook's social features, such as 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/fitness-application-facebook-design/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Create a function to find items
 
@@ -414,7 +414,7 @@ Design a user-friendly search and filter feature that helps users quickly locate
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/find-items-function-product-design/)
 
-<sub>Asked at: Pinterest · Topic: product design</sub>
+<sub>Company: Pinterest · Topic: product design</sub>
 
 ### Create a functionality for autonomous vehicles
 
@@ -422,7 +422,7 @@ I would design a Dynamic Passenger Personalization System that adjusts in-car se
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/autonomous-vehicle-functionality-design/)
 
-<sub>Asked at: Meta (Facebook), Google, Waymo · Topic: product design</sub>
+<sub>Company: Meta (Facebook), Google, Waymo · Topic: product design</sub>
 
 ### Create a gardening product for Meta
 
@@ -430,7 +430,7 @@ I would design Meta GardenConnect, a mobile and AR app that uses Meta's social a
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/gardening-product-design-meta/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Create a Google Pixel Tablet tailored for restaurants
 
@@ -438,7 +438,7 @@ I would design a Google Pixel Tablet for restaurants with a rugged, water-resist
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-pixel-tablet-restaurant-design/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Create a grocery delivery system in response to COVID
 
@@ -446,7 +446,7 @@ To design a grocery delivery system during COVID, I would build a user-friendly 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/grocery-delivery-system-covid/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Create a job search tool for Facebook
 
@@ -454,7 +454,7 @@ I would design a job search tool for Facebook called JobHub that leverages user 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-job-search-tool/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Create a kayak rental business
 
@@ -462,7 +462,7 @@ I would design a kayak rental business focused on tourists and locals near sceni
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/kayak-rental-business-ideas/)
 
-<sub>Asked at: Amazon · Topic: product design</sub>
+<sub>Company: Amazon · Topic: product design</sub>
 
 ### Create a kitchen design
 
@@ -470,7 +470,7 @@ Start by identifying the kitchen users and their specific needs, then define req
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/kitchen-design-ideas/)
 
-<sub>Asked at: Microsoft · Topic: product design</sub>
+<sub>Company: Microsoft · Topic: product design</sub>
 
 ### Create a lawn mower
 
@@ -478,7 +478,7 @@ I would design an electric, self-propelled lawn mower with adjustable cutting he
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/lawn-mower-product-design/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Create a lending library for local communities
 
@@ -486,7 +486,7 @@ I would design a community lending library with a digital management system for 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/lending-library-local-communities/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Create a Lyft service specifically for children
 
@@ -494,7 +494,7 @@ Design a Lyft Kids service by focusing on rigorous driver vetting, live ride tra
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/lyft-service-for-children/)
 
-<sub>Asked at: Lyft · Topic: product design</sub>
+<sub>Company: Lyft · Topic: product design</sub>
 
 ### Create a meditation application
 
@@ -508,7 +508,7 @@ Design a messaging app for kids by focusing on age-appropriate features, a simpl
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/messaging-app-design-for-kids/)
 
-<sub>Asked at: LinkedIn, Roblox · Topic: product design</sub>
+<sub>Company: LinkedIn, Roblox · Topic: product design</sub>
 
 ### Create a Meta Product for traveling in space
 
@@ -516,7 +516,7 @@ I would design MetaSpace Navigator, an AI-powered platform that personalizes spa
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/meta-space-travel-product-design/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Create a mobile application for Disney theme parks
 
@@ -524,7 +524,7 @@ Design a Disney theme park mobile app with features like real-time interactive m
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/mobile-app-disney-theme-parks/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Create a mobile application for grocery delivery
 
@@ -532,7 +532,7 @@ Design a grocery delivery app by identifying key user personas, mapping intuitiv
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/grocery-delivery-mobile-app-design/)
 
-<sub>Asked at: Meta (Facebook), Yahoo · Topic: product design</sub>
+<sub>Company: Meta (Facebook), Yahoo · Topic: product design</sub>
 
 ### Create a mobile application to commemorate birthdays
 
@@ -540,7 +540,7 @@ I would design a birthday app that syncs with contacts and calendars to send rem
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/mobile-app-birthday-commemoration/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Create a mobile phone specifically designed for tweens
 
@@ -548,7 +548,7 @@ I would design a durable, customizable smartphone for tweens with robust parenta
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/mobile-phone-design-for-tweens/)
 
-<sub>Asked at: Microsoft · Topic: product design</sub>
+<sub>Company: Microsoft · Topic: product design</sub>
 
 ### Create a mobile phone tailored for developing markets
 
@@ -556,7 +556,7 @@ Design a durable, affordable phone with long battery life, dual SIM support, and
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/mobile-phone-developing-markets/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Create a mobile phone tailored for urban families
 
@@ -564,7 +564,7 @@ I would design a mobile phone for urban families with features like a shared fam
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/mobile-phone-urban-families-design/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Create a new application for dog walking
 
@@ -572,7 +572,7 @@ I would design a dog walking app that connects owners with local walkers, offers
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/dog-walking-application-design/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Create a new cane design
 
@@ -580,7 +580,7 @@ I would design a lightweight, retractable cane made from carbon fiber, featuring
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/new-cane-design-product-design/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Create a new food business
 
@@ -588,7 +588,7 @@ I would create a tech-enabled food business called HomeFeast, connecting vetted 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/create-new-food-business/)
 
-<sub>Asked at: Lyft · Topic: product design</sub>
+<sub>Company: Lyft · Topic: product design</sub>
 
 ### Create a new functionality for the Nike App
 
@@ -596,7 +596,7 @@ I would introduce a Community Challenges feature that allows users to join or cr
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/nike-app-new-functionality/)
 
-<sub>Asked at: Nike · Topic: product design</sub>
+<sub>Company: Nike · Topic: product design</sub>
 
 ### Create a news app tailored for developing markets
 
@@ -604,7 +604,7 @@ Design a lightweight news app for developing markets that works offline, support
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/news-app-developing-markets/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Create a parking area
 
@@ -612,7 +612,7 @@ I would design a parking lot system using object-oriented principles, defining e
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/create-parking-area-design/)
 
-<sub>Asked at: Microsoft · Topic: product design</sub>
+<sub>Company: Microsoft · Topic: product design</sub>
 
 ### Create a platform for engaging with celebrities
 
@@ -620,7 +620,7 @@ I would design a user-friendly marketplace platform where fans can purchase pers
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/celebrity-engagement-platform-design/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Create a platform for home cooks?
 
@@ -628,7 +628,7 @@ I would design a marketplace platform connecting home cooks with local customers
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/home-cook-platform-design/)
 
-<sub>Asked at: Microsoft · Topic: product design</sub>
+<sub>Company: Microsoft · Topic: product design</sub>
 
 ### Create a platform to link college students
 
@@ -636,7 +636,7 @@ I would design a mobile-first platform that connects college students through ev
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/college-student-linking-platform/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Create a product aimed at collectors on Facebook
 
@@ -644,7 +644,7 @@ I would design a Facebook-integrated product called Collector's Hub, offering vi
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-collectors-product-design/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Create a product aimed at wine enthusiasts
 
@@ -652,7 +652,7 @@ I would design a smart wine decanter that uses sensors to analyze the wine and a
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/wine-enthusiast-product-design/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Create a product designed for museums
 
@@ -660,7 +660,7 @@ I would design an interactive mobile app for museum visitors featuring AR guides
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/museum-product-design-meta/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Create a product for parents
 
@@ -668,7 +668,7 @@ I would design a smart baby monitor with AI-powered insights that detects a baby
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-design-for-parents/)
 
-<sub>Asked at: LinkedIn · Topic: product design</sub>
+<sub>Company: LinkedIn · Topic: product design</sub>
 
 ### Create a product intended for child care
 
@@ -676,7 +676,7 @@ I would design a smart baby monitor that uses AI to analyze a child's sleep and 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/child-care-product-design/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Create a product tailored for a handyman
 
@@ -684,7 +684,7 @@ I would design a modular, smart tool belt system that tracks tool usage and inve
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/handyman-product-design-ideas/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Create a product tailored for art enthusiasts
 
@@ -692,7 +692,7 @@ I would design a virtual reality art gallery platform that lets users explore, i
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/art-enthusiast-product-design/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Create a product tailored for the skiing sector
 
@@ -700,7 +700,7 @@ I would design a Smart Ski Helmet with integrated heads-up display and real-time
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/skiing-product-design-meta/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Create a product that assists me in acquiring a pet
 
@@ -708,7 +708,7 @@ I would design a mobile app that guides users through pet selection, matching th
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/pet-acquisition-assistant-product/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Create a product that Google Cloud should provide
 
@@ -716,7 +716,7 @@ I propose Google Cloud develop a fully managed, no-code data integration platfor
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-cloud-product-ideas/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Create a product that promotes participation in voting
 
@@ -724,7 +724,7 @@ I would design an app called Civic Connect that provides personalized election r
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/voting-participation-product-design/)
 
-<sub>Asked at: LinkedIn · Topic: product design</sub>
+<sub>Company: LinkedIn · Topic: product design</sub>
 
 ### Create a product to commemorate pets that have died
 
@@ -732,7 +732,7 @@ I would design a customizable memorial kit for pets, featuring a biodegradable u
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/pet-memorial-product-design/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Create a question-and-answer platform similar to Quora
 
@@ -740,7 +740,7 @@ To design a Quora-like platform, focus on a clean, intuitive interface, robust u
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/question-answer-platform-product-design/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Create a real estate offering
 
@@ -748,7 +748,7 @@ I would design a mobile app for residential real estate that connects buyers, se
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/real-estate-offering-design/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Create a refrigerator for Meta
 
@@ -756,7 +756,7 @@ Design a smart refrigerator that integrates with Meta's ecosystem, featuring AI-
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-design-refrigerator-meta/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Create a refrigerator for office use
 
@@ -764,7 +764,7 @@ Design an office refrigerator with individual, lockable compartments for each em
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/office-refrigerator-product-design/)
 
-<sub>Asked at: Asana · Topic: product design</sub>
+<sub>Company: Asana · Topic: product design</sub>
 
 ### Create a refrigerator specifically for children
 
@@ -772,7 +772,7 @@ Design a refrigerator for children aged 4 to 8, with a lower height, rounded edg
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/children-refrigerator-product-design/)
 
-<sub>Asked at: Microsoft · Topic: product design</sub>
+<sub>Company: Microsoft · Topic: product design</sub>
 
 ### Create a restaurant booking feature for Yelp
 
@@ -780,7 +780,7 @@ I would design an integrated reservation system within Yelp that lets users chec
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/restaurant-booking-feature-yelp/)
 
-<sub>Asked at: Intuit · Topic: product design</sub>
+<sub>Company: Intuit · Topic: product design</sub>
 
 ### Create a scheduling tool for Yelp Home Services
 
@@ -788,7 +788,7 @@ I would design a scheduling tool with a simple interface for customers to book, 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/yelp-home-services-scheduling-tool/)
 
-<sub>Asked at: Yelp · Topic: product design</sub>
+<sub>Company: Yelp · Topic: product design</sub>
 
 ### Create a security system for a hotel
 
@@ -796,7 +796,7 @@ I would design a layered hotel security system with smart keycards for access co
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/hotel-security-system-design/)
 
-<sub>Asked at: Microsoft · Topic: product design</sub>
+<sub>Company: Microsoft · Topic: product design</sub>
 
 ### Create a self-service checkout system
 
@@ -804,7 +804,7 @@ Design a self-service checkout system by focusing on intuitive user experience, 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/self-service-checkout-system-design/)
 
-<sub>Asked at: Instagram · Topic: product design</sub>
+<sub>Company: Instagram · Topic: product design</sub>
 
 ### Create a shopping experience tailored for Netflix
 
@@ -812,7 +812,7 @@ Integrate a contextual shopping feature that recommends show-related merchandise
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/shopping-experience-netflix-design/)
 
-<sub>Asked at: Pinterest · Topic: product design</sub>
+<sub>Company: Pinterest · Topic: product design</sub>
 
 ### Create a smart locking system
 
@@ -820,7 +820,7 @@ I would design a smart lock system with biometric authentication, mobile app con
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/smart-locking-system-design/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Create a social cryptocurrency bank
 
@@ -828,7 +828,7 @@ A social cryptocurrency bank combines traditional banking and crypto services wi
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/social-cryptocurrency-bank-design/)
 
-<sub>Asked at: Coinbase · Topic: product design</sub>
+<sub>Company: Coinbase · Topic: product design</sub>
 
 ### Create a solution tailored for the sports sector
 
@@ -836,7 +836,7 @@ Develop a smart wearable device for athletes that tracks real-time performance m
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/sports-sector-product-design/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Create a spreadsheet for mobile devices
 
@@ -844,7 +844,7 @@ Design a mobile spreadsheet app with a simplified, touch-friendly interface, pri
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/create-spreadsheet-mobile-devices/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Create a stock trading application for Facebook
 
@@ -852,7 +852,7 @@ Design a stock trading feature for Facebook by integrating a trading tab into gr
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/stock-trading-app-design-meta/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Create a system for in-flight entertainment
 
@@ -860,7 +860,7 @@ I would design an in-flight entertainment system with a user-friendly, multiling
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/in-flight-entertainment-system-design/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Create a ticketing service for concerts
 
@@ -868,7 +868,7 @@ Design a scalable, secure concert ticketing service with a user-friendly interfa
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/concert-ticketing-service-design/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Create a Time Machine for TuSimple
 
@@ -876,7 +876,7 @@ I would design a predictive analytics platform called Time Machine that leverage
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/time-machine-product-design-tusimple/)
 
-<sub>Asked at: TuSimple · Topic: product design</sub>
+<sub>Company: TuSimple · Topic: product design</sub>
 
 ### Create a toothbrush specifically for young children
 
@@ -884,7 +884,7 @@ Design a toothbrush for young children with a chunky, ergonomic handle for easy 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/toothbrush-design-young-children/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Create a travel application experience for Meta
 
@@ -892,7 +892,7 @@ Design a travel app for Meta by prioritizing seamless social integration, person
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/travel-app-experience-meta/)
 
-<sub>Asked at: LinkedIn · Topic: product design</sub>
+<sub>Company: LinkedIn · Topic: product design</sub>
 
 ### Create a two-factor authentication solution for Gusto
 
@@ -900,7 +900,7 @@ I would design a two-factor authentication system for Gusto using an authenticat
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/two-factor-authentication-gusto/)
 
-<sub>Asked at: Gusto · Topic: product design</sub>
+<sub>Company: Gusto · Topic: product design</sub>
 
 ### Create a vehicle tailored for older adults
 
@@ -908,7 +908,7 @@ Design a car for seniors by focusing on easy entry and exit, intuitive controls 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/vehicle-design-older-adults/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Create a vending machine tailored for a hotel setting
 
@@ -916,7 +916,7 @@ Design a hotel vending machine with a multilingual touch interface, diverse prod
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/hotel-vending-machine-design/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Create a version of Google Maps suitable for children
 
@@ -924,7 +924,7 @@ I would redesign Google Maps for children by simplifying the interface with bold
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-maps-for-children-design/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Create a video game suitable for a 5-year-old child
 
@@ -932,7 +932,7 @@ I would design a colorful, interactive game called Animal Friends Adventure, whe
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/video-game-design-for-children/)
 
-<sub>Asked at: Microsoft · Topic: product design</sub>
+<sub>Company: Microsoft · Topic: product design</sub>
 
 ### Create a video streaming service tailored for toddlers
 
@@ -940,7 +940,7 @@ Design a toddler-focused streaming service with a simple, icon-driven interface,
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/toddler-video-streaming-service/)
 
-<sub>Asked at: Asana · Topic: product design</sub>
+<sub>Company: Asana · Topic: product design</sub>
 
 ### Create a washing machine tailored for Generation Z
 
@@ -948,7 +948,7 @@ Design a washing machine for Generation Z with smart app connectivity, AI-driven
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/washing-machine-generation-z-design/)
 
-<sub>Asked at: TikTok · Topic: product design</sub>
+<sub>Company: TikTok · Topic: product design</sub>
 
 ### Create a wearable device
 
@@ -956,7 +956,7 @@ I would design a smart ring for diabetics that monitors blood glucose non-invasi
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/wearable-device-product-design/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Create a weather application aimed at children
 
@@ -964,7 +964,7 @@ Design a weather app for children using a colorful, interactive interface with a
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/weather-app-design-for-kids/)
 
-<sub>Asked at: Better.com · Topic: product design</sub>
+<sub>Company: Better.com · Topic: product design</sub>
 
 ### Create a Weather Web Application
 
@@ -972,7 +972,7 @@ I would design a responsive weather web app focused on clear, real-time updates,
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/weather-web-application-design/)
 
-<sub>Asked at: Chime · Topic: product design</sub>
+<sub>Company: Chime · Topic: product design</sub>
 
 ### Create a website that generates GIFs
 
@@ -980,7 +980,7 @@ I would design a user-friendly website for GIF creation, allowing users to uploa
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/website-gif-generator-design/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Create Amazon Storage
 
@@ -988,7 +988,7 @@ To design Amazon Storage, I would focus on modular architecture with scalable st
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/create-amazon-storage-design/)
 
-<sub>Asked at: Amazon · Topic: product design</sub>
+<sub>Company: Amazon · Topic: product design</sub>
 
 ### Create an advanced technology gym
 
@@ -996,15 +996,15 @@ Design an advanced technology gym by integrating IoT-enabled equipment for real-
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/advanced-technology-gym-design/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Create an advertising product for Lyft
 
-I would design a contextual in-app advertising platform for Lyft, allowing local businesses to target riders with relevant offers during their trips. This creates a new revenue stream for Lyft, supports local commerce, and enhances the rider experience with personalized, non-intrusive promotions.
+I would design offers for the place a rider is heading to: one ad per ride, shown after a driver is matched, from a business near the destination. Lyft already sells in-app ads and says riders check their phones nearly nine times per ride, so the attention exists. The limit is that ads must never slow down booking.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/lyft-advertising-product-design/)
 
-<sub>Asked at: Lyft · Topic: product design</sub>
+<sub>Company: Lyft · Topic: product design</sub>
 
 ### Create an aircraft specifically for pets
 
@@ -1012,7 +1012,7 @@ Design a modular aircraft with separate zones for different pet sizes, soundproo
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/aircraft-design-for-pets/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Create an analytics platform
 
@@ -1020,7 +1020,7 @@ To design an analytics platform, start by identifying user needs and data source
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/create-analytics-platform-freshworks/)
 
-<sub>Asked at: Freshworks · Topic: product design</sub>
+<sub>Company: Freshworks · Topic: product design</sub>
 
 ### Create an application for a remote-controlled toy car
 
@@ -1028,7 +1028,7 @@ I would design a mobile app with a simple, intuitive interface featuring large d
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/remote-controlled-toy-car-design/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Create an application for bicycle rentals
 
@@ -1036,7 +1036,7 @@ I would design a user-centered bicycle rental app featuring real-time bike avail
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/bicycle-rental-application-design/)
 
-<sub>Asked at: Microsoft · Topic: product design</sub>
+<sub>Company: Microsoft · Topic: product design</sub>
 
 ### Create an application for food delivery
 
@@ -1044,7 +1044,7 @@ To design a food delivery app, identify user needs for customers, restaurants, a
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/food-delivery-application-design/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Create an application for individuals visiting museums
 
@@ -1052,7 +1052,7 @@ I would design a museum visitor app that offers personalized exhibit recommendat
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/museum-visitor-application-design/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Create an application for managing grocery lists
 
@@ -1060,7 +1060,7 @@ Design a grocery list app with features like recipe-based list creation, shared 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/grocery-list-management-app/)
 
-<sub>Asked at: IBM · Topic: product design</sub>
+<sub>Company: IBM · Topic: product design</sub>
 
 ### Create an application for organizing road trips
 
@@ -1068,7 +1068,7 @@ To design a road trip planning app, start by identifying user needs like route m
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/road-trip-organization-app-design/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Create an application for organizing vacations
 
@@ -1076,7 +1076,7 @@ I would design a vacation planning app that integrates booking, itinerary creati
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/vacation-organizer-app-design/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Create an application for restaurant menus
 
@@ -1084,7 +1084,7 @@ I would design a restaurant menu app with intuitive navigation, clear dish categ
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/restaurant-menu-application-design/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Create an application for voting
 
@@ -1092,7 +1092,7 @@ I would design a secure, user-friendly voting app with clear registration, candi
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/voting-application-product-design/)
 
-<sub>Asked at: Meta (Facebook), Google · Topic: product design</sub>
+<sub>Company: Meta (Facebook), Google · Topic: product design</sub>
 
 ### Create an application intended for use in a theme park
 
@@ -1100,7 +1100,7 @@ I would design a theme park app with features like interactive maps, real-time r
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/theme-park-application-design/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Create an application to find therapists
 
@@ -1108,7 +1108,7 @@ I would design a user-friendly app that allows users to search for therapists by
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/find-therapists-application-design/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Create an ATM for Heathrow Airport in London
 
@@ -1116,7 +1116,7 @@ Design an ATM for Heathrow Airport with multilingual support, currency exchange,
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/atm-design-heathrow-airport/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Create an ATM specifically for children
 
@@ -1124,7 +1124,7 @@ Design an ATM for children with a colorful, intuitive interface using icons and 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/atm-design-for-children/)
 
-<sub>Asked at: Toptal · Topic: product design</sub>
+<sub>Company: Toptal · Topic: product design</sub>
 
 ### Create an educational resource for YouTube
 
@@ -1132,7 +1132,7 @@ I propose an interactive video series called Learning Journeys, using YouTube's 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/educational-resource-youtube-product-design/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Create an educational tool for Facebook
 
@@ -1140,7 +1140,7 @@ I would propose an Educational Groups feature on Facebook, enhancing current gro
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/educational-tool-facebook/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Create an elevator for visually impaired individuals?
 
@@ -1148,7 +1148,7 @@ Design an elevator for visually impaired users by incorporating braille and tact
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/elevator-design-visually-impaired/)
 
-<sub>Asked at: Google Cloud (GCP) · Topic: product design</sub>
+<sub>Company: Google Cloud (GCP) · Topic: product design</sub>
 
 ### Create an exceptional gas station design
 
@@ -1156,7 +1156,7 @@ Design an intuitive gas station layout with clear signage, multiple fuel types i
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/exceptional-gas-station-design/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Create an experience for guests on YouTube
 
@@ -1164,7 +1164,7 @@ Design a guest experience on YouTube by surfacing trending and popular videos, e
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/youtube-guest-experience-design/)
 
-<sub>Asked at: LinkedIn · Topic: product design</sub>
+<sub>Company: LinkedIn · Topic: product design</sub>
 
 ### Create an identity platform for Lyft
 
@@ -1172,7 +1172,7 @@ I would design a centralized, scalable identity platform using a cloud-based IAM
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/identity-platform-design-lyft/)
 
-<sub>Asked at: Lyft · Topic: product design</sub>
+<sub>Company: Lyft · Topic: product design</sub>
 
 ### Create an improved alarm clock
 
@@ -1180,7 +1180,7 @@ I would redesign the alarm clock to include a sleep tracker that wakes users dur
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/improved-alarm-clock-design/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Create an intelligent footwear design
 
@@ -1188,7 +1188,7 @@ I would design a smart shoe with embedded sensors to track steps, gait, and pres
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/intelligent-footwear-design/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Create an intelligent furniture piece for Google
 
@@ -1196,7 +1196,7 @@ I would design a Smart Collaboration Table that integrates interactive touch dis
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/intelligent-furniture-design-google/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Create an intelligent hat
 
@@ -1204,7 +1204,7 @@ I would design a smart hat with integrated environmental sensors, health monitor
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/intelligent-hat-product-design/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Create an intelligent refrigerator?
 
@@ -1212,7 +1212,7 @@ Design an intelligent refrigerator with internal cameras, sensors, and AI to tra
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/intelligent-refrigerator-product-design/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Create an intelligent robotic vacuum cleaner
 
@@ -1220,7 +1220,7 @@ Design a smart robotic vacuum cleaner using lidar and advanced sensors for navig
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/intelligent-robotic-vacuum-design/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Create an intelligent wardrobe
 
@@ -1228,7 +1228,7 @@ Design an intelligent wardrobe that uses RFID tags or image recognition to track
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/intelligent-wardrobe-product-design/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Create an intelligent whiteboard for a workplace
 
@@ -1236,7 +1236,7 @@ Design an intelligent whiteboard with features like automatic digitization of no
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/intelligent-whiteboard-workplace-design/)
 
-<sub>Asked at: Microsoft · Topic: product design</sub>
+<sub>Company: Microsoft · Topic: product design</sub>
 
 ### Create an investment application
 
@@ -1244,7 +1244,7 @@ I would design an investment app focused on millennials and Gen Z, featuring per
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/investment-application-product-design/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Create an online store for SLR cameras
 
@@ -1252,7 +1252,7 @@ Design an e-commerce site for SLR cameras by focusing on a clean, intuitive UI, 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/create-online-store-slr-cameras/)
 
-<sub>Asked at: SentinelOne · Topic: product design</sub>
+<sub>Company: SentinelOne · Topic: product design</sub>
 
 ### Create drones for Amazon
 
@@ -1260,7 +1260,7 @@ I would design drones for Amazon focused on last-mile delivery, optimizing for s
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-design-amazon-drones/)
 
-<sub>Asked at: Jio · Topic: product design</sub>
+<sub>Company: Jio · Topic: product design</sub>
 
 ### Create Lyft specifically for commuters
 
@@ -1268,7 +1268,7 @@ Design a commuter-focused Lyft by introducing subscription plans for daily rides
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/lyft-commuter-product-design/)
 
-<sub>Asked at: Lyft · Topic: product design</sub>
+<sub>Company: Lyft · Topic: product design</sub>
 
 ### Create pens intended for kids
 
@@ -1276,7 +1276,7 @@ Design pens for kids with safety as the top priority, using non-toxic materials,
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/create-kids-pens-product-design/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Create the homepage layout for a newspaper application
 
@@ -1284,7 +1284,7 @@ I would design a clean, grid-based homepage featuring top headlines, breaking ne
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/newspaper-app-homepage-layout/)
 
-<sub>Asked at: Amazon · Topic: product design</sub>
+<sub>Company: Amazon · Topic: product design</sub>
 
 ### Design a Babysitting Service for Facebook
 
@@ -1292,7 +1292,7 @@ To design a babysitting service for Facebook, I would define the target audience
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/babysitting-service-facebook-steps/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Design a Better House-Hunting Experience
 
@@ -1300,7 +1300,7 @@ I would create a user-centric house-hunting platform with smart filters, virtual
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/improving-house-search-experience/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Design a Better Way to Find Doctors and Book Visits
 
@@ -1308,7 +1308,7 @@ Design a unified doctor search and booking platform that uses real-time availabi
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/improving-doctor-search-appointment-experience/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Design a Bike Program for Google's Mountain View Campus
 
@@ -1316,7 +1316,7 @@ I would design a campus-wide bike sharing program with durable, easy-to-use bike
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/bicycle-program-mountain-view-google/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Design a Biometric Wearable Device
 
@@ -1324,7 +1324,7 @@ I would design a biometric wearable focused on mental health, using sensors to m
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/biometric-device-product-design/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Design a Camera for Blind People
 
@@ -1332,7 +1332,7 @@ Design a camera for blind people by integrating AI-powered audio descriptions, h
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/camera-design-for-blind-users/)
 
-<sub>Asked at: Google Cloud (GCP) · Topic: product design</sub>
+<sub>Company: Google Cloud (GCP) · Topic: product design</sub>
 
 ### Design a Charitable Giving Product for Facebook
 
@@ -1340,7 +1340,7 @@ I would design a dedicated Charitable Giving Hub on Facebook that lets users dis
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/charitable-giving-product-design-facebook/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Design a Children's Alarm Clock 100 Years From Now
 
@@ -1348,7 +1348,7 @@ I would design a children's alarm clock for 100 years from now as an interactive
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/childrens-alarm-clock-future-design/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Design a Coffee Machine for the Space Station
 
@@ -1356,7 +1356,7 @@ I would design a closed, pressurized coffee system using sealed pouches or capsu
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/coffee-machine-design-space-station/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Design a Communal Laundry Experience
 
@@ -1364,7 +1364,7 @@ I would design a communal laundry experience by introducing a digital reservatio
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/communal-laundry-product-design/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Design a Communication System for Google's CEO
 
@@ -1372,7 +1372,7 @@ I would design an AI-powered communication platform with real-time translation, 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/communication-system-international-partners/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Design a Community for Music Discovery
 
@@ -1380,7 +1380,7 @@ I would design a platform that combines personalized music recommendations with 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/community-music-discovery-strategies/)
 
-<sub>Asked at: SoundCloud · Topic: product design</sub>
+<sub>Company: SoundCloud · Topic: product design</sub>
 
 ### Design a Community-Powered Knowledge Portal
 
@@ -1388,7 +1388,7 @@ Design a community-powered knowledge portal by identifying user personas, enabli
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/community-powered-knowledge-portal/)
 
-<sub>Asked at: Microsoft · Topic: product design</sub>
+<sub>Company: Microsoft · Topic: product design</sub>
 
 ### Design a Community-Run Open-Source Content Filter
 
@@ -1402,7 +1402,7 @@ I use WhatsApp daily for messaging due to its simplicity and wide adoption. If I
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-design-competitor-analysis-1/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Design a Convenience Store for a Retirement Community
 
@@ -1410,7 +1410,7 @@ Design the store with wide, accessible aisles, clear signage, and shelves at rea
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/convenience-store-retirement-community/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Design a Crime Reporting Dashboard for Police Officers
 
@@ -1418,7 +1418,7 @@ Design a dashboard with fast incident entry, searchable crime records, real-time
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/dashboard-police-criminal-activities/)
 
-<sub>Asked at: Airbnb · Topic: product design</sub>
+<sub>Company: Airbnb · Topic: product design</sub>
 
 ### Design a Customer Identity Verification Tool
 
@@ -1426,7 +1426,7 @@ I would design a customer identity verification tool by combining biometric auth
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/customer-identity-verification-tool/)
 
-<sub>Asked at: Capital One · Topic: product design</sub>
+<sub>Company: Capital One · Topic: product design</sub>
 
 ### Design a Dashboard for an Electric Vehicle
 
@@ -1434,7 +1434,7 @@ I would design a digital dashboard that prioritizes EV-specific data like batter
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/electric-vehicle-dashboard-design/)
 
-<sub>Asked at: Microsoft · Topic: product design</sub>
+<sub>Company: Microsoft · Topic: product design</sub>
 
 ### Design a Digital Well-Being Product
 
@@ -1442,7 +1442,7 @@ I would design a cross-platform app that helps users track and manage screen tim
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/digital-well-being-product-design/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Design a Driverless Ride App for Kids Under 16
 
@@ -1450,7 +1450,7 @@ Design a driverless ride app for kids by prioritizing safety, parental controls,
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/driverless-car-app-design-children/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Design a Facebook App for the Olympics
 
@@ -1458,7 +1458,7 @@ I would design a Facebook Olympics Hub, integrating live event streams, athlete 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-application-olympics/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Design a Facebook App to Find a Handyman
 
@@ -1466,7 +1466,7 @@ Design a Facebook app that connects users needing handyperson services with veri
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-handyman-location-app/)
 
-<sub>Asked at: Meta (Facebook), Pinterest · Topic: product design</sub>
+<sub>Company: Meta (Facebook), Pinterest · Topic: product design</sub>
 
 ### Design a Facebook Feature for New and Expecting Parents
 
@@ -1474,7 +1474,7 @@ I would design a Facebook Parenting Hub that offers expert advice, milestone tra
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-product-feature-parents/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Design a Facebook Product for Blood Donations
 
@@ -1482,7 +1482,7 @@ I would design a Facebook Blood Donor Hub that connects donors and recipients ba
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-product-blood-donations/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Design a Facebook Product to Fight COVID-19
 
@@ -1490,7 +1490,7 @@ I would design a Facebook COVID-19 Information and Support Hub that provides ver
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-product-design-covid-19/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Design a Facebook Product to Improve Layovers
 
@@ -1498,7 +1498,7 @@ I would design a Facebook feature called Layover Connect to help travelers find 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-layover-experience-meta/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Design a Feature for Users Who Spend Too Much Time on Instagram
 
@@ -1506,7 +1506,7 @@ I would design a Manage Your Time feature that tracks daily and weekly usage, le
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/instagram-time-management-feature/)
 
-<sub>Asked at: Meta (Facebook), Instagram · Topic: product design</sub>
+<sub>Company: Meta (Facebook), Instagram · Topic: product design</sub>
 
 ### Design a Finance App for College Students
 
@@ -1514,7 +1514,7 @@ Design a finance app for college students by focusing on budgeting tools, expens
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/financial-app-college-students/)
 
-<sub>Asked at: Brex · Topic: product design</sub>
+<sub>Company: Brex · Topic: product design</sub>
 
 ### Design a Fire Alarm for Deaf People
 
@@ -1522,7 +1522,7 @@ Design a fire alarm for deaf people using high-intensity strobe lights for visua
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/deaf-friendly-fire-alarm-design/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Design a Fridge for Blind Users (Google)
 
@@ -1530,7 +1530,7 @@ Design a fridge for blind users by adding tactile and braille labels for food id
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/refrigerator-design-visually-impaired/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Design a Gift-Giving Service for Google
 
@@ -1538,7 +1538,7 @@ I would design an intuitive UI integrated with Google accounts, featuring wishli
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/gift-giving-service-google/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Design a Google In-Flight Entertainment System
 
@@ -1546,7 +1546,7 @@ I would design a Google-branded in-flight entertainment system by integrating Go
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-inflight-entertainment-system/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Design a Google Nest Setup for a Senior Citizen
 
@@ -1554,7 +1554,7 @@ Design a Google Nest setup for seniors with large displays, voice-first controls
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-nest-home-setup-seniors/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Design a Google Product for Finding Lost Items
 
@@ -1562,7 +1562,7 @@ A Google solution could be a smart locator app that uses AI and integrates with 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/item-tracking-product-features/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Design a Google Product for Retirement Communities
 
@@ -1570,7 +1570,7 @@ I would create Google Connect, a user-friendly app designed for retirement commu
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-product-retirement-communities/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Design a Hangman Game for Airplane Screens
 
@@ -1578,7 +1578,7 @@ Design a Hangman game with a simple, touch-friendly interface, large buttons, an
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/hangman-game-airplane-screens/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Design a Health App for the Microsoft Ecosystem
 
@@ -1586,7 +1586,7 @@ Design a cross-platform health app for the Microsoft ecosystem that leverages Az
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/health-app-microsoft-ecosystem/)
 
-<sub>Asked at: Microsoft · Topic: product design</sub>
+<sub>Company: Microsoft · Topic: product design</sub>
 
 ### Design a Hearing Health Campaign Using Google Apps
 
@@ -1594,7 +1594,7 @@ I would enhance Google Fit by adding a feature to monitor daily noise exposure u
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/public-health-hearing-damage-google/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Design a Hotel Lobby for Seniors
 
@@ -1602,7 +1602,7 @@ Designing a hotel lobby for seniors requires prioritizing accessibility, safety,
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/senior-hotel-lobby-design-considerations/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Design a Hotel Vending Machine and Size the Market
 
@@ -1610,7 +1610,7 @@ Design a compact, quiet vending machine for hotels with cashless payment, custom
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/hotel-vending-machine-market-assessment/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Design a Hoverboard for Kids
 
@@ -1618,7 +1618,7 @@ I would prioritize safety by adding features like speed limits and auto-balance,
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/hoverboard-design-for-children/)
 
-<sub>Asked at: Microsoft · Topic: product design</sub>
+<sub>Company: Microsoft · Topic: product design</sub>
 
 ### Design a Kids' Product for Your Favorite Museum
 
@@ -1626,7 +1626,7 @@ I would design an interactive scavenger hunt app for children visiting the museu
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/children-product-design-museum/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Design a Learning Product for Facebook Employees
 
@@ -1634,7 +1634,7 @@ I would design an AI-powered personalized learning platform that tailors content
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-employee-learning-product/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Design a Lending Product for Millennials
 
@@ -1642,7 +1642,7 @@ I would start with in-depth user research to identify millennial needs, then des
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/lending-product-millennials-design/)
 
-<sub>Asked at: Blend · Topic: product design</sub>
+<sub>Company: Blend · Topic: product design</sub>
 
 ### Design a LinkedIn for Freelancers
 
@@ -1650,7 +1650,7 @@ I would design a LinkedIn for freelancers by focusing on portfolio showcases, pr
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/freelancer-platform-product-design/)
 
-<sub>Asked at: Microsoft · Topic: product design</sub>
+<sub>Company: Microsoft · Topic: product design</sub>
 
 ### Design a Lyft Service for Patient Transportation
 
@@ -1658,7 +1658,7 @@ I would design a Lyft Health service offering safe, reliable rides for patients 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/lyft-transportation-options-patients/)
 
-<sub>Asked at: Lyft · Topic: product design</sub>
+<sub>Company: Lyft · Topic: product design</sub>
 
 ### Design a Maker-Checker Feature for a Finance Platform
 
@@ -1672,7 +1672,7 @@ To create a marketplace for DocuSign apps, start by researching user and busines
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/docusign-marketplace-product-design/)
 
-<sub>Asked at: DocuSign · Topic: product design</sub>
+<sub>Company: DocuSign · Topic: product design</sub>
 
 ### Design a Monitoring Device for Seniors
 
@@ -1680,7 +1680,7 @@ I would design a user-friendly wearable device for seniors that monitors vital s
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/monitoring-device-senior-citizens/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Design a Movie Product for Facebook
 
@@ -1688,7 +1688,7 @@ I would design a Facebook Movie Hub that leverages Facebook's social features to
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/movie-product-design-facebook/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Design a New ATM for Airports
 
@@ -1696,7 +1696,7 @@ I would start by researching the unique needs of airport travelers, then design 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-design-airport-atm/)
 
-<sub>Asked at: Google Cloud (GCP) · Topic: product design</sub>
+<sub>Company: Google Cloud (GCP) · Topic: product design</sub>
 
 ### Design a New Line of Vending Machines for Hotels
 
@@ -1704,7 +1704,7 @@ I would begin by researching hotel guest needs and space constraints, then defin
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/vending-machine-design-hotels/)
 
-<sub>Asked at: Google, Microsoft · Topic: product design</sub>
+<sub>Company: Google, Microsoft · Topic: product design</sub>
 
 ### Design a Non-Smartphone Communication Device for Seniors
 
@@ -1718,7 +1718,7 @@ I would design a cross-platform parental control app that lets parents set scree
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/parental-control-screen-time-management/)
 
-<sub>Asked at: Microsoft · Topic: product design</sub>
+<sub>Company: Microsoft · Topic: product design</sub>
 
 ### Design a Parking Garage for a Modern Shopping Mall
 
@@ -1726,7 +1726,7 @@ Design a multi-level parking garage with smart sensors, real-time space availabi
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/modern-parking-facility-design/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Design a Parking Product
 
@@ -1734,7 +1734,7 @@ I would design a mobile app called ParkFinder that uses real-time data to show a
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/parking-product-design-ideas/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Design a Password Manager for Kids
 
@@ -1742,7 +1742,7 @@ I would design a password manager for kids with a colorful, intuitive interface,
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/password-management-tool-for-children/)
 
-<sub>Asked at: Google Cloud (GCP) · Topic: product design</sub>
+<sub>Company: Google Cloud (GCP) · Topic: product design</sub>
 
 ### Design a Payment System for Teenage Boys in Italy
 
@@ -1750,7 +1750,7 @@ I would design a mobile-first payment app with gamified features to engage teena
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/payment-system-teenage-boys-italy/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Design a Personalized Experience for Paytm
 
@@ -1758,7 +1758,7 @@ To design a personalized experience for Paytm, segment users by demographics and
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/customized-user-experience-paytm/)
 
-<sub>Asked at: Coinbase · Topic: product design</sub>
+<sub>Company: Coinbase · Topic: product design</sub>
 
 ### Design a Photography App for the Visually Impaired
 
@@ -1766,7 +1766,7 @@ Design the app with AI-powered audio descriptions of photos, full voice command 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/photography-app-visually-impaired/)
 
-<sub>Asked at: Microsoft · Topic: product design</sub>
+<sub>Company: Microsoft · Topic: product design</sub>
 
 ### Design a Piece of Furniture for Airbnb Properties
 
@@ -1774,7 +1774,7 @@ I would design a modular convertible sofa-bed with integrated storage, tailored 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/airbnb-furniture-design-ideas/)
 
-<sub>Asked at: LinkedIn · Topic: product design</sub>
+<sub>Company: LinkedIn · Topic: product design</sub>
 
 ### Design a Podcast App for Facebook
 
@@ -1782,7 +1782,7 @@ I would design a podcast feature that leverages Facebook's social graph, allowin
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/podcast-app-design-facebook/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Design a Podcast Recommendation Product
 
@@ -1790,7 +1790,7 @@ I would create a podcast recommendation product that uses machine learning to an
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/podcast-suggestion-product-design/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Design a Product for Athletes (Meta)
 
@@ -1798,7 +1798,7 @@ I would design an AI-powered wearable and app that provides athletes with real-t
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-design-athlete-innovation/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Design a Product for Drivers in Rush Hour Traffic
 
@@ -1806,7 +1806,7 @@ I would design an AI-powered in-car assistant that provides real-time traffic up
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/rush-hour-traffic-product-design/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Design a Product for Gardening Enthusiasts
 
@@ -1814,7 +1814,7 @@ I would design a smart gardening assistant that combines sensor-equipped planter
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/gardening-product-design-enthusiasts/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Design a Product for People Moving to a New City
 
@@ -1822,7 +1822,7 @@ I would design a mobile app called CityConnect that helps newcomers find essenti
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/relocation-product-design-meta/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Design a Product for People Who Need Blood Donations
 
@@ -1830,7 +1830,7 @@ I would design a mobile platform that connects blood donors with recipients and 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/blood-donation-assistance-product/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Design a Product for People With Dietary Restrictions
 
@@ -1838,7 +1838,7 @@ I would design a mobile app that helps users with dietary restrictions find safe
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/dietary-restrictions-product-design/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Design a Product for Students During COVID-19
 
@@ -1848,11 +1848,11 @@ I would create an all-in-one virtual learning hub for students, combining intera
 
 ### Design a Product for the Olympics (Meta)
 
-I would design a Virtual Reality Olympic Experience using Meta's VR and social technologies, allowing fans worldwide to attend events virtually, interact with friends, and access exclusive content. This leverages Meta's strengths in immersive media and global connectivity while opening new revenue opportunities through virtual ticketing and partnerships.
+I would build "Follow your athletes". Fans choose countries, sports and athletes once, and get start times, results and the athletes' own stories on Instagram and WhatsApp. Broadcasters hold the rights to the live pictures, so Meta should not compete with them. It should solve another problem: with 51 sports at once, fans miss the people they care about.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-design-olympics-meta/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Design a Product for Young Athletes to Meet Role Models
 
@@ -1860,7 +1860,7 @@ I would design a mobile platform that enables young athletes to interact with th
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/young-athletes-role-models-product/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Design a Product That Gets People to Read More
 
@@ -1868,7 +1868,7 @@ I would design a mobile app that delivers personalized reading recommendations a
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-design-encourage-reading/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Design a Product That Helps Americans Reduce Waste
 
@@ -1876,7 +1876,7 @@ I would design a smart pantry system with sensors and an app to track food quant
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/reduce-waste-product-design/)
 
-<sub>Asked at: Silicon Valley Bank · Topic: product design</sub>
+<sub>Company: Silicon Valley Bank · Topic: product design</sub>
 
 ### Design a Product That Helps Chefs Cook Faster
 
@@ -1884,7 +1884,7 @@ I would design a modular prep station that integrates automated chopping, weighi
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/chef-product-design-cooking-acceleration/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Design a Product That Helps Patients Find the Right Care
 
@@ -1892,7 +1892,7 @@ I would design a mobile and web platform that uses smart symptom checkers and pr
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/patient-care-location-product/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Design a Product That Helps People Declutter
 
@@ -1900,7 +1900,7 @@ I would design a mobile app that uses AI to help users quickly categorize, price
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/decluttering-personal-belongings-product/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Design a Product That Helps People Rest Better
 
@@ -1908,7 +1908,7 @@ I would create a smart sleep system featuring a sensor-enabled pillow and a comp
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-design-greater-restfulness/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Design a Product That Helps Teens Discover Restaurants
 
@@ -1916,7 +1916,7 @@ Design a mobile app that uses location, preferences, and social features to reco
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/teenage-dining-discovery-product/)
 
-<sub>Asked at: DoorDash · Topic: product design</sub>
+<sub>Company: DoorDash · Topic: product design</sub>
 
 ### Design a Product That Teaches a Musical Instrument
 
@@ -1924,7 +1924,7 @@ I would design an interactive app that uses augmented reality to teach users how
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/musical-instrument-learning-product/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Design a Product That Teaches Kids About Investing
 
@@ -1932,7 +1932,7 @@ Start by defining the target age group and the key investment concepts to teach,
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/creating-educational-product-investing-children/)
 
-<sub>Asked at: LendingClub · Topic: product design</sub>
+<sub>Company: LendingClub · Topic: product design</sub>
 
 ### Design a Product to Connect People With Doctors
 
@@ -1940,7 +1940,7 @@ I would design a user-friendly platform that allows patients to easily search fo
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-design-improving-doctor-connections/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Design a Product to Get Google's CEO to Tokyo in 5 Minutes
 
@@ -1948,7 +1948,7 @@ I would design an ultra-realistic holographic telepresence system that projects 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-design-remote-meeting-solution/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Design a Product to Help Dorm Students Make Friends
 
@@ -1956,7 +1956,7 @@ I would design a mobile app with a three-tier architecture: a client app for stu
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/dormitory-friend-connection-product/)
 
-<sub>Asked at: Microsoft · Topic: product design</sub>
+<sub>Company: Microsoft · Topic: product design</sub>
 
 ### Design a Product to Increase Facebook Groups Engagement
 
@@ -1964,7 +1964,7 @@ I would introduce personalized content digests and interactive features like liv
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-design-facebook-groups-engagement/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Design a Product to Increase Fruit Consumption in the US
 
@@ -1972,7 +1972,7 @@ I would first identify barriers to fruit consumption, such as cost, convenience,
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-design-higher-fruit-consumption/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Design a Qualtrics Data Solution for Predictive Insights
 
@@ -1980,7 +1980,7 @@ I would design a Predictive Insights Dashboard that uses Qualtrics survey and be
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/qualtrics-data-solution-insights/)
 
-<sub>Asked at: Qualtrics · Topic: product design</sub>
+<sub>Company: Qualtrics · Topic: product design</sub>
 
 ### Design a Referral Program for Netflix
 
@@ -1988,7 +1988,7 @@ A dual-sided referral program can reward both existing and new Netflix users, su
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/referral-program-netflix-user-growth/)
 
-<sub>Asked at: Netflix · Topic: product design</sub>
+<sub>Company: Netflix · Topic: product design</sub>
 
 ### Design a Refrigerator for the Visually Impaired
 
@@ -1996,7 +1996,7 @@ Create a refrigerator with tactile and Braille labels, textured shelves for orie
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/refrigerator-design-visual-impairments/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Design a Restaurant App That Estimates Wait Time
 
@@ -2004,7 +2004,7 @@ I would design an algorithm that considers the number of available tables, curre
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/restaurant-application-wait-time-estimation/)
 
-<sub>Asked at: Robinhood · Topic: product design</sub>
+<sub>Company: Robinhood · Topic: product design</sub>
 
 ### Design a Restaurant Discovery App for Facebook
 
@@ -2012,7 +2012,7 @@ I would design a scalable restaurant discovery app leveraging Facebook's social 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/restaurant-discovery-app-facebook-integration/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Design a Ride-Hailing App for Visually Impaired Users
 
@@ -2020,7 +2020,7 @@ Design the ride-hailing app with voice command support, text-to-speech feedback,
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/ride-hailing-app-visually-impaired/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Design a Ride-Sharing App for Corporate Employees
 
@@ -2028,7 +2028,7 @@ I would create a ride-sharing app for corporate employees by enabling scheduled 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/ride-sharing-app-corporate-employees/)
 
-<sub>Asked at: Motorola · Topic: product design</sub>
+<sub>Company: Motorola · Topic: product design</sub>
 
 ### Design a Smartphone for Senior Citizens
 
@@ -2036,7 +2036,7 @@ Design a smartphone for seniors with a large, high-contrast screen, adjustable f
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/smartphone-design-for-seniors/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Design a Smartphone for the Visually Impaired
 
@@ -2044,7 +2044,7 @@ Design a smartphone with a tactile Braille keyboard, robust haptic feedback, and
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/smartphone-design-visual-impairments/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Design a Smartwatch for Blind People
 
@@ -2052,7 +2052,7 @@ I would design a smartwatch for blind people using a tactile Braille interface, 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/smartwatch-design-blind-users/)
 
-<sub>Asked at: TripActions · Topic: product design</sub>
+<sub>Company: TripActions · Topic: product design</sub>
 
 ### Design a Solution to Fake News on Facebook
 
@@ -2060,7 +2060,7 @@ Implement a hybrid solution combining AI-driven content analysis with community 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/fake-news-solution-facebook/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Design a Spice Rack for the Visually Impaired
 
@@ -2068,7 +2068,7 @@ Design a spice rack for the visually impaired by using tactile labels like Brail
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/spice-rack-design-visually-impaired/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Design a Sports Feature for the Facebook App
 
@@ -2076,7 +2076,7 @@ I would design a Facebook Sports Hub that aggregates live scores, highlights, an
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-app-sports-functionality/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Design a Studio Apartment for Three People
 
@@ -2084,7 +2084,7 @@ I would use multifunctional furniture like loft beds with storage and foldable t
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/studio-apartment-design-three-occupants/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Design a Subscription App for Physical Books
 
@@ -2092,7 +2092,7 @@ Develop a user-friendly app for physical book subscriptions, featuring a searcha
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/subscription-application-physical-books/)
 
-<sub>Asked at: Opentext · Topic: product design</sub>
+<sub>Company: Opentext · Topic: product design</sub>
 
 ### Design a Sushi Factory That Sells Wholesale Boxes
 
@@ -2100,7 +2100,7 @@ Design a sushi factory by sourcing quality ingredients, automating production fo
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/sushi-manufacturing-wholesale-boxes/)
 
-<sub>Asked at: Google Cloud (GCP) · Topic: product design</sub>
+<sub>Company: Google Cloud (GCP) · Topic: product design</sub>
 
 ### Design a Ticketing Site That Handles Concurrent Purchases
 
@@ -2108,7 +2108,7 @@ I would use a combination of load balancing, a first-come-first-served queuing s
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/ticketing-website-system-design/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Design a Touchscreen Table for a Restaurant
 
@@ -2116,7 +2116,7 @@ Design a touchscreen table using durable, waterproof materials with an intuitive
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/touchscreen-table-restaurant-design/)
 
-<sub>Asked at: Microsoft, Uber · Topic: product design</sub>
+<sub>Company: Microsoft, Uber · Topic: product design</sub>
 
 ### Design a Travel Product for Instagram
 
@@ -2124,7 +2124,7 @@ I would design an integrated travel feature like Travelogue, allowing users to d
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/instagram-travel-product-design/)
 
-<sub>Asked at: LinkedIn · Topic: product design</sub>
+<sub>Company: LinkedIn · Topic: product design</sub>
 
 ### Design a Twitter Competitor for Unity
 
@@ -2132,7 +2132,7 @@ I would design a Unity-based social platform focused on real-time updates, proje
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/unity-product-design-twitter-competitor/)
 
-<sub>Asked at: Twitter, Unity · Topic: product design</sub>
+<sub>Company: Twitter, Unity · Topic: product design</sub>
 
 ### Design a Vending Machine for a Luxury Hotel
 
@@ -2140,7 +2140,7 @@ Design a vending machine that complements a luxury hotel's ambiance, offering pr
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/luxury-hotel-vending-machine-market/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Design a Vending Machine for an Airport
 
@@ -2148,7 +2148,7 @@ I would design an airport vending machine with a multilingual touchscreen, multi
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/airport-vending-machine-design/)
 
-<sub>Asked at: Microsoft · Topic: product design</sub>
+<sub>Company: Microsoft · Topic: product design</sub>
 
 ### Design a Video App for Kids
 
@@ -2156,7 +2156,7 @@ Design a video app for kids with a colorful, intuitive interface, robust parenta
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/video-application-design-for-children/)
 
-<sub>Asked at: Asana · Topic: product design</sub>
+<sub>Company: Asana · Topic: product design</sub>
 
 ### Design a Video Streaming App for Older Adults
 
@@ -2164,7 +2164,7 @@ Design the app with large, high-contrast text, simple navigation, and minimal cl
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/video-streaming-application-elderly-users/)
 
-<sub>Asked at: Asana · Topic: product design</sub>
+<sub>Company: Asana · Topic: product design</sub>
 
 ### Design a Volunteering Feature for Facebook
 
@@ -2172,7 +2172,7 @@ I would design a Volunteer Matchmaker feature that recommends local and virtual 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-app-volunteering-feature/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Design a Volunteering Product at a Startup
 
@@ -2180,7 +2180,7 @@ Design a two-sided volunteering platform that matches users with opportunities b
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/startup-product-design-volunteerism/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Design a Web Browser That Boosts E-Commerce Sales
 
@@ -2188,7 +2188,7 @@ I would design a browser with seamless ecommerce integration, personalized produ
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/web-browser-ecommerce-sales-strategy/)
 
-<sub>Asked at: Scalar · Topic: product design</sub>
+<sub>Company: Scalar · Topic: product design</sub>
 
 ### Design an Alarm Clock for the Visually Impaired
 
@@ -2196,7 +2196,7 @@ Design an alarm clock for the visually impaired using tactile controls with Brai
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/alarm-clock-visually-impaired-design/)
 
-<sub>Asked at: Google, Microsoft · Topic: product design</sub>
+<sub>Company: Google, Microsoft · Topic: product design</sub>
 
 ### Design an Alexa Emergency Response for Home Intrusion
 
@@ -2204,7 +2204,7 @@ I would design Alexa's emergency response system to detect suspicious sounds or 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/emergency-response-alexa-intruder/)
 
-<sub>Asked at: Amazon · Topic: product design</sub>
+<sub>Company: Amazon · Topic: product design</sub>
 
 ### Design an App for an iPhone With a Smell Sensor
 
@@ -2212,7 +2212,7 @@ I would design an app called AromaScan that uses the iPhone's smell sensor to id
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/apple-smell-detection-app-design/)
 
-<sub>Asked at: Lyft · Topic: product design</sub>
+<sub>Company: Lyft · Topic: product design</sub>
 
 ### Design an App for Buying and Selling Antiques
 
@@ -2220,7 +2220,7 @@ I would design an app with features tailored to antique buyers and sellers, incl
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/antique-purchase-sale-application/)
 
-<sub>Asked at: Splunk · Topic: product design</sub>
+<sub>Company: Splunk · Topic: product design</sub>
 
 ### Design an App for Making Wishlists for Friends
 
@@ -2228,7 +2228,7 @@ I would design a wishlist app with a clean, intuitive UI featuring sections for 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/wishlist-app-design-interview/)
 
-<sub>Asked at: Asana, Redfin · Topic: product design</sub>
+<sub>Company: Asana, Redfin · Topic: product design</sub>
 
 ### Design an App for People to Help Each Other
 
@@ -2236,7 +2236,7 @@ I would design a platform that matches people needing help with those offering a
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/app-assistance-product-design/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Design an App for Renting RVs
 
@@ -2244,7 +2244,7 @@ I would design an app that connects RV owners and renters with secure profiles, 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/recreational-vehicle-rental-app/)
 
-<sub>Asked at: Thumbtack · Topic: product design</sub>
+<sub>Company: Thumbtack · Topic: product design</sub>
 
 ### Design an App for the DMV
 
@@ -2252,7 +2252,7 @@ I would design a DMV app with separate user and staff portals, enabling license 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/dmv-application-product-design/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Design an App for Your Local Members of Congress
 
@@ -2260,7 +2260,7 @@ I would design an app called CongressConnect to help local representatives manag
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/create-congress-representative-app/)
 
-<sub>Asked at: Walmart Labs · Topic: product design</sub>
+<sub>Company: Walmart Labs · Topic: product design</sub>
 
 ### Design an App That Helps a Museum Make Money
 
@@ -2268,7 +2268,7 @@ I would design an app with features like virtual exhibit access, interactive map
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/museum-revenue-generation-app/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Design an App That Helps People Find Doctors
 
@@ -2282,7 +2282,7 @@ Start by identifying user needs, then design an intuitive interface for searchin
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/app-design-relocation-doctor-finder/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Design an App to Improve In-Store Grocery Shopping
 
@@ -2290,7 +2290,7 @@ I would design a mobile app with features like an interactive store map, real-ti
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/grocery-shopping-app-design/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Design an AR App for Campus Tours
 
@@ -2298,7 +2298,7 @@ I would create an AR app that provides interactive campus navigation, overlays b
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/augmented-reality-campus-tours/)
 
-<sub>Asked at: Microsoft · Topic: product design</sub>
+<sub>Company: Microsoft · Topic: product design</sub>
 
 ### Design an ATM That Works During Natural Disasters
 
@@ -2306,7 +2306,7 @@ Design the ATM with rugged, weatherproof hardware, backup power, and offline tra
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/atm-system-natural-disasters/)
 
-<sub>Asked at: Google, MongoDB · Topic: product design</sub>
+<sub>Company: Google, MongoDB · Topic: product design</sub>
 
 ### Design an ATM-Style Kiosk to Reload Transit Cards
 
@@ -2314,7 +2314,7 @@ I would design an ATM-style kiosk with a simple touchscreen interface, secure ca
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/bus-transit-card-reloading-system/)
 
-<sub>Asked at: Lucid Software · Topic: product design</sub>
+<sub>Company: Lucid Software · Topic: product design</sub>
 
 ### Design an Audio Product for Facebook
 
@@ -2322,7 +2322,7 @@ I would start by identifying user needs and defining the core value of the audio
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/audio-product-design-facebook/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Design an Education Product for Meta
 
@@ -2330,7 +2330,7 @@ I would start by identifying the target audience and their educational needs, th
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/educational-product-development-meta/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Design an Educational App for Kids
 
@@ -2338,7 +2338,7 @@ To design an educational app for kids, I would start by defining the target age 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/educational-app-design-steps/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Design an Emergency Response System for the Olympics
 
@@ -2346,7 +2346,7 @@ I would design a centralized digital emergency response system with a mobile app
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/emergency-response-system-design/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Design an Instacart Dashboard to Forecast Shopper Demand
 
@@ -2354,7 +2354,7 @@ I would use historical order and external data to build a time series forecastin
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/instacart-dashboard-shopper-demand/)
 
-<sub>Asked at: Instacart · Topic: product design</sub>
+<sub>Company: Instacart · Topic: product design</sub>
 
 ### Design an MVP for Booking.com's Homepage to Raise CLV
 
@@ -2362,7 +2362,7 @@ I would identify key user needs through data analysis and feedback, then design 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/minimum-viable-product-customer-value/)
 
-<sub>Asked at: Booking.com · Topic: product design</sub>
+<sub>Company: Booking.com · Topic: product design</sub>
 
 ### Design an Order Confirmation Email Service
 
@@ -2370,7 +2370,7 @@ Design an order confirmation email service by integrating the checkout system wi
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/email-service-order-confirmation/)
 
-<sub>Asked at: Amazon · Topic: product design</sub>
+<sub>Company: Amazon · Topic: product design</sub>
 
 ### Design AR/VR Products for People Over 50
 
@@ -2378,7 +2378,7 @@ Develop an AR/VR product for people over 50 that combines health monitoring, med
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/ar-vr-products-for-seniors/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Design Employee Onboarding for SaaS Companies
 
@@ -2386,7 +2386,7 @@ Design a modular onboarding platform with customizable workflows, automated task
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/employee-onboarding-saas-solution/)
 
-<sub>Asked at: Monday · Topic: product design</sub>
+<sub>Company: Monday · Topic: product design</sub>
 
 ### Design Event Features for Messenger Kids
 
@@ -2394,7 +2394,7 @@ I would design an Events feature with a playful, easy-to-use interface where kid
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/kids-messenger-app-event-design/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Design Facebook for Medical Professionals
 
@@ -2402,7 +2402,7 @@ Adapt Facebook for medical professionals by creating a secure, verified network 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/medical-professionals-social-network/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Design Facebook Lending and Borrowing Between Neighbors
 
@@ -2410,7 +2410,7 @@ I would design a Facebook feature called Neighborhood Lending, allowing users to
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/neighbor-item-borrow-lend-system/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Design Food Delivery for Businesses (Startup PM)
 
@@ -2418,15 +2418,15 @@ I would focus on designing a food delivery platform tailored for businesses, pri
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-design-food-delivery-startup/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Design Guest Checkout for Walmart.com
 
-Design a guest checkout by allowing users to purchase without creating an account, collecting only essential info like shipping and payment details. Ensure a simple, secure, and mobile-friendly interface. Clearly communicate that registration is optional, and offer an easy way to create an account after checkout for future convenience.
+Let shoppers buy without an account and offer one only after the order is placed. Guests give a contact, a delivery or pickup choice and a payment method, then review the order. Judge the design by completed orders per started checkout: 18 percent of US shoppers who abandoned an order blamed a required account.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/guest-checkout-walmart-online/)
 
-<sub>Asked at: Walmart Labs · Topic: product design</sub>
+<sub>Company: Walmart Labs · Topic: product design</sub>
 
 ### Design Instagram's "Close Friends" Sharing
 
@@ -2434,7 +2434,7 @@ Add a 'Share with Close Friends' option to the post creation screen, allowing us
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/instagram-close-friends-sharing/)
 
-<sub>Asked at: CB Insights · Topic: product design</sub>
+<sub>Company: CB Insights · Topic: product design</sub>
 
 ### Design LinkedIn for Blue-Collar Workers
 
@@ -2442,7 +2442,7 @@ Design a mobile-first, easy-to-use networking platform tailored for blue-collar 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/linkedin-blue-collar-platform-design/)
 
-<sub>Asked at: LinkedIn, Microsoft · Topic: product design</sub>
+<sub>Company: LinkedIn, Microsoft · Topic: product design</sub>
 
 ### Design LinkedIn for People With Disabilities
 
@@ -2450,7 +2450,7 @@ I would start by conducting user research with individuals with various disabili
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-design-disabilities-linkedin/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Design Lyft for Deaf Drivers
 
@@ -2458,7 +2458,7 @@ To design Lyft for deaf drivers, I would implement visual navigation aids, hapti
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/lyft-for-deaf-drivers/)
 
-<sub>Asked at: Lyft · Topic: product design</sub>
+<sub>Company: Lyft · Topic: product design</sub>
 
 ### Design Parking Features for Google Maps
 
@@ -2466,7 +2466,7 @@ I would design a parking feature that displays real-time availability, pricing, 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-design-parking-features-google-maps/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Design Parking for All Types of Vehicles
 
@@ -2474,7 +2474,7 @@ I would design a modular parking system with adjustable spaces for cars, motorcy
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/parking-solution-all-vehicles/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Design Social Features for Lyft to Boost Engagement
 
@@ -2482,7 +2482,7 @@ I would implement features like community forums for riders and drivers to share
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/social-features-user-engagement-lyft/)
 
-<sub>Asked at: Apple, Lyft · Topic: product design</sub>
+<sub>Company: Apple, Lyft · Topic: product design</sub>
 
 ### Design Social Features for Stitcher
 
@@ -2490,7 +2490,7 @@ I would start by researching Stitcher users' social behaviors, then design featu
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/social-features-product-design-asana/)
 
-<sub>Asked at: Asana · Topic: product design</sub>
+<sub>Company: Asana · Topic: product design</sub>
 
 ### Design Software for Parents to Monitor Kids' Screen Time
 
@@ -2498,7 +2498,7 @@ A robust parental control app should track screen time across devices, allow par
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/software-solution-child-screen-time/)
 
-<sub>Asked at: Microsoft · Topic: product design</sub>
+<sub>Company: Microsoft · Topic: product design</sub>
 
 ### Design the Interior of a Fully Autonomous Car
 
@@ -2506,7 +2506,7 @@ Design the interior as a flexible lounge with configurable seating, no steering 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/autonomous-vehicle-interior-design/)
 
-<sub>Asked at: Opendoor · Topic: product design</sub>
+<sub>Company: Opendoor · Topic: product design</sub>
 
 ### Design the UI for a Doctor Consultation App
 
@@ -2514,7 +2514,7 @@ Design the UI by mapping out key screens: login, dashboard, patient profiles, co
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/doctor-consultation-app-design/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Develop a new feature for YouTube
 
@@ -2522,7 +2522,7 @@ I would introduce a collaborative playlists feature, allowing multiple users to 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/youtube-new-feature-product-design/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Develop a new functionality for natural disasters
 
@@ -2530,7 +2530,7 @@ I would create a Community Resource Map feature that lets users report and find 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/natural-disaster-functionality-design/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Develop an application to promote reading
 
@@ -2538,7 +2538,7 @@ I would design a mobile app that uses personalized recommendations, gamification
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/promote-reading-application-design/)
 
-<sub>Asked at: Patreon · Topic: product design</sub>
+<sub>Company: Patreon · Topic: product design</sub>
 
 ### Enhance a product that you utilize every day
 
@@ -2546,7 +2546,7 @@ I would enhance my daily-used email app by adding an AI-powered smart sorting fe
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhance-everyday-product-design/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Enhance Amazon Go
 
@@ -2554,7 +2554,7 @@ I would enhance Amazon Go by expanding fresh produce and meal options, while als
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhance-amazon-go-product-design/)
 
-<sub>Asked at: Amazon · Topic: product design</sub>
+<sub>Company: Amazon · Topic: product design</sub>
 
 ### Enhance Google Maps for elderly users
 
@@ -2562,7 +2562,7 @@ To enhance Google Maps for elderly users, I would create a simplified interface 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-google-maps-elderly-users/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Enhance Google Maps for traveling with groups
 
@@ -2570,7 +2570,7 @@ I would enhance Google Maps for group travel by adding collaborative route plann
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhance-google-maps-group-travel/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Enhance Google Photos by a factor of ten
 
@@ -2578,7 +2578,7 @@ To enhance Google Photos by a factor of ten, I would introduce advanced AI-power
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhance-google-photos-product-design/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Enhance the experience after booking for Turo
 
@@ -2586,7 +2586,7 @@ Improve Turo's post-booking experience by adding proactive updates, a digital ch
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-turo-booking-experience/)
 
-<sub>Asked at: DoorDash · Topic: product design</sub>
+<sub>Company: DoorDash · Topic: product design</sub>
 
 ### Enhance the experience of moving
 
@@ -2594,7 +2594,7 @@ To enhance the moving experience, I would design a digital platform that integra
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-moving-experience-product-design/)
 
-<sub>Asked at: Silicon Valley Bank · Topic: product design</sub>
+<sub>Company: Silicon Valley Bank · Topic: product design</sub>
 
 ### Enhance the experience of relocating to a new city
 
@@ -2602,7 +2602,7 @@ Develop an all-in-one relocation assistant that guides users through every stage
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/relocating-to-new-city-experience/)
 
-<sub>Asked at: Microsoft · Topic: product design</sub>
+<sub>Company: Microsoft · Topic: product design</sub>
 
 ### Enhance the gifting experience on Amazon
 
@@ -2610,7 +2610,7 @@ To enhance Amazon's gifting experience, introduce an AI-powered gift recommendat
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-gifting-experience-amazon/)
 
-<sub>Asked at: Amazon · Topic: product design</sub>
+<sub>Company: Amazon · Topic: product design</sub>
 
 ### Enhance the onboarding process for LinkedIn
 
@@ -2618,7 +2618,7 @@ To enhance LinkedIn's onboarding, I would introduce a personalized interactive w
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-linkedin-onboarding-process/)
 
-<sub>Asked at: LinkedIn · Topic: product design</sub>
+<sub>Company: LinkedIn · Topic: product design</sub>
 
 ### Enhance the restaurant discovery experience tenfold
 
@@ -2626,7 +2626,7 @@ Leverage AI-driven personalization and real-time data to create a dynamic, user-
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/restaurant-discovery-experience-design/)
 
-<sub>Asked at: Zomato · Topic: product design</sub>
+<sub>Company: Zomato · Topic: product design</sub>
 
 ### Enhance the search functionality of Google Maps
 
@@ -2634,7 +2634,7 @@ To enhance Google Maps search, I would implement smarter autocomplete using user
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhance-google-maps-search-functionality/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Enhance the timeline feature on Facebook
 
@@ -2642,7 +2642,7 @@ I would enhance Facebook's timeline by introducing customizable content filters,
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhance-facebook-timeline-feature/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Enhance Yelp search functionality
 
@@ -2650,7 +2650,7 @@ To enhance Yelp search, I would introduce personalized filters based on user pre
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhance-yelp-search-functionality/)
 
-<sub>Asked at: Yelp · Topic: product design</sub>
+<sub>Company: Yelp · Topic: product design</sub>
 
 ### Establish a Google campus on the moon in 2020
 
@@ -2658,7 +2658,7 @@ To establish a Google campus on the moon in 2020, I would prioritize partnership
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-moon-campus-product-design/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Evaluate Amazon critically
 
@@ -2666,7 +2666,7 @@ Amazon's product design stands out for its user-friendly features, such as one-c
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/critical-evaluation-amazon-product-design/)
 
-<sub>Asked at: Amazon · Topic: product design</sub>
+<sub>Company: Amazon · Topic: product design</sub>
 
 ### Evaluate the Spotify application
 
@@ -2674,7 +2674,7 @@ Spotify excels in user experience with an intuitive interface, strong personaliz
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/evaluate-spotify-application/)
 
-<sub>Asked at: Spotify · Topic: product design</sub>
+<sub>Company: Spotify · Topic: product design</sub>
 
 ### Exponent PM: Stop Account Sharing
 
@@ -2682,7 +2682,7 @@ I would implement device and session limits to technically restrict account shar
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-design-user-account-security/)
 
-<sub>Asked at: Exponent · Topic: product design</sub>
+<sub>Company: Exponent · Topic: product design</sub>
 
 ### Facebook Group Travel on Mobile: What Would You Build?
 
@@ -2690,7 +2690,7 @@ I would develop collaborative itinerary planning, integrated group polls for dec
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-facebook-group-travel-features/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Facebook PM: Design a Product for Hobbies
 
@@ -2698,7 +2698,7 @@ I would design an integrated Facebook Hobbies platform that personalizes hobby d
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-hobbies-approach/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Facebook Sports PM: What Would You Build?
 
@@ -2706,7 +2706,7 @@ I would develop an interactive live sports hub on Facebook, featuring real-time 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-sports-features/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Facebook Travel PM: What Would You Build?
 
@@ -2714,7 +2714,7 @@ I would develop a Facebook Trip Planner that lets users organize trips, book acc
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-facebook-travel-development/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Facebook Wants to Enter Food: What Would You Build?
 
@@ -2722,7 +2722,7 @@ I would build a social food discovery and ordering platform integrated into Face
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-food-industry-product-design/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Facebook Wants to Enter Podcasts: What Would You Build?
 
@@ -2730,7 +2730,7 @@ I would build a social podcasting platform within Facebook, allowing users to di
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-podcasting-product-ideas/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Find a Gap in Music Apps and Design a Solution
 
@@ -2738,7 +2738,7 @@ I would design a platform that connects emerging musicians with industry profess
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/music-industry-product-design-solutions/)
 
-<sub>Asked at: Microsoft · Topic: product design</sub>
+<sub>Company: Microsoft · Topic: product design</sub>
 
 ### Fix the Pain Points of an Airline Mobile App
 
@@ -2752,7 +2752,7 @@ A major pain point for United Airlines customers post-booking is managing flight
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-post-booking-experience-3/)
 
-<sub>Asked at: DoorDash · Topic: product design</sub>
+<sub>Company: DoorDash · Topic: product design</sub>
 
 ### Google Geo PM: Design a New Travel Product
 
@@ -2760,7 +2760,7 @@ I would design Google Trip Planner, an integrated tool combining Google Maps and
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-geo-team-travel-product/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Google Hardware PM With Unlimited Resources: What to Build?
 
@@ -2768,7 +2768,7 @@ I would develop a seamless, AI-powered augmented reality device that overlays re
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-hardware-product-ideas/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Google Maps PM: Improve the Parking Experience
 
@@ -2776,7 +2776,7 @@ I would introduce real-time parking availability by partnering with parking prov
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-maps-parking-experience-strategies/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Google PM Elimination Round: Questions Asked
 
@@ -2784,7 +2784,7 @@ The most technically complex project I managed involved re-architecting a legacy
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-interview-questions/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Google PM: A Device That Predicts Weather for 30 Days
 
@@ -2792,7 +2792,7 @@ I would evaluate key user segments like agriculture, logistics, and travel, then
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-weather-forecasting-relic/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Google PM: Design a Product for Air Travelers
 
@@ -2800,7 +2800,7 @@ I would design Google Travel Companion, an app that centralizes flight updates, 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-design-air-travelers-google/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Google Web Answers PM: Which Metrics Matter Most?
 
@@ -2808,7 +2808,7 @@ I would prioritize user satisfaction metrics such as Net Promoter Score and answ
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-google-web-answers-metrics/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Handle Inappropriate YouTube Videos in a Family Setting
 
@@ -2816,7 +2816,7 @@ I would enhance YouTube's content filtering algorithms, require stricter content
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/handling-inappropriate-youtube-videos/)
 
-<sub>Asked at: Google, Youtube · Topic: product design</sub>
+<sub>Company: Google, Youtube · Topic: product design</sub>
 
 ### Head of Product at a Travel Incubator: What Would You Build?
 
@@ -2824,7 +2824,7 @@ I would build a platform that connects travelers with local experiences, remote 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/travel-product-innovation-meta/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Help College Freshmen Find Peers With Shared Interests
 
@@ -2832,7 +2832,7 @@ I would design a mobile app that matches college freshmen with peers based on sh
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/college-freshmen-peer-connection-tool/)
 
-<sub>Asked at: Silicon Valley Bank · Topic: product design</sub>
+<sub>Company: Silicon Valley Bank · Topic: product design</sub>
 
 ### Help New Shopify Merchants Find Products to Sell
 
@@ -2840,7 +2840,7 @@ I would implement a product discovery tool that recommends trending items based 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/shopify-strategies-new-merchants/)
 
-<sub>Asked at: Shopify · Topic: product design</sub>
+<sub>Company: Shopify · Topic: product design</sub>
 
 ### Help Visually Impaired People Navigate Public Spaces
 
@@ -2848,7 +2848,7 @@ I would design a Smart Cane equipped with sensors to detect obstacles and GPS fo
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-design-visual-navigation-assist/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### How Could Google Use an ML Text Summarizer?
 
@@ -2856,7 +2856,7 @@ Google could integrate an ML text summarizer into Search to provide concise over
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-machine-learning-text-summarization/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### How Do You Decide Which Credit Products to Offer?
 
@@ -2864,7 +2864,7 @@ I use a data-driven approach that combines borrower profiling, market research, 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/credit-products-selection-criteria/)
 
-<sub>Asked at: LendingClub · Topic: product design</sub>
+<sub>Company: LendingClub · Topic: product design</sub>
 
 ### How Do You Know a Feature Is Good Enough to Ship?
 
@@ -2872,7 +2872,7 @@ I determine a feature is ready to ship by ensuring it meets defined acceptance c
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/feature-quality-release-criteria/)
 
-<sub>Asked at: Frame.io · Topic: product design</sub>
+<sub>Company: Frame.io · Topic: product design</sub>
 
 ### How Do You Prioritize Features and Write User Stories?
 
@@ -2880,7 +2880,7 @@ I prioritize features by aligning them with business goals and user needs, using
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/feature-prioritization-user-stories/)
 
-<sub>Asked at: Motorola · Topic: product design</sub>
+<sub>Company: Motorola · Topic: product design</sub>
 
 ### How Do You See Your Impact as a Product Designer?
 
@@ -2888,7 +2888,7 @@ I see my impact as a product designer in how my work improves daily life, promot
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-designer-world-influence/)
 
-<sub>Asked at: Amazon · Topic: product design</sub>
+<sub>Company: Amazon · Topic: product design</sub>
 
 ### How Many Ads Should the Facebook News Feed Show?
 
@@ -2896,7 +2896,7 @@ The ideal number of ads in the Facebook Newsfeed is typically one ad for every 5
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/ideal-number-of-ads-facebook-newsfeed/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### How Many Ads Should Yelp Show at the Top of the Page?
 
@@ -2904,15 +2904,15 @@ I would use A/B testing to experiment with different numbers of ads at the top o
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/yelp-advertisement-quantity-optimization/)
 
-<sub>Asked at: Yelp · Topic: product design</sub>
+<sub>Company: Yelp · Topic: product design</sub>
 
 ### How Many Gmail Messages Are Sent per Second?
 
-A reasonable estimate is that Gmail processes between 80,000 and 350,000 messages per second, depending on user activity and time of day. To arrive at this, consider Gmail's user base, average emails sent per user per day, and divide by the number of seconds in a day.
+Roughly 60,000 per second on average, and about twice that at the peak. Gmail has more than 2.5 billion users. If 20 percent send email on a given day and each sends 10 messages, that is 5 billion a day, or 58,000 per second. Google does not publish the real number.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/gmail-messages-sent-per-second/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### How Would Google Fight Counterfeit Medicine?
 
@@ -2920,7 +2920,7 @@ I would develop an AI-powered platform that lets users scan medication packaging
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-counterfeit-medications-project/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### How Would Robinhood Disrupt the Mortgage Industry?
 
@@ -2928,7 +2928,7 @@ I would design a digital mortgage platform that simplifies the application proce
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/robinhood-mortgage-sector-revolution/)
 
-<sub>Asked at: Robinhood · Topic: product design</sub>
+<sub>Company: Robinhood · Topic: product design</sub>
 
 ### How Would You Add Social Features to Coinbase?
 
@@ -2936,7 +2936,7 @@ I would add social features like in-app discussion forums and a news feed, enabl
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/social-features-coinbase-platform/)
 
-<sub>Asked at: Coinbase · Topic: product design</sub>
+<sub>Company: Coinbase · Topic: product design</sub>
 
 ### How Would You Build a Loyalty Program at Wish?
 
@@ -2944,7 +2944,7 @@ I would design a tiered loyalty program that rewards Wish shoppers with points f
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/loyalty-program-implementation-wish/)
 
-<sub>Asked at: Wish · Topic: product design</sub>
+<sub>Company: Wish · Topic: product design</sub>
 
 ### How Would You Build Facebook Birthdays From Scratch?
 
@@ -2952,7 +2952,7 @@ I would start by collecting users' birth dates during onboarding, securely stori
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-design-facebook-birthday-feature/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### How would you construct an ATM for airports?
 
@@ -2960,7 +2960,7 @@ I would design an airport ATM with multi-language support, currency exchange, ro
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/atm-design-airport-product/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### How would you create a business version of Instacart?
 
@@ -2968,7 +2968,7 @@ To create a business version of Instacart, I would design a platform tailored fo
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/business-version-instacart-product-design/)
 
-<sub>Asked at: Instacart · Topic: product design</sub>
+<sub>Company: Instacart · Topic: product design</sub>
 
 ### How would you create a web interface for Lyft?
 
@@ -2976,7 +2976,7 @@ I would design a responsive web interface tailored for riders, drivers, and admi
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/web-interface-design-lyft/)
 
-<sub>Asked at: Lyft · Topic: product design</sub>
+<sub>Company: Lyft · Topic: product design</sub>
 
 ### How Would You Decide the Next Feature for Sonos?
 
@@ -2984,7 +2984,7 @@ I would prioritize the next Sonos feature by analyzing user feedback, market tre
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/sonos-product-feature-prioritization/)
 
-<sub>Asked at: Sonos · Topic: product design</sub>
+<sub>Company: Sonos · Topic: product design</sub>
 
 ### How Would You Design a Gardening App?
 
@@ -2992,7 +2992,7 @@ I would start by identifying the target users and their gardening needs, then de
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/gardening-app-product-design/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### How Would You Design a Port in San Francisco?
 
@@ -3000,7 +3000,7 @@ I would take a user-centered, sustainable design approach, focusing on accessibi
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/designing-port-san-francisco/)
 
-<sub>Asked at: Apple · Topic: product design</sub>
+<sub>Company: Apple · Topic: product design</sub>
 
 ### How Would You Design a Product for Cyclists?
 
@@ -3008,7 +3008,7 @@ I would start by researching cyclists’ needs through interviews and observatio
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-design-for-cyclists/)
 
-<sub>Asked at: Microsoft · Topic: product design</sub>
+<sub>Company: Microsoft · Topic: product design</sub>
 
 ### How Would You Design a Smart Refrigerator?
 
@@ -3016,15 +3016,15 @@ I would start by identifying user pain points like tracking food freshness and m
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/smart-refrigerator-design-process/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### How Would You Design a Volunteering Product for Meta?
 
-I would design a volunteering platform within Meta that matches users to local opportunities based on interests and skills, integrates with existing social features, and allows organizations to manage volunteer postings. Success would be measured by engagement, matches, and hours volunteered. Key challenges include vetting organizations and ensuring user safety.
+I would add "Help out" to Facebook Groups and Events. An organizer posts a task with a date and the number of people needed, and members take a place with one tap. It starts with people who already know each other. Success is hours of help that the organizer confirms, not clicks on "Interested".
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/volunteer-product-design-meta/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### How Would You Design a YouTube Landing Page?
 
@@ -3032,7 +3032,7 @@ I would start by identifying key user groups—viewers, creators, and advertiser
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/youtube-landing-page-design/)
 
-<sub>Asked at: LinkedIn · Topic: product design</sub>
+<sub>Company: LinkedIn · Topic: product design</sub>
 
 ### How Would You Design and Launch a TinyURL?
 
@@ -3040,7 +3040,7 @@ I would identify user needs for URL shortening, design a simple web interface, a
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-design-introducing-tinyurl/)
 
-<sub>Asked at: Microsoft · Topic: product design</sub>
+<sub>Company: Microsoft · Topic: product design</sub>
 
 ### How Would You Design the Apple Watch?
 
@@ -3048,7 +3048,7 @@ I would start by deeply understanding our target users and their needs, then pri
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/apple-watch-product-design-approach/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### How Would You Fix Bad Experiences on OpenTable?
 
@@ -3056,7 +3056,7 @@ I would start by analyzing user feedback and product analytics to identify the m
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/opentable-negative-experience-strategies/)
 
-<sub>Asked at: DoorDash · Topic: product design</sub>
+<sub>Company: DoorDash · Topic: product design</sub>
 
 ### How would you generate revenue from Spotify?
 
@@ -3064,7 +3064,7 @@ To generate more revenue from Spotify, I would introduce new subscription tiers,
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/revenue-generation-spotify-product-design/)
 
-<sub>Asked at: Google, Spotify · Topic: product design</sub>
+<sub>Company: Google, Spotify · Topic: product design</sub>
 
 ### How Would You Grow Dropbox in Education?
 
@@ -3072,7 +3072,7 @@ I would expand Dropbox in education by creating tailored packages with collabora
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/dropbox-education-sector-strategies/)
 
-<sub>Asked at: Dropbox · Topic: product design</sub>
+<sub>Company: Dropbox · Topic: product design</sub>
 
 ### How Would You Improve Airbnb Open Homes?
 
@@ -3080,7 +3080,7 @@ To enhance Airbnb Open Homes, I would improve host and refugee matching through 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/airbnb-open-homes-refugee-strategies/)
 
-<sub>Asked at: Airbnb · Topic: product design</sub>
+<sub>Company: Airbnb · Topic: product design</sub>
 
 ### How Would You Improve Airline Boarding?
 
@@ -3088,7 +3088,7 @@ I would introduce a back-to-front, seat-based boarding system to reduce aisle co
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-airline-boarding-process/)
 
-<sub>Asked at: Zillow · Topic: product design</sub>
+<sub>Company: Zillow · Topic: product design</sub>
 
 ### How Would You Improve Amazon Fire TV in India?
 
@@ -3096,7 +3096,7 @@ I would enhance Amazon Fire TV in India by adding support for more regional lang
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/amazon-fire-tv-enhancements-india/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### How Would You Improve Amazon Marketplace?
 
@@ -3104,7 +3104,7 @@ I would enhance Amazon's marketplace by introducing advanced analytics for selle
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-amazon-marketplace/)
 
-<sub>Asked at: Amazon · Topic: product design</sub>
+<sub>Company: Amazon · Topic: product design</sub>
 
 ### How Would You Improve Amazon's Homepage?
 
@@ -3112,7 +3112,7 @@ I would enhance Amazon's homepage by simplifying the layout for easier navigatio
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-amazon-homepage-design/)
 
-<sub>Asked at: Bolt · Topic: product design</sub>
+<sub>Company: Bolt · Topic: product design</sub>
 
 ### How Would You Improve Amazon's Wishlist Design?
 
@@ -3120,7 +3120,7 @@ I would enhance Amazon's wishlist by enabling users to organize items into custo
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-amazon-wishlist-design/)
 
-<sub>Asked at: Asana · Topic: product design</sub>
+<sub>Company: Asana · Topic: product design</sub>
 
 ### How Would You Improve Conversion on Booking.com?
 
@@ -3128,7 +3128,7 @@ To improve conversion rates on Booking.com, I would conduct user research to ide
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhance-conversion-rates-booking/)
 
-<sub>Asked at: Booking.com · Topic: product design</sub>
+<sub>Company: Booking.com · Topic: product design</sub>
 
 ### How Would You Improve DoorDash's Post-Order Experience?
 
@@ -3136,7 +3136,7 @@ I would add a detailed order tracking feature with real-time updates at each sta
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-post-order-experience-doordash/)
 
-<sub>Asked at: DoorDash · Topic: product design</sub>
+<sub>Company: DoorDash · Topic: product design</sub>
 
 ### How Would You Improve Driver Retention at Lyft?
 
@@ -3144,15 +3144,15 @@ To improve driver retention at Lyft, I would implement a tiered rewards program 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/driver-retention-strategies-lyft/)
 
-<sub>Asked at: Lyft · Topic: product design</sub>
+<sub>Company: Lyft · Topic: product design</sub>
 
 ### How Would You Improve Facebook Birthdays?
 
-To improve Facebook Birthdays, I would add customizable birthday reminders, letting users choose advance notice for planning. I’d also introduce interactive group cards, where friends can collaborate on messages, photos, or videos. These features would make birthday wishes more meaningful and enhance user engagement.
+I would turn many short wishes into one shared gift. Two days before the birthday, close friends are invited to add a photo or a voice message to a group card, and it opens on the birthday morning. Contributing takes one minute, and the person receives something worth keeping instead of fifty "Happy birthday" messages.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-birthday-enhancements/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### How Would You Improve Facebook Comments?
 
@@ -3160,7 +3160,7 @@ To enhance Facebook comments, I would add a robust search and filter feature to 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-facebook-comments-design/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### How Would You Improve Facebook Marketplace?
 
@@ -3168,7 +3168,7 @@ I would enhance Facebook Marketplace by introducing a robust buyer and seller ra
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-facebook-marketplace-design/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### How Would You Improve Google Assistant?
 
@@ -3176,7 +3176,7 @@ I would enhance Google Assistant by improving its multilingual support and accen
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-google-assistant-tips/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### How Would You Improve Google Docs? Key Metrics
 
@@ -3184,7 +3184,7 @@ I would enhance Google Docs by improving real-time collaboration features, such 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-google-docs-performance-indicators/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### How Would You Improve Google Translate With Unlimited Resources?
 
@@ -3192,7 +3192,7 @@ I would leverage advanced AI to enable Google Translate to fully understand cont
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-google-translate-2025/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### How Would You Improve Grocery Shopping?
 
@@ -3200,7 +3200,7 @@ I would enhance grocery shopping by developing a mobile app with in-store naviga
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-grocery-shopping-experience/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### How Would You Improve Instagram Stories?
 
@@ -3208,7 +3208,7 @@ I would enhance Instagram Stories by adding more interactive elements, such as p
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-instagram-stories-design/)
 
-<sub>Asked at: Meta (Facebook), Instagram · Topic: product design</sub>
+<sub>Company: Meta (Facebook), Instagram · Topic: product design</sub>
 
 ### How Would You Improve iOS Over the Next 3–5 Years?
 
@@ -3216,7 +3216,7 @@ To improve iOS in the next 3-5 years, I would prioritize deeper AI integration f
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-ios-product-design-strategies/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### How Would You Improve Merchant Onboarding at Shopify?
 
@@ -3224,7 +3224,7 @@ I would streamline the merchant registration process by minimizing required step
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-registration-process-merchants/)
 
-<sub>Asked at: Shopify · Topic: product design</sub>
+<sub>Company: Shopify · Topic: product design</sub>
 
 ### How Would You Improve Meta Horizon Worlds?
 
@@ -3232,7 +3232,7 @@ I would enhance Meta Horizon Worlds by improving avatar realism and personalizat
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-meta-horizon-world/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### How Would You Improve Pinterest?
 
@@ -3240,7 +3240,7 @@ I would enhance Pinterest by improving its search functionality with smarter fil
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-pinterest-user-experience/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### How Would You Improve Podcasts on Spotify?
 
@@ -3248,7 +3248,7 @@ I would enhance Spotify's podcast app by improving its recommendation engine to 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/spotify-podcast-app-enhancements/)
 
-<sub>Asked at: DoorDash · Topic: product design</sub>
+<sub>Company: DoorDash · Topic: product design</sub>
 
 ### How Would You Improve Qualtrics Surveys?
 
@@ -3256,7 +3256,7 @@ I would enhance Qualtrics Surveys by simplifying the user interface to make surv
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/qualtrics-survey-enhancements/)
 
-<sub>Asked at: Qualtrics · Topic: product design</sub>
+<sub>Company: Qualtrics · Topic: product design</sub>
 
 ### How Would You Improve Retention on LinkedIn?
 
@@ -3264,7 +3264,7 @@ To enhance retention on LinkedIn, I would implement advanced personalization for
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-linkedin-retention-strategies/)
 
-<sub>Asked at: Walmart Labs · Topic: product design</sub>
+<sub>Company: Walmart Labs · Topic: product design</sub>
 
 ### How Would You Improve Robinhood?
 
@@ -3272,7 +3272,7 @@ To enhance Robinhood, I would introduce a robust educational hub with interactiv
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-robinhood-product-design/)
 
-<sub>Asked at: Robinhood · Topic: product design</sub>
+<sub>Company: Robinhood · Topic: product design</sub>
 
 ### How Would You Improve Search on Walmart.com?
 
@@ -3286,7 +3286,7 @@ I would enhance Snapchat Spotlight by introducing personalized content feeds usi
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-snapchat-spotlight-feature/)
 
-<sub>Asked at: Snap · Topic: product design</sub>
+<sub>Company: Snap · Topic: product design</sub>
 
 ### How Would You Improve Spotify With Social Features?
 
@@ -3294,7 +3294,7 @@ I would enhance Spotify by adding collaborative playlists with real-time editing
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-spotify-social-features/)
 
-<sub>Asked at: LinkedIn · Topic: product design</sub>
+<sub>Company: LinkedIn · Topic: product design</sub>
 
 ### How Would You Improve Stripe Payments?
 
@@ -3302,7 +3302,7 @@ I would enhance Stripe Payments by introducing a more intuitive dashboard tailor
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/stripe-payments-product-enhancements/)
 
-<sub>Asked at: Stripe · Topic: product design</sub>
+<sub>Company: Stripe · Topic: product design</sub>
 
 ### How Would You Improve TaskRabbit's Post-Booking Experience?
 
@@ -3310,7 +3310,7 @@ To enhance TaskRabbit's post-booking experience, I would improve in-app communic
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/post-booking-experience-strategies/)
 
-<sub>Asked at: DoorDash · Topic: product design</sub>
+<sub>Company: DoorDash · Topic: product design</sub>
 
 ### How Would You Improve the Age of Learning Product?
 
@@ -3318,7 +3318,7 @@ I would enhance the Age of Learning product by improving content navigation thro
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-age-of-learning-product/)
 
-<sub>Asked at: Age of Learning · Topic: product design</sub>
+<sub>Company: Age of Learning · Topic: product design</sub>
 
 ### How Would You Improve the Airport Experience?
 
@@ -3332,7 +3332,7 @@ To enhance the airport layover experience, I would introduce modular rest pods f
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-airport-layover-experience/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### How Would You Improve the Capital One Mobile App?
 
@@ -3340,7 +3340,7 @@ I would suggest adding a customizable dashboard so users can prioritize the info
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/capital-one-mobile-app-enhancements/)
 
-<sub>Asked at: Capital One · Topic: product design</sub>
+<sub>Company: Capital One · Topic: product design</sub>
 
 ### How Would You Improve the Capital One Website?
 
@@ -3348,7 +3348,7 @@ I would streamline the account application process into a single-page flow to re
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-capital-one-website/)
 
-<sub>Asked at: Capital One · Topic: product design</sub>
+<sub>Company: Capital One · Topic: product design</sub>
 
 ### How Would You Improve the Dining Experience?
 
@@ -3356,7 +3356,7 @@ To enhance a person's dining experience, I would focus on personalization and ef
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-dining-experience-design/)
 
-<sub>Asked at: Google Cloud (GCP) · Topic: product design</sub>
+<sub>Company: Google Cloud (GCP) · Topic: product design</sub>
 
 ### How Would You Improve the DMV Experience?
 
@@ -3364,7 +3364,7 @@ To enhance the DMV experience, I would implement a user-friendly digital appoint
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/dmv-experience-enhancement-steps/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### How Would You Improve the Oculus Home Page?
 
@@ -3372,7 +3372,7 @@ I would streamline the navigation to make it more intuitive for new users and hi
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/oculus-home-page-enhancements/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### How Would You Improve the Search for Daycare?
 
@@ -3380,7 +3380,7 @@ I would build a centralized, user-friendly daycare search platform that aggregat
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-daycare-search-process/)
 
-<sub>Asked at: Capital One · Topic: product design</sub>
+<sub>Company: Capital One · Topic: product design</sub>
 
 ### How Would You Improve the Uber App?
 
@@ -3388,7 +3388,7 @@ I would enhance the Uber app by improving real-time driver tracking accuracy and
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/uber-app-enhancements-analysis/)
 
-<sub>Asked at: Uber · Topic: product design</sub>
+<sub>Company: Uber · Topic: product design</sub>
 
 ### How Would You Improve Twitter for New Users?
 
@@ -3396,7 +3396,7 @@ I would enhance Twitter's onboarding with an interactive tutorial explaining key
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/user-experience-strategies-twitter/)
 
-<sub>Asked at: Twitter · Topic: product design</sub>
+<sub>Company: Twitter · Topic: product design</sub>
 
 ### How Would You Improve Twitter Spaces?
 
@@ -3404,7 +3404,7 @@ I would enhance Twitter Spaces by introducing advanced moderation tools and real
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/twitter-space-project-enhancements/)
 
-<sub>Asked at: Coinbase · Topic: product design</sub>
+<sub>Company: Coinbase · Topic: product design</sub>
 
 ### How Would You Improve Your Favorite Music App?
 
@@ -3412,7 +3412,7 @@ To enhance my preferred music app, I would add a real-time lyrics display so use
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-music-app-design/)
 
-<sub>Asked at: DoorDash · Topic: product design</sub>
+<sub>Company: DoorDash · Topic: product design</sub>
 
 ### How Would You Improve Your Favorite Product?
 
@@ -3420,7 +3420,7 @@ I would enhance my favorite product, the Kindle, by adding color e-ink technolog
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-favorite-product-design/)
 
-<sub>Asked at: eBay, Google, Microsoft · Topic: product design</sub>
+<sub>Company: eBay, Google, Microsoft · Topic: product design</sub>
 
 ### How Would You Improve YouTube for Creators?
 
@@ -3428,7 +3428,7 @@ I would enhance YouTube for creators by introducing a dedicated discovery sectio
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-youtube-for-creators/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### How Would You Increase Engagement for Truecaller?
 
@@ -3436,7 +3436,7 @@ To enhance engagement for Truecaller, I would add community features like user r
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/user-engagement-strategies-truecaller/)
 
-<sub>Asked at: Truecaller · Topic: product design</sub>
+<sub>Company: Truecaller · Topic: product design</sub>
 
 ### How Would You Increase Engagement on Instagram?
 
@@ -3444,7 +3444,7 @@ To boost engagement on Instagram, I would introduce more personalized content re
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/boost-instagram-engagement-strategies/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### How Would You Increase Engagement on Spotify?
 
@@ -3452,7 +3452,7 @@ I would boost Spotify engagement by enhancing social features, like collaborativ
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/boost-engagement-spotify-strategies/)
 
-<sub>Asked at: DoorDash · Topic: product design</sub>
+<sub>Company: DoorDash · Topic: product design</sub>
 
 ### How Would You Increase Engagement on the LinkedIn Feed?
 
@@ -3460,7 +3460,7 @@ I would introduce interactive polls and Q&A sessions that allow users to engage 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-linkedin-newsfeed-engagement/)
 
-<sub>Asked at: LinkedIn · Topic: product design</sub>
+<sub>Company: LinkedIn · Topic: product design</sub>
 
 ### How Would You Increase Engagement on Venmo's Social Feed?
 
@@ -3468,15 +3468,15 @@ I would enhance Venmo's Social Feed by adding interactive features like reaction
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-engagement-venmo-social-feed/)
 
-<sub>Asked at: PayPal · Topic: product design</sub>
+<sub>Company: PayPal · Topic: product design</sub>
 
 ### How Would You Integrate Uber Eats Into the Uber App?
 
-Integrate Uber Eats into the main Uber app by adding a dedicated Eats tab or a unified home screen with clear options for rides and food. Ensure seamless navigation, shared user profiles, and cross-service features like ordering food during a ride. Prioritize a clean interface to avoid user confusion.
+I would give Eats its own tab in the Uber app, with one account, one wallet and one membership for both services. Rides stay on the first screen. Food appears there only at a moment when it helps, such as the ride home in the evening. The goal is riders who also order, without making a ride slower to book.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/uber-eats-integration-product-design/)
 
-<sub>Asked at: Uber · Topic: product design</sub>
+<sub>Company: Uber · Topic: product design</sub>
 
 ### How Would You Launch a New Product to Existing Users?
 
@@ -3484,7 +3484,7 @@ I would start by analyzing our current users' needs and behaviors, then tailor t
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/introducing-new-product-users/)
 
-<sub>Asked at: Remitly · Topic: product design</sub>
+<sub>Company: Remitly · Topic: product design</sub>
 
 ### How Would You Launch Scheduled Rides for Uber or Lyft?
 
@@ -3492,7 +3492,7 @@ To launch scheduled rides for Uber or Lyft, I would first define user personas a
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/scheduled-rides-feature-introduction/)
 
-<sub>Asked at: Bolt, Google · Topic: product design</sub>
+<sub>Company: Bolt, Google · Topic: product design</sub>
 
 ### How Would You Make Money From WhatsApp? (Meta)
 
@@ -3500,7 +3500,7 @@ I would focus on monetizing WhatsApp through business solutions like the WhatsAp
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/whatsapp-revenue-generation-strategies-1/)
 
-<sub>Asked at: Meta (Facebook), Google, WhatsApp · Topic: product design</sub>
+<sub>Company: Meta (Facebook), Google, WhatsApp · Topic: product design</sub>
 
 ### How Would You Make the iPhone the Most Secure Phone?
 
@@ -3508,7 +3508,7 @@ To make the iPhone the most secure phone, I would implement a dedicated security
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/iphone-security-recommendations/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### How Would You Measure Success for Facebook Reels?
 
@@ -3516,7 +3516,7 @@ I would measure the success of Facebook Reels using user engagement metrics like
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-reels-success-criteria/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### How Would You Monetize a 100-Meter Teleportation Device?
 
@@ -3524,7 +3524,7 @@ I would monetize the 100-meter teleportation device through direct sales, leasin
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/teleportation-device-revenue-applications/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### How Would You Monetize a Google Messaging Service?
 
@@ -3532,7 +3532,7 @@ I would monetize a Google messaging service by combining targeted, privacy-consc
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-messaging-service-revenue-strategy/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### How Would You Monetize Messenger?
 
@@ -3540,7 +3540,7 @@ I would monetize Messenger by introducing targeted, non-intrusive ads and offeri
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/revenue-strategies-messenger-meta/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### How Would You Prevent Inappropriate Content on Social Media?
 
@@ -3548,7 +3548,7 @@ I would implement automated content moderation using AI to detect and filter ina
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/stop-inappropriate-content-social-media/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### How Would You Prioritize Envoy's Roadmap?
 
@@ -3556,7 +3556,7 @@ To prioritize Envoy's roadmap, I would align features with company goals, gather
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/prioritizing-product-roadmap-envoy/)
 
-<sub>Asked at: Envoy · Topic: product design</sub>
+<sub>Company: Envoy · Topic: product design</sub>
 
 ### How Would You Prioritize Peloton Hardware Features?
 
@@ -3564,15 +3564,15 @@ I would prioritize Peloton hardware features by focusing on those that most dire
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/peloton-hardware-features-prioritization/)
 
-<sub>Asked at: Peloton · Topic: product design</sub>
+<sub>Company: Peloton · Topic: product design</sub>
 
 ### How Would You Reduce Cancellations on Uber?
 
-To reduce cancellations on Uber, I would improve ETA accuracy by leveraging real-time traffic data and introduce a short-term price-lock feature during surge pricing. These strategies address common pain points like long wait times and unexpected fare changes, making users less likely to cancel rides.
+I would split cancellations by who cancels and when, because each group needs its own fix. The first target is riders who cancel after a driver accepted: the wait grows, or the car does not move. I would promise only pickup times we can keep and replace a driver who is not coming before the rider gives up.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/lowering-uber-cancellations-strategies/)
 
-<sub>Asked at: Uber · Topic: product design</sub>
+<sub>Company: Uber · Topic: product design</sub>
 
 ### How Would You Reimagine the Gas Station Experience?
 
@@ -3580,7 +3580,7 @@ I would reimagine the gas station experience by integrating a seamless mobile ap
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/reimagining-gas-station-experience/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### How Would You Reimagine the Microsoft Developer Network?
 
@@ -3588,7 +3588,7 @@ I would reimagine the Microsoft Developer Network by prioritizing a modern, intu
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/reimagining-microsoft-developer-network/)
 
-<sub>Asked at: Microsoft · Topic: product design</sub>
+<sub>Company: Microsoft · Topic: product design</sub>
 
 ### How Would You Reinvent the Car Wash?
 
@@ -3596,7 +3596,7 @@ I would reinvent the car wash by creating a mobile, on-demand service using auto
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/innovative-car-wash-transformation/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### How Would You Stop Cyberbullying on Reddit?
 
@@ -3604,7 +3604,7 @@ To stop cyberbullying on Reddit, I would enhance reporting and moderation tools,
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/stop-cyberbullying-reddit-product-design/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### How Would You Use Virtual Reality in Education?
 
@@ -3612,7 +3612,7 @@ I would leverage virtual reality to create immersive simulations, such as virtua
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/virtual-reality-education-enhancement/)
 
-<sub>Asked at: Microsoft · Topic: product design</sub>
+<sub>Company: Microsoft · Topic: product design</sub>
 
 ### How Would You Verify Reviews for Facebook Local?
 
@@ -3620,7 +3620,7 @@ To verify reviews for Facebook Locals, I would combine automated fraud detection
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/verify-reviews-facebook-locals/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Improve Facebook Groups to Build a Sense of Community
 
@@ -3628,7 +3628,7 @@ To enhance Facebook Groups and foster a stronger sense of community, I would int
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-groups-community-strategies/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Improve Google's Hiring to Reduce False Negatives
 
@@ -3636,7 +3636,7 @@ I would introduce structured interviewer training to reduce bias and use data-dr
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-recruiting-strategies-minimize-false-negatives/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Improve LinkedIn for Gen Y and Gen Z
 
@@ -3644,7 +3644,7 @@ To enhance LinkedIn for Gen Y and Gen Z, introduce interactive video profiles an
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-linkedin-gen-y-gen-z/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Improve Pinterest for Travel Enthusiasts
 
@@ -3652,7 +3652,7 @@ I would introduce interactive travel planning boards with map integration and it
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-travel-experience-pinterest/)
 
-<sub>Asked at: Pinterest · Topic: product design</sub>
+<sub>Company: Pinterest · Topic: product design</sub>
 
 ### Improve the Music Listening Experience on YouTube
 
@@ -3660,7 +3660,7 @@ I would introduce a dedicated music mode with a simplified interface, improved p
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-music-experience-youtube/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Improve Travel for Facebook Employees
 
@@ -3668,7 +3668,7 @@ I would create a dedicated travel management app for Facebook employees that str
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-travel-experience-facebook-employees/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### In what ways would you enhance the Plaid product?
 
@@ -3676,7 +3676,7 @@ I would enhance Plaid by simplifying the user interface for both end-users and d
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-plaid-product-design/)
 
-<sub>Asked at: Plaid · Topic: product design</sub>
+<sub>Company: Plaid · Topic: product design</sub>
 
 ### In what ways would you reimagine a car dashboard?
 
@@ -3684,7 +3684,7 @@ I would redesign the car dashboard to prioritize user safety and customization b
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/reimagining-car-dashboard-design/)
 
-<sub>Asked at: Microsoft · Topic: product design</sub>
+<sub>Company: Microsoft · Topic: product design</sub>
 
 ### In what ways would you revamp an office refrigerator?
 
@@ -3692,7 +3692,7 @@ I would redesign the office refrigerator with individual, lockable compartments 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/revamp-office-refrigerator-design/)
 
-<sub>Asked at: Asana · Topic: product design</sub>
+<sub>Company: Asana · Topic: product design</sub>
 
 ### In what ways would you shake up the travel industry?
 
@@ -3700,7 +3700,7 @@ I would shake up the travel industry by building a highly personalized AI-driven
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/shake-up-travel-industry-product-design/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Increase Instagram Engagement Among 13–19 Year Olds
 
@@ -3708,7 +3708,7 @@ Boost engagement for 13–19 year olds on Instagram by launching interactive fea
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhance-engagement-instagram-teenagers/)
 
-<sub>Asked at: Gameberry Labs · Topic: product design</sub>
+<sub>Company: Gameberry Labs · Topic: product design</sub>
 
 ### Increase your favorite product by ten times
 
@@ -3716,7 +3716,7 @@ To 10X my favorite product, the Kindle, I would add AI-powered summarization, ad
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/increase-product-value-ten-times/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Inquiry regarding data architecture
 
@@ -3724,7 +3724,7 @@ I would design a scalable data architecture tailored to the product's needs, sta
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/data-architecture-interview-questions/)
 
-<sub>Asked at: Excel Impact · Topic: product design</sub>
+<sub>Company: Excel Impact · Topic: product design</sub>
 
 ### Instagram Reels: Set Goals for Monetization
 
@@ -3732,7 +3732,7 @@ To set goals for Instagram Reels monetization, I would first identify potential 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/instagram-reels-monetization-goals/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Instagram Retention Dropped 20% Month Over Month: Why?
 
@@ -3740,15 +3740,15 @@ A 20% drop in Instagram retention could be due to recent product changes that ne
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/instagram-product-manager-retention-issues/)
 
-<sub>Asked at: PayPal · Topic: product design</sub>
+<sub>Company: PayPal · Topic: product design</sub>
 
 ### Introduce a new transportation option for Lyft
 
-I would introduce Lyft Shuttle, a shared electric minibus service for high-traffic urban routes. This option bridges the gap between individual rides and mass transit, offering affordable, eco-friendly group transportation. Key challenges include route optimization and city partnerships, but it can reduce congestion and expand Lyft’s reach.
+I would launch an event shuttle: seats in a van that riders book before a concert or a game, with a fixed price and one pickup point. Thousands of people leave a stadium in the same half hour, when single cars are expensive and stuck in traffic. One van replaces several cars, and Lyft already runs shuttles to airports.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/new-transportation-option-lyft/)
 
-<sub>Asked at: Lyft · Topic: product design</sub>
+<sub>Company: Lyft · Topic: product design</sub>
 
 ### It is the year 2050. Create a teleportation device
 
@@ -3756,7 +3756,7 @@ I would design a teleportation device as a secure booth network, using biometric
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/teleportation-device-product-design/)
 
-<sub>Asked at: Meta (Facebook), Google · Topic: product design</sub>
+<sub>Company: Meta (Facebook), Google · Topic: product design</sub>
 
 ### Key Features of an Adtech Platform
 
@@ -3764,7 +3764,7 @@ An adtech platform typically offers data collection and analysis, advanced audie
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/adtech-platform-characteristics/)
 
-<sub>Asked at: Walmart Labs · Topic: product design</sub>
+<sub>Company: Walmart Labs · Topic: product design</sub>
 
 ### Kids' Meditation App Has 3 Stars: Improve the Rating
 
@@ -3772,7 +3772,7 @@ Analyze user reviews to pinpoint key issues, such as app crashes or poor usabili
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/meditation-app-kids-rating-improvement/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Launch a Grocery Delivery App in Three Months
 
@@ -3792,7 +3792,7 @@ I would collaborate by aligning product goals with business, legal, tech, and UX
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/collaborate-product-design-virtual-cards/)
 
-<sub>Asked at: Capital One · Topic: product design</sub>
+<sub>Company: Capital One · Topic: product design</sub>
 
 ### Leisure Travel PM: Improve the Travel Experience
 
@@ -3800,7 +3800,7 @@ I would enhance the leisure travel user experience by personalizing recommendati
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/project-manager-leisure-travel-strategies/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Let Lyft Drivers Choose Upcoming Rides
 
@@ -3808,7 +3808,7 @@ I would design a feature that shows drivers a list of upcoming scheduled rides i
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/lyft-driver-ride-selection/)
 
-<sub>Asked at: Lyft · Topic: product design</sub>
+<sub>Company: Lyft · Topic: product design</sub>
 
 ### LinkedIn PM: How Would You Design Reactions?
 
@@ -3816,7 +3816,7 @@ I would start by identifying user needs for reactions on LinkedIn, then conduct 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-linkedin-reactions-approach/)
 
-<sub>Asked at: LinkedIn · Topic: product design</sub>
+<sub>Company: LinkedIn · Topic: product design</sub>
 
 ### LinkedIn Stories Failed: What Would You Have Done?
 
@@ -3824,7 +3824,7 @@ I would have focused on features that support professional growth, such as live 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/linkedin-stories-alternative-approach/)
 
-<sub>Asked at: LinkedIn · Topic: product design</sub>
+<sub>Company: LinkedIn · Topic: product design</sub>
 
 ### Lyft PM: How Would You Improve Ride Quality?
 
@@ -3832,7 +3832,7 @@ To improve ride quality at Lyft, I would implement enhanced driver training focu
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-lyft-ride-quality/)
 
-<sub>Asked at: DoorDash · Topic: product design</sub>
+<sub>Company: DoorDash · Topic: product design</sub>
 
 ### Make Facebook More Secure, Private and Personal
 
@@ -3840,7 +3840,7 @@ To make Facebook more secure, private, and personal, I would implement end-to-en
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-security-privacy-design/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Make Google Micro-Kitchens More Inclusive and Accessible
 
@@ -3848,7 +3848,7 @@ Redesign Google micro-kitchens with adjustable-height counters, wider aisles, an
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-inclusivity-google-micro-kitchens/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Mastercard PM: Move Restaurants to Purchase Orders
 
@@ -3856,7 +3856,7 @@ I would design an automated, cloud-based purchase order system that integrates w
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-restaurant-po-system/)
 
-<sub>Asked at: Mastercard · Topic: product design</sub>
+<sub>Company: Mastercard · Topic: product design</sub>
 
 ### Meta Health PM: Design a Product for Tissue Donation
 
@@ -3864,7 +3864,7 @@ I would design a secure, user-friendly platform that connects tissue donors and 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/tissue-donation-product-design-meta/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Meta PM: Design a Hyperlocal Product
 
@@ -3872,7 +3872,7 @@ I would start by deeply understanding the unique needs of a specific local commu
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/hyperlocal-product-design-meta/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Meta PM: Design a Product for Group Travel
 
@@ -3880,7 +3880,7 @@ I would design a collaborative group travel platform integrated with Meta's ecos
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/group-travel-product-design-meta/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Meta PM: Design a Product for Musicians
 
@@ -3888,7 +3888,7 @@ I would design Meta Jam, a platform for musicians to host interactive live-strea
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-musician-tool/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Meta PM: Design a Product for Volunteers
 
@@ -3896,7 +3896,7 @@ I would design MetaVolunteer, a centralized platform for volunteers to discover 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-volunteer-product-design/)
 
-<sub>Asked at: Atlassian, Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Atlassian, Meta (Facebook) · Topic: product design</sub>
 
 ### Meta PM: Design a Product to Address Climate Change
 
@@ -3904,7 +3904,7 @@ I would develop a social platform feature that empowers users to track, reduce, 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-climate-change-innovation/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Meta PM: Design a Product to Find a Handyman
 
@@ -3912,7 +3912,7 @@ I would design a Facebook-integrated Handyman Finder that connects users with lo
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-handyman-locator/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Meta PM: Design a Restaurant Reservation Product
 
@@ -3920,7 +3920,7 @@ I would design a social-integrated restaurant reservation feature within Meta, a
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/restaurant-reservation-product-meta/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Meta PM: What Volunteering Product Would You Build?
 
@@ -3928,7 +3928,7 @@ I would build a volunteering platform integrated with Facebook that matches user
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/volunteering-product-design-meta/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Meta Social Good: Design a Product to Boost Volunteering
 
@@ -3936,7 +3936,7 @@ I would design a Volunteering Marketplace within Meta's platform that matches us
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-design-volunteer-participation/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Museum Startup Founder: Design a Product for Visitors
 
@@ -3944,7 +3944,7 @@ I would start by researching museum visitor needs and pain points, then design a
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/startup-product-design-museum-visitors/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Name the Conference Rooms in a New Office
 
@@ -3952,7 +3952,7 @@ I would use a theme-based naming system, such as city names or famous inventors,
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/conference-room-naming-strategy/)
 
-<sub>Asked at: Media.net · Topic: product design</sub>
+<sub>Company: Media.net · Topic: product design</sub>
 
 ### Nest PM: Design a Product for Millennials
 
@@ -3960,7 +3960,7 @@ To engage millennials, I would design a smart, eco-friendly home device that int
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/millennial-product-design-strategies/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Netflix PM: How Would You Increase TV Viewing Time?
 
@@ -3968,7 +3968,7 @@ I would improve the content discovery experience on TV by enhancing personalized
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-netflix-viewing-strategies/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### New Head of Google Hardware: What Do You Launch?
 
@@ -3976,7 +3976,7 @@ Our new product is the Google Smart Projector, designed for home, work, and educ
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-hardware-new-product-launch/)
 
-<sub>Asked at: Google Cloud (GCP) · Topic: product design</sub>
+<sub>Company: Google Cloud (GCP) · Topic: product design</sub>
 
 ### News Feed: Show an Ad or a Friend Suggestion?
 
@@ -3990,7 +3990,7 @@ To increase the percentage of Lyft riders who tip, I would redesign the post-rid
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/increase-tips-for-drivers/)
 
-<sub>Asked at: Lyft · Topic: product design</sub>
+<sub>Company: Lyft · Topic: product design</sub>
 
 ### Pick a Favorite Product and 10x Its Impact
 
@@ -3998,7 +3998,7 @@ My top three favorite products are the iPhone, Kindle, and Google Maps. I would 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/top-three-favorite-products-strategy/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Pick a LinkedIn Product and Improve It
 
@@ -4006,7 +4006,7 @@ I would focus on enhancing LinkedIn Events by introducing smarter event recommen
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/linkedin-product-enhancement-strategies/)
 
-<sub>Asked at: LinkedIn · Topic: product design</sub>
+<sub>Company: LinkedIn · Topic: product design</sub>
 
 ### Pick a Modern Problem and Design a Solution
 
@@ -4014,7 +4014,7 @@ To address the modern problem of food waste, I would design a smart kitchen syst
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/contemporary-issue-solution-product-design/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Pick an Object in Your Room and Redesign It
 
@@ -4022,7 +4022,7 @@ I would redesign a standard desk lamp to include adjustable brightness, color te
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/reimagining-product-design-ideas/)
 
-<sub>Asked at: Capital One · Topic: product design</sub>
+<sub>Company: Capital One · Topic: product design</sub>
 
 ### PM for Facebook Reactions: How Would You Improve It?
 
@@ -4030,7 +4030,7 @@ To improve Facebook Reactions, I would expand the set of available reactions bas
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-reactions-product-enhancement/)
 
-<sub>Asked at: Coinbase · Topic: product design</sub>
+<sub>Company: Coinbase · Topic: product design</sub>
 
 ### Portfolio Review: Your Design Process for a Web App
 
@@ -4044,7 +4044,7 @@ I would design a connected smart basketball that tracks shot accuracy, dribbling
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-design-sports-product/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Product-Market Fit for a Mentor–Mentee Platform
 
@@ -4052,7 +4052,7 @@ To determine product-market fit for a mentor–mentee platform, I would conduct 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/market-product-fit-mentorship-mvp/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Propose Features to Deepen Connections on Instagram
 
@@ -4060,7 +4060,7 @@ Introduce interest-based communities where users can join groups around shared p
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/instagram-connection-enhancement-features/)
 
-<sub>Asked at: Microsoft · Topic: product design</sub>
+<sub>Company: Microsoft · Topic: product design</sub>
 
 ### RealSelf PM: What Would You Build Next?
 
@@ -4068,7 +4068,7 @@ I would build a Virtual Consultation Marketplace that connects users with vetted
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-realself-next-product/)
 
-<sub>Asked at: RealSelf · Topic: product design</sub>
+<sub>Company: RealSelf · Topic: product design</sub>
 
 ### Redesign a Backpack With 10 New Features
 
@@ -4076,7 +4076,7 @@ To redesign a backpack with 10 new features, I would integrate a self-cleaning s
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/redesign-backpack-innovative-features/)
 
-<sub>Asked at: Capital One · Topic: product design</sub>
+<sub>Company: Capital One · Topic: product design</sub>
 
 ### Redesign a Pillow With 10 New Features
 
@@ -4084,7 +4084,7 @@ To redesign a pillow with 10 new features, I would integrate memory foam, coolin
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/transforming-pillow-innovative-features/)
 
-<sub>Asked at: Capital One · Topic: product design</sub>
+<sub>Company: Capital One · Topic: product design</sub>
 
 ### Redesign a Trash Can With 10 New Features
 
@@ -4092,7 +4092,7 @@ To redesign a trash can with 10 innovative features, I would add motion-activate
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/redesign-trash-can-innovative-features/)
 
-<sub>Asked at: Capital One · Topic: product design</sub>
+<sub>Company: Capital One · Topic: product design</sub>
 
 ### Redesign Amazon Wishlist to Test a Sharing Hypothesis
 
@@ -4100,7 +4100,7 @@ I would enhance the Amazon Wishlist UI by making the share button more prominent
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhanced-user-interface-amazon-wishlist/)
 
-<sub>Asked at: Asana · Topic: product design</sub>
+<sub>Company: Asana · Topic: product design</sub>
 
 ### Redesign Crunchyroll's Landing Page for Free Trial Signups
 
@@ -4108,7 +4108,7 @@ I would increase the visibility of the free trial call-to-action by placing a pr
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/crunchyroll-landing-page-improvements/)
 
-<sub>Asked at: Disney · Topic: product design</sub>
+<sub>Company: Disney · Topic: product design</sub>
 
 ### Redesign Google Maps for Self-Driving Cars
 
@@ -4116,7 +4116,7 @@ I would redesign Google Maps for self-driving cars by adding high-resolution, ma
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-maps-autonomous-vehicles-optimization/)
 
-<sub>Asked at: Cruise · Topic: product design</sub>
+<sub>Company: Cruise · Topic: product design</sub>
 
 ### Redesign the Coinbase App for 10x More Cryptocurrencies
 
@@ -4124,7 +4124,7 @@ I would redesign the Coinbase App by introducing advanced search and filtering o
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/coinbase-app-design-modifications/)
 
-<sub>Asked at: Coinbase · Topic: product design</sub>
+<sub>Company: Coinbase · Topic: product design</sub>
 
 ### Reinvent a television remote control
 
@@ -4132,7 +4132,7 @@ I would redesign the TV remote by simplifying the button layout to only essentia
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/reinvent-television-remote-control/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Revamp the bicycles used on Google's campus
 
@@ -4140,7 +4140,7 @@ I would revamp Google's campus bikes by introducing adjustable, ergonomic design
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/revamp-google-campus-bicycles/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Revamp the birthday experience on Facebook
 
@@ -4148,7 +4148,7 @@ I would revamp Facebook's birthday experience by introducing personalized birthd
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/revamp-birthday-experience-facebook/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Revamp the experience of the city park
 
@@ -4162,7 +4162,7 @@ I would revamp the in-flight experience by focusing on seamless digital check-in
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/revamp-inflight-experience-design/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Select your preferred product and enhance it
 
@@ -4170,7 +4170,7 @@ I would enhance Google Calendar by adding an AI-powered scheduling assistant tha
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/preferred-product-enhancement-techniques/)
 
-<sub>Asked at: Google, LinkedIn, Stripe, TikTok · Topic: product design</sub>
+<sub>Company: Google, LinkedIn, Stripe, TikTok · Topic: product design</sub>
 
 ### SFO: Improve the Journey From Curb to Gate
 
@@ -4178,7 +4178,7 @@ I would propose a unified digital platform that streamlines car drop-off, check-
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-passenger-experience-sfo/)
 
-<sub>Asked at: Nuro · Topic: product design</sub>
+<sub>Company: Nuro · Topic: product design</sub>
 
 ### Share details about a fascinating product you created
 
@@ -4186,7 +4186,7 @@ I created a smart water bottle that tracks hydration and syncs with a mobile app
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/fascinating-product-design-apple/)
 
-<sub>Asked at: Apple · Topic: product design</sub>
+<sub>Company: Apple · Topic: product design</sub>
 
 ### Share with me details about your favorite product
 
@@ -4194,7 +4194,7 @@ My favorite product is the Kindle Paperwhite. Its e-ink display mimics real pape
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/favorite-product-design-cisco/)
 
-<sub>Asked at: Cisco · Topic: product design</sub>
+<sub>Company: Cisco · Topic: product design</sub>
 
 ### Shopify: Make Returns Easier So Merchants Succeed
 
@@ -4202,7 +4202,7 @@ I would streamline the return process by simplifying the user interface and prov
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/user-friendly-return-processes-strategies/)
 
-<sub>Asked at: Shopify · Topic: product design</sub>
+<sub>Company: Shopify · Topic: product design</sub>
 
 ### Should a Car Maker Add Generative AI to Its Products?
 
@@ -4210,7 +4210,7 @@ Generative AI and LLMs can provide value to an automotive manufacturer by improv
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/generative-ai-automotive-product-design/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Should Facebook Build Money Borrowing and Lending?
 
@@ -4218,7 +4218,7 @@ Adding a borrowing and lending money feature to Facebook could unlock new value 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/borrowing-lending-feature-facebook/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Should Facebook create a tablet?
 
@@ -4226,7 +4226,7 @@ Facebook should only create a tablet if it can offer unique social features and 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-tablet-product-design/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Spotify PM: How Would You Increase User Engagement?
 
@@ -4234,7 +4234,7 @@ To boost user engagement on Spotify, I would enhance social features like collab
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/spotify-product-manager-user-engagement/)
 
-<sub>Asked at: DoorDash · Topic: product design</sub>
+<sub>Company: DoorDash · Topic: product design</sub>
 
 ### Streamline In-Person Interviews During a Pandemic
 
@@ -4248,7 +4248,7 @@ I would start by identifying restaurant pain points through research, then defin
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-design-launch-restaurants/)
 
-<sub>Asked at: Microsoft · Topic: product design</sub>
+<sub>Company: Microsoft · Topic: product design</sub>
 
 ### Teleconferencing PM: Design a Product for Remote Work
 
@@ -4256,7 +4256,7 @@ I would design an all-in-one teleconferencing platform for remote work that inte
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/remote-work-product-design-meta/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Tell Me About a Product You Worked On End to End
 
@@ -4264,7 +4264,7 @@ I led the end-to-end development of a workflow automation tool, from ideation an
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-design-complete-product/)
 
-<sub>Asked at: Cisco, Instacart · Topic: product design</sub>
+<sub>Company: Cisco, Instacart · Topic: product design</sub>
 
 ### Tell Me About a Time You Designed for Accessibility
 
@@ -4272,7 +4272,7 @@ I redesigned a web dashboard to meet WCAG 2.1 standards by improving color contr
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/accessibility-in-product-design/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Tell Me About a Time You Worked Well With a Team
 
@@ -4280,7 +4280,7 @@ In a previous product design role, I led daily stand-ups to improve team communi
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/effective-team-collaboration-experience/)
 
-<sub>Asked at: Apple · Topic: product design</sub>
+<sub>Company: Apple · Topic: product design</sub>
 
 ### Tell Me About Your Favorite Software Product
 
@@ -4288,7 +4288,7 @@ My favorite software product is Notion because of its flexible workspace that co
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/favorite-software-application-insights/)
 
-<sub>Asked at: Cisco · Topic: product design</sub>
+<sub>Company: Cisco · Topic: product design</sub>
 
 ### Tesla PM: Design the Tesla App for Apple Watch
 
@@ -4296,7 +4296,7 @@ Prioritize essential Tesla app features like lock/unlock, charging status, and c
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/project-manager-tesla-app-design/)
 
-<sub>Asked at: Amazon · Topic: product design</sub>
+<sub>Company: Amazon · Topic: product design</sub>
 
 ### The Best Product or Feature You've Built
 
@@ -4304,7 +4304,7 @@ The best feature I developed was an AI-powered recommendation engine for a shopp
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/best-product-feature-developed/)
 
-<sub>Asked at: LinkedIn · Topic: product design</sub>
+<sub>Company: LinkedIn · Topic: product design</sub>
 
 ### The Most Innovative Product You've Seen
 
@@ -4312,7 +4312,7 @@ The most innovative product I've seen is the Apple iPhone. It seamlessly integra
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/innovative-product-design-interview/)
 
-<sub>Asked at: LendingClub · Topic: product design</sub>
+<sub>Company: LendingClub · Topic: product design</sub>
 
 ### Three Biggest Pain Points for Train Commuters
 
@@ -4320,7 +4320,7 @@ The three main challenges faced by train commuters are overcrowding during peak 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/train-commuters-main-challenges/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Three Most Effective Apps and Why
 
@@ -4328,7 +4328,7 @@ The three most effective apps I use are Notion for its powerful organization and
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/effective-apps-product-design/)
 
-<sub>Asked at: Coinbase · Topic: product design</sub>
+<sub>Company: Coinbase · Topic: product design</sub>
 
 ### Three Poorly Designed Products: Improve One
 
@@ -4336,7 +4336,7 @@ Three poorly designed products are Google Glass, Juicero, and Snapchat Spectacle
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/poorly-designed-products-enhancement/)
 
-<sub>Asked at: Stripe · Topic: product design</sub>
+<sub>Company: Stripe · Topic: product design</sub>
 
 ### Three Products You Love and Three You Dislike
 
@@ -4344,7 +4344,7 @@ Three products I enjoy are the iPhone for its intuitive design, Spotify for its 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/three-favorite-and-least-favorite-products/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Transform the airport experience
 
@@ -4352,7 +4352,7 @@ To transform the airport experience, I would focus on streamlining check-in and 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/transforming-airport-experience/)
 
-<sub>Asked at: Meta (Facebook), Google, Uber · Topic: product design</sub>
+<sub>Company: Meta (Facebook), Google, Uber · Topic: product design</sub>
 
 ### Two Features You'd Add to a Car Garage
 
@@ -4360,7 +4360,7 @@ I would add a smart vehicle monitoring system that automatically checks for main
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/car-garage-additional-features/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Types of User Needs in Mobile Apps and How to Meet Them
 
@@ -4368,15 +4368,15 @@ I would categorize user needs in mobile apps as functional, usability, aesthetic
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/mobile-app-needs-categorization/)
 
-<sub>Asked at: Microsoft · Topic: product design</sub>
+<sub>Company: Microsoft · Topic: product design</sub>
 
 ### Uber Eats PM: Build a Feature to Raise Order Value
 
-I would introduce a smart bundle feature that suggests relevant add-ons or meal combos at checkout, tailored to each user's preferences and past orders. This encourages customers to add more items by offering value and personalization, increasing the average order value while maintaining a seamless user experience.
+I would add "Complete the meal" to the cart: two or three dishes from the same restaurant that people often order with their choice. One more dish raises the order value without a second delivery. I would judge it by spending per customer and month, because a bigger order is worth little if people order less often.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-uber-eats-order-value/)
 
-<sub>Asked at: Uber · Topic: product design</sub>
+<sub>Company: Uber · Topic: product design</sub>
 
 ### Uber PM: Design a Smartwatch App
 
@@ -4384,7 +4384,7 @@ Design a minimalist Uber smartwatch app focused on quick ride requests, preset d
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-smartwatch-app/)
 
-<sub>Asked at: Microsoft · Topic: product design</sub>
+<sub>Company: Microsoft · Topic: product design</sub>
 
 ### Uber PM: How Would You Increase Revenue?
 
@@ -4392,7 +4392,7 @@ To boost Uber's revenue, I would implement dynamic pricing strategies to optimiz
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-revenue-strategies/)
 
-<sub>Asked at: Agoda · Topic: product design</sub>
+<sub>Company: Agoda · Topic: product design</sub>
 
 ### Uber Rides for Kids Aged 8–12 in India: What to Consider
 
@@ -4400,7 +4400,7 @@ Prioritize parental management by allowing parents to book and track rides for t
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/uber-ride-services-for-children/)
 
-<sub>Asked at: Uber · Topic: product design</sub>
+<sub>Company: Uber · Topic: product design</sub>
 
 ### Uber: Improve Travel To and From Major Events
 
@@ -4408,7 +4408,7 @@ I would create a dedicated event travel feature with real-time ride coordination
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/event-travel-experience-improvement/)
 
-<sub>Asked at: Uber · Topic: product design</sub>
+<sub>Company: Uber · Topic: product design</sub>
 
 ### UberPool PM: How Would You Increase Its Value?
 
@@ -4416,7 +4416,7 @@ To enhance UberPool's value, I would improve the rider-matching algorithm to min
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/uberpool-product-manager-strategies/)
 
-<sub>Asked at: Uber · Topic: product design</sub>
+<sub>Company: Uber · Topic: product design</sub>
 
 ### VP Suggests Infinite Scroll for Indeed Results: What Next?
 
@@ -4424,7 +4424,7 @@ I would clarify the VP's objectives, analyze current user behavior and pain poin
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-design-infinite-scrolling-indeed/)
 
-<sub>Asked at: Indeed · Topic: product design</sub>
+<sub>Company: Indeed · Topic: product design</sub>
 
 ### Well-Funded Startup: Design a Solution for Parking
 
@@ -4432,7 +4432,7 @@ I would design a mobile app that uses real-time data from IoT sensors in parking
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/startup-parking-solution-design/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### What approach would you take to design Alexa?
 
@@ -4440,15 +4440,15 @@ To design Alexa, I would start by defining user needs and core use cases, then a
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-design-alexa-approach/)
 
-<sub>Asked at: Amazon · Topic: product design</sub>
+<sub>Company: Amazon · Topic: product design</sub>
 
 ### What approach would you take to design an elevator?
 
-I would start by clarifying user needs and building requirements, then define key specifications like capacity, speed, and safety features. I’d design for accessibility, energy efficiency, and intuitive controls. I’d iterate on the layout and user interface, ensuring compliance with safety and accessibility standards.
+I would start with the building and its busiest five minutes, not with the cabin. The number of people decides how many cars are needed and how big they are. Then I would design the ride for everyone, including people in wheelchairs, choose the rule for the next floor, and plan for a power outage and a fire.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/elevator-design-approach/)
 
-<sub>Asked at: Google, Microsoft · Topic: product design</sub>
+<sub>Company: Google, Microsoft · Topic: product design</sub>
 
 ### What approach would you take to design Facebook Jobs?
 
@@ -4456,7 +4456,7 @@ I would design Facebook Jobs by integrating it as a dedicated section within Fac
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-jobs-product-design-approach/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### What Are Getaround's Biggest Challenges?
 
@@ -4464,7 +4464,7 @@ GetAround's main challenges are intense competition in the car-sharing market an
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/getaround-challenges-product-design/)
 
-<sub>Asked at: DoorDash · Topic: product design</sub>
+<sub>Company: DoorDash · Topic: product design</sub>
 
 ### What are the KPIs for push notifications?
 
@@ -4472,7 +4472,7 @@ Key KPIs for push notifications include delivery rate, open rate, click-through 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/kpis-for-push-notifications/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### What are your key strengths as a designer?
 
@@ -4480,7 +4480,7 @@ My key strengths as a designer are my strong user-centered approach and my abili
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/key-strengths-product-designer/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### What are your likes and dislikes regarding Twitter?
 
@@ -4488,7 +4488,7 @@ I like Twitter's real-time updates and concise format, which make it easy to sta
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/likes-dislikes-twitter-product-design/)
 
-<sub>Asked at: Twitter · Topic: product design</sub>
+<sub>Company: Twitter · Topic: product design</sub>
 
 ### What Can Go Wrong in Delivery After an Order Is Placed?
 
@@ -4496,7 +4496,7 @@ The most significant issues after an order is placed are delivery delays and poo
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/delivery-experience-issues/)
 
-<sub>Asked at: DoorDash · Topic: product design</sub>
+<sub>Company: DoorDash · Topic: product design</sub>
 
 ### What changes would you make to enhance Apple Maps?
 
@@ -4504,7 +4504,7 @@ I would enhance Apple Maps by improving real-time public transit data and expand
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-apple-maps-design/)
 
-<sub>Asked at: Apple · Topic: product design</sub>
+<sub>Company: Apple · Topic: product design</sub>
 
 ### What changes would you make to enhance eBay?
 
@@ -4512,7 +4512,7 @@ I would enhance eBay by improving its search functionality to prioritize active 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-ebay-product-design/)
 
-<sub>Asked at: eBay · Topic: product design</sub>
+<sub>Company: eBay · Topic: product design</sub>
 
 ### What changes would you make to enhance Facebook Events?
 
@@ -4520,7 +4520,7 @@ I would enhance Facebook Events by introducing smarter event discovery through p
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-facebook-events-design/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### What changes would you make to enhance Facebook Search?
 
@@ -4528,7 +4528,7 @@ I would enhance Facebook Search by adding advanced filters for posts, people, an
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-facebook-search-product-design/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### What changes would you make to enhance Facebook's feed?
 
@@ -4536,7 +4536,7 @@ I would introduce a customizable feed that lets users prioritize content from fr
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-feed-enhancements-interview/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### What changes would you make to enhance Gmail?
 
@@ -4544,7 +4544,7 @@ I would enhance Gmail by improving its search functionality with a more intuitiv
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-gmail-product-design/)
 
-<sub>Asked at: Google, Monday · Topic: product design</sub>
+<sub>Company: Google, Monday · Topic: product design</sub>
 
 ### What changes would you make to enhance Google Maps?
 
@@ -4552,7 +4552,7 @@ I would enhance Google Maps by integrating more accurate real-time incident repo
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-maps-product-design-enhancements/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### What changes would you make to enhance Google News?
 
@@ -4560,7 +4560,7 @@ To enhance Google News, I would implement more granular personalization, allowin
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-google-news-product-design/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### What changes would you make to enhance Houzz?
 
@@ -4568,7 +4568,7 @@ I would enhance Houzz by implementing an AI-powered personalization engine to ta
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-houzz-product-design/)
 
-<sub>Asked at: Houzz · Topic: product design</sub>
+<sub>Company: Houzz · Topic: product design</sub>
 
 ### What changes would you make to enhance Netflix?
 
@@ -4576,7 +4576,7 @@ To enhance Netflix, I would improve the recommendation system to reduce repetiti
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-netflix-product-design/)
 
-<sub>Asked at: Netflix · Topic: product design</sub>
+<sub>Company: Netflix · Topic: product design</sub>
 
 ### What changes would you make to enhance Peloton?
 
@@ -4584,7 +4584,7 @@ I would enhance Peloton by adding more personalized training plans using AI to t
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-peloton-product-design/)
 
-<sub>Asked at: Peloton · Topic: product design</sub>
+<sub>Company: Peloton · Topic: product design</sub>
 
 ### What changes would you make to enhance Slack?
 
@@ -4592,7 +4592,7 @@ I would enhance Slack by introducing a built-in lightweight project management t
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-slack-product-design/)
 
-<sub>Asked at: Dropbox, Microsoft · Topic: product design</sub>
+<sub>Company: Dropbox, Microsoft · Topic: product design</sub>
 
 ### What changes would you make to enhance Spotify?
 
@@ -4600,7 +4600,7 @@ I would enhance Spotify by introducing more robust social features, such as coll
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-spotify-product-design/)
 
-<sub>Asked at: DoorDash, LinkedIn, Spotify · Topic: product design</sub>
+<sub>Company: DoorDash, LinkedIn, Spotify · Topic: product design</sub>
 
 ### What changes would you make to enhance the DMV?
 
@@ -4608,7 +4608,7 @@ I would implement a robust online appointment and self-service system to minimiz
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-dmv-product-design/)
 
-<sub>Asked at: Capital One · Topic: product design</sub>
+<sub>Company: Capital One · Topic: product design</sub>
 
 ### What changes would you make to enhance Twitter?
 
@@ -4616,7 +4616,7 @@ I would enhance Twitter by improving the feed algorithm with machine learning to
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-twitter-product-design/)
 
-<sub>Asked at: Twitter · Topic: product design</sub>
+<sub>Company: Twitter · Topic: product design</sub>
 
 ### What changes would you make to enhance Uber?
 
@@ -4624,7 +4624,7 @@ I would enhance Uber by introducing a loyalty rewards program to increase rider 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-uber-product-design/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### What changes would you make to enhance walmart.com?
 
@@ -4632,7 +4632,7 @@ I would enhance walmart.com by improving the product search algorithm using mach
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-walmart-product-design/)
 
-<sub>Asked at: Walmart Labs · Topic: product design</sub>
+<sub>Company: Walmart Labs · Topic: product design</sub>
 
 ### What changes would you make to enhance WhatsApp?
 
@@ -4640,7 +4640,7 @@ I would introduce a chat categorization feature to help users organize conversat
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/whatsapp-product-design-enhancements/)
 
-<sub>Asked at: WhatsApp · Topic: product design</sub>
+<sub>Company: WhatsApp · Topic: product design</sub>
 
 ### What changes would you make to enhance YouTube?
 
@@ -4648,7 +4648,7 @@ I would enhance YouTube by improving content discovery with smarter, context-awa
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-youtube-product-design/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### What Could Google Build for People Who Go to Bars?
 
@@ -4656,7 +4656,7 @@ Google could build an AR-powered app that lets users preview bar atmospheres, se
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-product-design-bar-visitors/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### What could you create using the global traffic data?
 
@@ -4664,7 +4664,7 @@ Using global traffic data, I could design a real-time traffic prediction and rou
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-design-global-traffic-data/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### What Could You Make With Plastic Straws?
 
@@ -4672,7 +4672,7 @@ With plastic straws, I could design modular building kits for educational toys o
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-design-plastic-straws-ideas/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### What enhancements would you make to Google Drive?
 
@@ -4680,7 +4680,7 @@ I would enhance Google Drive by introducing advanced AI-powered search that iden
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-drive-enhancements-product-design/)
 
-<sub>Asked at: Zendesk · Topic: product design</sub>
+<sub>Company: Zendesk · Topic: product design</sub>
 
 ### What enhancements would you make to Google Translate?
 
@@ -4688,7 +4688,7 @@ I would enhance Google Translate by improving its contextual understanding using
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-translate-enhancements-interview/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### What enhancements would you suggest for AirPods Pro?
 
@@ -4696,7 +4696,7 @@ I would enhance AirPods Pro by improving battery life through more efficient com
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/airpods-pro-design-enhancements/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### What factors contribute to an outstanding product?
 
@@ -4704,7 +4704,7 @@ Outstanding products solve a real user need, offer an intuitive and enjoyable ex
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/factors-outstanding-product-design/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### What Is an MVP and How Do You Build One?
 
@@ -4712,7 +4712,7 @@ A minimum viable product (MVP) is the simplest version of a product that solves 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/minimum-viable-product-guide/)
 
-<sub>Asked at: Apple, Dell · Topic: product design</sub>
+<sub>Company: Apple, Dell · Topic: product design</sub>
 
 ### What is the fundamental gameplay cycle in our product?
 
@@ -4720,7 +4720,7 @@ The core gameplay cycle in Age of Learning's products centers on presenting educ
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/fundamental-gameplay-cycle-product-design/)
 
-<sub>Asked at: Age of Learning · Topic: product design</sub>
+<sub>Company: Age of Learning · Topic: product design</sub>
 
 ### What is the most innovative action you have ever taken?
 
@@ -4728,7 +4728,7 @@ I led a redesign of a product interface by introducing a new color scheme and ta
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/innovative-action-product-design/)
 
-<sub>Asked at: Amazon · Topic: product design</sub>
+<sub>Company: Amazon · Topic: product design</sub>
 
 ### What is the process for designing Amazon Choice?
 
@@ -4736,7 +4736,7 @@ To design Amazon Choice, I would create an algorithm that scores products based 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/designing-amazon-choice-process/)
 
-<sub>Asked at: Amazon · Topic: product design</sub>
+<sub>Company: Amazon · Topic: product design</sub>
 
 ### What Is Your Favorite Facebook Product and Why?
 
@@ -4744,7 +4744,7 @@ My favorite Facebook product is Instagram because of its intuitive design and st
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-product-preference-reasons/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### What Is Your Favorite Non-Software Product?
 
@@ -4752,15 +4752,15 @@ My favorite non-software product is the Aeropress coffee maker. Its simple, comp
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/favorite-non-software-product/)
 
-<sub>Asked at: Cisco · Topic: product design</sub>
+<sub>Company: Cisco · Topic: product design</sub>
 
-### What Is Your Favorite Product and Why? (Amazon)
+### What Is Your Favorite Product and Why?
 
 My favorite product is the Kindle because it offers a distraction-free reading experience, excellent battery life, and portability. Its e-ink display reduces eye strain and mimics real paper. I appreciate how it syncs across devices and makes accessing books easy. I would improve it by integrating more robust audiobook features.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/favorite-product-choice-reasons/)
 
-<sub>Asked at: Amazon, Atlassian, Blend, Chime, Cruise, DoorDash, Meta (Facebook), Google, Google Cloud (GCP), Grubhub, Instacart, LinkedIn, MasterClass, Microsoft, Peloton, SAP, Spotify, Tesla, Unity, Walmart Labs, Mobile.de, Palo Alto Networks · Topic: product design</sub>
+<sub>Company: Amazon, Atlassian, Blend, Chime, Cruise, DoorDash, Meta (Facebook), Google, Google Cloud (GCP), Grubhub, Instacart, LinkedIn, MasterClass, Microsoft, Peloton, SAP, Spotify, Tesla, Unity, Walmart Labs, Mobile.de, Palo Alto Networks · Topic: product design</sub>
 
 ### What Is Your Least Favorite Product and Why?
 
@@ -4780,7 +4780,7 @@ Consumers often face security worries, unclear pricing, and uncertainty about pr
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/consumer-challenges-online-purchases/)
 
-<sub>Asked at: Stripe · Topic: product design</sub>
+<sub>Company: Stripe · Topic: product design</sub>
 
 ### What Product Would You Build With a Teleportation Device?
 
@@ -4788,7 +4788,7 @@ I would design a secure, user-friendly teleportation platform for both individua
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-design-teleportation-device/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### What steps would you take to design a toaster?
 
@@ -4796,7 +4796,7 @@ I would start by identifying user needs and pain points, then define key feature
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/toaster-product-design-steps/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### What steps would you take to enhance internet speed?
 
@@ -4804,7 +4804,7 @@ To enhance internet speed, I would focus on upgrading physical infrastructure li
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-internet-speed-steps/)
 
-<sub>Asked at: FrontFinancial · Topic: product design</sub>
+<sub>Company: FrontFinancial · Topic: product design</sub>
 
 ### What suggestions do you have for enhancing Better.com?
 
@@ -4812,7 +4812,7 @@ I would enhance Better.com by introducing a personalized dashboard that tracks a
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-better-com-product-design/)
 
-<sub>Asked at: Better.com · Topic: product design</sub>
+<sub>Company: Better.com · Topic: product design</sub>
 
 ### What suggestions do you have for enhancing DoorDash?
 
@@ -4820,7 +4820,7 @@ To enhance DoorDash, I would implement real-time menu syncing with restaurants t
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-doordash-product-design/)
 
-<sub>Asked at: DoorDash · Topic: product design</sub>
+<sub>Company: DoorDash · Topic: product design</sub>
 
 ### What suggestions do you have for enhancing Headspace?
 
@@ -4828,7 +4828,7 @@ I would enhance Headspace by introducing a personalized onboarding flow that rec
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-headspace-product-design/)
 
-<sub>Asked at: LinkedIn · Topic: product design</sub>
+<sub>Company: LinkedIn · Topic: product design</sub>
 
 ### What suggestions do you have for enhancing OpenTable?
 
@@ -4836,7 +4836,7 @@ I would enhance OpenTable by introducing a more robust loyalty program to reward
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-opentable-product-design/)
 
-<sub>Asked at: DoorDash · Topic: product design</sub>
+<sub>Company: DoorDash · Topic: product design</sub>
 
 ### What Tool Would You Build to Help Shopify Merchants?
 
@@ -4844,7 +4844,7 @@ I would build an AI-powered business insights tool that analyzes each merchant�
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/merchant-success-assistant-tool/)
 
-<sub>Asked at: Shopify · Topic: product design</sub>
+<sub>Company: Shopify · Topic: product design</sub>
 
 ### What will online commerce look like in ten years?
 
@@ -4852,7 +4852,7 @@ Online commerce in ten years will be highly personalized, driven by AI and machi
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/online-commerce-future-predictions/)
 
-<sub>Asked at: Stripe · Topic: product design</sub>
+<sub>Company: Stripe · Topic: product design</sub>
 
 ### What Would You Build for the Android Keynote in 3 Years?
 
@@ -4860,7 +4860,7 @@ I would design an AI-powered Android platform feature that proactively manages d
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/android-keynote-product-announcement/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### What Would You Focus On First at MasterClass?
 
@@ -4868,7 +4868,7 @@ My initial focus would be on improving personalized learning experiences by leve
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/masterclass-product-design-initial-focus/)
 
-<sub>Asked at: MasterClass · Topic: product design</sub>
+<sub>Company: MasterClass · Topic: product design</sub>
 
 ### WhatsApp PM: Serve Kids During Lockdown
 
@@ -4876,7 +4876,7 @@ I would create a WhatsApp Kids version with strict parental controls, limited co
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-whatsapp-kids-lockdown/)
 
-<sub>Asked at: Microsoft · Topic: product design</sub>
+<sub>Company: Microsoft · Topic: product design</sub>
 
 ### Which Feature on Your Phone Would You Improve?
 
@@ -4884,7 +4884,7 @@ I would enhance my phone's notification system by introducing intelligent catego
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/phone-feature-enhancement-ideas/)
 
-<sub>Asked at: Apple · Topic: product design</sub>
+<sub>Company: Apple · Topic: product design</sub>
 
 ### Which Features Would Grow LinkedIn Premium Subscriptions?
 
@@ -4892,7 +4892,7 @@ To grow LinkedIn Premium subscriptions, I would develop advanced career analytic
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/increase-linkedin-premium-subscriptions/)
 
-<sub>Asked at: LinkedIn · Topic: product design</sub>
+<sub>Company: LinkedIn · Topic: product design</sub>
 
 ### Which Global Problems Would You Solve With Wearables?
 
@@ -4900,7 +4900,7 @@ I would use wearable technologies to address global health monitoring, enabling 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/global-issues-wearable-technologies/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Which Project Risks Are You Not Prepared For?
 
@@ -4914,7 +4914,7 @@ My favorite Stripe product is Stripe Connect because it streamlines complex paym
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/stripe-product-preference-interview/)
 
-<sub>Asked at: Stripe · Topic: product design</sub>
+<sub>Company: Stripe · Topic: product design</sub>
 
 ### Which Uber Feature Has Unrealized Potential?
 
@@ -4922,7 +4922,7 @@ Uber Pool holds significant unrealized potential, as shared rides could greatly 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/uber-feature-potential-product-design/)
 
-<sub>Asked at: Uber · Topic: product design</sub>
+<sub>Company: Uber · Topic: product design</sub>
 
 ### Which Yahoo product do you like the most?
 
@@ -4930,7 +4930,7 @@ Yahoo Finance is my favorite Yahoo product because it offers comprehensive finan
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/yahoo-product-preference-interview/)
 
-<sub>Asked at: Oath, Yahoo · Topic: product design</sub>
+<sub>Company: Oath, Yahoo · Topic: product design</sub>
 
 ### Why and How Would Google Build a Robotic Refrigerator?
 
@@ -4938,7 +4938,7 @@ I would justify a robotic refrigerator at Google by highlighting benefits like a
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/robotic-refrigerator-product-design/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Why Is Google Maps Successful, and What Comes Next?
 
@@ -4946,7 +4946,7 @@ Google Maps is successful thanks to its global coverage, real-time updates, user
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-maps-success-future-plans/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Wikipedia PM: What Would You Build Next?
 
@@ -4954,7 +4954,7 @@ I would develop an AI-powered fact-checking assistant that highlights potentiall
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/project-manager-product-development-wikipedia/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Worst Customer Experience at Ticketmaster or Turo: Fix It
 
@@ -4962,7 +4962,7 @@ A worst-case scenario with Ticketmaster could be a customer missing out on ticke
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/negative-customer-experience-ticketmaster-turo-hotel/)
 
-<sub>Asked at: DoorDash · Topic: product design</sub>
+<sub>Company: DoorDash · Topic: product design</sub>
 
 ### Yelp Recommendations Feel Impersonal: What Would You Do?
 
@@ -4970,7 +4970,7 @@ I would validate the feedback with user research, then work with the team to add
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-design-user-feedback-response/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### You're CEO of Blue Origin: How Do You Break Even?
 
@@ -4978,7 +4978,7 @@ To ensure Blue Origin reaches break-even, I would optimize cost structures, prio
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/blue-origin-ceo-break-even-strategy/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Your Favorite App and How You'd Bring It to Facebook
 
@@ -4986,7 +4986,7 @@ My favorite app is Duolingo because it makes language learning fun and accessibl
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/favorite-application-facebook-integration/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Your Favorite Apple Product and How You'd Improve It
 
@@ -4994,7 +4994,7 @@ My favorite Apple product is the iPhone for its seamless integration of hardware
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/apple-product-preferences-modifications/)
 
-<sub>Asked at: Apple · Topic: product design</sub>
+<sub>Company: Apple · Topic: product design</sub>
 
 ### Your Favorite Digital or Hardware Product and Why
 
@@ -5002,7 +5002,7 @@ My favorite digital product is Notion because of its versatility and seamless in
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/preferred-digital-hardware-product/)
 
-<sub>Asked at: LinkedIn · Topic: product design</sub>
+<sub>Company: LinkedIn · Topic: product design</sub>
 
 ### Your Favorite Financial Product and How to Improve It
 
@@ -5010,7 +5010,7 @@ One of my favorite financial products is the Robinhood investing app, which demo
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/financial-product-enhancement-ideas/)
 
-<sub>Asked at: Blend, Robinhood · Topic: product design</sub>
+<sub>Company: Blend, Robinhood · Topic: product design</sub>
 
 ### Your Favorite Google Product and How You'd Improve It
 
@@ -5018,7 +5018,7 @@ Google Photos is my favorite product because of its powerful search and organiza
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-product-preferences-enhancements/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Your Favorite IoT Product and the Future of IoT
 
@@ -5026,7 +5026,7 @@ My favorite IoT product is the Google Nest Thermostat for its intuitive design a
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/favorite-iot-product-future/)
 
-<sub>Asked at: Microsoft · Topic: product design</sub>
+<sub>Company: Microsoft · Topic: product design</sub>
 
 ### Your Favorite Microsoft Product and How You'd Improve It
 
@@ -5034,7 +5034,7 @@ My favorite Microsoft product is OneNote because of its flexibility for organizi
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/microsoft-product-preference-feedback/)
 
-<sub>Asked at: Microsoft · Topic: product design</sub>
+<sub>Company: Microsoft · Topic: product design</sub>
 
 ### Your Favorite Physical Product and What You'd Launch Next
 
@@ -5042,7 +5042,7 @@ My favorite physical product is the Swiss Army Knife because of its versatility,
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/favorite-physical-product-interview-question/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Your Favorite Product and How You'd Build a Competitor
 
@@ -5050,7 +5050,7 @@ My favorite product is the Kindle for its seamless reading experience, portabili
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/favorite-product-competitor-strategy/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Your First Experience With Apple Products
 
@@ -5058,7 +5058,7 @@ I first encountered Apple products when I bought a Macbook Pro in college for my
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/apple-products-first-impressions/)
 
-<sub>Asked at: Apple · Topic: product design</sub>
+<sub>Company: Apple · Topic: product design</sub>
 
 ### Your Least Favorite Product and How You'd Improve It
 
@@ -5066,7 +5066,7 @@ My least favorite product is the default phone alarm app because it's too basic 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/least-liked-product-enhancement/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Your Manager Says "Fix Travel": How Do You Approach It?
 
@@ -5074,7 +5074,7 @@ I would start by clarifying the specific travel-related issue and goals with the
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-design-travel-issue-resolution/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### YouTube Music PM: 10x Monthly Users in Five Years
 
@@ -5082,7 +5082,7 @@ To 10x YouTube Music's monthly users in five years, I would prioritize personali
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/youtube-music-user-growth-strategies/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Zero to One: What Would You Build in Medical Technology?
 
@@ -5090,4 +5090,4 @@ I would build an AI-powered remote patient monitoring platform for early detecti
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/zero-to-one-medical-technology-innovation/)
 
-<sub>Asked at: Affirm · Topic: product design</sub>
+<sub>Company: Affirm · Topic: product design</sub>

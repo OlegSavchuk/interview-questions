@@ -2,7 +2,7 @@
 
 System design questions: design a service end to end, from requirements and data model to APIs, scaling and the trade-offs you would defend.
 
-**139 questions.** Each has a short answer here; the full page on Prepin has two sample answers and what the interviewer is checking. Browse them all on [System Design Interview Questions](https://prepin.ai/questions/topic/system-design/).
+**139 questions.** Each has a short answer here; the full page on Prepin has longer sample answers and what the interviewer is checking. Browse them all on [System Design Interview Questions](https://prepin.ai/questions/topic/system-design/).
 
 Practice them out loud with a free AI interviewer: [prepin.ai/ai-mock-interview](https://prepin.ai/ai-mock-interview/)
 
@@ -14,7 +14,7 @@ I addressed a system design challenge by implementing a machine learning-based r
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/system-design-machine-learning-challenge/)
 
-<sub>Asked at: Capital One · Topic: system design</sub>
+<sub>Company: Capital One · Topic: system design</sub>
 
 ### Anticipate user actions following product updates
 
@@ -40,7 +40,7 @@ To design a Notion-like system, I would use a microservices architecture with bo
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/design-concepts-system-design/)
 
-<sub>Asked at: Notion · Topic: system design</sub>
+<sub>Company: Notion · Topic: system design</sub>
 
 ### Create a "people you might know" feature
 
@@ -54,7 +54,7 @@ I would design a cache controller using a Least Recently Used (LRU) strategy, co
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/cache-controller-system-design/)
 
-<sub>Asked at: Google · Topic: system design</sub>
+<sub>Company: Google · Topic: system design</sub>
 
 ### Create a chatbot for customer support
 
@@ -74,15 +74,15 @@ To design Dropbox, I would use a client-server architecture with distributed blo
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/dropbox-system-design-interview/)
 
-<sub>Asked at: Dropbox, Meta (Facebook) · Topic: system design</sub>
+<sub>Company: Dropbox, Meta (Facebook) · Topic: system design</sub>
 
 ### Create a design for Google Drive
 
-I would design Google Drive using a distributed file system for scalable storage, a metadata database for file and user management, and robust access control for security. Key features include file versioning, efficient search with indexing, in-browser file processing, caching for performance, and end-to-end encryption.
+Keep the files apart from the information about them. Cut each file into blocks, name every block by its hash and put it into cheap object storage. A database holds folders, versions and sharing rights as lists of blocks. Devices ask what changed since their last visit and transfer only missing blocks.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-drive-system-design/)
 
-<sub>Asked at: Meta (Facebook) · Topic: system design</sub>
+<sub>Company: Meta (Facebook) · Topic: system design</sub>
 
 ### Create a design for Netflix
 
@@ -90,7 +90,7 @@ Design Netflix using a microservices architecture with services for user managem
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/netflix-system-design-interview-question/)
 
-<sub>Asked at: Netflix · Topic: system design</sub>
+<sub>Company: Netflix · Topic: system design</sub>
 
 ### Create a design for TikTok
 
@@ -98,7 +98,7 @@ To design TikTok, use a microservices architecture with React Native for the fro
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/design-for-tiktok-system-design/)
 
-<sub>Asked at: Meta (Facebook) · Topic: system design</sub>
+<sub>Company: Meta (Facebook) · Topic: system design</sub>
 
 ### Create a design for Twitter
 
@@ -106,7 +106,7 @@ I would use a NoSQL database like Cassandra for scalable tweet storage, implemen
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/twitter-system-design-architecture/)
 
-<sub>Asked at: Twitter · Topic: system design</sub>
+<sub>Company: Twitter · Topic: system design</sub>
 
 ### Create a distributed file system
 
@@ -114,7 +114,7 @@ A distributed file system should use a metadata server to track file locations a
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/distributed-file-system-design/)
 
-<sub>Asked at: Google · Topic: system design</sub>
+<sub>Company: Google · Topic: system design</sub>
 
 ### Create a DNS cache
 
@@ -122,7 +122,7 @@ A DNS cache can be designed using an LRU cache implemented with a hashmap and a 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/create-dns-cache-system-design/)
 
-<sub>Asked at: Meta (Facebook) · Topic: system design</sub>
+<sub>Company: Meta (Facebook) · Topic: system design</sub>
 
 ### Create a Facebook News Feed layout
 
@@ -130,7 +130,7 @@ Design the Facebook News Feed using a microservices architecture with distribute
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-news-feed-layout-design/)
 
-<sub>Asked at: Meta (Facebook) · Topic: system design</sub>
+<sub>Company: Meta (Facebook) · Topic: system design</sub>
 
 ### Create a feature for live commenting on Facebook
 
@@ -138,7 +138,7 @@ I would implement live commenting using a Pub/Sub model with WebSockets for real
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/live-commenting-feature-facebook/)
 
-<sub>Asked at: Meta (Facebook) · Topic: system design</sub>
+<sub>Company: Meta (Facebook) · Topic: system design</sub>
 
 ### Create a fitness tracker similar to Nike Training Club
 
@@ -146,7 +146,7 @@ To design a fitness tracker like Nike Training Club, I would create a modular sy
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/fitness-tracker-system-design/)
 
-<sub>Asked at: Nike · Topic: system design</sub>
+<sub>Company: Nike · Topic: system design</sub>
 
 ### Create a flexible pricing system
 
@@ -166,7 +166,7 @@ Git is a distributed version control system where each user has a complete repos
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/git-design-system-goldman-sachs/)
 
-<sub>Asked at: Goldman Sachs · Topic: system design</sub>
+<sub>Company: Goldman Sachs · Topic: system design</sub>
 
 ### Create a group messaging application
 
@@ -174,7 +174,7 @@ I would design a group messaging app using a client-server model with WebSockets
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/group-messaging-app-design/)
 
-<sub>Asked at: Google · Topic: system design</sub>
+<sub>Company: Google · Topic: system design</sub>
 
 ### Create a job search platform called Design Naukri
 
@@ -188,7 +188,7 @@ To implement an LRU cache, I would use a hashmap for O(1) access and a doubly li
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/lru-cache-system-design/)
 
-<sub>Asked at: Microsoft, Peloton, Robinhood, WhatsApp · Topic: system design</sub>
+<sub>Company: Microsoft, Peloton, Robinhood, WhatsApp · Topic: system design</sub>
 
 ### Create a load balancer
 
@@ -196,7 +196,7 @@ To create a load balancer, I would design a system that distributes incoming tra
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/create-load-balancer-system-design/)
 
-<sub>Asked at: Google · Topic: system design</sub>
+<sub>Company: Google · Topic: system design</sub>
 
 ### Create a metrics service
 
@@ -204,7 +204,7 @@ Design a metrics service using agents or SDKs for data collection, a time-series
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/metrics-service-system-design/)
 
-<sub>Asked at: Stripe · Topic: system design</sub>
+<sub>Company: Stripe · Topic: system design</sub>
 
 ### Create a monitoring system for a thousand web servers
 
@@ -212,7 +212,7 @@ I would deploy lightweight monitoring agents like Prometheus Node Exporter on ea
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/monitoring-system-thousand-web-servers/)
 
-<sub>Asked at: Google · Topic: system design</sub>
+<sub>Company: Google · Topic: system design</sub>
 
 ### Create a music streaming platform for Facebook
 
@@ -220,7 +220,7 @@ I would design a scalable music streaming service for Facebook by integrating so
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/music-streaming-platform-design/)
 
-<sub>Asked at: Meta (Facebook) · Topic: system design</sub>
+<sub>Company: Meta (Facebook) · Topic: system design</sub>
 
 ### Create a PasteBin design
 
@@ -230,11 +230,11 @@ I would design PasteBin using a three-tier architecture: a React or Angular fron
 
 ### Create a payment system
 
-Design a payment system using a microservices architecture with secure APIs, integrating with payment gateways such as Stripe or Braintree. Ensure data encryption, tokenization, and HTTPS for security. Support multiple payment methods, implement retry mechanisms, and use cloud-based auto-scaling to handle high transaction volumes efficiently.
+Let a payment provider handle the card, so that card numbers never reach your servers. Save each payment as "pending" before you call the provider, and send a unique key so that a retry cannot charge twice. Record all money in a ledger where every entry has a counterpart, and compare it with the provider's report every day.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/payment-system-design-interview/)
 
-<sub>Asked at: Paytm · Topic: system design</sub>
+<sub>Company: Paytm · Topic: system design</sub>
 
 ### Create a payment system for Amazon's Kindle
 
@@ -242,7 +242,7 @@ Design a secure, scalable payment system using microservices for user authentica
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/payment-system-amazon-kindle/)
 
-<sub>Asked at: Amazon · Topic: system design</sub>
+<sub>Company: Amazon · Topic: system design</sub>
 
 ### Create a platform similar to YouTube
 
@@ -250,7 +250,7 @@ To design a platform like YouTube, use a microservices architecture with separat
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/system-design-youtube-alternative/)
 
-<sub>Asked at: The Trade Desk · Topic: system design</sub>
+<sub>Company: The Trade Desk · Topic: system design</sub>
 
 ### Create a rate limiting system
 
@@ -258,7 +258,7 @@ A common approach to rate limiting is the Token Bucket algorithm, which allows b
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/rate-limiting-system-design/)
 
-<sub>Asked at: Amazon, Google · Topic: system design</sub>
+<sub>Company: Amazon, Google · Topic: system design</sub>
 
 ### Create a search engine for podcasts
 
@@ -268,11 +268,11 @@ I would design a podcast search engine with a user-friendly frontend, an applica
 
 ### Create a search feature for Airbnb
 
-Design a scalable search system using a microservices architecture, with a user-friendly interface and robust filtering by location, price, and amenities. Use a combination of SQL and NoSQL databases, implement indexing for fast queries, and leverage a load balancer for high traffic.
+Build the search in three steps. Find homes in the map area that are free on all nights and fit the guests. Rank them by the chance that this guest books and is happy. Check price and availability again in the main database before booking, because a search index is always slightly behind.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/airbnb-search-feature-design/)
 
-<sub>Asked at: Airbnb · Topic: system design</sub>
+<sub>Company: Airbnb · Topic: system design</sub>
 
 ### Create a self-operating recycling bin
 
@@ -286,7 +286,7 @@ I would design a distributed, scalable service using a message queue like Kafka 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/metrics-logging-service-design/)
 
-<sub>Asked at: Google · Topic: system design</sub>
+<sub>Company: Google · Topic: system design</sub>
 
 ### Create a simplified version of the Twitter Timeline
 
@@ -294,7 +294,7 @@ Design the Twitter Timeline by separating user, tweet, and timeline services. Us
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/simplified-twitter-timeline-design/)
 
-<sub>Asked at: Better.com, Peloton · Topic: system design</sub>
+<sub>Company: Better.com, Peloton · Topic: system design</sub>
 
 ### Create a spam detection system for Pinterest
 
@@ -302,7 +302,7 @@ I would design a scalable spam detection system using a combination of machine l
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/spam-detection-system-pinterest/)
 
-<sub>Asked at: Pinterest · Topic: system design</sub>
+<sub>Company: Pinterest · Topic: system design</sub>
 
 ### Create a system for automating comment moderation
 
@@ -310,7 +310,7 @@ I would design a scalable, real-time comment moderation system using NLP and mac
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/automating-comment-moderation-system/)
 
-<sub>Asked at: Meta (Facebook) · Topic: system design</sub>
+<sub>Company: Meta (Facebook) · Topic: system design</sub>
 
 ### Create a system for conducting A/B tests
 
@@ -318,15 +318,15 @@ To design an A/B testing system, set up a service that randomly assigns users to
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/ab-testing-system-design/)
 
-<sub>Asked at: Affirm · Topic: system design</sub>
+<sub>Company: Affirm · Topic: system design</sub>
 
 ### Create a system for currency exchange
 
-I would design a scalable microservices architecture for currency exchange, with dedicated services for user management, real-time exchange rate retrieval, transaction processing, and notifications. Each service communicates via APIs, and the system uses secure authentication, encrypted data, and caching for performance and security.
+Split it into three parts. A rate service collects prices from several banks and blocks outdated ones. A quote service offers the customer a fixed rate for a short time, fee included. An exchange service books the deal in a ledger with four entries, two per currency. Use decimals, never floating-point numbers.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/currency-exchange-system-design/)
 
-<sub>Asked at: TikTok · Topic: system design</sub>
+<sub>Company: TikTok · Topic: system design</sub>
 
 ### Create a system for detecting shapes
 
@@ -340,7 +340,7 @@ Design a secure, scalable system using microservices architecture with dedicated
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/bank-interaction-system-design/)
 
-<sub>Asked at: Capital One · Topic: system design</sub>
+<sub>Company: Capital One · Topic: system design</sub>
 
 ### Create a system for managing a parking lot
 
@@ -348,7 +348,7 @@ I would design a modular system using classes for ParkingLot, ParkingSpot, and V
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/parking-lot-management-system-design/)
 
-<sub>Asked at: Amazon, Google · Topic: system design</sub>
+<sub>Company: Amazon, Google · Topic: system design</sub>
 
 ### Create a system for recognizing visual landmarks
 
@@ -356,15 +356,15 @@ Design a visual landmark recognition system using deep convolutional neural netw
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/visual-landmark-recognition-system/)
 
-<sub>Asked at: Google · Topic: system design</sub>
+<sub>Company: Google · Topic: system design</sub>
 
 ### Create a Tiny URL
 
-A scalable TinyURL service can use a random 6-7 character alphanumeric string as the short URL key, storing mappings in a key-value store like Redis. The system should expose RESTful APIs for URL creation and redirection. This approach balances uniqueness, scalability, and speed, while minimizing collision risk with sufficient key length.
+Give each long URL a number, turn the number into a code of seven letters and digits, and store the pair in a key-value database. Seven characters allow 3.5 trillion codes. Opening a short link is one lookup by key plus a redirect, so popular links come from memory.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/tiny-url-system-design-amazon/)
 
-<sub>Asked at: Amazon · Topic: system design</sub>
+<sub>Company: Amazon · Topic: system design</sub>
 
 ### Create a type-ahead search feature for Netflix
 
@@ -378,7 +378,7 @@ Design the typeahead suggestion box with a responsive frontend input that sends 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/typeahead-suggestion-box-design/)
 
-<sub>Asked at: Meta (Facebook) · Topic: system design</sub>
+<sub>Company: Meta (Facebook) · Topic: system design</sub>
 
 ### Create a vending machine
 
@@ -386,7 +386,7 @@ To design a vending machine, use object-oriented principles by defining classes 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/vending-machine-system-design/)
 
-<sub>Asked at: Meta (Facebook) · Topic: system design</sub>
+<sub>Company: Meta (Facebook) · Topic: system design</sub>
 
 ### Create a visual search feature for Pinterest
 
@@ -400,7 +400,7 @@ To create a web scraper, design components for URL management, HTTP fetching, HT
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/create-web-scraper-system-design/)
 
-<sub>Asked at: Meta (Facebook), Google · Topic: system design</sub>
+<sub>Company: Meta (Facebook), Google · Topic: system design</sub>
 
 ### Create an API to search within a folder
 
@@ -408,7 +408,7 @@ Design a RESTful API with a GET endpoint that accepts folder path and search key
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/api-search-folder-system-design/)
 
-<sub>Asked at: Meta (Facebook) · Topic: system design</sub>
+<sub>Company: Meta (Facebook) · Topic: system design</sub>
 
 ### Create an Applicant Tracking System (ATS)
 
@@ -416,7 +416,7 @@ I would design an ATS using a microservices architecture, with dedicated service
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/applicant-tracking-system-design/)
 
-<sub>Asked at: Apple · Topic: system design</sub>
+<sub>Company: Apple · Topic: system design</sub>
 
 ### Create an auto-complete feature
 
@@ -424,7 +424,7 @@ I would use a Trie data structure to store the dictionary, enabling fast prefix 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/auto-complete-feature-system-design/)
 
-<sub>Asked at: Meta (Facebook) · Topic: system design</sub>
+<sub>Company: Meta (Facebook) · Topic: system design</sub>
 
 ### Create an autocomplete feature for iMessage
 
@@ -444,7 +444,7 @@ To design Instagram, I would use a microservices architecture with dedicated ser
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/instagram-design-system-interview/)
 
-<sub>Asked at: Meta (Facebook), Instagram · Topic: system design</sub>
+<sub>Company: Meta (Facebook), Instagram · Topic: system design</sub>
 
 ### Create an LCU cache design
 
@@ -452,7 +452,7 @@ Implement an LRU cache using a hash map for fast key access and a doubly linked 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/lcu-cache-design-system/)
 
-<sub>Asked at: WhatsApp · Topic: system design</sub>
+<sub>Company: WhatsApp · Topic: system design</sub>
 
 ### Create an online shopping website
 
@@ -460,15 +460,15 @@ I would design the online shopping website using a microservices architecture wi
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/online-shopping-website-design/)
 
-<sub>Asked at: Amazon · Topic: system design</sub>
+<sub>Company: Amazon · Topic: system design</sub>
 
 ### Create APIs for commenting on Facebook Live
 
-Design RESTful APIs for Facebook Live comments, including endpoints to create, fetch (with pagination), update, and delete comments. Ensure only comment owners can edit or delete their comments. Handle real-time updates using WebSockets and address scalability for high comment volume during live streams.
+You need three things: an endpoint to post a comment, one to load earlier comments page by page, and an open connection that pushes new ones to viewers. Page with a cursor, because new comments keep arriving. Give each post a unique key against duplicates, and send only a sample when many people watch.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-live-commenting-api/)
 
-<sub>Asked at: Meta (Facebook) · Topic: system design</sub>
+<sub>Company: Meta (Facebook) · Topic: system design</sub>
 
 ### Create Facebook Messenger
 
@@ -476,7 +476,7 @@ To design Facebook Messenger, I would define the core features like real-time me
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/system-design-create-facebook-messenger/)
 
-<sub>Asked at: Meta (Facebook), Microsoft · Topic: system design</sub>
+<sub>Company: Meta (Facebook), Microsoft · Topic: system design</sub>
 
 ### Create Prime Video
 
@@ -484,11 +484,11 @@ To design Prime Video, use a microservices architecture with AWS S3 for storage,
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/system-design-create-prime-video/)
 
-<sub>Asked at: Amazon · Topic: system design</sub>
+<sub>Company: Amazon · Topic: system design</sub>
 
 ### Create Spotify's Discover Weekly playlist
 
-To create Spotify's Discover Weekly playlist, I would use a hybrid recommendation system combining collaborative and content-based filtering. User listening data is analyzed to build profiles and find similar users, while track metadata helps suggest new songs. Scalability is addressed with distributed processing, and user privacy is ensured through data anonymization and consent.
+Compute it once a week in a batch job. Find songs that often stand next to this user's favorites in other people's playlists. Remove everything the user already knows, rank the rest, mix artists and styles, and store 30 songs per user before Monday. Measure saved songs and full plays, not clicks.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/spotify-discover-weekly-playlist-design/)
 
@@ -498,7 +498,7 @@ To design TikTok's For You page, I would build a scalable recommendation system 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/for-you-page-system-design-tiktok/)
 
-<sub>Asked at: TikTok · Topic: system design</sub>
+<sub>Company: TikTok · Topic: system design</sub>
 
 ### Create the API for Twitter
 
@@ -506,7 +506,7 @@ I would design a RESTful API for Twitter with endpoints for user management, twe
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/twitter-api-system-design/)
 
-<sub>Asked at: Twitter · Topic: system design</sub>
+<sub>Company: Twitter · Topic: system design</sub>
 
 ### Create the layout for Instagram's Explore section
 
@@ -514,7 +514,7 @@ Design Instagram's Explore section using a scalable microservices architecture w
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/instagram-explore-section-layout/)
 
-<sub>Asked at: Meta (Facebook) · Topic: system design</sub>
+<sub>Company: Meta (Facebook) · Topic: system design</sub>
 
 ### Create the layout for Reddit's homepage
 
@@ -528,15 +528,15 @@ To design Uber, break the system into core components: user interface for riders
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/create-uber-system-design/)
 
-<sub>Asked at: Uber · Topic: system design</sub>
+<sub>Company: Uber · Topic: system design</sub>
 
 ### Create Uber Eats
 
-To design Uber Eats, I would use a microservices architecture with services for users, orders, restaurants, and delivery. Data would be stored in both SQL and NoSQL databases for transactions and real-time tracking. I would implement REST APIs, load balancing, and push notifications for scalability and responsiveness.
+Treat each order as a state machine shared by three parties: customer, restaurant and courier. The main parts are menus, ordering with payment, dispatch and live tracking. Dispatch is the core. Assign couriers to a group of orders together, not one by one, and let them arrive when the food is ready.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/system-design-uber-eats/)
 
-<sub>Asked at: Meta (Facebook), Microsoft · Topic: system design</sub>
+<sub>Company: Meta (Facebook), Microsoft · Topic: system design</sub>
 
 ### Create YouTube
 
@@ -544,7 +544,7 @@ To design YouTube, I would use a microservices architecture with scalable video 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/create-youtube-system-design/)
 
-<sub>Asked at: Wealthfront · Topic: system design</sub>
+<sub>Company: Wealthfront · Topic: system design</sub>
 
 ### Create YouTube Search
 
@@ -558,7 +558,7 @@ For the chessboard, use object-oriented design with classes for Board, Piece (wi
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/system-design-chessboard-netflix-recommendation/)
 
-<sub>Asked at: Amazon · Topic: system design</sub>
+<sub>Company: Amazon · Topic: system design</sub>
 
 ### Design a Complete User Onboarding Experience for an App
 
@@ -566,15 +566,15 @@ I would create a user onboarding experience by first identifying user personas, 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/user-onboarding-experience-app/)
 
-<sub>Asked at: LinkedIn · Topic: system design</sub>
+<sub>Company: LinkedIn · Topic: system design</sub>
 
 ### Design a Distributed Task Scheduler
 
-Implement a distributed task scheduler with a central job queue, a scheduler for assigning tasks, and worker nodes for execution. Use a message broker like Kafka for scalability. Ensure fault tolerance by detecting node failures and reassigning tasks. Support job prioritization, dependencies, and real-time job status monitoring.
+Store every task with its next run time in a replicated database. A dispatcher finds due tasks and puts them in a queue, and workers take them with a lease. If a worker dies, the lease runs out and another one gets the task. A task can therefore run twice, so make tasks safe to repeat.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/distributed-task-scheduling-system/)
 
-<sub>Asked at: DoorDash · Topic: system design</sub>
+<sub>Company: DoorDash · Topic: system design</sub>
 
 ### Design a Parking Lot Booking and Payment System
 
@@ -582,7 +582,7 @@ Design a parking lot booking and payment system with a user-friendly front-end f
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/booking-payment-system-parking-facility/)
 
-<sub>Asked at: Amazon, AtoB · Topic: system design</sub>
+<sub>Company: Amazon, AtoB · Topic: system design</sub>
 
 ### Design a Product Ranking System for Amazon
 
@@ -596,7 +596,7 @@ I would design a PRNG by first defining requirements for randomness, period, and
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/pseudo-random-number-generator-approach/)
 
-<sub>Asked at: Workday · Topic: system design</sub>
+<sub>Company: Workday · Topic: system design</sub>
 
 ### Design a Rate Limiter for a Microservices API
 
@@ -604,7 +604,7 @@ A scalable rate limiter for a microservices API can use the Token Bucket or Leak
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/rate-limiting-microservices-api/)
 
-<sub>Asked at: DocuSign · Topic: system design</sub>
+<sub>Company: DocuSign · Topic: system design</sub>
 
 ### Design a Relational Schema for a Calendar App
 
@@ -612,7 +612,7 @@ I would design tables for users, events, and reminders, linking them via foreign
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/relational-schema-calendar-application/)
 
-<sub>Asked at: Better.com · Topic: system design</sub>
+<sub>Company: Better.com · Topic: system design</sub>
 
 ### Design a Smart Electric Meter System for Apartments
 
@@ -620,7 +620,7 @@ I would design a microservices-based system with separate dashboards for tenants
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/smart-electric-meter-software-design/)
 
-<sub>Asked at: Capital One · Topic: system design</sub>
+<sub>Company: Capital One · Topic: system design</sub>
 
 ### Design a System for X-Ray Upload and ML Diagnosis
 
@@ -628,7 +628,7 @@ I would design a system with a secure web interface for doctors to upload X-ray 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/mini-system-design-doctor-xray-diagnosis/)
 
-<sub>Asked at: Google · Topic: system design</sub>
+<sub>Company: Google · Topic: system design</sub>
 
 ### Design a System That Tracks Song Listening History
 
@@ -636,7 +636,7 @@ I would design a system where each user's listening session is tracked with uniq
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/system-design-music-listening-tracking/)
 
-<sub>Asked at: Amazon · Topic: system design</sub>
+<sub>Company: Amazon · Topic: system design</sub>
 
 ### Design a System to Rate Duolingo Exam Difficulty
 
@@ -650,7 +650,7 @@ Implement a web-based voting system with secure authentication using university 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/university-electoral-system-design/)
 
-<sub>Asked at: Meta (Facebook) · Topic: system design</sub>
+<sub>Company: Meta (Facebook) · Topic: system design</sub>
 
 ### Design a Warehouse Device for Temperature and Distancing
 
@@ -658,7 +658,7 @@ I would design an IoT-based system with wearable temperature sensors and proximi
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/system-design-temperature-monitoring/)
 
-<sub>Asked at: Amazon · Topic: system design</sub>
+<sub>Company: Amazon · Topic: system design</sub>
 
 ### Design an Amazon Price Tracker Like CamelCamelCamel
 
@@ -666,7 +666,7 @@ I would design a scalable system with a price data collection service, a databas
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/amazon-price-tracking-tool-design/)
 
-<sub>Asked at: Meta (Facebook) · Topic: system design</sub>
+<sub>Company: Meta (Facebook) · Topic: system design</sub>
 
 ### Design Compensation for Data Labeling Teams
 
@@ -674,15 +674,15 @@ I would design a tiered compensation framework based on task complexity, require
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/compensation-framework-data-labeling/)
 
-<sub>Asked at: Scale AI · Topic: system design</sub>
+<sub>Company: Scale AI · Topic: system design</sub>
 
 ### Design Google Street View With 1,000 Cars
 
-Design a scalable system using 1,000 camera-equipped vehicles for global coverage, leveraging optimized routing, distributed data processing, and storage. Implement real-time data uploads, image stitching, and a user-friendly interface for exploring mapped addresses. Prioritize efficiency, reliability, and data consistency across the platform.
+1,000 cars could drive every mapped road in the world once in about 105 days: 21 million kilometers at 200 kilometers per car and day. Weather, permits and repeat visits make it longer. Plan routes that repeat few roads, ship disks instead of uploading, then stitch, blur, connect and publish the pictures.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-street-view-system-design/)
 
-<sub>Asked at: Google · Topic: system design</sub>
+<sub>Company: Google · Topic: system design</sub>
 
 ### Design Image Upload and Tagging for a Travel Site
 
@@ -690,7 +690,7 @@ Use scalable cloud storage like AWS S3 for image uploads, with automatic compres
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/image-upload-tagging-service/)
 
-<sub>Asked at: Google · Topic: system design</sub>
+<sub>Company: Google · Topic: system design</sub>
 
 ### Design of a system for detecting fake news
 
@@ -698,15 +698,15 @@ I would design a scalable system using NLP for text preprocessing and feature ex
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/fake-news-detection-system-design/)
 
-<sub>Asked at: Meta (Facebook) · Topic: system design</sub>
+<sub>Company: Meta (Facebook) · Topic: system design</sub>
 
-### Design Online Chess for 100 Million Monthly Users
+### Online Chess System Design (Chess.com)
 
-To design an online chess game for 100 million monthly users, use a microservices architecture with scalable backend services, real-time WebSocket communication, and a reliable NoSQL or relational database for game state. Employ load balancing, caching, and auto-scaling to ensure performance and dependability at scale.
+100 million players with one game a week make 50 million games, because each game has two players. That is about 6,600 moves per second, which is a small load. The hard part is trust: one server must own each game, check every move, keep both clocks and let players reconnect.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/system-design-online-chess-game/)
 
-<sub>Asked at: Meta (Facebook) · Topic: system design</sub>
+<sub>Company: Meta (Facebook) · Topic: system design</sub>
 
 ### Design Online Multiplayer Tic-Tac-Toe
 
@@ -714,7 +714,7 @@ Design a client-server architecture using WebSockets for real-time updates, with
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/remote-tic-tac-toe-game-design/)
 
-<sub>Asked at: Twitter · Topic: system design</sub>
+<sub>Company: Twitter · Topic: system design</sub>
 
 ### Design the Architecture for Peloton Class Leaderboards
 
@@ -722,7 +722,7 @@ A robust architecture for Peloton class rankings would use microservices to hand
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/peloton-class-rankings-architecture/)
 
-<sub>Asked at: Peloton · Topic: system design</sub>
+<sub>Company: Peloton · Topic: system design</sub>
 
 ### Design the Backend for Facebook's Download Your Data
 
@@ -730,7 +730,7 @@ Implement Facebook's Download Your Data backend using background jobs that authe
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/backend-facebook-data-download/)
 
-<sub>Asked at: Meta (Facebook) · Topic: system design</sub>
+<sub>Company: Meta (Facebook) · Topic: system design</sub>
 
 ### Design YouTube and Its Caching Layer
 
@@ -738,7 +738,7 @@ To design YouTube, use a microservices architecture with separate services for v
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/youtube-design-caching-layer/)
 
-<sub>Asked at: Snowflake · Topic: system design</sub>
+<sub>Company: Snowflake · Topic: system design</sub>
 
 ### Designing the system: WhatsApp
 
@@ -746,7 +746,7 @@ To design WhatsApp, use a microservices architecture with services for user mana
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/system-design-whatsapp-meta/)
 
-<sub>Asked at: Meta (Facebook), WhatsApp · Topic: system design</sub>
+<sub>Company: Meta (Facebook), WhatsApp · Topic: system design</sub>
 
 ### Determine the best timing for advertisements on Hulu
 
@@ -760,7 +760,7 @@ Design a scalable online education platform using a microservices architecture, 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/online-education-system-design/)
 
-<sub>Asked at: Meta (Facebook) · Topic: system design</sub>
+<sub>Company: Meta (Facebook) · Topic: system design</sub>
 
 ### Draw a System Diagram for One of Your Programs
 
@@ -768,7 +768,7 @@ I would draw a high-level system diagram showing the main components, such as fr
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/system-design-program-diagram-components/)
 
-<sub>Asked at: Booking.com · Topic: system design</sub>
+<sub>Company: Booking.com · Topic: system design</sub>
 
 ### Eliminate duplicate schools on Facebook
 
@@ -782,7 +782,7 @@ Gmail uses atomic operations and distributed locking to ensure username uniquene
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/gmail-username-conflict-resolution/)
 
-<sub>Asked at: Google · Topic: system design</sub>
+<sub>Company: Google · Topic: system design</sub>
 
 ### How Do VMs in Different Regions Communicate?
 
@@ -790,7 +790,7 @@ To allow VMs in different regions to communicate, set up secure network connecti
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/virtual-machine-region-communication-steps/)
 
-<sub>Asked at: ADT · Topic: system design</sub>
+<sub>Company: ADT · Topic: system design</sub>
 
 ### How Long to Send a Signal From One Computer to All Others?
 
@@ -798,7 +798,7 @@ The duration to transmit a signal from one computer to all others depends on net
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/signal-transmission-duration-computers/)
 
-<sub>Asked at: Coinbase, Intuit · Topic: system design</sub>
+<sub>Company: Coinbase, Intuit · Topic: system design</sub>
 
 ### How to Run an API Migration That Needs Customer Work
 
@@ -806,7 +806,7 @@ To run an API migration that requires customer development, start with clear, ea
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/api-migration-process-development/)
 
-<sub>Asked at: Amazon · Topic: system design</sub>
+<sub>Company: Amazon · Topic: system design</sub>
 
 ### How Would You Design an AI Data Product?
 
@@ -814,7 +814,7 @@ To design an AI data product, I would clarify objectives, source and preprocess 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/ai-data-product-design-approach/)
 
-<sub>Asked at: LinkedIn · Topic: system design</sub>
+<sub>Company: LinkedIn · Topic: system design</sub>
 
 ### Identify the language of a given text input
 
@@ -822,7 +822,7 @@ To build a language detection system, preprocess the text by normalizing and tok
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/language-identification-text-input/)
 
-<sub>Asked at: Meta (Facebook) · Topic: system design</sub>
+<sub>Company: Meta (Facebook) · Topic: system design</sub>
 
 ### Improve a System Using Recommendations, NLP or Vision
 
@@ -830,15 +830,15 @@ I would enhance the system by integrating a hybrid recommendation engine that co
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-systems-nlp-computer-vision/)
 
-<sub>Asked at: Google · Topic: system design</sub>
+<sub>Company: Google · Topic: system design</sub>
 
 ### In what way does Alexa handle voice commands?
 
-Alexa handles voice commands by detecting the wake word locally, then sending the audio to the Alexa Voice Service in the cloud. There, automatic speech recognition and natural language understanding interpret the command, execute the requested action, and send a response back to the device.
+The speaker listens for its wake word on the device itself. Once it hears the word, it streams what follows to Amazon's cloud. There, speech becomes text, software works out what you want, a service does it, and the answer comes back as speech. In Alexa+, large language models do the understanding.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/alexa-voice-command-handling/)
 
-<sub>Asked at: Amazon · Topic: system design</sub>
+<sub>Company: Amazon · Topic: system design</sub>
 
 ### Inquiries from Exponent Bank
 
@@ -846,7 +846,7 @@ Designing a banking system for Exponent Bank involves modeling users, accounts, 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/inquiries-exponent-bank-system-design/)
 
-<sub>Asked at: Meta (Facebook) · Topic: system design</sub>
+<sub>Company: Meta (Facebook) · Topic: system design</sub>
 
 ### Let Advertisers Measure a Social Video Ad's Performance
 
@@ -854,7 +854,7 @@ I would use social media platform APIs to collect key video ad metrics like view
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/video-performance-assessment-methods/)
 
-<sub>Asked at: Meta (Facebook) · Topic: system design</sub>
+<sub>Company: Meta (Facebook) · Topic: system design</sub>
 
 ### Limit the visibility of restricted items on eBay
 
@@ -868,7 +868,7 @@ To predict stock trends from Reddit comments, I would collect relevant subreddit
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/machine-learning-stock-trend-prediction/)
 
-<sub>Asked at: JP Morgan Chase · Topic: system design</sub>
+<sub>Company: JP Morgan Chase · Topic: system design</sub>
 
 ### Show Jobs in a User's City Based on Search History
 
@@ -876,7 +876,7 @@ To show job listings in a user's city based on their search history, store recen
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/job-listings-same-city-user-history/)
 
-<sub>Asked at: LinkedIn · Topic: system design</sub>
+<sub>Company: LinkedIn · Topic: system design</sub>
 
 ### Suggest comparable artists on Spotify
 
@@ -904,7 +904,7 @@ I would engineer features like location, price, property type, amenities, and ra
 
 ### Suggest dining options using Google Maps
 
-Implement a user-friendly submission interface for restaurant suggestions, storing reviews and ratings in a scalable database. Use collaborative filtering or content-based recommendation algorithms to present tailored dining options to users, ensuring low latency and high reliability as user volume grows.
+Start from the situation, not from the restaurants. Keep only places that are open on arrival, near enough and right for the budget and diet. Rank them by how well they fit this person at this moment, and show three to five, each with a reason. Correct ratings that rest on few reviews.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/dining-options-google-maps/)
 
@@ -922,11 +922,11 @@ A robust YouTube video recommendation system combines content-based filtering us
 
 ### System Architecture: AirTag system
 
-The AirTag system consists of the AirTag device, a mobile app, and a backend server. The AirTag broadcasts encrypted IDs via Bluetooth, the app registers and tracks AirTags, and the backend processes location data and status. Security and privacy are ensured with encryption, authentication, and data anonymization.
+An AirTag has no GPS and no internet connection. It sends a changing signal over Bluetooth, and Apple devices nearby pick it up. They encrypt their own location with the key in that signal and upload it. Only the owner's devices can decrypt it, so Apple stores reports that it cannot read.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/airtag-system-architecture-design/)
 
-<sub>Asked at: Amazon · Topic: system design</sub>
+<sub>Company: Amazon · Topic: system design</sub>
 
 ### System architecture: communication platform
 
@@ -934,7 +934,7 @@ I would design a scalable messaging platform using a client-server model, WebSoc
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/system-architecture-communication-platform/)
 
-<sub>Asked at: Apple, Workday · Topic: system design</sub>
+<sub>Company: Apple, Workday · Topic: system design</sub>
 
 ### System Architecture: Slack
 
@@ -942,7 +942,7 @@ To design a Slack-like system, use a microservices architecture with services fo
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/system-architecture-slack-interview/)
 
-<sub>Asked at: Slack · Topic: system design</sub>
+<sub>Company: Slack · Topic: system design</sub>
 
 ### System architecture: timer
 
@@ -950,7 +950,7 @@ I would design a timer system with a scalable backend, using a distributed datab
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/system-architecture-timer-design/)
 
-<sub>Asked at: Google · Topic: system design</sub>
+<sub>Company: Google · Topic: system design</sub>
 
 ### System Design Forum
 
@@ -964,7 +964,7 @@ To design a Peloton device with Alexa, integrate IoT sensors, an Alexa Skills Ki
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/peloton-alexa-system-design/)
 
-<sub>Asked at: Amazon · Topic: system design</sub>
+<sub>Company: Amazon · Topic: system design</sub>
 
 ### System Design: Build the Google Play Store
 
@@ -972,7 +972,7 @@ To build a Google Play Store, I’d use a relational database like PostgreSQL fo
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/system-design-google-play-store/)
 
-<sub>Asked at: Walmart Labs · Topic: system design</sub>
+<sub>Company: Walmart Labs · Topic: system design</sub>
 
 ### System Design: Sentence Completion Suggestions
 
@@ -980,7 +980,7 @@ I would design a sentence completion suggestion system using deep learning langu
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/system-design-sentence-completion/)
 
-<sub>Asked at: Google · Topic: system design</sub>
+<sub>Company: Google · Topic: system design</sub>
 
 ### System Design: Track Ship Locations From Sparse Data
 
@@ -988,7 +988,7 @@ I would preprocess the irregular ship location data using interpolation, then mo
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/system-design-ship-path-detection/)
 
-<sub>Asked at: SAP · Topic: system design</sub>
+<sub>Company: SAP · Topic: system design</sub>
 
 ### Technical Architecture for a Mobile Alarm Clock App
 
@@ -996,7 +996,7 @@ A solid technical architecture for a mobile alarm clock app includes a user-frie
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/mobile-alarm-clock-architecture/)
 
-<sub>Asked at: Accenture · Topic: system design</sub>
+<sub>Company: Accenture · Topic: system design</sub>
 
 ### What approach would you take to create TinyURL?
 
@@ -1004,7 +1004,7 @@ To create TinyURL, I would use base62 encoding to generate a unique short key fo
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/system-design-tinyurl-approach/)
 
-<sub>Asked at: Google, Plaid · Topic: system design</sub>
+<sub>Company: Google, Plaid · Topic: system design</sub>
 
 ### What approach would you take to design chess.com?
 
@@ -1012,15 +1012,15 @@ I would design chess.com using a scalable microservices architecture with real-t
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/system-design-chess-website/)
 
-<sub>Asked at: Meta (Facebook), Panorama Education · Topic: system design</sub>
+<sub>Company: Meta (Facebook), Panorama Education · Topic: system design</sub>
 
 ### What are the benefits of using a message queue?
 
-Message queues enable asynchronous communication between system components, improving scalability and reliability. They decouple services, buffer requests during high load, and provide fault tolerance by ensuring messages are not lost if a service is unavailable. This makes them ideal for distributed systems with variable workloads.
+A message queue lets one service hand work to another without waiting for it. That brings three benefits. Users get a quick answer while slow work runs later. A burst of requests waits in the queue instead of overloading a service. And if the receiver is down, messages are kept until it returns. The price is delay and duplicates.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/benefits-of-message-queue/)
 
-<sub>Asked at: Apple · Topic: system design</sub>
+<sub>Company: Apple · Topic: system design</sub>
 
 ### What changes would you make to enhance Unilever's API?
 
@@ -1028,19 +1028,19 @@ I would enhance Unilever's API by improving its documentation with interactive t
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/unilever-api-enhancements-system-design/)
 
-<sub>Asked at: Unilever · Topic: system design</sub>
+<sub>Company: Unilever · Topic: system design</sub>
 
 ### What Happens When You Open a Bitly URL?
 
-When you open a Bitly URL, your browser first resolves the Bitly domain through DNS, then sends an HTTP request to Bitly. Bitly's server looks up the short code in its database and responds with an HTTP 301 redirect to the original long URL. Your browser then loads the destination page.
+The browser looks up the address of bit.ly, opens an encrypted connection and asks for the short code. Bitly finds the long URL behind that code, records the click and answers with a 301 redirect. The browser then starts over with the long URL: new lookup, new connection, new request. You only see the last page.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/bitly-url-background-process/)
 
-<sub>Asked at: LinkedIn · Topic: system design</sub>
+<sub>Company: LinkedIn · Topic: system design</sub>
 
-### What Happens When You Type google.com in a Browser?
+### What Happens When You Type a URL Into Your Browser?
 
-When you access https://google.com, your browser performs a DNS lookup to resolve the domain to an IP address, establishes a secure TCP connection using TLS, sends an HTTP request, and receives the webpage data. The browser then parses and renders the HTML, CSS, and JavaScript to display the page.
+The browser finds the IP address of google.com through DNS, opens an encrypted connection and requests the page. Google answers with a redirect to www.google.com, so the browser asks again there. Then it reads the HTML, loads styles, scripts and images, builds the page and runs the scripts. Most of the waiting time is network round trips.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/accessing-google-web-browser-process/)
 
@@ -1050,4 +1050,4 @@ MTBF stands for Mean Time Between Failures and measures the average time a syste
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/mtbf-meaning-importance-system-design/)
 
-<sub>Asked at: Google · Topic: system design</sub>
+<sub>Company: Google · Topic: system design</sub>

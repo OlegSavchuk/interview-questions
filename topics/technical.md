@@ -2,7 +2,7 @@
 
 Technical questions about how software and systems work, from load balancing to debugging, asked in engineering and technical product interviews.
 
-**155 questions.** Each has a short answer here; the full page on Prepin has two sample answers and what the interviewer is checking. Browse them all on [Technical Interview Questions](https://prepin.ai/questions/topic/technical/).
+**155 questions.** Each has a short answer here; the full page on Prepin has longer sample answers and what the interviewer is checking. Browse them all on [Technical Interview Questions](https://prepin.ai/questions/topic/technical/).
 
 Practice them out loud with a free AI interviewer: [prepin.ai/ai-mock-interview](https://prepin.ai/ai-mock-interview/)
 
@@ -14,7 +14,7 @@ First, ensure everyone evacuates safely and alert emergency services. Activate f
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/data-center-fire-response/)
 
-<sub>Asked at: Google · Topic: technical</sub>
+<sub>Company: Google · Topic: technical</sub>
 
 ### A NUC Fails in a Data Center: How Do You Troubleshoot?
 
@@ -22,7 +22,7 @@ First, identify the failing NUC and check basic hardware aspects like power, con
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/troubleshoot-nuc-failure-data-center/)
 
-<sub>Asked at: Google · Topic: technical</sub>
+<sub>Company: Google · Topic: technical</sub>
 
 ### A Project With Engineering and How You Set Its Direction
 
@@ -30,7 +30,7 @@ I collaborated with Engineering on a mobile app redesign, using user feedback an
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/engineering-team-collaboration-project/)
 
-<sub>Asked at: Peloton, Yelp · Topic: technical</sub>
+<sub>Company: Peloton, Yelp · Topic: technical</sub>
 
 ### A Technical Challenge You Overcame (Dropbox)
 
@@ -38,7 +38,7 @@ I once led a migration of our legacy data system to a new cloud platform, facing
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/technical-difficulty-successful-navigation/)
 
-<sub>Asked at: Dropbox, Meta (Facebook), Plaid, Slack · Topic: technical</sub>
+<sub>Company: Dropbox, Meta (Facebook), Plaid, Slack · Topic: technical</sub>
 
 ### A Time You Dealt With a Difficult Technical Stakeholder
 
@@ -52,15 +52,15 @@ Yes, I can implement batch normalization using NumPy by calculating the mean and
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/batch-normalization-numpy-interview/)
 
-<sub>Asked at: Apple · Topic: technical</sub>
+<sub>Company: Apple · Topic: technical</sub>
 
 ### Authenticate a NUMERONYMS
 
-To validate a numeronym, check that the string is at least three characters long, the first and last characters are letters, and the middle section consists only of digits. This approach is straightforward and runs in O(n) time, where n is the length of the input string.
+A numeronym keeps the first and last letter of a word and replaces the middle with the number of letters left out: i18n stands for internationalization. To validate one, check the format (letter, positive number without a leading zero, letter), then compare the first letter, the last letter and the length with the full word.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/authenticate-numeronyms-stripe/)
 
-<sub>Asked at: Stripe · Topic: technical</sub>
+<sub>Company: Stripe · Topic: technical</sub>
 
 ### Best Ways to Join SQL Tables and Why
 
@@ -68,7 +68,7 @@ Using language-specific database drivers, like JDBC for Java or psycopg2 for Pyt
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/optimal-sql-database-connection-methods/)
 
-<sub>Asked at: Google · Topic: technical</sub>
+<sub>Company: Google · Topic: technical</sub>
 
 ### Build a carousel using plain JavaScript
 
@@ -76,7 +76,7 @@ To build a carousel with vanilla JavaScript, I would structure the HTML with ima
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/build-carousel-using-javascript/)
 
-<sub>Asked at: Amazon · Topic: technical</sub>
+<sub>Company: Amazon · Topic: technical</sub>
 
 ### Challenges of Deploying ML Models on Serverless
 
@@ -84,15 +84,15 @@ Deploying machine learning models on serverless platforms faces challenges like 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/developer-challenges-serverless-machine-learning/)
 
-<sub>Asked at: Amazon · Topic: technical</sub>
+<sub>Company: Amazon · Topic: technical</sub>
 
 ### Check Balanced Parentheses in Python (Stack Method)
 
-I use the stack method to check for balanced parentheses in Python. I iterate through the string, pushing opening parentheses onto a stack and popping for each closing parenthesis. If the stack is empty at the end and no mismatches occurred, the parentheses are balanced. This approach is efficient and clear.
+Use a stack. Walk through the string once: push every opening bracket, and for every closing bracket check that the top of the stack is its partner, then pop it. The string is balanced if no check fails and the stack is empty at the end. This takes O(n) time and O(n) memory.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/balanced-parentheses-python-method/)
 
-<sub>Asked at: Capital One · Topic: technical</sub>
+<sub>Company: Capital One · Topic: technical</sub>
 
 ### Count Character Occurrences in a Text File
 
@@ -100,7 +100,7 @@ To count character occurrences in a text file, read the file character by charac
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/character-count-text-file/)
 
-<sub>Asked at: Andela · Topic: technical</sub>
+<sub>Company: Andela · Topic: technical</sub>
 
 ### Create a key-value database
 
@@ -108,15 +108,15 @@ To create a key-value database, I would use a hashmap or dictionary data structu
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/key-value-database-creation/)
 
-<sub>Asked at: Canva, Google · Topic: technical</sub>
+<sub>Company: Canva, Google · Topic: technical</sub>
 
 ### Create a risk management strategy for a data center
 
-A risk management strategy for a data center starts with identifying risks like natural disasters, power loss, cyber threats, and human error. Implement redundancy, strong security protocols, and staff training to mitigate these. Develop disaster recovery and business continuity plans, and regularly review and update the strategy as threats evolve.
+List what can stop the data center, estimate how often each event happens and what it costs, and spend first where chance times cost is highest. Power usually leads the list. For each risk, decide to avoid, reduce, insure or accept it, name one owner, and test the plan with real drills.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/risk-management-data-center-strategy/)
 
-<sub>Asked at: Microsoft · Topic: technical</sub>
+<sub>Company: Microsoft · Topic: technical</sub>
 
 ### Create a video recommendation system for YouTube
 
@@ -124,15 +124,15 @@ I would design a two-stage recommendation system using candidate generation and 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/youtube-video-recommendation-system/)
 
-<sub>Asked at: Google · Topic: technical</sub>
+<sub>Company: Google · Topic: technical</sub>
 
 ### Create the backend architecture for Spotify
 
-I would design Spotify's backend using a microservices architecture with separate services for user management, music streaming, playlists, and search. I would use a mix of SQL and NoSQL databases, implement caching with Redis, and deliver music via a CDN. Load balancers ensure scalability and high availability.
+Separate two jobs. Services for accounts, search, playlists and permission to play answer small, fast requests. The audio itself comes from a content delivery network near the listener, as encrypted files in several qualities. Every play is also logged as an event, because payments to artists and recommendations depend on it.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/backend-architecture-spotify/)
 
-<sub>Asked at: Microsoft, Spotify · Topic: technical</sub>
+<sub>Company: Microsoft, Spotify · Topic: technical</sub>
 
 ### Describe digital advertising to your grandmother
 
@@ -140,7 +140,7 @@ Digital advertising is like the commercials and ads you see on TV or in newspape
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/explaining-digital-advertising-simply/)
 
-<sub>Asked at: Meta (Facebook) · Topic: technical</sub>
+<sub>Company: Meta (Facebook) · Topic: technical</sub>
 
 ### Describe the Critical Rendering Path (CRP)
 
@@ -166,7 +166,7 @@ Design a secure, cloud-based billing system with a centralized database to suppo
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/billing-system-medical-practice-bay-area/)
 
-<sub>Asked at: Google · Topic: technical</sub>
+<sub>Company: Google · Topic: technical</sub>
 
 ### Design a Call Center Queuing System With N Agents
 
@@ -180,7 +180,7 @@ I would establish a high-speed lunar network using laser communication systems f
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/high-speed-network-moon-communication/)
 
-<sub>Asked at: Google · Topic: technical</sub>
+<sub>Company: Google · Topic: technical</sub>
 
 ### Design a Prize for Google's 5 Trillionth Search
 
@@ -188,7 +188,7 @@ I would design a user-focused, privacy-compliant system to identify the 5 trilli
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/design-solution-google-search-prize/)
 
-<sub>Asked at: Google · Topic: technical</sub>
+<sub>Company: Google · Topic: technical</sub>
 
 ### Design a Radio Station Next-Song Algorithm
 
@@ -196,7 +196,7 @@ Filter the song database using the single user input, such as mood or genre, the
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/algorithm-radio-station-song-selection/)
 
-<sub>Asked at: Google · Topic: technical</sub>
+<sub>Company: Google · Topic: technical</sub>
 
 ### Design a Unique User ID Allocator With a Reusable Pool
 
@@ -204,7 +204,7 @@ Use a set or queue to manage available User IDs, allowing O(1) allocation and re
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/unique-user-id-retrieval-module/)
 
-<sub>Asked at: Dropbox · Topic: technical</sub>
+<sub>Company: Dropbox · Topic: technical</sub>
 
 ### Design a URL Shortener Like Bit.ly
 
@@ -212,7 +212,7 @@ To design a URL shortener like Bit.ly, I would use a REST API with endpoints to 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/url-shortening-service-design/)
 
-<sub>Asked at: Microsoft · Topic: technical</sub>
+<sub>Company: Microsoft · Topic: technical</sub>
 
 ### Design a Web App for Selling Tickets
 
@@ -220,7 +220,7 @@ I would design a scalable, fault-tolerant web application using a three-tier arc
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/web-application-ticket-sales-design/)
 
-<sub>Asked at: Amazon, Google · Topic: technical</sub>
+<sub>Company: Amazon, Google · Topic: technical</sub>
 
 ### Design a Web Page Content Classification Engine
 
@@ -228,7 +228,7 @@ I would build a content classification engine using web scraping for data collec
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/webpage-content-classification-engine/)
 
-<sub>Asked at: DoubleVerify · Topic: technical</sub>
+<sub>Company: DoubleVerify · Topic: technical</sub>
 
 ### Design an A/B Testing and Experimentation Platform
 
@@ -236,7 +236,7 @@ I would build an A/B testing platform using feature flags to randomly assign use
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/experiment-system-ab-testing/)
 
-<sub>Asked at: Google · Topic: technical</sub>
+<sub>Company: Google · Topic: technical</sub>
 
 ### Design an Autocomplete Search Results Page
 
@@ -244,7 +244,7 @@ I would use a Trie data structure to efficiently store and retrieve prefix match
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/autocomplete-search-results-approach/)
 
-<sub>Asked at: Google · Topic: technical</sub>
+<sub>Company: Google · Topic: technical</sub>
 
 ### Design Front-End and Back-End Systems for a Food Truck
 
@@ -252,7 +252,7 @@ I would build a mobile-friendly front-end with React for browsing the menu, plac
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/food-truck-system-development/)
 
-<sub>Asked at: Microsoft · Topic: technical</sub>
+<sub>Company: Microsoft · Topic: technical</sub>
 
 ### Design Google Docs for Collaborative Photo Editing
 
@@ -260,7 +260,7 @@ I would design a cloud-based photo editor supporting real-time multi-user collab
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/collaborative-photo-editing-tool/)
 
-<sub>Asked at: Google · Topic: technical</sub>
+<sub>Company: Google · Topic: technical</sub>
 
 ### Design Google Maps to Load in Under 100 ms
 
@@ -268,7 +268,7 @@ To load Google Maps in under 100 ms, use a global CDN for map tiles and vector d
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-maps-architecture-performance/)
 
-<sub>Asked at: Google · Topic: technical</sub>
+<sub>Company: Google · Topic: technical</sub>
 
 ### Design Infrastructure to Query and Sort Planet Data
 
@@ -276,7 +276,7 @@ I would choose a relational database like SQL for structured planet data, creati
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/data-querying-sorting-planets/)
 
-<sub>Asked at: Myriad · Topic: technical</sub>
+<sub>Company: Myriad · Topic: technical</sub>
 
 ### Detect and Block Fraud on Dropbox's Free Tier
 
@@ -284,7 +284,7 @@ Implement a layered system using behavioral analytics, machine learning for anom
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/fraud-prevention-freemium-users/)
 
-<sub>Asked at: Microsoft · Topic: technical</sub>
+<sub>Company: Microsoft · Topic: technical</sub>
 
 ### Detect Bald Eagle Photos Taken in National Parks
 
@@ -292,7 +292,7 @@ I would use a convolutional neural network to detect bald eagles in images and c
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/image-recognition-bald-eagle-national-park/)
 
-<sub>Asked at: Google · Topic: technical</sub>
+<sub>Company: Google · Topic: technical</sub>
 
 ### Explain Cloud Computing to Your Grandmother
 
@@ -300,7 +300,7 @@ Cloud computing is like keeping your important things in a safe deposit box at t
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/cloud-computing-explained-simply/)
 
-<sub>Asked at: Google, Google Cloud (GCP) · Topic: technical</sub>
+<sub>Company: Google, Google Cloud (GCP) · Topic: technical</sub>
 
 ### Explain Deep Learning to a Non-Technical Audience
 
@@ -308,7 +308,7 @@ Deep learning is a type of artificial intelligence where computers learn to reco
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/deep-learning-explained-non-technical/)
 
-<sub>Asked at: Google, LendingClub · Topic: technical</sub>
+<sub>Company: Google, LendingClub · Topic: technical</sub>
 
 ### Explain the Architecture of the Platform You Work On
 
@@ -316,7 +316,7 @@ Our platform is built on a microservices architecture using Spring Boot for serv
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/platform-architecture-explanation-mastercard/)
 
-<sub>Asked at: Mastercard · Topic: technical</sub>
+<sub>Company: Mastercard · Topic: technical</sub>
 
 ### Explain the idea of scalability
 
@@ -324,7 +324,7 @@ Scalability is a system's ability to handle increased load by adding resources e
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/scalability-concept-explained/)
 
-<sub>Asked at: Amazon · Topic: technical</sub>
+<sub>Company: Amazon · Topic: technical</sub>
 
 ### Familiarity with machine learning
 
@@ -332,7 +332,7 @@ I have hands-on experience with supervised and unsupervised machine learning, ma
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/familiarity-with-machine-learning/)
 
-<sub>Asked at: Anomaly · Topic: technical</sub>
+<sub>Company: Anomaly · Topic: technical</sub>
 
 ### File Storage vs Object Storage vs Blob Storage
 
@@ -340,15 +340,15 @@ File storage uses a hierarchical structure of files and folders, ideal for share
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/file-storage-vs-object-storage/)
 
-<sub>Asked at: Amazon · Topic: technical</sub>
+<sub>Company: Amazon · Topic: technical</sub>
 
 ### Find Common Free Time Slots Across Calendars
 
-To find common free time slots across calendars, first merge all busy intervals from each person's schedule, then identify the gaps between these merged intervals. This approach efficiently finds overlapping free times and handles edge cases, such as no overlap. The overall complexity is O(N log N) due to sorting intervals.
+Put all busy intervals of all people into one list, sort it by start time and walk through it. Remember the latest end seen so far. If the next meeting starts after that moment, the gap is free for everyone. Sorting n meetings takes O(n log n), the walk O(n). Add the working hours as limits.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/algorithm-identify-free-times/)
 
-<sub>Asked at: Google · Topic: technical</sub>
+<sub>Company: Google · Topic: technical</sub>
 
 ### Find the Kth Smallest Element in an Unsorted Array
 
@@ -356,7 +356,7 @@ To find the Kth smallest element in an unsorted array, first sort the array usin
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/sorted-array-element-position/)
 
-<sub>Asked at: Philips · Topic: technical</sub>
+<sub>Company: Philips · Topic: technical</sub>
 
 ### Find the Line Through the Most Points on a 2D Plane
 
@@ -364,7 +364,7 @@ Use a hash map to group points by the slope and intercept of the line passing th
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/algorithm-intersecting-points-2d-plane/)
 
-<sub>Asked at: Google · Topic: technical</sub>
+<sub>Company: Google · Topic: technical</sub>
 
 ### Google LeetCode Medium: Permutations With Dynamic Programming
 
@@ -372,7 +372,7 @@ To generate all permutations using dynamic programming, iteratively build permut
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/leetcode-medium-dynamic-programming-permutations/)
 
-<sub>Asked at: Google · Topic: technical</sub>
+<sub>Company: Google · Topic: technical</sub>
 
 ### Handle Negative YouTube Feedback With Engineering
 
@@ -380,7 +380,7 @@ I would first clarify the user's feedback to fully understand the issue, then do
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/manage-negative-feedback-youtube/)
 
-<sub>Asked at: Google, Youtube · Topic: technical</sub>
+<sub>Company: Google, Youtube · Topic: technical</sub>
 
 ### How Do Image and Text Compression Work?
 
@@ -388,7 +388,7 @@ Image compression reduces file size by removing redundant or less important visu
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/image-text-compression-process/)
 
-<sub>Asked at: Google · Topic: technical</sub>
+<sub>Company: Google · Topic: technical</sub>
 
 ### How do self-driving cars operate?
 
@@ -396,7 +396,7 @@ Self-driving cars use sensors such as LiDAR, radar, and cameras to detect their 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/self-driving-cars-operation/)
 
-<sub>Asked at: Cruise · Topic: technical</sub>
+<sub>Company: Cruise · Topic: technical</sub>
 
 ### How Do You Choose the Right ML Algorithm?
 
@@ -404,7 +404,7 @@ I first determine the problem type, like classification or regression, and asses
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/ml-algorithm-selection-steps/)
 
-<sub>Asked at: Google · Topic: technical</sub>
+<sub>Company: Google · Topic: technical</sub>
 
 ### How Do You Learn a New Technology for a New Program?
 
@@ -412,7 +412,7 @@ To learn a new technology, I start with thorough research and foundational tutor
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/learning-new-technology-steps/)
 
-<sub>Asked at: Google · Topic: technical</sub>
+<sub>Company: Google · Topic: technical</sub>
 
 ### How Do You Prioritize Performance Work Against Features?
 
@@ -420,7 +420,7 @@ I balance enhancing performance and adding features by evaluating user impact, b
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/project-manager-performance-prioritization/)
 
-<sub>Asked at: Asana · Topic: technical</sub>
+<sub>Company: Asana · Topic: technical</sub>
 
 ### How Do YouTube Video Recommendations Work?
 
@@ -428,7 +428,7 @@ YouTube's video recommendation system uses user profiling, content analysis, and
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/youtube-video-recommendation-feature/)
 
-<sub>Asked at: Google · Topic: technical</sub>
+<sub>Company: Google · Topic: technical</sub>
 
 ### How Does an Email Travel From Outlook to Gmail?
 
@@ -436,7 +436,7 @@ When sending an email from Outlook to Gmail, the Outlook client submits the emai
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/outlook-to-gmail-email-process/)
 
-<sub>Asked at: Microsoft · Topic: technical</sub>
+<sub>Company: Microsoft · Topic: technical</sub>
 
 ### How Does Communication Between Mars and Earth Work?
 
@@ -444,15 +444,15 @@ Communication between Mars and Earth relies on radio waves, transmitted via NASA
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/mars-earth-communication-process/)
 
-<sub>Asked at: Google · Topic: technical</sub>
+<sub>Company: Google · Topic: technical</sub>
 
 ### How Does Google Maps Calculate ETA?
 
-Google Maps calculates ETA by first finding the optimal route with algorithms like Dijkstra's or A star. It then adjusts the estimate using real-time traffic data, historical travel times, and live user location data. Machine learning models help predict future traffic, making the ETA accurate and dynamic.
+Google Maps splits a route into road segments, predicts how fast traffic will move on each one at the moment you reach it, and adds up the times. The prediction combines live traffic with historical patterns through machine learning. Google says it has been accurate for over 97 percent of trips.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-maps-estimated-time-arrival/)
 
-<sub>Asked at: Google, Funding Societies · Topic: technical</sub>
+<sub>Company: Google, Funding Societies · Topic: technical</sub>
 
 ### How Should Engineering Choose Third-Party Products?
 
@@ -460,7 +460,7 @@ I recommend starting by gathering detailed requirements and budget constraints, 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/engineering-team-third-party-product-recommendations/)
 
-<sub>Asked at: Motorola · Topic: technical</sub>
+<sub>Company: Motorola · Topic: technical</sub>
 
 ### How to Calculate Sample Size for an A/B Test
 
@@ -480,7 +480,7 @@ Integrate a Drawing Mode in Google Docs using HTML5 Canvas or SVG for MS Paint-l
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-docs-paint-functionality/)
 
-<sub>Asked at: Google · Topic: technical</sub>
+<sub>Company: Google · Topic: technical</sub>
 
 ### How Would You Choose a Programming Language for a Product?
 
@@ -488,7 +488,7 @@ I would evaluate the product’s technical requirements, such as performance, sc
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/selecting-programming-language-google/)
 
-<sub>Asked at: Google · Topic: technical</sub>
+<sub>Company: Google · Topic: technical</sub>
 
 ### How would you create a database for Google Translate?
 
@@ -496,7 +496,7 @@ I would use a NoSQL document-oriented database to store translation pairs, metad
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/database-design-google-translate/)
 
-<sub>Asked at: Google · Topic: technical</sub>
+<sub>Company: Google · Topic: technical</sub>
 
 ### How Would You Debug an Instagram Connection Problem?
 
@@ -504,7 +504,7 @@ I would start by checking if the device has a stable internet connection and whe
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/identify-instagram-connection-issues/)
 
-<sub>Asked at: Meta (Facebook) · Topic: technical</sub>
+<sub>Company: Meta (Facebook) · Topic: technical</sub>
 
 ### How would you describe Twitter to an older individual?
 
@@ -512,7 +512,7 @@ Twitter is like a digital bulletin board where people post short messages, calle
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/twitter-explanation-for-seniors/)
 
-<sub>Asked at: Google · Topic: technical</sub>
+<sub>Company: Google · Topic: technical</sub>
 
 ### How Would You Design a News Feed Algorithm for Google?
 
@@ -520,7 +520,7 @@ I would design a newsfeed algorithm using machine learning models that focus on 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/newsfeed-algorithm-approach-google/)
 
-<sub>Asked at: Google, Waymo · Topic: technical</sub>
+<sub>Company: Google, Waymo · Topic: technical</sub>
 
 ### How Would You Detect Bias in Your Data?
 
@@ -534,7 +534,7 @@ I would assess the modification by defining clear success metrics, running exten
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/ranking-algorithm-modification-criteria/)
 
-<sub>Asked at: Google · Topic: technical</sub>
+<sub>Company: Google · Topic: technical</sub>
 
 ### How Would You Improve Amazon Seller Central Listings?
 
@@ -548,7 +548,7 @@ To enhance CDN performance, I would optimize caching strategies at edge servers,
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/cdn-performance-enhancement-strategies/)
 
-<sub>Asked at: Asana · Topic: technical</sub>
+<sub>Company: Asana · Topic: technical</sub>
 
 ### How Would You Launch Reactions on Facebook?
 
@@ -556,7 +556,7 @@ I would start by identifying user needs for more expressive reactions, then desi
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/introducing-reactions-facebook/)
 
-<sub>Asked at: Meta (Facebook) · Topic: technical</sub>
+<sub>Company: Meta (Facebook) · Topic: technical</sub>
 
 ### How Would You Measure Performance of CatGifs.com?
 
@@ -564,7 +564,7 @@ I would measure CatGifs.com’s performance by tracking metrics like page load t
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/assessing-website-performance-methods/)
 
-<sub>Asked at: Asana · Topic: technical</sub>
+<sub>Company: Asana · Topic: technical</sub>
 
 ### How Would You Rebuild WordPerfect With Today's Technology?
 
@@ -572,7 +572,7 @@ I would rebuild WordPerfect as a cloud-based, cross-platform word processor with
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/redesign-wordperfect-market-share/)
 
-<sub>Asked at: Google · Topic: technical</sub>
+<sub>Company: Google · Topic: technical</sub>
 
 ### If I am knowledgeable in coding
 
@@ -580,7 +580,7 @@ Yes, I am knowledgeable in coding and have applied my skills in Python and JavaS
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/coding-knowledge-interview-freightos/)
 
-<sub>Asked at: Freightos · Topic: technical</sub>
+<sub>Company: Freightos · Topic: technical</sub>
 
 ### Improve Real-Time Collaboration in Google Docs
 
@@ -588,7 +588,7 @@ I would add a live activity sidebar that shows who is editing which part of the 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-google-docs-collaboration/)
 
-<sub>Asked at: Google · Topic: technical</sub>
+<sub>Company: Google · Topic: technical</sub>
 
 ### Improve Smartphones for Users With Poor Data Coverage
 
@@ -596,15 +596,15 @@ Enhance smartphones for users with poor data coverage by optimizing apps for off
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-smartphone-experience-limited-data/)
 
-<sub>Asked at: Google · Topic: technical</sub>
+<sub>Company: Google · Topic: technical</sub>
 
-### Key Metrics for Uber's Success in a New City (Ops View)
+### Key Metrics for Uber's Success in a New City
 
-Key metrics for assessing Uber's success in a new city from an administrative perspective include user growth rate, driver retention, revenue growth, and operational efficiency. Monitoring these indicators helps ensure sustainable expansion, effective resource allocation, and a positive experience for both riders and drivers.
+An administrator should watch five things: completed trips per week, the share of requests that end in a trip, driver earnings per online hour, profit per trip after incentives, and compliance with local rules. Growth comes first. Later the city has to keep its trips while the incentives shrink, because only that proves real demand.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/uber-success-metrics-new-city/)
 
-<sub>Asked at: Swiggy · Topic: technical</sub>
+<sub>Company: Swiggy · Topic: technical</sub>
 
 ### Linux Debugging Interview Questions
 
@@ -612,7 +612,7 @@ For Linux debugging, I use tools like gdb for application crashes, strace for tr
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/linux-debugging-interview-questions/)
 
-<sub>Asked at: Google · Topic: technical</sub>
+<sub>Company: Google · Topic: technical</sub>
 
 ### Make a Fair Coin From a Biased Coin Function
 
@@ -620,7 +620,7 @@ To make a fair coin from a biased coin, use the Von Neumann method: flip the bia
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/biased-coin-equal-likelihood-function/)
 
-<sub>Asked at: LinkedIn · Topic: technical</sub>
+<sub>Company: LinkedIn · Topic: technical</sub>
 
 ### Manage Inventory of Active Monitor Models (ServiceNow)
 
@@ -628,7 +628,7 @@ I would use a FIFO inventory approach, ensuring older monitor models are distrib
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/monitor-inventory-management-techniques/)
 
-<sub>Asked at: Service Now · Topic: technical</sub>
+<sub>Company: Service Now · Topic: technical</sub>
 
 ### Multiply Two Numbers Represented as Arrays
 
@@ -636,7 +636,7 @@ The best approach is to convert each array into its integer value, multiply the 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/array-product-of-integers/)
 
-<sub>Asked at: Google · Topic: technical</sub>
+<sub>Company: Google · Topic: technical</sub>
 
 ### Office 365 vs Exchange Online: What's the Difference?
 
@@ -644,7 +644,7 @@ Office 365 is a comprehensive suite of Microsoft productivity tools, including W
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/office-365-vs-exchange-online/)
 
-<sub>Asked at: Google · Topic: technical</sub>
+<sub>Company: Google · Topic: technical</sub>
 
 ### Pick an Instacart Metric and Explain How You'd Get the Data
 
@@ -652,15 +652,15 @@ I would focus on the metric of basket size, which measures the average number of
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/instacart-metric-data-gathering/)
 
-<sub>Asked at: Instacart · Topic: technical</sub>
+<sub>Company: Instacart · Topic: technical</sub>
 
 ### Points nearest to the origin
 
-To find the point nearest to the origin, calculate the Euclidean distance for each point and track the minimum. For N points in D dimensions, this brute-force approach runs in O(ND) time. For large datasets or to find the K closest points, use a heap for greater efficiency.
+Compare points by x² + y², without the square root, because it does not change the order. To find the k nearest points, keep a max-heap of size k and replace its farthest point when a closer one appears. This takes O(n log k) time. For a single nearest point, one pass with a minimum is enough.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/points-nearest-to-origin/)
 
-<sub>Asked at: Amazon · Topic: technical</sub>
+<sub>Company: Amazon · Topic: technical</sub>
 
 ### Pull USDA Data Into Google Nutrition: Design the Algorithm
 
@@ -668,7 +668,7 @@ I would design an algorithm that fetches nutrition data from the USDA API, parse
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/usda-data-retrieval-algorithm/)
 
-<sub>Asked at: Google · Topic: technical</sub>
+<sub>Company: Google · Topic: technical</sub>
 
 ### Reduce Bandwidth Usage in a Video Streaming App
 
@@ -676,7 +676,7 @@ To decrease bandwidth usage in a video streaming app, I would implement adaptive
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/decrease-bandwidth-video-streaming/)
 
-<sub>Asked at: Google · Topic: technical</sub>
+<sub>Company: Google · Topic: technical</sub>
 
 ### Release and Branching Approach
 
@@ -684,7 +684,7 @@ A strong release and branching approach, like Git Flow or GitHub Flow, ensures c
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/release-branching-approach/)
 
-<sub>Asked at: Google, Toptal · Topic: technical</sub>
+<sub>Company: Google, Toptal · Topic: technical</sub>
 
 ### Ripple Technical Interview With the Director: What Was Asked
 
@@ -692,7 +692,7 @@ I would clarify my understanding of the job role, express openness to learning n
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/director-interview-questions-coding-practices/)
 
-<sub>Asked at: Ripple · Topic: technical</sub>
+<sub>Company: Ripple · Topic: technical</sub>
 
 ### Run an ML Model on the Server or on the Client?
 
@@ -700,7 +700,7 @@ For an application serving millions of users, I would deploy the ML model on the
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/ml-model-server-client-implementation/)
 
-<sub>Asked at: Google · Topic: technical</sub>
+<sub>Company: Google · Topic: technical</sub>
 
 ### Should Asana Prioritize Enterprise Over Consumer Performance?
 
@@ -708,7 +708,7 @@ Asana should prioritize optimizing performance for enterprise users, since they 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/asana-enterprise-performance-optimization/)
 
-<sub>Asked at: Asana · Topic: technical</sub>
+<sub>Company: Asana · Topic: technical</sub>
 
 ### SQL: Find the Least Efficient Delivery Driver
 
@@ -716,7 +716,7 @@ To find the least efficient delivery driver, aggregate total deliveries and tota
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/sql-query-driver-efficiency-deliveries/)
 
-<sub>Asked at: Instacart · Topic: technical</sub>
+<sub>Company: Instacart · Topic: technical</sub>
 
 ### Stateless vs Stateful Firewalls: What's the Difference?
 
@@ -724,7 +724,7 @@ Stateless firewalls filter packets based solely on predefined rules without trac
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/stateless-vs-stateful-firewalls/)
 
-<sub>Asked at: Amazon · Topic: technical</sub>
+<sub>Company: Amazon · Topic: technical</sub>
 
 ### Sticky Sessions vs Storing Sessions in the Database
 
@@ -732,15 +732,15 @@ I prefer storing sessions in the database for greater reliability and scalabilit
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/web-application-user-session-management/)
 
-<sub>Asked at: Amazon · Topic: technical</sub>
+<sub>Company: Amazon · Topic: technical</sub>
 
 ### System Design: A Peer-to-Peer Mobile Chess App
 
-I would use a peer-to-peer architecture with WebRTC for real-time communication between devices, Flutter for the mobile front end, and local storage like SQLite for game state persistence. Game logic would run on each device, ensuring moves are validated and synchronized. The system must handle reconnection and game recovery gracefully.
+Let the two phones talk directly over a WebRTC data channel. You still need a small server to introduce them, and a relay for networks that block direct connections. Both phones check every move and keep the same numbered log. Without a neutral referee, disputes about time and cheating stay unsolved.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/mobile-app-peer-to-peer-chess/)
 
-<sub>Asked at: Google · Topic: technical</sub>
+<sub>Company: Google · Topic: technical</sub>
 
 ### System Design: Electoral System
 
@@ -748,7 +748,7 @@ Design a scalable, fault-tolerant voting system using a distributed database lik
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/electoral-system-design-interview/)
 
-<sub>Asked at: Meta (Facebook) · Topic: technical</sub>
+<sub>Company: Meta (Facebook) · Topic: technical</sub>
 
 ### Tell a fifth grader what an SDK is
 
@@ -756,15 +756,15 @@ An SDK, or Software Development Kit, is like a special toolbox for programmers. 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/sdk-explained-for-kids/)
 
-<sub>Asked at: Unilever · Topic: technical</sub>
+<sub>Company: Unilever · Topic: technical</sub>
 
-### Tell Me About a Disagreement With Engineering (Airbnb)
+### Tell Me About a Disagreement With Engineers
 
 I once disagreed with Engineering over adopting a new technology for a time-sensitive project. I explained the risks of a steep learning curve and proposed using our existing stack. After a collaborative discussion, we agreed on the proven technology and delivered on time. This reinforced the value of open, respectful dialogue.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/engineering-team-disagreement-example/)
 
-<sub>Asked at: Airbnb, MasterClass, Yelp · Topic: technical</sub>
+<sub>Company: Airbnb, MasterClass, Yelp · Topic: technical</sub>
 
 ### Tell Me About a Project With Technical Tradeoffs
 
@@ -772,7 +772,7 @@ In a recent project, I had to choose between building a custom authentication sy
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/technical-compromises-project-asana/)
 
-<sub>Asked at: Asana · Topic: technical</sub>
+<sub>Company: Asana · Topic: technical</sub>
 
 ### The most direct route in a graph
 
@@ -780,7 +780,7 @@ The most direct route in a graph is the shortest path between two nodes, minimiz
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/direct-route-graph-interview/)
 
-<sub>Asked at: Amazon · Topic: technical</sub>
+<sub>Company: Amazon · Topic: technical</sub>
 
 ### Three Technology Trends That Will Shape the Next Decade
 
@@ -788,7 +788,7 @@ The three leading technology trends set to transform industries over the next de
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/technology-trends-transform-industries/)
 
-<sub>Asked at: Amazon, Google · Topic: technical</sub>
+<sub>Company: Amazon, Google · Topic: technical</sub>
 
 ### Time and Space Complexity of Sorting Algorithms
 
@@ -796,7 +796,7 @@ Sorting algorithms differ in time and space complexities. MergeSort has O(n log 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/sorting-algorithms-time-space-complexity/)
 
-<sub>Asked at: Capital One · Topic: technical</sub>
+<sub>Company: Capital One · Topic: technical</sub>
 
 ### Train and Deploy a License Plate Detection Model
 
@@ -804,7 +804,7 @@ I would collect and label a diverse dataset of license plate images, train a con
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/machine-learning-license-plate-detection/)
 
-<sub>Asked at: Google · Topic: technical</sub>
+<sub>Company: Google · Topic: technical</sub>
 
 ### Troubleshoot a Slow Build or CI System
 
@@ -812,7 +812,7 @@ To troubleshoot a slow build or CI system, first analyze logs and recent changes
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/troubleshoot-ci-build-processes/)
 
-<sub>Asked at: Google · Topic: technical</sub>
+<sub>Company: Google · Topic: technical</sub>
 
 ### Two questions about SQL and one question about Python
 
@@ -820,7 +820,7 @@ For SQL questions, I would demonstrate proficiency with SELECT queries, joins, a
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/sql-python-interview-questions/)
 
-<sub>Asked at: Yelp · Topic: technical</sub>
+<sub>Company: Yelp · Topic: technical</sub>
 
 ### Users Get Logged Out Behind a Load Balancer: Why?
 
@@ -828,7 +828,7 @@ Users are likely being logged out because the load balancer is not configured fo
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/load-balancer-session-timeout-issues/)
 
-<sub>Asked at: Amazon · Topic: technical</sub>
+<sub>Company: Amazon · Topic: technical</sub>
 
 ### verify palindrome with certain variations
 
@@ -836,7 +836,7 @@ To verify a palindrome with variations, preprocess the string by converting to l
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/verify-palindrome-variations/)
 
-<sub>Asked at: Deutsche Bank · Topic: technical</sub>
+<sub>Company: Deutsche Bank · Topic: technical</sub>
 
 ### Walk Me Through Your Product's Technical Architecture
 
@@ -844,7 +844,7 @@ Our product uses a microservices architecture with each service developed in Jav
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/technical-product-structure-explanation/)
 
-<sub>Asked at: Amazon, Dell, Meta (Facebook) · Topic: technical</sub>
+<sub>Company: Amazon, Dell, Meta (Facebook) · Topic: technical</sub>
 
 ### What Affects LinkedIn's Performance Across Markets?
 
@@ -852,7 +852,7 @@ LinkedIn's performance varies by market due to factors like user behavior, local
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/linkedin-performance-market-factors/)
 
-<sub>Asked at: LinkedIn · Topic: technical</sub>
+<sub>Company: LinkedIn · Topic: technical</sub>
 
 ### What are the differences between OLTP and OLAP?
 
@@ -860,7 +860,7 @@ OLTP (Online Transaction Processing) systems handle high volumes of simple, real
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/oltp-vs-olap-differences/)
 
-<sub>Asked at: Amazon · Topic: technical</sub>
+<sub>Company: Amazon · Topic: technical</sub>
 
 ### What Are the Downsides of Collecting Too Much User Data?
 
@@ -870,11 +870,11 @@ Collecting too much user data can complicate data management, increase storage c
 
 ### What aspect of technology excites you the most?
 
-Artificial intelligence excites me the most because of its transformative potential across industries. I am inspired by how AI can solve complex problems, automate mundane tasks, and create new opportunities for innovation. This passion drives me to stay updated on advancements and integrate AI solutions into my work.
+Name one specific thing and not a trend. Say what it makes possible, where you have used it yourself and how it connects to this job. "AI" is too broad. "Captions that let my father follow a phone call" is something people can ask about. Add one doubt, because it makes your enthusiasm more credible.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/technology-aspect-excites-you/)
 
-<sub>Asked at: Microsoft · Topic: technical</sub>
+<sub>Company: Microsoft · Topic: technical</sub>
 
 ### What Can Go Wrong When Consuming Third-Party Data?
 
@@ -882,7 +882,7 @@ Consuming third-party data can lead to issues such as poor data quality, securit
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/third-party-data-issues/)
 
-<sub>Asked at: Shopify · Topic: technical</sub>
+<sub>Company: Shopify · Topic: technical</sub>
 
 ### What distinguishes authentication from authorization?
 
@@ -890,7 +890,7 @@ Authentication verifies the identity of a user or system, ensuring they are who 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/authentication-vs-authorization/)
 
-<sub>Asked at: Amazon · Topic: technical</sub>
+<sub>Company: Amazon · Topic: technical</sub>
 
 ### What distinguishes TCP from UDP?
 
@@ -898,7 +898,7 @@ TCP is a connection-oriented protocol that ensures reliable, ordered delivery of
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/tcp-vs-udp-differences/)
 
-<sub>Asked at: Meta (Facebook) · Topic: technical</sub>
+<sub>Company: Meta (Facebook) · Topic: technical</sub>
 
 ### What does a web server request entail?
 
@@ -906,15 +906,15 @@ A web server request consists of a request line with the HTTP method, URL, and p
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/web-server-request-explained/)
 
-<sub>Asked at: LinkedIn · Topic: technical</sub>
+<sub>Company: LinkedIn · Topic: technical</sub>
 
 ### What does CIDR stand for?
 
-CIDR stands for Classless Inter-Domain Routing. It replaced the older Classful IP addressing system to allow for more flexible and efficient allocation of IP addresses. By using variable-length subnet masking, CIDR helps reduce IP address waste and improves routing efficiency, especially in large networks.
+CIDR stands for Classless Inter-Domain Routing. It is a way to write and assign blocks of IP addresses of any size: an address, a slash and the number of fixed leading bits. For example, 10.0.0.0/24 keeps 24 bits fixed and leaves 8 free, which gives 256 addresses.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/cidr-definition-technical-interview/)
 
-<sub>Asked at: Amazon · Topic: technical</sub>
+<sub>Company: Amazon · Topic: technical</sub>
 
 ### What does DNS stand for?
 
@@ -922,7 +922,7 @@ DNS stands for Domain Name System. It is a core internet technology that transla
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/dns-definition-technical-interview/)
 
-<sub>Asked at: Amazon · Topic: technical</sub>
+<sub>Company: Amazon · Topic: technical</sub>
 
 ### What does idempotent mean in the context of APIs?
 
@@ -938,11 +938,11 @@ Identity and Access Management (IAM) is a framework of policies and technologies
 
 ### What does RAC stand for in Oracle?
 
-RAC stands for Real Application Clusters in Oracle. It allows multiple servers to run a single Oracle database, providing high availability and scalability. RAC ensures that if one server fails, others can continue processing, and it distributes workloads across nodes for better performance. This is essential for mission-critical applications.
+RAC stands for Real Application Clusters. It lets several servers, each running its own Oracle instance, work on the same database at the same time. If one server fails, the others keep the database available, and you can add servers for more load. It does not protect you from losing the storage or the whole site.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/rac-definition-oracle/)
 
-<sub>Asked at: Amazon · Topic: technical</sub>
+<sub>Company: Amazon · Topic: technical</sub>
 
 ### What Happens When the JVM Collects a Static Field?
 
@@ -956,7 +956,7 @@ When you request a ride on Uber, the app sends your pickup and destination to th
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/uber-ride-request-process/)
 
-<sub>Asked at: Uber · Topic: technical</sub>
+<sub>Company: Uber · Topic: technical</sub>
 
 ### What If Your User Survey Gets Too Few Responses?
 
@@ -970,7 +970,7 @@ Key elements to improve website response time and latency include using a conten
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/website-response-time-latency/)
 
-<sub>Asked at: Google · Topic: technical</sub>
+<sub>Company: Google · Topic: technical</sub>
 
 ### What Is a DoS Attack and How Do You Mitigate It?
 
@@ -978,7 +978,7 @@ A DoS attack is a cyberattack where an attacker floods a system or network with 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/dos-attack-mitigation-strategies/)
 
-<sub>Asked at: Google · Topic: technical</sub>
+<sub>Company: Google · Topic: technical</sub>
 
 ### What is an API, and how does it function?
 
@@ -986,15 +986,15 @@ An API, or Application Programming Interface, is a set of rules that allows diff
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/what-is-an-api-function/)
 
-<sub>Asked at: Apple, Spotify, Stripe · Topic: technical</sub>
+<sub>Company: Apple, Spotify, Stripe · Topic: technical</sub>
 
 ### What is caching, and what purpose does it serve?
 
-Caching is the process of storing copies of frequently accessed data in a temporary storage area called a cache. Its main purpose is to speed up data retrieval and reduce load on underlying resources by serving repeated requests faster. Caching improves system performance and user experience by minimizing access times and server workload.
+A cache keeps copies of data in a place that is faster to reach than the original, for example in memory instead of a database. It has two purposes: requests finish sooner, and the slow source does less work. The price is that a copy can be out of date, so every cache needs a rule for when to refresh.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/caching-what-it-is-purpose/)
 
-<sub>Asked at: Amazon · Topic: technical</sub>
+<sub>Company: Amazon · Topic: technical</sub>
 
 ### What is Exchange Online?
 
@@ -1002,7 +1002,7 @@ Exchange Online is a cloud-based email and calendaring service that is part of t
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/what-is-exchange-online/)
 
-<sub>Asked at: Google · Topic: technical</sub>
+<sub>Company: Google · Topic: technical</sub>
 
 ### What is the difference between NoSQL and SQL?
 
@@ -1010,7 +1010,7 @@ SQL databases are relational and use structured schemas with tables and columns,
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/nosql-vs-sql-differences/)
 
-<sub>Asked at: Amazon, Apple, Walmart Labs · Topic: technical</sub>
+<sub>Company: Amazon, Apple, Walmart Labs · Topic: technical</sub>
 
 ### What is the functionality of Google Docs?
 
@@ -1018,7 +1018,7 @@ Google Docs is a web-based word processor that allows users to create, edit, and
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-docs-functionality-explained/)
 
-<sub>Asked at: Google · Topic: technical</sub>
+<sub>Company: Google · Topic: technical</sub>
 
 ### What is the functioning of an Android application?
 
@@ -1026,7 +1026,7 @@ An Android application is built using the Android SDK with Java or Kotlin, organ
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/android-application-functioning/)
 
-<sub>Asked at: Google · Topic: technical</sub>
+<sub>Company: Google · Topic: technical</sub>
 
 ### What is the process behind an HTTP request?
 
@@ -1034,7 +1034,7 @@ An HTTP request starts when a client, like a browser, sends a request to a serve
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/http-request-process-explained/)
 
-<sub>Asked at: Better.com · Topic: technical</sub>
+<sub>Company: Better.com · Topic: technical</sub>
 
 ### What is the process for creating metrics for a project?
 
@@ -1042,7 +1042,7 @@ To create metrics for a project, I start by aligning them with the project's obj
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/creating-metrics-for-projects/)
 
-<sub>Asked at: Google · Topic: technical</sub>
+<sub>Company: Google · Topic: technical</sub>
 
 ### What is the purpose of a Weibull distribution?
 
@@ -1050,15 +1050,15 @@ The Weibull distribution is a flexible probability distribution used to model li
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/weibull-distribution-purpose/)
 
-<sub>Asked at: Google · Topic: technical</sub>
+<sub>Company: Google · Topic: technical</sub>
 
 ### What is the storage requirement for offline maps?
 
-The storage needed for offline maps depends on the area covered, map detail, and file format. High-detail maps or larger regions require more space, while compressed formats reduce size. Storage can range from a few megabytes for simple maps to several gigabytes for detailed, extensive coverage.
+A street map of one large city takes about 60 megabytes as vector data and about 2 gigabytes as image tiles with building-level detail. A vector map of the whole planet is about 120 gigabytes. The size depends on the area, how dense it is, the deepest zoom level and the format.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/offline-maps-storage-requirements/)
 
-<sub>Asked at: Google · Topic: technical</sub>
+<sub>Company: Google · Topic: technical</sub>
 
 ### What is your most significant technical skill?
 
@@ -1066,7 +1066,7 @@ My most significant technical skill is in designing and deploying scalable cloud
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/most-significant-technical-skill/)
 
-<sub>Asked at: Yelp · Topic: technical</sub>
+<sub>Company: Yelp · Topic: technical</sub>
 
 ### What Is Your Top Priority in a Data Center?
 
@@ -1074,7 +1074,7 @@ My top priority in a data center is ensuring high reliability and uptime through
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/data-center-top-priority/)
 
-<sub>Asked at: Google · Topic: technical</sub>
+<sub>Company: Google · Topic: technical</sub>
 
 ### What occurs when you visit a website?
 
@@ -1082,7 +1082,7 @@ When you visit a website, your browser performs a DNS lookup to find the server'
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/what-happens-when-visiting-website/)
 
-<sub>Asked at: Blend, Google, LinkedIn, Microsoft, Ramp · Topic: technical</sub>
+<sub>Company: Blend, Google, LinkedIn, Microsoft, Ramp · Topic: technical</sub>
 
 ### What Should a Self-Driving Car Do After an Accident?
 
@@ -1090,7 +1090,7 @@ After an accident, the self-driving car should immediately stop, activate hazard
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/self-driving-car-accident-algorithm/)
 
-<sub>Asked at: Google · Topic: technical</sub>
+<sub>Company: Google · Topic: technical</sub>
 
 ### What steps would you take to address a latency issue?
 
@@ -1098,7 +1098,7 @@ To address a latency issue, I would first use network monitoring and diagnostic 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/address-latency-issues-technical/)
 
-<sub>Asked at: Google · Topic: technical</sub>
+<sub>Company: Google · Topic: technical</sub>
 
 ### What strategies do you use to manage interference?
 
@@ -1106,7 +1106,7 @@ I manage interference by prioritizing tasks based on urgency and impact, using t
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/manage-interference-strategies/)
 
-<sub>Asked at: Tinder · Topic: technical</sub>
+<sub>Company: Tinder · Topic: technical</sub>
 
 ### What technical input have you provided to a project?
 
@@ -1114,7 +1114,7 @@ I contributed to a cloud migration project by designing the data transfer pipeli
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/technical-input-project-contribution/)
 
-<sub>Asked at: Amazon, Google, Infosys · Topic: technical</sub>
+<sub>Company: Amazon, Google, Infosys · Topic: technical</sub>
 
 ### What Would You Advise a CIO About Cloud Migration?
 
@@ -1122,7 +1122,7 @@ Begin with a comprehensive assessment of current systems to determine the best-f
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/cio-cloud-migration-recommendations/)
 
-<sub>Asked at: JP Morgan Chase · Topic: technical</sub>
+<sub>Company: JP Morgan Chase · Topic: technical</sub>
 
 ### What Would You Do If Amazon.com Loads Slowly?
 
@@ -1130,7 +1130,7 @@ First, I would check my internet connection and try loading other sites. If the 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/amazon-loading-issues-troubleshooting/)
 
-<sub>Asked at: Blend · Topic: technical</sub>
+<sub>Company: Blend · Topic: technical</sub>
 
 ### When would you suggest choosing Azure over AWS?
 
@@ -1138,7 +1138,7 @@ I would suggest choosing Azure over AWS when an organization is heavily invested
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/azure-vs-aws-when-to-choose/)
 
-<sub>Asked at: JP Morgan Chase · Topic: technical</sub>
+<sub>Company: JP Morgan Chase · Topic: technical</sub>
 
 ### Which Data Describes a Product Recommendation Engine?
 
@@ -1146,7 +1146,7 @@ Key data points for a product recommendation engine include user behavior data l
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-recommendation-engine-data-points/)
 
-<sub>Asked at: Shopify · Topic: technical</sub>
+<sub>Company: Shopify · Topic: technical</sub>
 
 ### Why Do Tinder Subscription Renewals Vary Month to Month?
 
@@ -1154,7 +1154,7 @@ Tinder subscription renewals vary month to month due to seasonality, marketing c
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/tinder-subscription-renewal-variability/)
 
-<sub>Asked at: Tinder · Topic: technical</sub>
+<sub>Company: Tinder · Topic: technical</sub>
 
 ### Why Does Video Compress Better Than Still Images?
 
@@ -1162,7 +1162,7 @@ Video can be compressed more than still images because consecutive frames often 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/video-compression-vs-still-image/)
 
-<sub>Asked at: Google · Topic: technical</sub>
+<sub>Company: Google · Topic: technical</sub>
 
 ### Why Is Gmail Search Slower Than Google Search?
 
@@ -1170,11 +1170,11 @@ Gmail search is slower than Google search because it must index and search perso
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/gmail-search-vs-google-search/)
 
-<sub>Asked at: Google · Topic: technical</sub>
+<sub>Company: Google · Topic: technical</sub>
 
 ### Wide vs Narrow Dependencies in Apache Spark
 
-Narrow dependencies in Apache Spark mean each child partition depends on a single parent partition, enabling efficient pipelining without shuffling. Wide dependencies require child partitions to depend on multiple parent partitions, causing data shuffling across the network, which can impact performance due to increased network traffic.
+With a narrow dependency, each output partition needs only a few input partitions, usually one. Spark runs such steps without moving records, as in map and filter. With a wide dependency, an output partition needs data from many input partitions, so Spark shuffles records across the network, as in groupByKey, reduceByKey and most joins.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/apache-spark-wide-narrow-dependencies/)
 
@@ -1190,7 +1190,7 @@ To test Apple AirPods, I would design a plan covering Bluetooth connectivity, au
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/test-plan-apple-airpods/)
 
-<sub>Asked at: Apple · Topic: technical</sub>
+<sub>Company: Apple · Topic: technical</sub>
 
 ### XPath: Single Slash vs Double Slash
 
@@ -1204,7 +1204,7 @@ Our product uses React for the frontend due to its component reusability and str
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/technical-stack-trade-offs-motorola/)
 
-<sub>Asked at: Motorola · Topic: technical</sub>
+<sub>Company: Motorola · Topic: technical</sub>
 
 ### YouTube Had an Outage: What Could Have Caused It?
 
@@ -1212,4 +1212,4 @@ A YouTube outage could result from server overload due to unexpected traffic spi
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/youtube-outage-contributing-factors/)
 
-<sub>Asked at: Google, Youtube · Topic: technical</sub>
+<sub>Company: Google, Youtube · Topic: technical</sub>

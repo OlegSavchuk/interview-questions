@@ -2,7 +2,7 @@
 
 Product strategy questions on markets, competitors, pricing and where a product should go next, asked in product manager interviews.
 
-**249 questions.** Each has a short answer here; the full page on Prepin has two sample answers and what the interviewer is checking. Browse them all on [Product Strategy Interview Questions](https://prepin.ai/questions/topic/product-strategy/).
+**249 questions.** Each has a short answer here; the full page on Prepin has longer sample answers and what the interviewer is checking. Browse them all on [Product Strategy Interview Questions](https://prepin.ai/questions/topic/product-strategy/).
 
 Practice them out loud with a free AI interviewer: [prepin.ai/ai-mock-interview](https://prepin.ai/ai-mock-interview/)
 
@@ -14,7 +14,7 @@ Email is still highly relevant, especially in professional and business contexts
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/email-relevance-product-strategy/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### 60% of Shopify Store Visitors Behave Unexpectedly: Your Plan
 
@@ -22,7 +22,7 @@ I would introduce tools that help merchants clearly display and simplify their r
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/shopify-product-strategy-return-policy/)
 
-<sub>Asked at: Shopify · Topic: product strategy</sub>
+<sub>Company: Shopify · Topic: product strategy</sub>
 
 ### A Company You're Excited About: What Would You Change as CEO?
 
@@ -30,7 +30,7 @@ I am enthusiastic about Microsoft for its leadership in technology and cloud ser
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/microsoft-ceo-product-strategy-changes/)
 
-<sub>Asked at: Microsoft · Topic: product strategy</sub>
+<sub>Company: Microsoft · Topic: product strategy</sub>
 
 ### A Strategy You Built to Close a Technology Gap
 
@@ -38,7 +38,7 @@ To address a technology gap, I first assess our internal capabilities and busine
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/technology-gap-strategy-build-buy-partner/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### Ads vs Friend Suggestions in the Facebook News Feed
 
@@ -46,7 +46,7 @@ I would prioritize a balanced approach, aiming to maximize both user engagement 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/ads-vs-friend-suggestions-facebook/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### Airbnb PM: How Would You Increase Bookings?
 
@@ -54,7 +54,7 @@ To boost bookings at Airbnb, I would enhance the personalization of recommendati
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/airbnb-product-manager-booking-strategies/)
 
-<sub>Asked at: Airbnb · Topic: product strategy</sub>
+<sub>Company: Airbnb · Topic: product strategy</sub>
 
 ### Amazon Offers Free Photo Storage: Google Photos' Response
 
@@ -62,7 +62,7 @@ I would analyze Amazon's free photo storage to understand its appeal, then focus
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-photos-product-strategy/)
 
-<sub>Asked at: Amazon, Google · Topic: product strategy</sub>
+<sub>Company: Amazon, Google · Topic: product strategy</sub>
 
 ### Amazon PM: How Would You Improve NPS?
 
@@ -70,7 +70,7 @@ To improve NPS as a Product Manager, I would first analyze customer feedback to 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-net-promoter-score-nps/)
 
-<sub>Asked at: DoorDash · Topic: product strategy</sub>
+<sub>Company: DoorDash · Topic: product strategy</sub>
 
 ### Amazon PM: How Would You Introduce Complementary Products?
 
@@ -78,7 +78,7 @@ I would start by analyzing customer purchase patterns to identify potential comp
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-complementary-products/)
 
-<sub>Asked at: Lyft · Topic: product strategy</sub>
+<sub>Company: Lyft · Topic: product strategy</sub>
 
 ### Apply Porter's Five Forces to a Product You Worked On
 
@@ -92,7 +92,7 @@ I would structure the company into cross-functional teams focused on key product
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-strategy-ceo-organization/)
 
-<sub>Asked at: Robinhood · Topic: product strategy</sub>
+<sub>Company: Robinhood · Topic: product strategy</sub>
 
 ### As Microsoft's CEO, How Would You Grow Internet Explorer?
 
@@ -100,7 +100,7 @@ To grow Internet Explorer as Microsoft's CEO, I would focus on dramatically impr
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/microsoft-ceo-strategies-internet-explorer/)
 
-<sub>Asked at: Google, Microsoft · Topic: product strategy</sub>
+<sub>Company: Google, Microsoft · Topic: product strategy</sub>
 
 ### As Shopify's CEO, What Should We Focus On Next?
 
@@ -108,7 +108,7 @@ Shopify should prioritize expanding into emerging international markets, enhanci
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/shopify-product-strategy-focus/)
 
-<sub>Asked at: Shopify · Topic: product strategy</sub>
+<sub>Company: Shopify · Topic: product strategy</sub>
 
 ### Azure HPC: Drive Adoption in the Energy Sector
 
@@ -116,7 +116,7 @@ To drive Azure HPC adoption in the energy sector, I would tailor industry-specif
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/azure-hpc-strategy-energy-sector/)
 
-<sub>Asked at: Microsoft · Topic: product strategy</sub>
+<sub>Company: Microsoft · Topic: product strategy</sub>
 
 ### Bing PM: Capture 5% of Google's Search Share
 
@@ -124,7 +124,7 @@ To capture 5% of Google's search market share, I would focus on integrating Bing
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-bing-market-strategy/)
 
-<sub>Asked at: Microsoft · Topic: product strategy</sub>
+<sub>Company: Microsoft · Topic: product strategy</sub>
 
 ### Build a Healthy Token Trading Marketplace
 
@@ -132,7 +132,7 @@ To build a healthy token trading marketplace, I would focus on ensuring liquidit
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/healthy-market-dynamic-token-trading/)
 
-<sub>Asked at: Coinbase · Topic: product strategy</sub>
+<sub>Company: Coinbase · Topic: product strategy</sub>
 
 ### Build a Roadmap for Flipkart's Seller Hub Mobile App
 
@@ -140,7 +140,7 @@ Start by assessing current seller pain points and prioritizing features that imp
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/flipkart-seller-hub-product-roadmap/)
 
-<sub>Asked at: Flipkart · Topic: product strategy</sub>
+<sub>Company: Flipkart · Topic: product strategy</sub>
 
 ### Build a Strategy for Google to Enter Television
 
@@ -148,7 +148,7 @@ Google should leverage its strengths in software, AI, and data analytics to ente
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-television-industry-strategy/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### Calendar App PM: Improve Error Handling
 
@@ -156,15 +156,15 @@ I would clarify the user's need, specify how and when the alert appears, and def
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-user-story-refinement/)
 
-<sub>Asked at: Booking.com · Topic: product strategy</sub>
+<sub>Company: Booking.com · Topic: product strategy</sub>
 
 ### Capital One Shopping: Product Strategy Case
 
-A strong growth strategy for Capital One Shopping would focus on expanding retailer partnerships and enhancing user engagement through personalized deal recommendations. Leveraging data analytics to target high-value users and implementing referral incentives can also drive adoption. Continuous improvement of the user experience will help differentiate from competitors like Honey.
+I would grow Capital One Shopping through people who already carry a Capital One card, because they trust the brand and cost little to reach. Then I would add stores they use every week and show the reward before checkout. With my assumptions, one active user brings about $1.40 of profit a month.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/capital-one-shopping-growth-strategy/)
 
-<sub>Asked at: Capital One · Topic: product strategy</sub>
+<sub>Company: Capital One · Topic: product strategy</sub>
 
 ### Close the Gap Between Tumblr's Mobile Usage and Revenue
 
@@ -172,7 +172,7 @@ I would introduce mobile-first native ads that blend with Tumblr’s user experi
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/tumblr-mobile-monetization-strategies/)
 
-<sub>Asked at: Oath, Yahoo · Topic: product strategy</sub>
+<sub>Company: Oath, Yahoo · Topic: product strategy</sub>
 
 ### Coinbase PM: How Would You Add New Tokens?
 
@@ -180,7 +180,7 @@ I would prioritize tokens based on market demand and user interest, then evaluat
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-coinbase-token-integration/)
 
-<sub>Asked at: Coinbase · Topic: product strategy</sub>
+<sub>Company: Coinbase · Topic: product strategy</sub>
 
 ### Competing Against a Dominant Player With One Great Component
 
@@ -188,7 +188,7 @@ I would emphasize how our best-in-class display technology can enhance their pro
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/persuading-competitor-acquire-product/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### Could you transfer Facebook Rooms to Instagram?
 
@@ -196,7 +196,7 @@ Transferring Facebook Rooms to Instagram could be beneficial if it enhances grou
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/transfer-facebook-rooms-instagram/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product strategy</sub>
+<sub>Company: Meta (Facebook) · Topic: product strategy</sub>
 
 ### Create a 10-year plan for Google Maps
 
@@ -204,7 +204,7 @@ Develop a phased 10-year plan for Google Maps focusing on real-time data, AI-dri
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-maps-10-year-plan/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### Create a strategy for the launch of Google Glass
 
@@ -212,7 +212,7 @@ I would launch Google Glass with a phased approach, starting with early adopters
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-glass-launch-strategy/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### Customer Support Tickets Are Rising: How to Respond
 
@@ -220,7 +220,7 @@ I would analyze the types and sources of rising support tickets to identify root
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/customer-support-tickets-analysis/)
 
-<sub>Asked at: Rippling · Topic: product strategy</sub>
+<sub>Company: Rippling · Topic: product strategy</sub>
 
 ### Customers Ask for Feature X: Structure the Opportunity
 
@@ -228,7 +228,7 @@ I would first validate the need for feature X by gathering customer insights and
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-feature-x-go-to-market-strategy/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product strategy</sub>
+<sub>Company: Meta (Facebook) · Topic: product strategy</sub>
 
 ### Describe the Value Chain for a Customer of Your Product
 
@@ -242,7 +242,7 @@ I would design a ticketing platform focused on transparency, low fees, and a sea
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-strategy-ticketing-service/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### Design a Google Refrigerator and Forecast Year-One Sales
 
@@ -250,7 +250,7 @@ Design a Google refrigerator with integrated Google Assistant, smart inventory t
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-refrigerator-product-strategy/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### Design an Advertising Platform for Robinhood
 
@@ -258,7 +258,7 @@ I would develop a native advertising platform that integrates seamlessly with Ro
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/advertising-platform-product-strategy-robinhood/)
 
-<sub>Asked at: Robinhood · Topic: product strategy</sub>
+<sub>Company: Robinhood · Topic: product strategy</sub>
 
 ### Design an App Marketplace for Microsoft Office
 
@@ -266,7 +266,7 @@ Key factors to consider are user needs, developer incentives, security, seamless
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/app-marketplace-microsoft-office/)
 
-<sub>Asked at: Microsoft · Topic: product strategy</sub>
+<sub>Company: Microsoft · Topic: product strategy</sub>
 
 ### Design Onboarding for a Company New to Google Cloud
 
@@ -274,7 +274,7 @@ Begin with a detailed assessment of current systems and business needs, then dev
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/onboarding-google-cloud-platform/)
 
-<sub>Asked at: Google, Google Cloud (GCP) · Topic: product strategy</sub>
+<sub>Company: Google, Google Cloud (GCP) · Topic: product strategy</sub>
 
 ### Design the Interface for a Time Machine
 
@@ -282,7 +282,7 @@ I would design an intuitive interface featuring a timeline slider for date selec
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/time-machine-interface-design/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### Develop Netflix's Product Strategy for the Next Year
 
@@ -296,7 +296,7 @@ Amazon and Intuit are not direct competitors, as Amazon focuses on e-commerce an
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/amazon-intuit-competitors-product-strategy/)
 
-<sub>Asked at: Amazon · Topic: product strategy</sub>
+<sub>Company: Amazon · Topic: product strategy</sub>
 
 ### Does Wayfair Need Reviews? How Would You Get Them?
 
@@ -304,7 +304,7 @@ Wayfair needs reviews to build trust and help customers make informed choices. I
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/wayfair-reviews-product-strategy/)
 
-<sub>Asked at: Wayfair · Topic: product strategy</sub>
+<sub>Company: Wayfair · Topic: product strategy</sub>
 
 ### Enhance the OEM strategy for Android
 
@@ -312,7 +312,7 @@ To enhance Android's OEM strategy, I would introduce a certification program to 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/oem-strategy-enhancement-android/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### Enter a New Market With YouTube or Google Maps?
 
@@ -320,7 +320,7 @@ I would choose YouTube if the emerging market has low literacy or limited access
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-product-strategy-youtube-maps/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### Evaluate competitor for the assessment project
 
@@ -334,7 +334,7 @@ To calculate Facebook CAC, sum all marketing and advertising costs and divide by
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-customer-acquisition-strategy/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### Facebook Groups PM: Plan the Launch Strategy
 
@@ -342,7 +342,7 @@ To launch Facebook Groups, I would define the target audience, analyze competito
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-launch-strategy-facebook-groups/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product strategy</sub>
+<sub>Company: Meta (Facebook) · Topic: product strategy</sub>
 
 ### Find Product-Market Fit for Sticky Notes
 
@@ -350,7 +350,7 @@ Sticky Post-Its have strong product-market fit due to their unique ability to pr
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-market-fit-adhesive-notes/)
 
-<sub>Asked at: Microsoft · Topic: product strategy</sub>
+<sub>Company: Microsoft · Topic: product strategy</sub>
 
 ### First PM at a Teleportation Startup: Your Strategy
 
@@ -358,7 +358,7 @@ My first steps would be to deeply understand the teleportation technology’s cu
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-teleportation-strategy/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### Fix Reporting on a Data Warehouse Full of Unstructured Data
 
@@ -366,7 +366,7 @@ I recommend evaluating Apache Nifi and Talend for handling unstructured data in 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/etl-tools-unstructured-data-reports/)
 
-<sub>Asked at: Excel Impact · Topic: product strategy</sub>
+<sub>Company: Excel Impact · Topic: product strategy</sub>
 
 ### Gmail PM: How Would You Respond to a Competitor?
 
@@ -374,7 +374,7 @@ I would analyze the competitor’s strengths and weaknesses, gather user feedbac
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-rival-response/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### Go-to-Market for a Premium Mineral Water Bottle
 
@@ -382,7 +382,7 @@ I would conduct market analysis to identify affluent, health-focused consumers, 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/premium-mineral-water-launch-strategy/)
 
-<sub>Asked at: Palo Alto Networks · Topic: product strategy</sub>
+<sub>Company: Palo Alto Networks · Topic: product strategy</sub>
 
 ### Go-to-Market: Take a Physical Rug Store Online
 
@@ -390,7 +390,7 @@ To transition a physical rug store online, start by identifying digital-savvy ta
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/go-to-market-strategy-online-rug-store/)
 
-<sub>Asked at: Wayfair · Topic: product strategy</sub>
+<sub>Company: Wayfair · Topic: product strategy</sub>
 
 ### Google Builds a Bridge From Africa to the US: What Next?
 
@@ -398,7 +398,7 @@ After building the bridge, Google should focus on maximizing its value by foster
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-product-strategy-bridge-africa-us/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### Google Cloud PM: Which Product Would You Build First?
 
@@ -406,7 +406,7 @@ I would focus on developing an Edge Computing platform that enables real-time da
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-cloud-product-manager-focus/)
 
-<sub>Asked at: Google, Google Cloud (GCP) · Topic: product strategy</sub>
+<sub>Company: Google, Google Cloud (GCP) · Topic: product strategy</sub>
 
 ### Google Glass Now Costs $10 to Make: What Do You Do?
 
@@ -414,7 +414,7 @@ With production costs at $10, I would explore lowering the retail price to expan
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-glass-production-cost-strategy/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### Google PM: How Would You Sunset YouTube?
 
@@ -422,7 +422,7 @@ To sunset YouTube, I would develop a phased transition plan, communicate proacti
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-strategy-phasing-out-youtube/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### Google PM: Recruit Tutors for a New Online Tutoring Service
 
@@ -430,7 +430,7 @@ I would define the ideal tutor profile, partner with universities and education 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-hiring-strategies-tutors/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### Google PM: What Hardware Would You Launch Next?
 
@@ -438,7 +438,7 @@ I would launch a Google-branded smart home health monitor that integrates with e
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-product-manager-hardware-pricing-strategy/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### Google PM: Which Product Would You Choose to Work On?
 
@@ -446,7 +446,7 @@ I would choose to work on Google Maps, focusing on enhancing its integration wit
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-google-product-selection/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### Google Search PM: How Would You Grow the Product?
 
@@ -454,7 +454,7 @@ I would leverage AI to deliver more personalized and predictive search results, 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-search-product-growth-strategies/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### Google TV Gets Polarized Reviews: What Would You Do?
 
@@ -462,7 +462,7 @@ I would analyze both the 1-star and 5-star reviews to identify recurring issues 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-tv-customer-feedback-strategy/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### Google Wants to Enter Grocery: Design the Strategy
 
@@ -470,7 +470,7 @@ Leverage Google's AI and data capabilities to create a personalized grocery shop
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-grocery-market-entry-strategy/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### Google Wants to Sell Kids' Bikes: Where Do You Start?
 
@@ -478,7 +478,7 @@ Begin by conducting thorough market research to understand customer needs, compe
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-bicycle-market-entry-strategy/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### Google's strategy for high-performance computing
 
@@ -486,7 +486,7 @@ Google's strategy for high-performance computing focuses on leveraging custom ha
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-high-performance-computing-strategy/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### Grow Market Share for Google Products in Cuba
 
@@ -494,7 +494,7 @@ To grow market share for Google products in Cuba, I would prioritize partnership
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/increase-google-market-share-cuba/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### HBO Max PM: Should Roku Remotes Get an HBO Button?
 
@@ -502,7 +502,7 @@ A fair price for HBO to pay Roku for a branded remote button should be based on 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/project-manager-hbo-roku-partnership/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### Healthtech CEO: Your Tech Detects 20 Diseases. What Next?
 
@@ -510,7 +510,7 @@ I would focus on defining our unique value proposition, identifying key healthca
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/healthtech-startup-disease-identification-strategy/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### Home Appliance PM: Propose Three Features
 
@@ -518,7 +518,7 @@ For a smart washing machine, I would suggest automatic detergent dispensing for 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-home-appliance-features/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### How Can a New Restaurant Increase Its Revenue?
 
@@ -526,7 +526,7 @@ To increase revenue, a new restaurant should focus on excellent customer service
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/restaurant-revenue-boosting-tips/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### How Can Android Gain Market Share From iOS?
 
@@ -534,7 +534,7 @@ Android can increase its market share over iOS by focusing on affordable device 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/android-market-share-strategies/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### How Can Google Partner With Film Studios on Streaming?
 
@@ -542,7 +542,7 @@ Google can partner with film studios to co-produce exclusive content and leverag
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-film-industry-streaming-collaboration/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### How Can Google Shopping Sell to People While Driving?
 
@@ -550,7 +550,7 @@ Google Shopping can boost sales while people are driving by integrating with car
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-shopping-sales-strategy/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### How Can Google Stay Relevant for the Next Decade?
 
@@ -558,7 +558,7 @@ Google should invest in advancing artificial intelligence and privacy-focused te
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-product-strategy-future-steps/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### How Can TikTok Double Its Revenue Next Year?
 
@@ -566,7 +566,7 @@ TikTok can double its revenue by optimizing current ad offerings, launching new 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/tiktok-revenue-strategies-2024/)
 
-<sub>Asked at: TikTok · Topic: product strategy</sub>
+<sub>Company: TikTok · Topic: product strategy</sub>
 
 ### How Could Google Enter Food Delivery?
 
@@ -574,7 +574,7 @@ Google could enter food delivery by leveraging its platforms like Maps and Searc
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-food-delivery-strategy/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### How Could Grammarly Build a Fluency Tool for Non-Native Speakers?
 
@@ -582,7 +582,7 @@ Grammarly could develop a fluency tool by conducting user research to identify n
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/grammarly-fluency-tool-non-native-speakers/)
 
-<sub>Asked at: Grammarly · Topic: product strategy</sub>
+<sub>Company: Grammarly · Topic: product strategy</sub>
 
 ### How Could Peloton Market Its Brand Globally?
 
@@ -590,15 +590,15 @@ Peloton could expand globally by partnering with local fitness influencers to cr
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/peloton-global-brand-promotion/)
 
-<sub>Asked at: Peloton · Topic: product strategy</sub>
+<sub>Company: Peloton · Topic: product strategy</sub>
 
 ### How Do Virtual Card Numbers Benefit Capital One?
 
-Virtual card numbers benefit Capital One by enhancing customer security and reducing fraud risk, which can lower costs and boost trust. They also increase convenience for customers, encouraging more online transactions and helping Capital One grow transaction volume and attract tech-savvy users.
+Virtual card numbers save Capital One money and keep its card in use. A number made for one store is useless anywhere else, so theft causes less fraud and fewer new cards. Many new customers can also shop before the plastic card arrives, and subscriptions keep working when a card is replaced.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/virtual-card-numbers-capital-one-benefits/)
 
-<sub>Asked at: Capital One · Topic: product strategy</sub>
+<sub>Company: Capital One · Topic: product strategy</sub>
 
 ### How Do You Build a Monetization Strategy for a Product?
 
@@ -606,7 +606,7 @@ To develop a monetization strategy, I would start by deeply understanding the pr
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/monetization-strategy-product-development/)
 
-<sub>Asked at: Match Group · Topic: product strategy</sub>
+<sub>Company: Match Group · Topic: product strategy</sub>
 
 ### How Do You Build a Product-Led Growth Strategy?
 
@@ -614,7 +614,7 @@ Start by ensuring strong product-market fit through user research and feedback. 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/successful-product-led-growth-strategy/)
 
-<sub>Asked at: Nextdoor · Topic: product strategy</sub>
+<sub>Company: Nextdoor · Topic: product strategy</sub>
 
 ### How Do You Build Your Product Strategy and Roadmap?
 
@@ -622,7 +622,7 @@ I build product strategy and roadmaps by aligning with business goals, conductin
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-strategy-roadmap-approach/)
 
-<sub>Asked at: JP Morgan Chase · Topic: product strategy</sub>
+<sub>Company: JP Morgan Chase · Topic: product strategy</sub>
 
 ### How Do You Decide Whether a New Product Is Worth Building?
 
@@ -630,7 +630,7 @@ I would start by clarifying the product vision and target audience, then conduct
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/evaluate-new-product-strategy/)
 
-<sub>Asked at: Remitly · Topic: product strategy</sub>
+<sub>Company: Remitly · Topic: product strategy</sub>
 
 ### How Do You Decide Whether You Need a Platform?
 
@@ -638,7 +638,7 @@ I would evaluate current operational pain points, such as workflow inefficiencie
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/assessing-platform-necessity-methods/)
 
-<sub>Asked at: Chime · Topic: product strategy</sub>
+<sub>Company: Chime · Topic: product strategy</sub>
 
 ### How Do You Handle Scattered Product Timelines?
 
@@ -652,7 +652,7 @@ Launching and testing a self-driving car involves defining requirements, ensurin
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/launching-testing-self-driving-car/)
 
-<sub>Asked at: LendingClub · Topic: product strategy</sub>
+<sub>Company: LendingClub · Topic: product strategy</sub>
 
 ### How Do You Prioritize Requests From Multiple Teams?
 
@@ -660,7 +660,7 @@ I prioritize requests by evaluating urgency, business impact, and alignment with
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/prioritization-multiple-requests-teams/)
 
-<sub>Asked at: LinkedIn · Topic: product strategy</sub>
+<sub>Company: LinkedIn · Topic: product strategy</sub>
 
 ### How do you prioritize when resources are limited?
 
@@ -668,7 +668,7 @@ I prioritize by clarifying business objectives, assessing the impact and urgency
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-strategy-resource-prioritization/)
 
-<sub>Asked at: DoorDash · Topic: product strategy</sub>
+<sub>Company: DoorDash · Topic: product strategy</sub>
 
 ### How Do You Take a Product From Idea to Launch?
 
@@ -676,7 +676,7 @@ I start by identifying a customer problem and validating the idea through resear
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-development-idea-to-launch/)
 
-<sub>Asked at: Blend, Plaid · Topic: product strategy</sub>
+<sub>Company: Blend, Plaid · Topic: product strategy</sub>
 
 ### How Should a B2B Company Expand Into B2C?
 
@@ -690,7 +690,7 @@ Google should leverage YouTube’s massive user base and infrastructure to launc
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-streaming-market-entry-strategy/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### How Would Google Disrupt the Movie Industry?
 
@@ -698,7 +698,7 @@ I would leverage Google's AI and data analytics to personalize movie recommendat
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-cloud-movie-industry-strategies/)
 
-<sub>Asked at: Google Cloud (GCP) · Topic: product strategy</sub>
+<sub>Company: Google Cloud (GCP) · Topic: product strategy</sub>
 
 ### How Would You 10x Google Cloud IoT?
 
@@ -706,7 +706,7 @@ To 10x Google Cloud IoT, I would focus on seamless integration with more IoT har
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-cloud-iot-growth-strategies/)
 
-<sub>Asked at: Google Cloud (GCP) · Topic: product strategy</sub>
+<sub>Company: Google Cloud (GCP) · Topic: product strategy</sub>
 
 ### How Would You 10x Google Home Sales?
 
@@ -714,7 +714,7 @@ To 10x Google Home sales, I would enhance product differentiation by leveraging 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-home-sales-strategies/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### How Would You 5x Revenue for Square's Team Training Product?
 
@@ -722,7 +722,7 @@ To 5x revenue for Square's team training product, I would expand its features to
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/boosting-revenue-square-product-strategy/)
 
-<sub>Asked at: Square · Topic: product strategy</sub>
+<sub>Company: Square · Topic: product strategy</sub>
 
 ### How Would You Build an Autonomous Vehicle Business?
 
@@ -730,7 +730,7 @@ I would focus on a B2B subscription model offering autonomous vehicle fleets to 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/autonomous-vehicles-business-strategy/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### How Would You Change How Hotels Are Perceived on Airbnb?
 
@@ -738,7 +738,7 @@ I would enhance hotel perception on Airbnb by improving listing quality with pro
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-strategy-airbnb-hotels/)
 
-<sub>Asked at: Airbnb · Topic: product strategy</sub>
+<sub>Company: Airbnb · Topic: product strategy</sub>
 
 ### How Would You Disrupt the Film Industry With YouTube?
 
@@ -746,7 +746,7 @@ I would disrupt the film industry by leveraging YouTube to democratize film prod
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/youtube-film-industry-disruption/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### How Would You Double a New App's Users in Six Months?
 
@@ -754,7 +754,7 @@ To double a new app's user base in six months, I would combine targeted user acq
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/double-user-base-app-strategies/)
 
-<sub>Asked at: Amazon · Topic: product strategy</sub>
+<sub>Company: Amazon · Topic: product strategy</sub>
 
 ### How Would You Double Google Maps Revenue?
 
@@ -762,7 +762,7 @@ To double Google Maps revenue, I would expand local advertising solutions for bu
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-maps-revenue-strategies/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### How Would You Grow Amazon Prime Revenue by 20%?
 
@@ -770,7 +770,7 @@ To grow Amazon Prime revenue by 20%, I would introduce new membership tiers with
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/increase-amazon-prime-revenue-strategies/)
 
-<sub>Asked at: Zendesk · Topic: product strategy</sub>
+<sub>Company: Zendesk · Topic: product strategy</sub>
 
 ### How Would You Grow Gmail Ads Revenue by 20%?
 
@@ -778,7 +778,7 @@ To boost Gmail ads revenue by 20%, I would enhance ad personalization using Goog
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/boost-gmail-ads-revenue-strategies/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### How Would You Grow Google Pixel's Market Share?
 
@@ -786,7 +786,7 @@ To grow Pixel's market share, I would focus on product differentiation through u
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/boost-pixel-market-share-strategies/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### How Would You Grow Twitter's User Base?
 
@@ -794,7 +794,7 @@ To enhance user growth on Twitter, I would focus on simplifying the onboarding p
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/user-growth-strategies-twitter/)
 
-<sub>Asked at: Twitter · Topic: product strategy</sub>
+<sub>Company: Twitter · Topic: product strategy</sub>
 
 ### How Would You Grow Uber Eats' User Base?
 
@@ -802,7 +802,7 @@ To grow UberEats' user base, I would launch targeted marketing campaigns with sp
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/ubereats-user-base-expansion-strategies/)
 
-<sub>Asked at: Amazon · Topic: product strategy</sub>
+<sub>Company: Amazon · Topic: product strategy</sub>
 
 ### How Would You Grow YouTube's User Base?
 
@@ -810,7 +810,7 @@ To grow YouTube's user base, I would focus on expanding into underserved markets
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/boost-user-count-youtube-strategies/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### How Would You Improve Costco's CSAT Score?
 
@@ -818,7 +818,7 @@ To improve Costco's CSAT score, I would enhance digital integration with an impr
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/customer-satisfaction-strategy-costco/)
 
-<sub>Asked at: TikTok · Topic: product strategy</sub>
+<sub>Company: TikTok · Topic: product strategy</sub>
 
 ### How Would You Improve Google Maps?
 
@@ -826,7 +826,7 @@ To enhance Google Maps, I would improve offline map capabilities and introduce p
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-google-maps-product-strategy/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### How Would You Improve Internet Access in Africa?
 
@@ -834,7 +834,7 @@ To enhance internet access in Africa, I would invest in scalable wireless and sa
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-internet-access-africa/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### How Would You Increase Adoption of Office for the Web?
 
@@ -842,7 +842,7 @@ To boost adoption of Office for the web, I would implement full-featured offline
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/boost-office-web-adoption/)
 
-<sub>Asked at: Microsoft · Topic: product strategy</sub>
+<sub>Company: Microsoft · Topic: product strategy</sub>
 
 ### How Would You Increase Revenue at Target?
 
@@ -850,7 +850,7 @@ To boost revenue at Target, I would enhance the omnichannel shopping experience 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/boost-revenue-strategies-target/)
 
-<sub>Asked at: DoorDash · Topic: product strategy</sub>
+<sub>Company: DoorDash · Topic: product strategy</sub>
 
 ### How Would You Increase Revenue for a UPI Product?
 
@@ -864,7 +864,7 @@ I would boost Swiggy's revenue by expanding into adjacent delivery verticals lik
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/boost-swiggy-revenue-strategies/)
 
-<sub>Asked at: Mixpanel, Swiggy · Topic: product strategy</sub>
+<sub>Company: Mixpanel, Swiggy · Topic: product strategy</sub>
 
 ### How Would You Increase Total Watch Time on YouTube?
 
@@ -872,7 +872,7 @@ To increase YouTube's overall watch time, I would enhance the recommendation alg
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/increase-youtube-watch-time-strategies/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### How Would You Increase User Sessions on YouTube?
 
@@ -886,7 +886,7 @@ I would implement advanced automated content filtering using natural language pr
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/safety-measures-private-messaging-roblox/)
 
-<sub>Asked at: Roblox · Topic: product strategy</sub>
+<sub>Company: Roblox · Topic: product strategy</sub>
 
 ### How Would You Launch a New Drone?
 
@@ -894,7 +894,7 @@ To launch a new drone, I would start with in-depth market research to identify c
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/introducing-new-drone-product-strategy/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### How Would You Launch a New Feature to Market?
 
@@ -902,7 +902,7 @@ I would begin by identifying user needs and validating the feature concept with 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-launch-feature-development/)
 
-<sub>Asked at: LinkedIn · Topic: product strategy</sub>
+<sub>Company: LinkedIn · Topic: product strategy</sub>
 
 ### How Would You Launch Amazon in Nigeria?
 
@@ -910,7 +910,7 @@ To launch Amazon in Nigeria, I would conduct in-depth market research, build par
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/launching-amazon-nigeria-strategy/)
 
-<sub>Asked at: Amazon · Topic: product strategy</sub>
+<sub>Company: Amazon · Topic: product strategy</sub>
 
 ### How Would You Launch Instagram Reels?
 
@@ -918,7 +918,7 @@ I would launch Instagram Reels with a phased rollout, starting with a beta in ke
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/instagram-reels-launch-strategy/)
 
-<sub>Asked at: Instagram · Topic: product strategy</sub>
+<sub>Company: Instagram · Topic: product strategy</sub>
 
 ### How Would You Launch LinkedIn in Belarus?
 
@@ -926,7 +926,7 @@ I would start by conducting market research to understand Belarusian user needs 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/introducing-linkedin-belarus-strategy/)
 
-<sub>Asked at: LinkedIn · Topic: product strategy</sub>
+<sub>Company: LinkedIn · Topic: product strategy</sub>
 
 ### How Would You Launch LinkedIn Learning in a New Country?
 
@@ -934,7 +934,7 @@ To launch LinkedIn Learning in a new country, I would start with in-depth market
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/introducing-linkedin-learning-strategy/)
 
-<sub>Asked at: LinkedIn · Topic: product strategy</sub>
+<sub>Company: LinkedIn · Topic: product strategy</sub>
 
 ### How Would You Monetize Facebook Dating?
 
@@ -942,7 +942,7 @@ I would monetize Facebook Dating by introducing premium features such as enhance
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-dating-revenue-strategies/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product strategy</sub>
+<sub>Company: Meta (Facebook) · Topic: product strategy</sub>
 
 ### How Would You Monetize Google Assistant?
 
@@ -950,7 +950,7 @@ I would monetize Google Assistant through a combination of premium subscription 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/revenue-strategies-google-assistant/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### How Would You Monetize WhatsApp?
 
@@ -958,7 +958,7 @@ I would monetize WhatsApp by offering premium features for individual users, suc
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/whatsapp-revenue-generation-strategies/)
 
-<sub>Asked at: WhatsApp · Topic: product strategy</sub>
+<sub>Company: WhatsApp · Topic: product strategy</sub>
 
 ### How Would You Price a Mid-Range Phone With Better Cameras?
 
@@ -966,7 +966,7 @@ I would use a value-based pricing strategy, emphasizing the enhanced camera as a
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/mid-range-phone-pricing-strategy/)
 
-<sub>Asked at: Apple · Topic: product strategy</sub>
+<sub>Company: Apple · Topic: product strategy</sub>
 
 ### How Would You Price a Season of a Show on YouTube?
 
@@ -974,7 +974,7 @@ I would analyze content acquisition costs, benchmark against competitor pricing,
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/youtube-show-pricing-strategy/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### How Would You Price a Self-Driving Car?
 
@@ -982,7 +982,7 @@ I would use a value-based pricing approach, starting with a detailed analysis of
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/self-driving-car-pricing-strategy/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### How Would You Price the Amazon Kindle at Launch?
 
@@ -990,7 +990,7 @@ I would use a value-based pricing strategy for the Kindle launch, analyzing cust
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/pricing-strategy-amazon-kindle-launch/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### How Would You Prioritize Snapchat's Strategy?
 
@@ -998,7 +998,7 @@ I would prioritize Snapchat's strategy by focusing on deepening engagement with 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/snapchat-strategy-prioritization-approach/)
 
-<sub>Asked at: Microsoft · Topic: product strategy</sub>
+<sub>Company: Microsoft · Topic: product strategy</sub>
 
 ### How Would You Protect Roblox's Intellectual Property?
 
@@ -1006,7 +1006,7 @@ To protect Roblox's intellectual property, I would ensure all assets are properl
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/safeguarding-roblox-intellectual-property/)
 
-<sub>Asked at: Roblox · Topic: product strategy</sub>
+<sub>Company: Roblox · Topic: product strategy</sub>
 
 ### How Would You Put a Newly Discovered Language Online?
 
@@ -1014,7 +1014,7 @@ I would start by collaborating with linguists to document the language’s alpha
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/publish-new-language-online/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### How Would You Take a Successful US Product Global?
 
@@ -1022,7 +1022,7 @@ To globalize a successful US product, I would start with deep market research to
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/globalize-us-product-strategy/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### How Would You Take Waymo to Market in Five Years?
 
@@ -1030,7 +1030,7 @@ I would launch Waymo by first targeting commercial partnerships in logistics and
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/waymo-market-launch-strategy/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### How Would You Triple Spotify's Revenue in Three Years?
 
@@ -1038,7 +1038,7 @@ To triple Spotify's revenue in three years, I would expand into new markets, int
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/triple-spotify-revenue-strategies/)
 
-<sub>Asked at: DoorDash · Topic: product strategy</sub>
+<sub>Company: DoorDash · Topic: product strategy</sub>
 
 ### Hulu PM: How Would You Compete With Netflix?
 
@@ -1046,7 +1046,7 @@ I would leverage Hulu's strength in current-season TV by enhancing social featur
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-hulu-netflix-strategies/)
 
-<sub>Asked at: Intuit · Topic: product strategy</sub>
+<sub>Company: Intuit · Topic: product strategy</sub>
 
 ### Improve Public Perception of Air Travel With $10M
 
@@ -1054,7 +1054,7 @@ I would launch a targeted marketing campaign to highlight improvements in safety
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/air-travel-public-perception-strategy/)
 
-<sub>Asked at: Stripe · Topic: product strategy</sub>
+<sub>Company: Stripe · Topic: product strategy</sub>
 
 ### In what other sectors could Lemonade grow?
 
@@ -1062,7 +1062,7 @@ Lemonade could expand into auto insurance, leveraging its tech-driven model to d
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/lemonade-growth-opportunities-sectors/)
 
-<sub>Asked at: Lemonade · Topic: product strategy</sub>
+<sub>Company: Lemonade · Topic: product strategy</sub>
 
 ### Integrate an Acquired Startup's Better Product at Cisco
 
@@ -1070,7 +1070,7 @@ I would first analyze the startup's product to identify its superior features an
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-strategy-startup-integration/)
 
-<sub>Asked at: Cisco · Topic: product strategy</sub>
+<sub>Company: Cisco · Topic: product strategy</sub>
 
 ### Is it advisable for Google to purchase iRobot?
 
@@ -1078,7 +1078,7 @@ Google could benefit from acquiring iRobot by leveraging its robotics expertise 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-irobot-acquisition-advisable/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### JioMart PM: How Would You Launch Drone Delivery?
 
@@ -1086,7 +1086,7 @@ I would start by conducting a feasibility study focused on technical, regulatory
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-drone-delivery-strategy/)
 
-<sub>Asked at: Reliance Retail · Topic: product strategy</sub>
+<sub>Company: Reliance Retail · Topic: product strategy</sub>
 
 ### JPMorgan PM: OKRs and Strategy for a DevSecOps Platform
 
@@ -1094,7 +1094,7 @@ I would define clear OKRs such as reducing deployment times by 30% and achieving
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/project-manager-okrs-devsecops/)
 
-<sub>Asked at: JP Morgan Chase · Topic: product strategy</sub>
+<sub>Company: JP Morgan Chase · Topic: product strategy</sub>
 
 ### Launch a Product Recommendation Carousel on Amazon
 
@@ -1102,7 +1102,7 @@ Start by researching user needs and analyzing data to define goals for the produ
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-recommendation-carousel-strategy/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### Launch a Standalone Amazon Restaurants Delivery App
 
@@ -1110,7 +1110,7 @@ To launch a standalone Amazon Restaurants Delivery App, I would define the targe
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/food-delivery-app-strategy-amazon/)
 
-<sub>Asked at: Amazon · Topic: product strategy</sub>
+<sub>Company: Amazon · Topic: product strategy</sub>
 
 ### New Walmart Fulfillment Center: Which Products to Stock?
 
@@ -1118,7 +1118,7 @@ I would focus on stocking high-demand staples like groceries, household essentia
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/walmart-fulfillment-center-product-selection/)
 
-<sub>Asked at: Walmart Labs · Topic: product strategy</sub>
+<sub>Company: Walmart Labs · Topic: product strategy</sub>
 
 ### PM for Your Favorite Product: Next Year's Strategy
 
@@ -1126,7 +1126,7 @@ As PM for my favorite product, I’d analyze user feedback, identify market tren
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-strategy-miro/)
 
-<sub>Asked at: Miro · Topic: product strategy</sub>
+<sub>Company: Miro · Topic: product strategy</sub>
 
 ### Product Strategy for Building From Scratch
 
@@ -1134,7 +1134,7 @@ A strong product strategy for building from scratch starts with deep customer an
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-strategy-ground-up-development/)
 
-<sub>Asked at: Airbnb, Square · Topic: product strategy</sub>
+<sub>Company: Airbnb, Square · Topic: product strategy</sub>
 
 ### Propose a strategy for Spotify
 
@@ -1142,7 +1142,7 @@ I would propose a dual strategy for Spotify: first, deepen user engagement throu
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/spotify-product-strategy-proposal/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product strategy</sub>
+<sub>Company: Meta (Facebook) · Topic: product strategy</sub>
 
 ### Should Airbnb Enter the Furniture Market?
 
@@ -1150,7 +1150,7 @@ Airbnb should proceed only if they identify a clear strategic advantage and syne
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/airbnb-furniture-market-strategy/)
 
-<sub>Asked at: LinkedIn · Topic: product strategy</sub>
+<sub>Company: LinkedIn · Topic: product strategy</sub>
 
 ### Should Amazon Keep or Kill Prime Video?
 
@@ -1158,7 +1158,7 @@ I would retain Amazon Prime Video, as it strengthens Prime membership value, dri
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/retain-or-eliminate-amazon-video-service/)
 
-<sub>Asked at: Amazon · Topic: product strategy</sub>
+<sub>Company: Amazon · Topic: product strategy</sub>
 
 ### Should Amazon venture into the food delivery sector?
 
@@ -1166,7 +1166,7 @@ Amazon should consider entering the food delivery sector, leveraging its logisti
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/amazon-food-delivery-strategy/)
 
-<sub>Asked at: Amazon · Topic: product strategy</sub>
+<sub>Company: Amazon · Topic: product strategy</sub>
 
 ### Should Apple Enter the Modular Phone Market?
 
@@ -1174,7 +1174,7 @@ Apple should be cautious about entering the modular phone market, as it could co
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/apple-modular-phone-market-strategy/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### Should Apple Make the iPhone a Subscription?
 
@@ -1182,7 +1182,7 @@ Apple should cautiously explore a subscription-based iPhone model by piloting it
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/apple-iphone-subscription-model/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### Should Capital One Keep Investing in Emerging Markets?
 
@@ -1190,7 +1190,7 @@ Capital One should continue investing in emerging markets if its strategy priori
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/capital-one-emerging-markets-investment/)
 
-<sub>Asked at: Capital One · Topic: product strategy</sub>
+<sub>Company: Capital One · Topic: product strategy</sub>
 
 ### Should Facebook merge its messaging applications?
 
@@ -1198,7 +1198,7 @@ Merging Facebook's messaging applications could streamline user experience and r
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-messaging-apps-merge/)
 
-<sub>Asked at: Meta (Facebook), Google · Topic: product strategy</sub>
+<sub>Company: Meta (Facebook), Google · Topic: product strategy</sub>
 
 ### Should Google Build a Hotel Product on Google Assistant?
 
@@ -1206,7 +1206,7 @@ Google should explore a hotel-focused product with Google Assistant, as it could
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-assistant-hotel-product-strategy/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### Should Google Build Self-Driving Rides for Kids Under 16?
 
@@ -1214,7 +1214,7 @@ I would not recommend Google launch a self-driving ride service for kids under 1
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-uber-app-self-driving-cars/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### Should Google Build Wi-Fi Quality Ratings for Places?
 
@@ -1222,7 +1222,7 @@ Google should consider building Wi-Fi quality ratings if user research shows str
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/wi-fi-quality-assessment-feature/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### Should Google create a competitor to Airbnb?
 
@@ -1230,7 +1230,7 @@ Google should carefully consider entering the home-sharing market, leveraging it
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-competitor-to-airbnb/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### Should Google develop a gaming feature for Google Home?
 
@@ -1238,7 +1238,7 @@ Google should consider developing a gaming feature for Google Home, starting wit
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-home-gaming-feature/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### Should Google develop a rival to Slack?
 
@@ -1246,7 +1246,7 @@ Google should focus on enhancing Google Chat and its integration with Workspace 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-rival-slack-product-strategy/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### Should Google enter the alarm clock market?
 
@@ -1254,7 +1254,7 @@ Google should consider entering the alarm clock market only if it can leverage i
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-alarm-clock-market-entry/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### Should Google Enter the Metaverse?
 
@@ -1262,7 +1262,7 @@ Yes, Google should enter the Metaverse by leveraging its strengths in AI, cloud 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-metaverse-product-strategy/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### Should Google enter the ridesharing industry?
 
@@ -1270,15 +1270,15 @@ Google should carefully consider entering the ridesharing industry, leveraging i
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-ridesharing-industry-strategy/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### Should Google establish a new GCP region in Portugal?
 
-Google should consider establishing a new GCP region in Portugal if market analysis shows strong demand, limited latency from existing regions, and a growing local tech ecosystem. Evaluating regulatory requirements, competitive presence, and infrastructure costs will be key to making a strategic decision.
+Not yet. Google already has a cloud region in Madrid, about 500 kilometers from Lisbon, so speed is no reason to build. A region in Portugal makes sense once a law or large customers require data to stay in the country. Until then, I would serve Portugal from Madrid and offer Google hardware in local data centers.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-gcp-region-portugal/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### Should Google Keep Both Chrome OS and Android?
 
@@ -1286,7 +1286,7 @@ Google should continue supporting both Chrome OS and Android OS because they tar
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-chrome-os-android-os-support/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### Should Google Keep Investing in Pixel Phones?
 
@@ -1294,7 +1294,7 @@ Google should continue investing in the Pixel smartphone line, but with a focus 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-pixel-smartphone-investment-strategy/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### Should Google Offer an Ad-Free Search Subscription?
 
@@ -1302,7 +1302,7 @@ Google could offer an ad-free search subscription as a premium option, but it sh
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-subscription-model-search-ads/)
 
-<sub>Asked at: Google Cloud (GCP) · Topic: product strategy</sub>
+<sub>Company: Google Cloud (GCP) · Topic: product strategy</sub>
 
 ### Should Google Put Google Home in Hotel Rooms?
 
@@ -1310,7 +1310,7 @@ Google should consider distributing Google Home devices in hotel rooms as a way 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-home-hotel-guest-strategy/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### Should Google Sell Furniture Online?
 
@@ -1318,7 +1318,7 @@ Google should not directly sell furniture online, as it would divert focus from 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-furniture-online-market/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### Should Instagram Add More Reactions?
 
@@ -1326,7 +1326,7 @@ I would analyze current reaction usage data, conduct user research to identify g
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/instagram-reaction-options-strategy/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product strategy</sub>
+<sub>Company: Meta (Facebook) · Topic: product strategy</sub>
 
 ### Should Instagram Invest in a Verification Badge?
 
@@ -1334,7 +1334,7 @@ I would analyze the core purpose of verification badges, assess their value for 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-strategy-instagram-verification-badge/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product strategy</sub>
+<sub>Company: Meta (Facebook) · Topic: product strategy</sub>
 
 ### Should LinkedIn Build a Feature for Freelancers?
 
@@ -1342,7 +1342,7 @@ I would start by researching the needs of freelancers and contractors, then anal
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/linkedin-product-strategy-freelancers/)
 
-<sub>Asked at: LinkedIn · Topic: product strategy</sub>
+<sub>Company: LinkedIn · Topic: product strategy</sub>
 
 ### Should LinkedIn consider purchasing Discord?
 
@@ -1350,7 +1350,7 @@ LinkedIn should carefully consider acquiring Discord, as it could add real-time 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/linkedin-discord-acquisition-strategy/)
 
-<sub>Asked at: LinkedIn · Topic: product strategy</sub>
+<sub>Company: LinkedIn · Topic: product strategy</sub>
 
 ### Should LinkedIn create a live video feature?
 
@@ -1358,7 +1358,7 @@ LinkedIn should consider a live video feature, as it could boost engagement thro
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/linkedin-live-video-feature/)
 
-<sub>Asked at: LinkedIn · Topic: product strategy</sub>
+<sub>Company: LinkedIn · Topic: product strategy</sub>
 
 ### Should LinkedIn Launch Video Conferencing?
 
@@ -1366,7 +1366,7 @@ LinkedIn should consider launching a video conferencing feature to enhance profe
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/linkedin-video-conferencing-strategy/)
 
-<sub>Asked at: LinkedIn · Topic: product strategy</sub>
+<sub>Company: LinkedIn · Topic: product strategy</sub>
 
 ### Should LinkedIn Localize the Developer Experience?
 
@@ -1374,7 +1374,7 @@ LinkedIn should consider localizing the developer experience to address the uniq
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/linkedin-developer-experience-locales/)
 
-<sub>Asked at: LinkedIn · Topic: product strategy</sub>
+<sub>Company: LinkedIn · Topic: product strategy</sub>
 
 ### Should Microsoft Azure Build a Data Center in Space?
 
@@ -1382,7 +1382,7 @@ Microsoft Azure should not immediately build a data center in space due to high 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/microsoft-azure-space-data-center/)
 
-<sub>Asked at: Microsoft · Topic: product strategy</sub>
+<sub>Company: Microsoft · Topic: product strategy</sub>
 
 ### Should Microsoft modify its pricing strategies?
 
@@ -1390,7 +1390,7 @@ Microsoft should regularly review and adapt its pricing strategies to remain com
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/microsoft-pricing-strategy-modification/)
 
-<sub>Asked at: Microsoft · Topic: product strategy</sub>
+<sub>Company: Microsoft · Topic: product strategy</sub>
 
 ### Should Netflix Launch a Podcast App?
 
@@ -1398,7 +1398,7 @@ Netflix should only consider launching a podcast app if there is clear user dema
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/netflix-podcasting-application-strategy/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product strategy</sub>
+<sub>Company: Meta (Facebook) · Topic: product strategy</sub>
 
 ### Should OpenTable Offer Desk and Office Reservations?
 
@@ -1406,7 +1406,7 @@ Expanding OpenTable to offer desk and office reservations could tap into the gro
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/opentable-desk-reservations-strategy/)
 
-<sub>Asked at: Gusto · Topic: product strategy</sub>
+<sub>Company: Gusto · Topic: product strategy</sub>
 
 ### Should Robinhood Build Separate Apps for Beginners and Pros?
 
@@ -1414,7 +1414,7 @@ Robinhood should focus on a single app that adapts to user experience levels, of
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/robinhood-separate-apps-investors/)
 
-<sub>Asked at: Robinhood · Topic: product strategy</sub>
+<sub>Company: Robinhood · Topic: product strategy</sub>
 
 ### Should Samsung Enter the Game Console Market?
 
@@ -1422,7 +1422,7 @@ Samsung should carefully evaluate entering the gaming console market due to stro
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/samsung-gaming-console-strategy/)
 
-<sub>Asked at: Google, Samsung · Topic: product strategy</sub>
+<sub>Company: Google, Samsung · Topic: product strategy</sub>
 
 ### Should Tesla Autopilot Become a Subscription?
 
@@ -1430,7 +1430,7 @@ I would consider transitioning Tesla's autopilot to a subscription model, as it 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/tesla-autopilot-subscription-model/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### Should Twitter create "Stories"?
 
@@ -1438,7 +1438,7 @@ Twitter should consider introducing a Stories feature, as it could boost user en
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/twitter-stories-product-strategy/)
 
-<sub>Asked at: Twitter · Topic: product strategy</sub>
+<sub>Company: Twitter · Topic: product strategy</sub>
 
 ### Should Uber Accept Cash in Markets That Prefer It?
 
@@ -1446,7 +1446,7 @@ Uber should consider allowing cash payments in markets where digital adoption is
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/cash-acceptance-uber-rides/)
 
-<sub>Asked at: Uber · Topic: product strategy</sub>
+<sub>Company: Uber · Topic: product strategy</sub>
 
 ### Should Uber Enter the E-Scooter Market in San Francisco?
 
@@ -1454,7 +1454,7 @@ Uber should consider entering the e-scooter market in San Francisco, as it align
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/uber-e-scooter-market-strategy/)
 
-<sub>Asked at: Uber · Topic: product strategy</sub>
+<sub>Company: Uber · Topic: product strategy</sub>
 
 ### Should Waymo Show Ads on Its Self-Driving Cars?
 
@@ -1462,7 +1462,7 @@ I would weigh potential ad revenue against impacts on customer experience, brand
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-strategy-waymo-ad-display/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### Size the Market for a Smell-Detection Company
 
@@ -1470,7 +1470,7 @@ I would estimate the market potential by analyzing industries where odor detecti
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/market-potential-odor-detection/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### Slack PM: Redesign the Product for Education
 
@@ -1478,7 +1478,7 @@ To revamp Slack for the education market, I would develop features like classroo
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-strategy-education-market/)
 
-<sub>Asked at: Pinterest · Topic: product strategy</sub>
+<sub>Company: Pinterest · Topic: product strategy</sub>
 
 ### Spending Limits for Virtual Debit Cards: Design and Metrics
 
@@ -1486,7 +1486,7 @@ Key technical elements include a robust transaction processing system, real-time
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/virtual-debit-cards-spending-limits/)
 
-<sub>Asked at: Capital One · Topic: product strategy</sub>
+<sub>Company: Capital One · Topic: product strategy</sub>
 
 ### Spotify PM: How Would You 5x Revenue in Five Years?
 
@@ -1494,7 +1494,7 @@ To 5x Spotify's revenue in five years, I would expand into new global markets, i
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-revenue-boost-strategies/)
 
-<sub>Asked at: DoorDash, Google · Topic: product strategy</sub>
+<sub>Company: DoorDash, Google · Topic: product strategy</sub>
 
 ### Start a cookie business
 
@@ -1502,7 +1502,7 @@ To start a cookie business, I would identify a target market, develop a unique p
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/start-cookie-business-strategy/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### Stock Trading App: Get More Users to Complete a First Trade
 
@@ -1516,7 +1516,7 @@ Develop a tool enabling restaurants to create and fund their own promotions, fue
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/swiggy-promotional-offers-growth-loop/)
 
-<sub>Asked at: Swiggy · Topic: product strategy</sub>
+<sub>Company: Swiggy · Topic: product strategy</sub>
 
 ### Tell Me About a Product You Launched Successfully
 
@@ -1524,7 +1524,7 @@ At my previous company, I led the launch of a mobile budgeting app tailored for 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/successful-product-launch-strategy/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product strategy</sub>
+<sub>Company: Meta (Facebook) · Topic: product strategy</sub>
 
 ### Tell Me About a Time You Solved a Customer Problem
 
@@ -1532,7 +1532,7 @@ I noticed customers struggled with a confusing checkout process, leading to aban
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/customer-challenge-addressing-experience/)
 
-<sub>Asked at: Amazon · Topic: product strategy</sub>
+<sub>Company: Amazon · Topic: product strategy</sub>
 
 ### Tell Me About a Time You Used Data to Solve an Issue
 
@@ -1540,7 +1540,7 @@ I once noticed a drop in user engagement and used analytics to pinpoint the leas
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/data-driven-problem-solving-experience/)
 
-<sub>Asked at: Amazon · Topic: product strategy</sub>
+<sub>Company: Amazon · Topic: product strategy</sub>
 
 ### Tilt Brush PM: How Do You Prioritize Features?
 
@@ -1548,7 +1548,7 @@ I prioritize Tilt Brush features by combining user feedback, business goals, and
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-tiltbrush-prioritization/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### Travel Booking PM: Which Funnel Step Would You Fix First?
 
@@ -1556,7 +1556,7 @@ I would focus first on the Payment Information step, as this is often where user
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-booking-process-optimization/)
 
-<sub>Asked at: HelloFresh · Topic: product strategy</sub>
+<sub>Company: HelloFresh · Topic: product strategy</sub>
 
 ### triple the revenue of Google Photos
 
@@ -1564,7 +1564,7 @@ To triple Google Photos' revenue, introduce premium AI-powered editing and organ
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/triple-revenue-google-photos-strategy/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### Two VIP Clients Want Different Features: What Do You Build?
 
@@ -1572,7 +1572,7 @@ I would evaluate both feature requests against our product strategy, user impact
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-strategy-client-feature-prioritization/)
 
-<sub>Asked at: Fyusion · Topic: product strategy</sub>
+<sub>Company: Fyusion · Topic: product strategy</sub>
 
 ### Uber BizOps: Which Cities to Launch in an Emerging Market?
 
@@ -1580,7 +1580,7 @@ I would evaluate factors such as city population size, income levels, existing t
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/bizops-ride-sharing-city-selection/)
 
-<sub>Asked at: Uber · Topic: product strategy</sub>
+<sub>Company: Uber · Topic: product strategy</sub>
 
 ### Uber Drivers Push Riders to Pay Cash: What Do You Do?
 
@@ -1600,7 +1600,7 @@ I would build a global, free internet access network using advanced satellites a
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-product-strategy-innovation/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### Use Retail Data to Grow Telemedicine Engagement
 
@@ -1608,7 +1608,7 @@ I would leverage retail purchase data to segment users by health interests and p
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/telemedicine-user-engagement-strategy/)
 
-<sub>Asked at: Walmart Labs · Topic: product strategy</sub>
+<sub>Company: Walmart Labs · Topic: product strategy</sub>
 
 ### Walk Us Through a Product You Scoped and Built (Wise)
 
@@ -1616,7 +1616,7 @@ At my previous company, I scoped and led the development of a cross-border payme
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-development-scope-objectives/)
 
-<sub>Asked at: Wise · Topic: product strategy</sub>
+<sub>Company: Wise · Topic: product strategy</sub>
 
 ### WeRize Case: Scale the Agent Network From 5K to 50K
 
@@ -1624,7 +1624,7 @@ To scale WeRize's agent network from 5,000 to 50,000, implement a robust referra
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/expanding-werize-agent-network-strategies/)
 
-<sub>Asked at: WeRize · Topic: product strategy</sub>
+<sub>Company: WeRize · Topic: product strategy</sub>
 
 ### What Are the Biggest Trends in Security?
 
@@ -1632,7 +1632,7 @@ Key trends in security include the rise of zero trust architectures and the use 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/security-sector-trends-google-cloud/)
 
-<sub>Asked at: Google Cloud (GCP) · Topic: product strategy</sub>
+<sub>Company: Google Cloud (GCP) · Topic: product strategy</sub>
 
 ### What are the steps to introduce a product?
 
@@ -1640,15 +1640,15 @@ To introduce a product, start with thorough market research to understand custom
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/introducing-a-new-product-steps/)
 
-<sub>Asked at: Coursera · Topic: product strategy</sub>
+<sub>Company: Coursera · Topic: product strategy</sub>
 
 ### What are the ways PayPal generates revenue?
 
-PayPal generates revenue mainly from transaction fees charged to merchants and users for processing payments. Additional income comes from subscription fees for premium business services and interest earned on funds held in customer accounts. PayPal also profits from its credit and financing products.
+PayPal earns about 90 percent of its revenue from transaction fees, which merchants and some customers pay on each payment. The other 10 percent comes from other services, mainly partnerships, subscriptions and interest on loans and customer balances. In 2025 that was $29.8 billion and $3.4 billion, or $33.2 billion together.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/paypal-revenue-generation-strategies/)
 
-<sub>Asked at: PayPal · Topic: product strategy</sub>
+<sub>Company: PayPal · Topic: product strategy</sub>
 
 ### What Challenges Does Your Favorite Product's Company Face?
 
@@ -1656,7 +1656,7 @@ TikTok faces challenges related to data privacy concerns, regulatory scrutiny, a
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/tiktok-product-challenges-interview/)
 
-<sub>Asked at: TikTok · Topic: product strategy</sub>
+<sub>Company: TikTok · Topic: product strategy</sub>
 
 ### What changes would you suggest to enhance Apple Music?
 
@@ -1664,7 +1664,7 @@ To enhance Apple Music, I would improve the recommendation algorithm by incorpor
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/apple-music-product-strategy-improvements/)
 
-<sub>Asked at: Apple · Topic: product strategy</sub>
+<sub>Company: Apple · Topic: product strategy</sub>
 
 ### What Did You Do After Your Product Launched?
 
@@ -1672,7 +1672,7 @@ After launching the product, I monitored key performance indicators and gathered
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-post-launch-actions/)
 
-<sub>Asked at: Visa · Topic: product strategy</sub>
+<sub>Company: Visa · Topic: product strategy</sub>
 
 ### What do creators feel is lacking on YouTube?
 
@@ -1680,7 +1680,7 @@ Creators often feel YouTube lacks diverse monetization options and more direct s
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/creators-feedback-youtube-product-strategy/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### What Do You Think of LinkedIn's Acquisition of Glint?
 
@@ -1688,7 +1688,7 @@ LinkedIn's acquisition of Glint strengthens its HR solutions by integrating Glin
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/linkedin-glint-acquisition-strategy/)
 
-<sub>Asked at: LinkedIn · Topic: product strategy</sub>
+<sub>Company: LinkedIn · Topic: product strategy</sub>
 
 ### What does the future hold for microwaves?
 
@@ -1696,7 +1696,7 @@ The future of microwaves will involve smarter connectivity, AI-driven cooking cu
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/future-of-microwaves-product-strategy/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### What Drove Amazon Prime's Growth in 2008–2009?
 
@@ -1704,7 +1704,7 @@ Amazon Prime's growth in 2008–2009 was driven by its compelling value proposit
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/amazon-prime-subscriber-growth-factors/)
 
-<sub>Asked at: Amazon, Google · Topic: product strategy</sub>
+<sub>Company: Amazon, Google · Topic: product strategy</sub>
 
 ### What has motivated you to stay at x for five years?
 
@@ -1718,7 +1718,7 @@ If internet speeds were 100 times faster, we’d see instant access to ultra-hig
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/impact-of-faster-internet-speeds/)
 
-<sub>Asked at: Amazon · Topic: product strategy</sub>
+<sub>Company: Amazon · Topic: product strategy</sub>
 
 ### What Is Google Maps For? Opportunities and Challenges
 
@@ -1726,7 +1726,7 @@ Google Maps exists to help users navigate and explore the world by providing acc
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-maps-purpose-opportunities-challenges/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### What is the greatest danger facing YouTube?
 
@@ -1734,7 +1734,7 @@ The greatest danger facing YouTube is the rapid evolution of competing platforms
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/greatest-danger-youtube-product-strategy/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### What is the purpose of Google Maps?
 
@@ -1742,7 +1742,7 @@ The purpose of Google Maps is to help users navigate the world efficiently by pr
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-maps-purpose-product-strategy/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### What Is Your Favorite Product and How Would You Improve It?
 
@@ -1750,7 +1750,7 @@ My favorite product is the Kindle e-reader because it makes reading accessible a
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/favorite-product-choice-improvement/)
 
-<sub>Asked at: eBay, Microsoft, Remitly · Topic: product strategy</sub>
+<sub>Company: eBay, Microsoft, Remitly · Topic: product strategy</sub>
 
 ### What Makes a Good Go-to-Market Strategy?
 
@@ -1758,7 +1758,7 @@ An effective go-to-market strategy involves clearly defining the product’s val
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/effective-go-to-market-strategy/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### What makes Android a strategic asset for Google?
 
@@ -1766,7 +1766,7 @@ Android is a strategic asset for Google because it ensures Google's dominance in
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/android-strategic-asset-google/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### What new product should Google develop next?
 
@@ -1774,7 +1774,7 @@ Google should develop a unified AI-powered project management platform that seam
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-new-product-ideas/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### What Other Revenue Streams Would You Add for Peloton?
 
@@ -1782,7 +1782,7 @@ I would introduce personalized wellness coaching as a premium add-on and expand 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/revenue-strategies-peloton/)
 
-<sub>Asked at: Peloton · Topic: product strategy</sub>
+<sub>Company: Peloton · Topic: product strategy</sub>
 
 ### What should be the next development for DoorDash?
 
@@ -1790,7 +1790,7 @@ DoorDash should develop a subscription-based meal kit delivery service, partneri
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/next-development-doordash-product-strategy/)
 
-<sub>Asked at: DoorDash · Topic: product strategy</sub>
+<sub>Company: DoorDash · Topic: product strategy</sub>
 
 ### What should LinkedIn develop next?
 
@@ -1798,7 +1798,7 @@ LinkedIn should develop a mentorship marketplace that matches users with potenti
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/linkedin-product-strategy-ideas/)
 
-<sub>Asked at: LinkedIn · Topic: product strategy</sub>
+<sub>Company: LinkedIn · Topic: product strategy</sub>
 
 ### What Travel Product Would You Build for Facebook?
 
@@ -1806,7 +1806,7 @@ I would create a Social Travel Planner that lets users collaboratively build iti
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-travel-product-strategy/)
 
-<sub>Asked at: Coinbase · Topic: product strategy</sub>
+<sub>Company: Coinbase · Topic: product strategy</sub>
 
 ### What were the reasons for Sears' failure?
 
@@ -1814,7 +1814,7 @@ Sears failed primarily due to its slow adaptation to changing retail trends and 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/sears-failure-reasons-product-strategy/)
 
-<sub>Asked at: Amazon, Google · Topic: product strategy</sub>
+<sub>Company: Amazon, Google · Topic: product strategy</sub>
 
 ### What would your strategy be for product planning?
 
@@ -1822,7 +1822,7 @@ My product planning strategy starts with deep market research to identify custom
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-planning-strategy-interview/)
 
-<sub>Asked at: Excel Impact · Topic: product strategy</sub>
+<sub>Company: Excel Impact · Topic: product strategy</sub>
 
 ### WhatsApp PM Case: Increase User Engagement
 
@@ -1830,7 +1830,7 @@ To increase WhatsApp user engagement, I would focus on features like group event
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/whatsapp-user-engagement-strategy/)
 
-<sub>Asked at: Truecaller · Topic: product strategy</sub>
+<sub>Company: Truecaller · Topic: product strategy</sub>
 
 ### WhatsApp PM: What Would You Focus On Next Quarter?
 
@@ -1838,7 +1838,7 @@ I would focus on enhancing user privacy controls and improving business messagin
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/whatsapp-product-manager-quarter-focus/)
 
-<sub>Asked at: Meta (Facebook), Google, WhatsApp · Topic: product strategy</sub>
+<sub>Company: Meta (Facebook), Google, WhatsApp · Topic: product strategy</sub>
 
 ### WhatsApp: How Would You Increase User Engagement?
 
@@ -1846,7 +1846,7 @@ To increase user engagement on WhatsApp, I would introduce interactive features 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-user-engagement-whatsapp/)
 
-<sub>Asked at: Truecaller · Topic: product strategy</sub>
+<sub>Company: Truecaller · Topic: product strategy</sub>
 
 ### Which Google Product Would You Discontinue and Why?
 
@@ -1854,7 +1854,7 @@ I would discontinue Google Currents, as it has low adoption and overlaps with mo
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/discontinue-google-product-strategy/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### Which US Dollar Bill Would You Eliminate and Why?
 
@@ -1862,7 +1862,7 @@ I would eliminate the $1 bill and transition to a $1 coin. Coins last much longe
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/eliminate-usd-bill-reasoning/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### Who are the competitors of TikTok?
 
@@ -1870,15 +1870,15 @@ TikTok's main competitors include Instagram Reels, YouTube Shorts, Snapchat, and
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/tiktok-competitors-analysis/)
 
-<sub>Asked at: TikTok · Topic: product strategy</sub>
+<sub>Company: TikTok · Topic: product strategy</sub>
 
 ### Who Is the Target Audience for Amazon Echo?
 
-The target audience for Amazon Echo includes tech-savvy adults and families seeking convenience, smart home integration, and hands-free assistance. It also appeals to older adults who value voice-controlled features for accessibility and daily task management. Amazon primarily targets users interested in connected living and seamless integration with their digital lifestyles.
+The core audience for Amazon Echo is busy households that already shop on Amazon, above all parents whose hands are full while they cook, clean or get children ready. Smart home owners and older people who prefer speaking to typing come next. The common thread is Prime, which now includes Alexa+.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/amazon-echo-target-audience/)
 
-<sub>Asked at: Amazon · Topic: product strategy</sub>
+<sub>Company: Amazon · Topic: product strategy</sub>
 
 ### Why Are Complete Profiles a Competitive Edge for LinkedIn?
 
@@ -1886,7 +1886,7 @@ LinkedIn's competitive edge comes from complete user profiles, which enable bett
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/linkedin-profile-completion-competitive-edge/)
 
-<sub>Asked at: LinkedIn · Topic: product strategy</sub>
+<sub>Company: LinkedIn · Topic: product strategy</sub>
 
 ### Why Did Apple Build the iPhone in the BlackBerry Era?
 
@@ -1894,7 +1894,7 @@ Apple created the iPhone to disrupt the business-focused smartphone market domin
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/apple-iphone-blackberry-demand/)
 
-<sub>Asked at: Palo Alto Networks · Topic: product strategy</sub>
+<sub>Company: Palo Alto Networks · Topic: product strategy</sub>
 
 ### Why Did Facebook Buy Instagram?
 
@@ -1902,7 +1902,7 @@ Facebook acquired Instagram to eliminate a rising competitor, expand its reach a
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-acquisition-instagram-reason/)
 
-<sub>Asked at: LinkedIn · Topic: product strategy</sub>
+<sub>Company: LinkedIn · Topic: product strategy</sub>
 
 ### Why Did Facebook Launch Dating?
 
@@ -1910,7 +1910,7 @@ Facebook introduced its dating feature to boost user engagement and enter the lu
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-dating-feature-reason/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### Why Did Meta Build Meta Pay? Goals and Success Metrics
 
@@ -1918,7 +1918,7 @@ Meta Pay was built to streamline transactions within Meta's ecosystem, boosting 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/meta-pay-product-strategy/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product strategy</sub>
+<sub>Company: Meta (Facebook) · Topic: product strategy</sub>
 
 ### Why Did Strava Add Indoor Workout Tracking?
 
@@ -1926,7 +1926,7 @@ Strava added indoor workout tracking to meet the growing demand for indoor fitne
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/strava-indoor-workout-tracking/)
 
-<sub>Asked at: Strava · Topic: product strategy</sub>
+<sub>Company: Strava · Topic: product strategy</sub>
 
 ### Why Do Complete LinkedIn Profiles Matter?
 
@@ -1934,7 +1934,7 @@ Fully completed LinkedIn profiles boost users' visibility, credibility, and job 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/importance-completing-linkedin-profiles/)
 
-<sub>Asked at: LinkedIn · Topic: product strategy</sub>
+<sub>Company: LinkedIn · Topic: product strategy</sub>
 
 ### Why Do Netflix Series Bingers Retain Worse?
 
@@ -1948,7 +1948,7 @@ First, I would analyze the factors behind the 500% revenue jump to ensure it is 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/supermarket-revenue-increase-strategies/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### Your VP Suggests a Standalone LinkedIn Messenger App
 
@@ -1956,7 +1956,7 @@ I would first analyze user needs and data to assess whether a standalone LinkedI
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-strategy-linkedin-messenger/)
 
-<sub>Asked at: LinkedIn · Topic: product strategy</sub>
+<sub>Company: LinkedIn · Topic: product strategy</sub>
 
 ### YouTube TV Subscriber Pays but Doesn't Watch: What Now?
 
@@ -1964,7 +1964,7 @@ To boost engagement, I would send personalized YouTube TV recommendations and re
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/boost-youtube-tv-engagement-strategies/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### YouTube: Should You Build an AI Idea and Script Tool for Creators?
 
@@ -1972,4 +1972,4 @@ I would assess the need among creators for AI-generated ideas and scripts, valid
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/youtube-content-creator-tool/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>

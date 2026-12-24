@@ -1,8 +1,8 @@
 # Coinbase Interview Questions
 
-Interview questions reported at Coinbase, with short sample answers.
+Interview questions tagged Coinbase in Prepin's question bank, with short sample answers.
 
-**23 questions.** Each has a short answer here; the full page on Prepin has two sample answers and what the interviewer is checking. Browse them all on [Coinbase Interview Questions](https://prepin.ai/questions/company/coinbase/).
+**23 questions.** Each has a short answer here; the full page on Prepin has longer sample answers and what the interviewer is checking. Browse them all on [Coinbase Interview Questions](https://prepin.ai/questions/company/coinbase/).
 
 Practice them out loud with a free AI interviewer: [prepin.ai/ai-mock-interview](https://prepin.ai/ai-mock-interview/)
 
@@ -14,7 +14,7 @@ To build a healthy token trading marketplace, I would focus on ensuring liquidit
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/healthy-market-dynamic-token-trading/)
 
-<sub>Asked at: Coinbase · Topic: product strategy</sub>
+<sub>Company: Coinbase · Topic: product strategy</sub>
 
 ### Coinbase DAU Dropped 10%: How Would You Investigate?
 
@@ -22,7 +22,7 @@ I would start by segmenting users to identify where the DAU drop is most pronoun
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/coinbase-product-manager-dau-decrease/)
 
-<sub>Asked at: Coinbase · Topic: execution</sub>
+<sub>Company: Coinbase · Topic: execution</sub>
 
 ### Coinbase Net Income Fell 10%: How Would You Respond?
 
@@ -30,7 +30,7 @@ First, I would analyze the main drivers behind the 10% net income drop, such as 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/coinbase-net-income-decrease-response/)
 
-<sub>Asked at: Coinbase · Topic: analytical</sub>
+<sub>Company: Coinbase · Topic: analytical</sub>
 
 ### Coinbase PM: How Would You Add New Tokens?
 
@@ -38,7 +38,7 @@ I would prioritize tokens based on market demand and user interest, then evaluat
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-coinbase-token-integration/)
 
-<sub>Asked at: Coinbase · Topic: product strategy</sub>
+<sub>Company: Coinbase · Topic: product strategy</sub>
 
 ### Create a social cryptocurrency bank
 
@@ -46,7 +46,7 @@ A social cryptocurrency bank combines traditional banking and crypto services wi
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/social-cryptocurrency-bank-design/)
 
-<sub>Asked at: Coinbase · Topic: product design</sub>
+<sub>Company: Coinbase · Topic: product design</sub>
 
 ### Design a Personalized Experience for Paytm
 
@@ -54,15 +54,15 @@ To design a personalized experience for Paytm, segment users by demographics and
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/customized-user-experience-paytm/)
 
-<sub>Asked at: Coinbase · Topic: product design</sub>
+<sub>Company: Coinbase · Topic: product design</sub>
 
 ### Design Price Alert Notifications for Coinbase
 
-I would design a customizable price alert system where users set specific price or percentage change thresholds for each cryptocurrency. Notifications would be timely, actionable, and consolidated to prevent overload. Users could manage alert frequency and delivery channels, ensuring a user-friendly experience across all Coinbase platforms.
+Users choose a coin, a price or a percentage, and how they want to be told. The alert fires once when the price crosses the line. It becomes active again only after the price has clearly moved back, so a nervous market does not send twenty messages. The message states a fact and never tells people to buy.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/coinbase-price-alert-notifications/)
 
-<sub>Asked at: Coinbase · Topic: execution</sub>
+<sub>Company: Coinbase · Topic: execution</sub>
 
 ### Explain like I'm five: Prime numbers
 
@@ -70,7 +70,7 @@ When I explain prime numbers to a five-year-old, I say they're like special numb
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/prime-numbers-explained-simply/)
 
-<sub>Asked at: Coinbase · Topic: behavioral</sub>
+<sub>Company: Coinbase · Topic: behavioral</sub>
 
 ### How Do You Evaluate an Engineering Manager?
 
@@ -78,7 +78,7 @@ I evaluate an engineering manager by looking at their team's project delivery, q
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/engineering-manager-performance-evaluation/)
 
-<sub>Asked at: Coinbase · Topic: behavioral</sub>
+<sub>Company: Coinbase · Topic: behavioral</sub>
 
 ### How Long to Send a Signal From One Computer to All Others?
 
@@ -86,7 +86,7 @@ The duration to transmit a signal from one computer to all others depends on net
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/signal-transmission-duration-computers/)
 
-<sub>Asked at: Coinbase, Intuit · Topic: system design</sub>
+<sub>Company: Coinbase, Intuit · Topic: system design</sub>
 
 ### How Would You Add Social Features to Coinbase?
 
@@ -94,7 +94,7 @@ I would add social features like in-app discussion forums and a news feed, enabl
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/social-features-coinbase-platform/)
 
-<sub>Asked at: Coinbase · Topic: product design</sub>
+<sub>Company: Coinbase · Topic: product design</sub>
 
 ### How Would You Improve Twitter Spaces?
 
@@ -102,7 +102,7 @@ I would enhance Twitter Spaces by introducing advanced moderation tools and real
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/twitter-space-project-enhancements/)
 
-<sub>Asked at: Coinbase · Topic: product design</sub>
+<sub>Company: Coinbase · Topic: product design</sub>
 
 ### PM for Facebook Reactions: How Would You Improve It?
 
@@ -110,7 +110,7 @@ To improve Facebook Reactions, I would expand the set of available reactions bas
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-reactions-product-enhancement/)
 
-<sub>Asked at: Coinbase · Topic: product design</sub>
+<sub>Company: Coinbase · Topic: product design</sub>
 
 ### Redesign the Coinbase App for 10x More Cryptocurrencies
 
@@ -118,7 +118,7 @@ I would redesign the Coinbase App by introducing advanced search and filtering o
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/coinbase-app-design-modifications/)
 
-<sub>Asked at: Coinbase · Topic: product design</sub>
+<sub>Company: Coinbase · Topic: product design</sub>
 
 ### Set a Goal for Facebook Reactions and Measure It
 
@@ -126,7 +126,7 @@ To set a goal for Facebook reactions, I’d analyze historical data to establish
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/goal-setting-fb-reactions-assessment/)
 
-<sub>Asked at: Coinbase, Meta (Facebook) · Topic: analytical</sub>
+<sub>Company: Coinbase, Meta (Facebook) · Topic: analytical</sub>
 
 ### Share details about the project you are most proud of
 
@@ -134,7 +134,7 @@ I am most proud of leading a team to develop an internal communication platform 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/most-proud-project-details/)
 
-<sub>Asked at: Amazon, AWS, Coinbase</sub>
+<sub>Company: Amazon, AWS, Coinbase</sub>
 
 ### Should Facebook Add a Seventh Reaction?
 
@@ -142,7 +142,7 @@ To assess the need for a seventh reaction, analyze user feedback, engagement dat
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-seventh-reaction-assessment/)
 
-<sub>Asked at: Coinbase · Topic: execution</sub>
+<sub>Company: Coinbase · Topic: execution</sub>
 
 ### Tell Me About a Time You Failed as a People Manager
 
@@ -150,7 +150,7 @@ I once failed to address a growing conflict between two team members, hoping it 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-failure-people-manager/)
 
-<sub>Asked at: Coinbase, Meta (Facebook) · Topic: behavioral</sub>
+<sub>Company: Coinbase, Meta (Facebook) · Topic: behavioral</sub>
 
 ### The Biggest Organizational Challenge You've Faced
 
@@ -158,7 +158,7 @@ At my previous company, we faced a major challenge with cross-team miscommunicat
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/organizational-challenges-addressing/)
 
-<sub>Asked at: Coinbase · Topic: behavioral</sub>
+<sub>Company: Coinbase · Topic: behavioral</sub>
 
 ### Three Favorite Apps: How Would You Improve One?
 
@@ -166,7 +166,7 @@ My three favorite apps are Notion for its versatility, Spotify for music discove
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/favorite-apps-enhancement-strategies/)
 
-<sub>Asked at: Coinbase, Stripe · Topic: program sense</sub>
+<sub>Company: Coinbase, Stripe · Topic: program sense</sub>
 
 ### Three Most Effective Apps and Why
 
@@ -174,7 +174,7 @@ The three most effective apps I use are Notion for its powerful organization and
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/effective-apps-product-design/)
 
-<sub>Asked at: Coinbase · Topic: product design</sub>
+<sub>Company: Coinbase · Topic: product design</sub>
 
 ### What is the objective of Airbnb hosts?
 
@@ -182,7 +182,7 @@ The main objective of Airbnb hosts is to maximize their income by achieving high
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/airbnb-host-objectives/)
 
-<sub>Asked at: Coinbase · Topic: execution</sub>
+<sub>Company: Coinbase · Topic: execution</sub>
 
 ### What Travel Product Would You Build for Facebook?
 
@@ -190,4 +190,4 @@ I would create a Social Travel Planner that lets users collaboratively build iti
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-travel-product-strategy/)
 
-<sub>Asked at: Coinbase · Topic: product strategy</sub>
+<sub>Company: Coinbase · Topic: product strategy</sub>

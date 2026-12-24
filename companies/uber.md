@@ -1,8 +1,8 @@
 # Uber Interview Questions
 
-Interview questions reported at Uber, with short sample answers.
+Interview questions tagged Uber in Prepin's question bank, with short sample answers.
 
-**52 questions.** Each has a short answer here; the full page on Prepin has two sample answers and what the interviewer is checking. Browse them all on [Uber Interview Questions](https://prepin.ai/questions/company/uber/).
+**52 questions.** Each has a short answer here; the full page on Prepin has longer sample answers and what the interviewer is checking. Browse them all on [Uber Interview Questions](https://prepin.ai/questions/company/uber/).
 
 Practice them out loud with a free AI interviewer: [prepin.ai/ai-mock-interview](https://prepin.ai/ai-mock-interview/)
 
@@ -14,7 +14,7 @@ To solve the 0/1 Knapsack Problem, use dynamic programming to build a table of o
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/knapsack-problem-maximize-value/)
 
-<sub>Asked at: Uber · Topic: algorithms</sub>
+<sub>Company: Uber · Topic: algorithms</sub>
 
 ### A Time You Failed to Sell an Idea to Leadership
 
@@ -22,7 +22,7 @@ I once proposed a new workflow automation to leadership, but I failed to address
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-idea-presentation-failure/)
 
-<sub>Asked at: Uber · Topic: behavioral</sub>
+<sub>Company: Uber · Topic: behavioral</sub>
 
 ### A Time You Improved a Process's Efficiency (Meta)
 
@@ -30,7 +30,7 @@ I identified a bottleneck in our team's code review process that delayed release
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/process-improvement-efficiency-productivity/)
 
-<sub>Asked at: Meta (Facebook), Uber · Topic: program sense</sub>
+<sub>Company: Meta (Facebook), Uber · Topic: program sense</sub>
 
 ### A Time You Simplified a Complex Problem for Other Teams
 
@@ -38,7 +38,7 @@ As a project manager, I led a cross-functional team to launch a new software too
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-simplifying-complex-issues/)
 
-<sub>Asked at: Amazon, Uber · Topic: behavioral</sub>
+<sub>Company: Amazon, Uber · Topic: behavioral</sub>
 
 ### Build a Strategy to Grow Uber's User Base
 
@@ -46,7 +46,7 @@ I would start by analyzing Uber's current user segments and identifying under-se
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/increase-uber-user-base-strategy/)
 
-<sub>Asked at: Uber</sub>
+<sub>Company: Uber</sub>
 
 ### Create a JavaScript Promise.all() function
 
@@ -54,7 +54,7 @@ To implement Promise.all, create a function that takes an array of promises and 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/javascript-promise-all-function/)
 
-<sub>Asked at: Flatiron Health, Uber · Topic: algorithms</sub>
+<sub>Company: Flatiron Health, Uber · Topic: algorithms</sub>
 
 ### Create Uber
 
@@ -62,7 +62,7 @@ To design Uber, break the system into core components: user interface for riders
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/create-uber-system-design/)
 
-<sub>Asked at: Uber · Topic: system design</sub>
+<sub>Company: Uber · Topic: system design</sub>
 
 ### Describe cross-entropy
 
@@ -70,7 +70,7 @@ Cross-entropy measures the difference between two probability distributions, typ
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/cross-entropy-concept-explained/)
 
-<sub>Asked at: Uber · Topic: concept</sub>
+<sub>Company: Uber · Topic: concept</sub>
 
 ### Describe Mask R-CNN
 
@@ -78,7 +78,7 @@ Mask R-CNN is a deep learning framework for object detection and instance segmen
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/mask-r-cnn-overview/)
 
-<sub>Asked at: Uber · Topic: concept</sub>
+<sub>Company: Uber · Topic: concept</sub>
 
 ### Describe semantic segmentation
 
@@ -86,7 +86,7 @@ Semantic segmentation is a computer vision technique that assigns a class label 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/semantic-segmentation-explained/)
 
-<sub>Asked at: Uber · Topic: concept</sub>
+<sub>Company: Uber · Topic: concept</sub>
 
 ### Design a Touchscreen Table for a Restaurant
 
@@ -94,7 +94,7 @@ Design a touchscreen table using durable, waterproof materials with an intuitive
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/touchscreen-table-restaurant-design/)
 
-<sub>Asked at: Microsoft, Uber · Topic: product design</sub>
+<sub>Company: Microsoft, Uber · Topic: product design</sub>
 
 ### Design a Truck Tracking System
 
@@ -102,7 +102,7 @@ Implement a scalable truck tracking system with GPS devices for real-time data, 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/truck-tracking-system-driver-status/)
 
-<sub>Asked at: Uber</sub>
+<sub>Company: Uber</sub>
 
 ### Estimate Monthly E-Scooter Rides in San Francisco
 
@@ -110,7 +110,7 @@ Estimating monthly e-scooter rides in San Francisco, I would start with the city
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/monthly-ride-count-e-scooter-san-francisco/)
 
-<sub>Asked at: Uber · Topic: estimation</sub>
+<sub>Company: Uber · Topic: estimation</sub>
 
 ### Estimate the US Food Delivery Market Size
 
@@ -118,7 +118,7 @@ The US food delivery market is valued at around $26 billion as of 2020, with maj
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/food-delivery-market-size-us/)
 
-<sub>Asked at: Uber</sub>
+<sub>Company: Uber</sub>
 
 ### Estimate Uber Eats Deliveries per Day
 
@@ -126,7 +126,7 @@ While Uber Eats does not publish exact figures, industry estimates suggest that 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/daily-deliveries-uber-eats/)
 
-<sub>Asked at: Uber</sub>
+<sub>Company: Uber</sub>
 
 ### How Has Data Changed Your Opinion or Decision?
 
@@ -134,7 +134,7 @@ I once advocated for a new product feature based on intuition, but after analyzi
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/data-driven-decision-making/)
 
-<sub>Asked at: Amazon, Uber</sub>
+<sub>Company: Amazon, Uber</sub>
 
 ### How would you describe your approach to leadership?
 
@@ -142,7 +142,7 @@ My leadership style is collaborative and empowering. I encourage open communicat
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/leadership-approach-interview-question/)
 
-<sub>Asked at: Meta (Facebook), Google, LexisNexis, TikTok, Uber, Taxflix</sub>
+<sub>Company: Meta (Facebook), Google, LexisNexis, TikTok, Uber, Taxflix</sub>
 
 ### How Would You Improve the Uber App?
 
@@ -150,15 +150,15 @@ I would enhance the Uber app by improving real-time driver tracking accuracy and
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/uber-app-enhancements-analysis/)
 
-<sub>Asked at: Uber · Topic: product design</sub>
+<sub>Company: Uber · Topic: product design</sub>
 
 ### How Would You Integrate Uber Eats Into the Uber App?
 
-Integrate Uber Eats into the main Uber app by adding a dedicated Eats tab or a unified home screen with clear options for rides and food. Ensure seamless navigation, shared user profiles, and cross-service features like ordering food during a ride. Prioritize a clean interface to avoid user confusion.
+I would give Eats its own tab in the Uber app, with one account, one wallet and one membership for both services. Rides stay on the first screen. Food appears there only at a moment when it helps, such as the ride home in the evening. The goal is riders who also order, without making a ride slower to book.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/uber-eats-integration-product-design/)
 
-<sub>Asked at: Uber · Topic: product design</sub>
+<sub>Company: Uber · Topic: product design</sub>
 
 ### How Would You Measure Uber Marketplace Performance?
 
@@ -166,15 +166,15 @@ I would evaluate Uber Marketplace performance for UberX by analyzing key metrics
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/evaluate-uber-marketplace-performance/)
 
-<sub>Asked at: Uber · Topic: analytical</sub>
+<sub>Company: Uber · Topic: analytical</sub>
 
 ### How Would You Reduce Cancellations on Uber?
 
-To reduce cancellations on Uber, I would improve ETA accuracy by leveraging real-time traffic data and introduce a short-term price-lock feature during surge pricing. These strategies address common pain points like long wait times and unexpected fare changes, making users less likely to cancel rides.
+I would split cancellations by who cancels and when, because each group needs its own fix. The first target is riders who cancel after a driver accepted: the wait grows, or the car does not move. I would promise only pickup times we can keep and replace a driver who is not coming before the rider gives up.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/lowering-uber-cancellations-strategies/)
 
-<sub>Asked at: Uber · Topic: product design</sub>
+<sub>Company: Uber · Topic: product design</sub>
 
 ### Improve Uber Pickups at Events With 10,000+ People
 
@@ -182,7 +182,7 @@ I would implement designated Uber pickup and drop-off zones near the event, supp
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/uber-pickup-dropoff-strategies-events/)
 
-<sub>Asked at: Uber · Topic: program sense</sub>
+<sub>Company: Uber · Topic: program sense</sub>
 
 ### Metrics for Improvements to Uber's Referral Program
 
@@ -190,7 +190,7 @@ To assess improvements to Uber's referral program, I would track metrics like su
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/metrics-assess-uber-referral-system/)
 
-<sub>Asked at: Uber</sub>
+<sub>Company: Uber</sub>
 
 ### Please share some information about yourself
 
@@ -198,7 +198,7 @@ I am a software engineer with five years of experience building scalable web app
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-interview-self-introduction/)
 
-<sub>Asked at: Apple, Capital One, DoorDash, Meta (Facebook), Google, LinkedIn, Microsoft, Salesforce, Service Now, Uber, Visa · Topic: behavioral</sub>
+<sub>Company: Apple, Capital One, DoorDash, Meta (Facebook), Google, LinkedIn, Microsoft, Salesforce, Service Now, Uber, Visa · Topic: behavioral</sub>
 
 ### Share your experience with machine learning
 
@@ -206,7 +206,7 @@ I developed a recommendation system using collaborative filtering and neural net
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/machine-learning-experience-interview/)
 
-<sub>Asked at: Amazon, Meta (Facebook), LinkedIn, Uber · Topic: behavioral</sub>
+<sub>Company: Amazon, Meta (Facebook), LinkedIn, Uber · Topic: behavioral</sub>
 
 ### Should Uber Accept Cash in Markets That Prefer It?
 
@@ -214,15 +214,15 @@ Uber should consider allowing cash payments in markets where digital adoption is
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/cash-acceptance-uber-rides/)
 
-<sub>Asked at: Uber · Topic: product strategy</sub>
+<sub>Company: Uber · Topic: product strategy</sub>
 
 ### Should Uber Eats Be a Separate App From Uber Rides?
 
-Uber Eats should remain integrated with Uber Rides to maximize cross-selling opportunities and simplify the user experience. However, if user feedback or operational data shows that app complexity is hurting engagement, a separate app could allow for more focused features and branding. The decision should be data-driven and aligned with business goals.
+Do both, as Uber does: keep a separate Uber Eats app for people who order food often, and offer Eats inside the main Uber app for riders who have not tried it. Uber began embedding Eats in its main app in 2019. The choice depends on how often people order and how much the two audiences overlap.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/uber-eats-separate-app-debate/)
 
-<sub>Asked at: Meta (Facebook), Uber · Topic: execution</sub>
+<sub>Company: Meta (Facebook), Uber · Topic: execution</sub>
 
 ### Should Uber Enter the E-Scooter Market in San Francisco?
 
@@ -230,7 +230,7 @@ Uber should consider entering the e-scooter market in San Francisco, as it align
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/uber-e-scooter-market-strategy/)
 
-<sub>Asked at: Uber · Topic: product strategy</sub>
+<sub>Company: Uber · Topic: product strategy</sub>
 
 ### Tell Me About a Conflict With Your Manager (Amazon)
 
@@ -238,7 +238,7 @@ I once disagreed with my manager about the timeline for a product launch. I gath
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-conflict-with-manager/)
 
-<sub>Asked at: Amazon, Google, Uber, Gameberry Labs · Topic: behavioral</sub>
+<sub>Company: Amazon, Google, Uber, Gameberry Labs · Topic: behavioral</sub>
 
 ### Transform a matrix into a quad tree
 
@@ -246,7 +246,7 @@ To transform a matrix into a quad tree, use divide and conquer to recursively sp
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/transform-matrix-quad-tree/)
 
-<sub>Asked at: Uber · Topic: algorithms</sub>
+<sub>Company: Uber · Topic: algorithms</sub>
 
 ### Transform the airport experience
 
@@ -254,7 +254,7 @@ To transform the airport experience, I would focus on streamlining check-in and 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/transforming-airport-experience/)
 
-<sub>Asked at: Meta (Facebook), Google, Uber · Topic: product design</sub>
+<sub>Company: Meta (Facebook), Google, Uber · Topic: product design</sub>
 
 ### Uber BizOps: Which Cities to Launch in an Emerging Market?
 
@@ -262,15 +262,15 @@ I would evaluate factors such as city population size, income levels, existing t
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/bizops-ride-sharing-city-selection/)
 
-<sub>Asked at: Uber · Topic: product strategy</sub>
+<sub>Company: Uber · Topic: product strategy</sub>
 
 ### Uber Eats PM: Build a Feature to Raise Order Value
 
-I would introduce a smart bundle feature that suggests relevant add-ons or meal combos at checkout, tailored to each user's preferences and past orders. This encourages customers to add more items by offering value and personalization, increasing the average order value while maintaining a seamless user experience.
+I would add "Complete the meal" to the cart: two or three dishes from the same restaurant that people often order with their choice. One more dish raises the order value without a second delivery. I would judge it by spending per customer and month, because a bigger order is worth little if people order less often.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-uber-eats-order-value/)
 
-<sub>Asked at: Uber · Topic: product design</sub>
+<sub>Company: Uber · Topic: product design</sub>
 
 ### Uber Freight Before Launch: How Would You Validate It?
 
@@ -278,7 +278,7 @@ I would start by conducting market research and competitor analysis, then develo
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/project-management-viability-assessment/)
 
-<sub>Asked at: Uber · Topic: analytical</sub>
+<sub>Company: Uber · Topic: analytical</sub>
 
 ### Uber Rides for Kids Aged 8–12 in India: What to Consider
 
@@ -286,7 +286,7 @@ Prioritize parental management by allowing parents to book and track rides for t
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/uber-ride-services-for-children/)
 
-<sub>Asked at: Uber · Topic: product design</sub>
+<sub>Company: Uber · Topic: product design</sub>
 
 ### Uber: Improve Travel To and From Major Events
 
@@ -294,7 +294,7 @@ I would create a dedicated event travel feature with real-time ride coordination
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/event-travel-experience-improvement/)
 
-<sub>Asked at: Uber · Topic: product design</sub>
+<sub>Company: Uber · Topic: product design</sub>
 
 ### UberPool PM: How Would You Increase Its Value?
 
@@ -302,7 +302,7 @@ To enhance UberPool's value, I would improve the rider-matching algorithm to min
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/uberpool-product-manager-strategies/)
 
-<sub>Asked at: Uber · Topic: product design</sub>
+<sub>Company: Uber · Topic: product design</sub>
 
 ### What are the drawbacks of display ads?
 
@@ -310,7 +310,7 @@ Display ads are often ignored by users, leading to low engagement and click-thro
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/drawbacks-of-display-ads/)
 
-<sub>Asked at: Uber</sub>
+<sub>Company: Uber</sub>
 
 ### What changes would you make to enhance Uber Eats?
 
@@ -318,7 +318,7 @@ I would enhance Uber Eats by improving order tracking to show real-time updates 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/uber-eats-enhancement-ideas/)
 
-<sub>Asked at: Uber</sub>
+<sub>Company: Uber</sub>
 
 ### What does it mean to be a full-stack developer?
 
@@ -326,7 +326,7 @@ A full-stack developer is proficient in both frontend and backend development, h
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/full-stack-developer-meaning/)
 
-<sub>Asked at: Apple, Uber</sub>
+<sub>Company: Apple, Uber</sub>
 
 ### What Happens When You Enter a URL in Your Browser?
 
@@ -334,7 +334,7 @@ When you enter a URL in your browser and press Enter, the browser parses the URL
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/url-input-browser-process/)
 
-<sub>Asked at: Google, Uber</sub>
+<sub>Company: Google, Uber</sub>
 
 ### What Happens When You Request an Uber Ride?
 
@@ -342,7 +342,7 @@ When you request a ride on Uber, the app sends your pickup and destination to th
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/uber-ride-request-process/)
 
-<sub>Asked at: Uber · Topic: technical</sub>
+<sub>Company: Uber · Topic: technical</sub>
 
 ### What impact did COVID-19 have on Uber?
 
@@ -350,7 +350,7 @@ COVID-19 led to a major drop in Uber’s ride-sharing demand due to lockdowns, c
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/covid-19-impact-on-uber/)
 
-<sub>Asked at: Uber</sub>
+<sub>Company: Uber</sub>
 
 ### What is the monthly number of rides taken on Uber?
 
@@ -358,7 +358,7 @@ Uber facilitated about 7 billion rides globally in 2020, averaging around 580 mi
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/uber-monthly-rides-statistics/)
 
-<sub>Asked at: Uber</sub>
+<sub>Company: Uber</sub>
 
 ### What method do you use to prioritize?
 
@@ -366,7 +366,7 @@ I prioritize by assessing urgency and impact, often using the Eisenhower Matrix 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/prioritization-methods-interview-question/)
 
-<sub>Asked at: Amazon, Asana, Blend, Google, Google Cloud (GCP), JP Morgan Chase, Lightbox, Uber, Gladly · Topic: behavioral</sub>
+<sub>Company: Amazon, Asana, Blend, Google, Google Cloud (GCP), JP Morgan Chase, Lightbox, Uber, Gladly · Topic: behavioral</sub>
 
 ### What methods does Uber Eats use to measure its success?
 
@@ -374,7 +374,7 @@ Uber Eats measures its success using key metrics such as active users, order fre
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/uber-eats-success-measurement-methods/)
 
-<sub>Asked at: Uber</sub>
+<sub>Company: Uber</sub>
 
 ### Which Product You Led Are You Most Proud Of?
 
@@ -382,7 +382,7 @@ I am most proud of leading the launch of our new ride-sharing feature, which inc
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-director-proud-achievements/)
 
-<sub>Asked at: Amazon, Cruise, Meta (Facebook), MasterClass, Uber · Topic: behavioral</sub>
+<sub>Company: Amazon, Cruise, Meta (Facebook), MasterClass, Uber · Topic: behavioral</sub>
 
 ### Which project are you the most proud of?
 
@@ -390,7 +390,7 @@ I am most proud of leading a team to automate our quality control system, which 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-proudest-projects-interview/)
 
-<sub>Asked at: Amazon, Atlassian, Dropbox, Uber, Gordian Software · Topic: behavioral</sub>
+<sub>Company: Amazon, Atlassian, Dropbox, Uber, Gordian Software · Topic: behavioral</sub>
 
 ### Which Uber Feature Has Unrealized Potential?
 
@@ -398,7 +398,7 @@ Uber Pool holds significant unrealized potential, as shared rides could greatly 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/uber-feature-potential-product-design/)
 
-<sub>Asked at: Uber · Topic: product design</sub>
+<sub>Company: Uber · Topic: product design</sub>
 
 ### Why Prime Minister?
 
@@ -406,7 +406,7 @@ I want to be a product manager because I love connecting user needs with busines
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-interview-why-prime-minister/)
 
-<sub>Asked at: Asana, Duolingo, Meta (Facebook), Google, Klarna, LinkedIn, Microsoft, TikTok, Uber, Gladly · Topic: behavioral</sub>
+<sub>Company: Asana, Duolingo, Meta (Facebook), Google, Klarna, LinkedIn, Microsoft, TikTok, Uber, Gladly · Topic: behavioral</sub>
 
 ### Your Favorite Fitness Product Loses Users After 3 Months
 
@@ -414,7 +414,7 @@ My favorite fitness product is Strava, as it motivates me through social feature
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/preferred-fitness-product-user-engagement/)
 
-<sub>Asked at: Uber · Topic: execution</sub>
+<sub>Company: Uber · Topic: execution</sub>
 
 ### Zepto PM: Increase Average Order Value
 
@@ -422,4 +422,4 @@ To increase average order value at Zepto, I would analyze user purchase data, im
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-average-order-value-strategy/)
 
-<sub>Asked at: Uber</sub>
+<sub>Company: Uber</sub>

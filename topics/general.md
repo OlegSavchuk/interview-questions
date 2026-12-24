@@ -2,7 +2,7 @@
 
 Questions that span several areas: career, motivation, culture fit and role-specific questions.
 
-**670 questions.** Each has a short answer here; the full page on Prepin has two sample answers and what the interviewer is checking. Browse them all on [General Interview Questions](https://prepin.ai/questions/).
+**670 questions.** Each has a short answer here; the full page on Prepin has longer sample answers and what the interviewer is checking. Browse them all on [General Interview Questions](https://prepin.ai/questions/).
 
 Practice them out loud with a free AI interviewer: [prepin.ai/ai-mock-interview](https://prepin.ai/ai-mock-interview/)
 
@@ -14,11 +14,11 @@ A 33 percent drop in conversion rate at 23andMe could result from factors like i
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/23andme-conversion-rate-decline/)
 
-<sub>Asked at: 23andMe</sub>
+<sub>Company: 23andMe</sub>
 
 ### 3 Partition Problem
 
-To solve the 3 Partition Problem, first check if the array sum is divisible by three. Use dynamic programming with memoization or a 3D dp array to efficiently determine if the array can be split into three subsets with equal sums. This approach handles the NP-hard nature of the problem better than naive recursion.
+Add up all numbers. If the total is not divisible by 3, the answer is no. Otherwise keep the set of sums that the first two subsets can reach, and add the numbers one by one. The split exists if both can reach a third of the total. This takes O(n × T²) time for a target sum T.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/three-partition-problem/)
 
@@ -40,7 +40,7 @@ When my boss was unavailable, I made a quick decision to address a critical clie
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/significant-decision-without-approval/)
 
-<sub>Asked at: Amazon</sub>
+<sub>Company: Amazon</sub>
 
 ### A Broken Process at Your Company and How You Fixed It
 
@@ -48,7 +48,7 @@ I identified that our team's project handoff process was causing delays due to u
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/flawed-process-resolution-steps/)
 
-<sub>Asked at: Expedia, Google</sub>
+<sub>Company: Expedia, Google</sub>
 
 ### A Decision You Made With Limited Customer Data (Amazon)
 
@@ -56,7 +56,7 @@ When I had limited customer data, I relied on competitor analysis, small-scale t
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/decision-making-limited-customer-data/)
 
-<sub>Asked at: Amazon, Walmart Labs</sub>
+<sub>Company: Amazon, Walmart Labs</sub>
 
 ### A Feature You Fought to Keep and Why
 
@@ -64,7 +64,7 @@ I advocated for keeping the in-app notification customization feature because it
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/feature-advocacy-reasoning-interview/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### A Gas Station Suddenly Has 4x Customers: What Do You Do?
 
@@ -72,7 +72,7 @@ I would gather data to confirm the surge and pinpoint when it occurs, then inves
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/gas-station-customer-increase-strategy/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### A Great Product That Is Poorly Marketed
 
@@ -80,7 +80,7 @@ A great product that is poorly marketed is the e-reader Kobo. It offers excellen
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/excellent-products-poor-marketing/)
 
-<sub>Asked at: Amazon, Google</sub>
+<sub>Company: Amazon, Google</sub>
 
 ### A Product Design Obstacle and How You Got Buy-In
 
@@ -88,7 +88,7 @@ When facing a major technical obstacle during product design, I gathered data, b
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-design-challenges-stakeholder-support/)
 
-<sub>Asked at: Capital One</sub>
+<sub>Company: Capital One</sub>
 
 ### A Product You Love and Its Essential Features
 
@@ -96,7 +96,7 @@ One product I love and use daily is Spotify. Its essential features include pers
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/favorite-product-essential-features/)
 
-<sub>Asked at: Robinhood</sub>
+<sub>Company: Robinhood</sub>
 
 ### A Product You Personally Scoped and Built: Goal and Role
 
@@ -104,7 +104,7 @@ I led the development of a payments reconciliation tool to reduce manual errors 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-development-user-journey/)
 
-<sub>Asked at: Wise</sub>
+<sub>Company: Wise</sub>
 
 ### A Product You're Passionate About and How You'd Launch It
 
@@ -112,7 +112,7 @@ I'm passionate about Duolingo because it makes language learning accessible and 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-launch-strategy-passion/)
 
-<sub>Asked at: LinkedIn</sub>
+<sub>Company: LinkedIn</sub>
 
 ### A Project Where You Changed Strategy or Direction
 
@@ -120,7 +120,7 @@ During a project, I realized our initial strategy was not delivering expected re
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/project-strategy-change-experience/)
 
-<sub>Asked at: Amazon</sub>
+<sub>Company: Amazon</sub>
 
 ### A Role Where You Influenced Software or UI Decisions
 
@@ -128,7 +128,7 @@ As a product manager, I led a cross-functional team to redesign our dashboard UI
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/impact-software-user-interface-achievements/)
 
-<sub>Asked at: Pure Storage</sub>
+<sub>Company: Pure Storage</sub>
 
 ### A SaaS Pricing and Packaging Project You Led
 
@@ -136,7 +136,7 @@ I led a SaaS pricing and packaging project to increase revenue and better serve 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/saas-pricing-packaging-strategy/)
 
-<sub>Asked at: Google, Salesforce</sub>
+<sub>Company: Google, Salesforce</sub>
 
 ### A Struggling Project Where You Gave Technical Guidance
 
@@ -144,7 +144,7 @@ When my team faced a critical technical roadblock on a key project, I organized 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/problem-solving-team-guidance/)
 
-<sub>Asked at: Amazon</sub>
+<sub>Company: Amazon</sub>
 
 ### A Time a Software Release Hurt Another Team
 
@@ -152,7 +152,7 @@ I released a new feature that unintentionally disrupted an API relied on by the 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/software-release-impact-on-teams/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### A Time You Balanced Customer Needs and Business Needs
 
@@ -160,7 +160,7 @@ I once had to balance a customer's urgent request for a custom feature with our 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/customer-business-reconciliation-experience/)
 
-<sub>Asked at: AWS</sub>
+<sub>Company: AWS</sub>
 
 ### A Time You Chose a Long-Term Fix Over a Quick One
 
@@ -174,7 +174,7 @@ I fostered team growth by launching a mentorship program and organizing regular 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/team-growth-retention-experience/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### A Time You Found a Simple Solution to a Complex Problem
 
@@ -182,7 +182,7 @@ When faced with a complex workflow that caused delays, I analyzed each step to i
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/simple-solutions-complex-problems/)
 
-<sub>Asked at: Amazon</sub>
+<sub>Company: Amazon</sub>
 
 ### A Time You Found an Inefficient Process Mid-Project
 
@@ -190,7 +190,7 @@ Midway through a project, I noticed our feedback loop was slowing us down due to
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/project-management-process-improvement/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### A Time You Juggled Several Demands on Tight Deadlines
 
@@ -198,7 +198,7 @@ When faced with multiple urgent demands, I prioritize tasks based on urgency and
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/handling-multiple-demands-deadlines/)
 
-<sub>Asked at: Hubspot</sub>
+<sub>Company: Hubspot</sub>
 
 ### A Time You Led a Project Without the PM Title
 
@@ -206,7 +206,7 @@ I led a cross-functional team to deliver a key project when our project manager 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/project-management-without-title/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### A Time You Struggled to Understand a Customer's Needs
 
@@ -214,7 +214,7 @@ When I struggled to understand a customer's needs, I asked targeted questions an
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/customer-needs-identification-struggles/)
 
-<sub>Asked at: Microsoft</sub>
+<sub>Company: Microsoft</sub>
 
 ### A Time You Supported a Teammate With Less Influence
 
@@ -222,7 +222,7 @@ I noticed a quieter teammate had valuable ideas but lacked confidence to share t
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/supporting-team-member-less-authority/)
 
-<sub>Asked at: Amazon</sub>
+<sub>Company: Amazon</sub>
 
 ### A Time You Taught Yourself Something to Solve a Problem
 
@@ -230,7 +230,7 @@ I once needed to automate a manual reporting process, so I taught myself Python 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/independent-learning-challenge-experience/)
 
-<sub>Asked at: Microsoft</sub>
+<sub>Company: Microsoft</sub>
 
 ### A Time You Worked With Someone From a Different Background
 
@@ -238,7 +238,7 @@ I worked with a colleague from a different country and initially faced communica
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/collaboration-different-backgrounds/)
 
-<sub>Asked at: Hubspot</sub>
+<sub>Company: Hubspot</sub>
 
 ### A Time Your Technical Expertise Shaped a Team Decision
 
@@ -252,7 +252,7 @@ First, I would identify a pressing problem and validate it with potential users.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/venture-capitalist-product-development/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### Accuracy vs Compute in Rotated Object Detection
 
@@ -260,7 +260,7 @@ I balance detection accuracy with computational efficiency in rotated object det
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/rotated-object-detection-efficiency/)
 
-<sub>Asked at: Scale AI</sub>
+<sub>Company: Scale AI</sub>
 
 ### Achieving Success Following Failure
 
@@ -274,7 +274,7 @@ I would analyze transaction data to pinpoint where and why wallet and UPI paymen
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/agoda-payment-failure-analysis/)
 
-<sub>Asked at: Agoda</sub>
+<sub>Company: Agoda</sub>
 
 ### Airbnb Business Travel Feature: How to Measure Success
 
@@ -282,7 +282,7 @@ To assess the effectiveness of Airbnb's business travel feature, I would track k
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/airbnb-business-travel-effectiveness/)
 
-<sub>Asked at: Airbnb</sub>
+<sub>Company: Airbnb</sub>
 
 ### Airbnb PM: Improve Listing Visibility in Six Months
 
@@ -290,7 +290,7 @@ To improve Airbnb listing visibility, I would enhance personalized search and re
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/airbnb-listing-visibility-strategies/)
 
-<sub>Asked at: DoorDash</sub>
+<sub>Company: DoorDash</sub>
 
 ### All types of OOP concepts in Python
 
@@ -298,7 +298,7 @@ Python supports all core OOP concepts: classes, objects, inheritance, encapsulat
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/oop-concepts-python/)
 
-<sub>Asked at: Infosys</sub>
+<sub>Company: Infosys</sub>
 
 ### Amazon HR Interview Experience
 
@@ -306,7 +306,7 @@ The HR interviewer led about 75% of the conversation, making the experience feel
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/hr-interview-experience-formal/)
 
-<sub>Asked at: Amazon, Meta (Facebook)</sub>
+<sub>Company: Amazon, Meta (Facebook)</sub>
 
 ### Amazon Orders Dropped 25%: How Do You Respond?
 
@@ -314,7 +314,7 @@ I would analyze data to identify the root cause of the 25% order drop, review cu
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/responding-to-decreased-amazon-orders/)
 
-<sub>Asked at: Amazon</sub>
+<sub>Company: Amazon</sub>
 
 ### Amazon Product Management Discussion Forum
 
@@ -322,7 +322,7 @@ I would manage an Amazon PM Discussion Board by fostering open communication, en
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/amazon-product-management-forum/)
 
-<sub>Asked at: Amazon</sub>
+<sub>Company: Amazon</sub>
 
 ### An Experiment With Surprising Results (Amazon)
 
@@ -330,7 +330,7 @@ In a previous role, an experiment yielded unexpected negative results, prompting
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/experiment-surprising-results-response/)
 
-<sub>Asked at: Amazon</sub>
+<sub>Company: Amazon</sub>
 
 ### Analysis of Monthly Post Performance
 
@@ -344,7 +344,7 @@ I would analyze user feedback and app analytics to identify technical or UX issu
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/app-performance-region-analysis/)
 
-<sub>Asked at: Calm</sub>
+<sub>Company: Calm</sub>
 
 ### Apple PM: How Long Should the iPhone Cable Be?
 
@@ -352,7 +352,7 @@ I would determine the optimal iPhone cable length by analyzing user charging hab
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/iphone-charging-cable-length-assessment/)
 
-<sub>Asked at: Apple</sub>
+<sub>Company: Apple</sub>
 
 ### Arrange an array that includes 0's
 
@@ -372,7 +372,7 @@ I would prioritize Daily and Monthly Active Users, Retention Rate, Message Volum
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/whatsapp-ceo-key-metrics-success/)
 
-<sub>Asked at: Swiggy</sub>
+<sub>Company: Swiggy</sub>
 
 ### Asana Ticketing Feature: Which Success Metrics?
 
@@ -380,7 +380,7 @@ To assess the success of Asana's new ticketing feature, I would track metrics li
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/asanas-ticketing-system-success-metrics/)
 
-<sub>Asked at: Asana</sub>
+<sub>Company: Asana</sub>
 
 ### Assess targeted enhancements to Facebook Messenger
 
@@ -388,7 +388,7 @@ Facebook Messenger's targeted enhancements include the introduction of Rooms for
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-messenger-targeted-enhancements/)
 
-<sub>Asked at: Instagram</sub>
+<sub>Company: Instagram</sub>
 
 ### Assess the effectiveness of Instagram Stories
 
@@ -396,7 +396,7 @@ Instagram Stories have been highly effective, driving significant user engagemen
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/assess-instagram-stories-effectiveness/)
 
-<sub>Asked at: Instagram</sub>
+<sub>Company: Instagram</sub>
 
 ### Assess the effectiveness of the iPad Pro
 
@@ -404,7 +404,7 @@ The iPad Pro is highly effective due to its strong sales, powerful hardware, and
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/ipad-pro-effectiveness-assessment/)
 
-<sub>Asked at: Apple</sub>
+<sub>Company: Apple</sub>
 
 ### Assist in the launch of Spotify in South Africa
 
@@ -412,7 +412,7 @@ To launch Spotify in South Africa, I would prioritize building a strong local mu
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/spotify-launch-south-africa/)
 
-<sub>Asked at: Spotify</sub>
+<sub>Company: Spotify</sub>
 
 ### Assist RealSelf in their expansion into South Korea
 
@@ -420,7 +420,7 @@ To assist RealSelf's expansion into South Korea, I would localize the platform w
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/realself-expansion-south-korea/)
 
-<sub>Asked at: RealSelf</sub>
+<sub>Company: RealSelf</sub>
 
 ### Assist Reddit in growing its presence in Japan
 
@@ -428,7 +428,7 @@ To help Reddit grow in Japan, I would localize the platform by supporting Japane
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/reddit-growth-strategy-japan/)
 
-<sub>Asked at: Reddit</sub>
+<sub>Company: Reddit</sub>
 
 ### Attribution of Initial Contact
 
@@ -448,7 +448,7 @@ I would assess generative AI for our automotive firm by evaluating its alignment
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-generative-ai-assessment/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### Average Distance Between City Pairs From a Table
 
@@ -456,7 +456,7 @@ To calculate the average distance between each pair of cities, iterate through t
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/average-distance-calculation-cities/)
 
-<sub>Asked at: Waymo · Topic: data structures</sub>
+<sub>Company: Waymo · Topic: data structures</sub>
 
 ### Binary Search
 
@@ -464,11 +464,11 @@ Binary Search is an efficient algorithm for finding a target value in a sorted a
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/binary-search-interview-question/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### Binary Strings of Length N Without Consecutive 1s
 
-Use dynamic programming to generate all binary strings of length N without consecutive 1s. Track strings ending in 0 and in 1 separately. For each step, append 0 to both types, but append 1 only to those ending in 0. The total number is the sum of both at length N.
+Build the strings one digit at a time: always allow a 0, and allow a 1 only if the previous digit is not 1. For N = 3 this gives 000, 001, 010, 100 and 101. The number of strings follows the Fibonacci sequence: 2, 3, 5, 8, 13 for N = 1 to 5.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/binary-strings-no-consecutive-ones/)
 
@@ -478,7 +478,7 @@ I would design a relational database with tables for users, jobs, and bids, ensu
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/freelancer-bidding-platform-intuit/)
 
-<sub>Asked at: Intuit · Topic: coding</sub>
+<sub>Company: Intuit · Topic: coding</sub>
 
 ### Build a Go-to-Market Strategy for Apptio
 
@@ -486,7 +486,7 @@ I would start by understanding Apptio’s TBM solutions and their unique value, 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/go-to-market-strategy-apptio/)
 
-<sub>Asked at: Apptio</sub>
+<sub>Company: Apptio</sub>
 
 ### Build a Product Marketing Strategy for Dell
 
@@ -494,7 +494,7 @@ I would start by analyzing Dell’s target segments and competitors, then identi
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-marketing-strategy-dell/)
 
-<sub>Asked at: Dell</sub>
+<sub>Company: Dell</sub>
 
 ### Build a Strategy to Grow Uber's User Base
 
@@ -502,7 +502,7 @@ I would start by analyzing Uber's current user segments and identifying under-se
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/increase-uber-user-base-strategy/)
 
-<sub>Asked at: Uber</sub>
+<sub>Company: Uber</sub>
 
 ### Build an OLTP Database Product With $100M in VC Funding
 
@@ -510,7 +510,7 @@ I would allocate the $100M across R&D, talent acquisition, and go-to-market effo
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/venture-capital-oltp-database-growth/)
 
-<sub>Asked at: Google, Google Cloud (GCP)</sub>
+<sub>Company: Google, Google Cloud (GCP)</sub>
 
 ### Build vs Buy: How Do You Decide?
 
@@ -518,7 +518,7 @@ I consider the organization's needs, available expertise, budget, and timeline. 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/internal-vs-external-solution-development/)
 
-<sub>Asked at: eBay</sub>
+<sub>Company: eBay</sub>
 
 ### Calculate Customer Lifetime Value (LTV)
 
@@ -528,11 +528,11 @@ Customer Lifetime Value (LTV) is the total net profit a business expects from a 
 
 ### Calculate the bandwidth needed to accommodate Spotify
 
-To calculate Spotify's bandwidth needs, multiply the streaming bitrate (such as 320 kbps for high quality) by the number of simultaneous users. For example, 1,000 users at 320 kbps each require 320,000 kbps, or 320 megabits per second. Factor in overhead and peak usage for a robust estimate.
+About 4 terabits per second on average and about 9 at the evening peak. Spotify has 788 million monthly users. If each listens for 25 hours a month, 27 million people stream at any moment. At 160 kilobits per second, that is 4.3 terabits per second.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/calculate-spotify-bandwidth-needs/)
 
-<sub>Asked at: Spotify</sub>
+<sub>Company: Spotify</sub>
 
 ### Calculate the daily number of posts made on Instagram
 
@@ -540,7 +540,7 @@ Instagram likely sees between 100 million and 300 million posts per day. This es
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/instagram-daily-posts-calculation/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### Can a Python Class Inherit From Multiple Base Classes?
 
@@ -554,7 +554,7 @@ I have several years of hands-on experience with JavaScript, using it for both f
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/javascript-experience-interview-question/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### ChatGPT: Users, Success Metrics and Improvements
 
@@ -562,7 +562,7 @@ I appreciate ChatGPT's versatility and ability to assist with diverse tasks, fro
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/chatgpt-user-experience-effectiveness/)
 
-<sub>Asked at: Nvidia</sub>
+<sub>Company: Nvidia</sub>
 
 ### Check If a Binary Tree Is a BST
 
@@ -570,7 +570,7 @@ To check if a binary tree is a BST, recursively validate that each node's value 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/binary-tree-bst-assessment/)
 
-<sub>Asked at: Meta (Facebook) · Topic: data structures</sub>
+<sub>Company: Meta (Facebook) · Topic: data structures</sub>
 
 ### Check If a Binary Tree Is Complete
 
@@ -578,7 +578,7 @@ To check if a binary tree is complete, perform a level order traversal using a q
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/complete-binary-tree-verification/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### Check If a Binary Tree Is Height-Balanced
 
@@ -606,11 +606,11 @@ To determine if two binary trees are identical, use a recursive or iterative app
 
 ### CNN vs RNN: What Is the Difference?
 
-CNNs are best for spatial data like images, using convolutional layers to detect local patterns. RNNs excel at sequential data such as text or time series, using recurrent connections to remember previous inputs. Use CNNs for image tasks and RNNs for language or sequence modeling.
+A CNN slides small filters over its input and looks for local patterns wherever they appear, so it fits images. An RNN reads a sequence step by step and carries a hidden state, so its output depends on order. CNNs process all positions in parallel; RNNs cannot. For text, transformers have largely replaced RNNs.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/cnn-vs-rnn-differences/)
 
-<sub>Asked at: Apple, Google · Topic: concept</sub>
+<sub>Company: Apple, Google · Topic: concept</sub>
 
 ### CNNs vs Regular Neural Networks for Image Data
 
@@ -618,7 +618,7 @@ Convolutional neural networks (CNNs) differ from conventional neural networks by
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/cnn-vs-conventional-neural-networks/)
 
-<sub>Asked at: Netflix</sub>
+<sub>Company: Netflix</sub>
 
 ### Codecademy Signups Rose 15%: What Caused It?
 
@@ -626,11 +626,11 @@ The 15% rise in Codecademy signups could be attributed to targeted marketing cam
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/codecademy-signups-rise-causes/)
 
-<sub>Asked at: Codecademy</sub>
+<sub>Company: Codecademy</sub>
 
 ### Coin Change Problem: Number of Ways to Make a Sum
 
-To solve the Coin Change Problem efficiently, use dynamic programming with a one-dimensional dp array where dp[i] represents the number of ways to make amount i. Iterate over each coin and update the dp array for all amounts greater than or equal to the coin value. This approach has time complexity O(amount × number of coins).
+Use an array where ways[i] is the number of ways to make amount i, starting with ways[0] = 1. For each coin, go through the amounts from the coin value upward and add ways[i − coin] to ways[i]. With coins 1, 2 and 5 there are 4 ways to make 5. The time is O(amount × coins).
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/coin-change-problem-ways/)
 
@@ -640,7 +640,7 @@ Use a min-heap (priority queue) to efficiently merge K sorted linked lists in O(
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/combine-k-sorted-linked-lists/)
 
-<sub>Asked at: Meta (Facebook), Google</sub>
+<sub>Company: Meta (Facebook), Google</sub>
 
 ### Combine M sorted lists of varying lengths
 
@@ -654,7 +654,7 @@ I would analyze competitor sales data, industry reports, and market adoption tre
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/data-sources-feature-comparison/)
 
-<sub>Asked at: SAP</sub>
+<sub>Company: SAP</sub>
 
 ### Continuous Subarray Sum: Multiple of K
 
@@ -662,7 +662,7 @@ Apply the prefix sum method with modular arithmetic, using a hash map to store t
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/subarray-sum-multiple-of-k/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### Convert a Binary Tree From Preorder to Inorder Array
 
@@ -670,15 +670,15 @@ To convert a binary tree from a pre-order array to an in-order array, first reco
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/binary-tree-preorder-to-inorder/)
 
-<sub>Asked at: Google · Topic: data structures</sub>
+<sub>Company: Google · Topic: data structures</sub>
 
 ### Convex vs Non-Convex Functions: What's the Difference?
 
-Convex functions have the property that any line segment between two points on the graph lies above or on the function, ensuring a single global minimum. Nonconvex functions can have multiple local minima and maxima, making optimization harder since not every local minimum is global.
+A function is convex if the straight line between any two points of its graph never runs below the graph. That gives one important guarantee: every local minimum is also a global one. A non-convex function has no such guarantee, so an optimizer can stop in a valley that is not the deepest.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/convex-vs-nonconvex-functions/)
 
-<sub>Asked at: Pinterest · Topic: concept</sub>
+<sub>Company: Pinterest · Topic: concept</sub>
 
 ### Could you provide more information about Redis?
 
@@ -686,7 +686,7 @@ Redis is an open-source, in-memory key-value data store used for caching, databa
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/redis-database-information-interview/)
 
-<sub>Asked at: Lyft · Topic: coding</sub>
+<sub>Company: Lyft · Topic: coding</sub>
 
 ### Count N-Digit Number Combinations on a Phone Keypad
 
@@ -706,15 +706,15 @@ To count users who have video-called three or more people, group the call record
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/video-calls-user-count-analysis/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### Count Vowel Substrings Containing All Five Vowels
 
-Count vowel substrings containing all five vowels by using a sliding window to examine all possible substrings made only of vowels. Track the presence of each vowel in the current window and increment the count when all five are present. This approach runs in O(n^2) time due to substring enumeration.
+Scan the word once. Restart after every consonant, because a vowel substring cannot contain one. For each position, remember where each of the five vowels was last seen. The number of valid substrings that end here is the earliest of these five positions minus the start of the current vowel run, plus one. Add them up: O(n).
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/vowel-substring-count-data-structures/)
 
-<sub>Asked at: Oracle · Topic: data structures</sub>
+<sub>Company: Oracle · Topic: data structures</sub>
 
 ### Course Schedule: Find a Valid Order With Prerequisites
 
@@ -722,7 +722,7 @@ Use topological sorting to find a valid course order. Kahn's algorithm (BFS) or 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/college-course-sequence-prerequisites/)
 
-<sub>Asked at: Amazon · Topic: data structures</sub>
+<sub>Company: Amazon · Topic: data structures</sub>
 
 ### Create a "notify me" feature for a website
 
@@ -730,7 +730,7 @@ I would design a "notify me" feature with a clear UI button, allowing users to c
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/notify-me-feature-website/)
 
-<sub>Asked at: Amazon</sub>
+<sub>Company: Amazon</sub>
 
 ### Create a birthday application for Facebook
 
@@ -738,7 +738,7 @@ I would design a Facebook birthday app that sends personalized notifications, en
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/birthday-application-facebook/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### Create a bookshelf design
 
@@ -746,7 +746,7 @@ I would design a modular bookshelf with adjustable shelves and integrated storag
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/bookshelf-design-ideas/)
 
-<sub>Asked at: Apple</sub>
+<sub>Company: Apple</sub>
 
 ### Create a camera tailored for Instagram users
 
@@ -754,7 +754,7 @@ Design a compact, high-resolution camera with built-in Instagram filters, a touc
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/camera-design-instagram-users/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### Create a cereal dispenser
 
@@ -762,15 +762,15 @@ I would design a cereal dispenser using a clear, airtight container to maintain 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/cereal-dispenser-design-interview/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### Create a ClassPass specifically for children
 
-Design a kid-focused ClassPass by offering age-appropriate classes like dance, sports, art, and STEM, with a playful interface and robust parental controls. Include flexible scheduling, family pricing, and strong safety features to address both children's interests and parents' concerns. Prioritize user experience for both kids and parents.
+I would sell it to parents and build it around their week: monthly credits for swimming, dance, art or coding, filtered by age, distance and free afternoons. Trust decides whether they come back, so every provider is checked and pickup rules are clear. Children vote on classes, but parents book. I would start with one district.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/classpass-for-children/)
 
-<sub>Asked at: Asana</sub>
+<sub>Company: Asana</sub>
 
 ### Create a Content Delivery Network (CDN)
 
@@ -778,7 +778,7 @@ Design a CDN using globally distributed edge servers for low latency, caching po
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/create-content-delivery-network-cdn/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### Create a distributed database system, such as Kafka
 
@@ -786,7 +786,7 @@ To design a distributed database system like Kafka, I would use partitioned logs
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/distributed-database-system-kafka/)
 
-<sub>Asked at: Confluent</sub>
+<sub>Company: Confluent</sub>
 
 ### Create a garage door opener
 
@@ -794,7 +794,7 @@ Design a modular garage door opener using a remote or smartphone app, a receiver
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/garage-door-opener-design/)
 
-<sub>Asked at: Google, Google Cloud (GCP)</sub>
+<sub>Company: Google, Google Cloud (GCP)</sub>
 
 ### Create a language learning application for Meta
 
@@ -802,7 +802,7 @@ I would design a language learning app for Meta that personalizes content using 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/language-learning-app-meta/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### Create a mortgage application
 
@@ -810,7 +810,7 @@ I would design a mobile mortgage app with a simple onboarding process, secure do
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/create-mortgage-application/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### Create a one-year roadmap for WhatsApp in India
 
@@ -818,7 +818,7 @@ Focus on curbing misinformation through local partnerships and user education, w
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/whatsapp-one-year-roadmap-india/)
 
-<sub>Asked at: Better.com</sub>
+<sub>Company: Better.com</sub>
 
 ### Create a platform for experimentation for Google
 
@@ -826,7 +826,7 @@ Design a cloud-native, scalable experimentation platform leveraging Google Cloud
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-experimentation-platform/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### Create a product intended for board meetings
 
@@ -834,7 +834,7 @@ I would design a smart board meeting platform that streamlines agenda management
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/board-meeting-product-ideas/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### Create a product intended for theme parks
 
@@ -842,7 +842,7 @@ I would design a smart wristband system for theme parks that integrates ticketin
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/theme-park-product-ideas/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### Create a product intended for use in airports
 
@@ -850,7 +850,7 @@ I would design a smart luggage tracking system using RFID tags and a mobile app,
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/airport-product-design-google/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### Create a Ranking Model for Instagram
 
@@ -870,7 +870,7 @@ To create a search engine for children, I would implement strict content filteri
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/search-engine-for-children/)
 
-<sub>Asked at: Microsoft</sub>
+<sub>Company: Microsoft</sub>
 
 ### Create a Smart Lock for Google
 
@@ -878,7 +878,7 @@ Design a Google Smart Lock that uses biometric authentication, integrates with G
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/smart-lock-google-booking/)
 
-<sub>Asked at: Booking.com</sub>
+<sub>Company: Booking.com</sub>
 
 ### Create a tangible product for Airbnb
 
@@ -886,15 +886,15 @@ I would design a Smart Welcome Box for Airbnb hosts to provide guests with essen
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/airbnb-tangible-product-creation/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### Create a TCP chat server
 
-To build a TCP chat server, use socket programming to accept client connections and handle each client in a separate thread. TCP ensures reliable, ordered message delivery, which is critical for chat applications. Implement message broadcasting to all clients and handle errors such as dropped connections gracefully.
+Listen on a port, accept many clients at once, and send every line a client writes to all the others. TCP is a stream of bytes, so you must define where a message ends, for example with a line break. In Python, asyncio handles thousands of clients in one thread. Remove clients that disconnect or read too slowly.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/tcp-chat-server-implementation/)
 
-<sub>Asked at: Discord</sub>
+<sub>Company: Discord</sub>
 
 ### Create a washing machine for Google
 
@@ -902,7 +902,7 @@ I would design a Google washing machine as a smart, IoT-enabled device with Goog
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/create-washing-machine-google/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### Create a web application to locate a cleaner
 
@@ -910,15 +910,15 @@ I would design a scalable web application using React for the frontend, Node.js 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/web-application-locate-cleaner/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### Create a wedding registry
 
-Design a wedding registry system with user accounts for couples to create and manage their lists, and guest access to view and purchase gifts. Integrate a product catalog, handle real-time inventory updates to prevent duplicate purchases, and ensure a simple, secure user experience throughout.
+I would design the registry for two moments: the couple makes a list, and a guest buys from it months later. The couple adds products or a cash fund. Guests see only what is still open, share large gifts and never buy the same thing twice. I would measure the share of wishes that guests fulfill.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/create-wedding-registry-amazon/)
 
-<sub>Asked at: Amazon</sub>
+<sub>Company: Amazon</sub>
 
 ### Create an advanced elevator for the future
 
@@ -926,7 +926,7 @@ Design a future elevator using AI for predictive scheduling, IoT sensors for mai
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/advanced-elevator-design-future/)
 
-<sub>Asked at: Meta (Facebook), Google</sub>
+<sub>Company: Meta (Facebook), Google</sub>
 
 ### Create an app similar to Uber for laundry services
 
@@ -934,7 +934,7 @@ I would design a scalable, user-friendly platform that connects customers with l
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/laundry-service-app-uber/)
 
-<sub>Asked at: Asana</sub>
+<sub>Company: Asana</sub>
 
 ### Create an application for an amusement park
 
@@ -942,7 +942,7 @@ I would design an app for amusement park visitors that combines real-time naviga
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/amusement-park-application-design/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### Create an ATM specifically for visually impaired users
 
@@ -950,7 +950,7 @@ Design an ATM for visually impaired users by integrating voice guidance, tactile
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/atm-design-visually-impaired-users/)
 
-<sub>Asked at: Google, Microsoft</sub>
+<sub>Company: Google, Microsoft</sub>
 
 ### Create an improved dog bowl
 
@@ -958,7 +958,7 @@ To improve a dog bowl, I would design it with adjustable height to suit differen
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/improved-dog-bowl-design/)
 
-<sub>Asked at: Rover</sub>
+<sub>Company: Rover</sub>
 
 ### Create an improved dog collar
 
@@ -966,7 +966,7 @@ I would design a dog collar using soft, durable, and hypoallergenic materials fo
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/improved-dog-collar-design/)
 
-<sub>Asked at: Apple</sub>
+<sub>Company: Apple</sub>
 
 ### Create an intelligent photo frame
 
@@ -974,7 +974,7 @@ I would design a smart photo frame with a high-resolution display, Wi-Fi and Blu
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/intelligent-photo-frame-design/)
 
-<sub>Asked at: Samsung</sub>
+<sub>Company: Samsung</sub>
 
 ### Create the design for Uber's carpooling service
 
@@ -988,7 +988,7 @@ I would design slippers using eco-friendly, breathable materials for comfort and
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/best-slippers-design-walmart/)
 
-<sub>Asked at: Walmart Labs</sub>
+<sub>Company: Walmart Labs</sub>
 
 ### Cross-Validation and Testing in Logistic Regression
 
@@ -996,7 +996,7 @@ Cross-validation in logistic regression involves splitting the data into multipl
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/cross-validation-logistic-regression/)
 
-<sub>Asked at: LinkedIn · Topic: concept</sub>
+<sub>Company: LinkedIn · Topic: concept</sub>
 
 ### Define regularization
 
@@ -1004,7 +1004,7 @@ Regularization in machine learning is a technique to prevent overfitting by addi
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/define-regularization-concept/)
 
-<sub>Asked at: Pinterest · Topic: concept</sub>
+<sub>Company: Pinterest · Topic: concept</sub>
 
 ### Define statistical significance
 
@@ -1018,7 +1018,7 @@ Success for Instagram Reels is defined by high user engagement, content creation
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/instagram-reels-success-metrics/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### Describe a standard computer vision workflow
 
@@ -1026,7 +1026,7 @@ A standard computer vision workflow includes image acquisition, pre-processing, 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/computer-vision-workflow-overview/)
 
-<sub>Asked at: Scale AI · Topic: concept</sub>
+<sub>Company: Scale AI · Topic: concept</sub>
 
 ### Describe auto-regression
 
@@ -1034,7 +1034,7 @@ Auto-regression is a statistical method where future values of a time series are
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/auto-regression-concept-explained/)
 
-<sub>Asked at: Apple · Topic: concept</sub>
+<sub>Company: Apple · Topic: concept</sub>
 
 ### Describe BERT
 
@@ -1042,7 +1042,7 @@ BERT stands for Bidirectional Encoder Representations from Transformers and was 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/understanding-bert-concept/)
 
-<sub>Asked at: Microsoft · Topic: concept</sub>
+<sub>Company: Microsoft · Topic: concept</sub>
 
 ### Describe cross-entropy
 
@@ -1050,7 +1050,7 @@ Cross-entropy measures the difference between two probability distributions, typ
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/cross-entropy-concept-explained/)
 
-<sub>Asked at: Uber · Topic: concept</sub>
+<sub>Company: Uber · Topic: concept</sub>
 
 ### Describe data drifting
 
@@ -1058,7 +1058,7 @@ Data drifting refers to changes in the statistical properties of input data over
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/data-drifting-concept-explained/)
 
-<sub>Asked at: Pinterest · Topic: concept</sub>
+<sub>Company: Pinterest · Topic: concept</sub>
 
 ### Describe how a Google Search works
 
@@ -1066,7 +1066,7 @@ Google Search works by crawling the web with automated bots, indexing the conten
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-search-functionality-explained/)
 
-<sub>Asked at: Amazon</sub>
+<sub>Company: Amazon</sub>
 
 ### Describe MapReduce
 
@@ -1074,7 +1074,7 @@ MapReduce is a programming model for processing large data sets across distribut
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/mapreduce-overview-linkedin/)
 
-<sub>Asked at: LinkedIn</sub>
+<sub>Company: LinkedIn</sub>
 
 ### Describe Mask R-CNN
 
@@ -1082,7 +1082,7 @@ Mask R-CNN is a deep learning framework for object detection and instance segmen
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/mask-r-cnn-overview/)
 
-<sub>Asked at: Uber · Topic: concept</sub>
+<sub>Company: Uber · Topic: concept</sub>
 
 ### Describe multithreading
 
@@ -1090,7 +1090,7 @@ Multithreading is a programming technique where a single process contains multip
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/multithreading-data-structures/)
 
-<sub>Asked at: Microsoft · Topic: data structures</sub>
+<sub>Company: Microsoft · Topic: data structures</sub>
 
 ### Describe semantic segmentation
 
@@ -1098,7 +1098,7 @@ Semantic segmentation is a computer vision technique that assigns a class label 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/semantic-segmentation-explained/)
 
-<sub>Asked at: Uber · Topic: concept</sub>
+<sub>Company: Uber · Topic: concept</sub>
 
 ### Describe semi-supervised learning
 
@@ -1106,7 +1106,7 @@ Semi-supervised learning is a machine learning technique that uses a small amoun
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/semi-supervised-learning-concept/)
 
-<sub>Asked at: Amazon · Topic: concept</sub>
+<sub>Company: Amazon · Topic: concept</sub>
 
 ### Describe TF-IDF
 
@@ -1114,7 +1114,7 @@ TF-IDF stands for Term Frequency-Inverse Document Frequency. It measures how imp
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/tf-idf-concept-explained/)
 
-<sub>Asked at: Netflix · Topic: concept</sub>
+<sub>Company: Netflix · Topic: concept</sub>
 
 ### Describe the distinctions between L1 and L2 regression
 
@@ -1122,15 +1122,15 @@ L1 regression, or Lasso, minimizes the sum of absolute coefficient values, leadi
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/l1-l2-regression-differences/)
 
-<sub>Asked at: Microsoft · Topic: concept</sub>
+<sub>Company: Microsoft · Topic: concept</sub>
 
 ### Describe the distinctions between ReLU and Sigmoid
 
-ReLU outputs the input if it's positive, otherwise zero, making it efficient and less prone to vanishing gradients. Sigmoid maps inputs to a 0-1 range, suitable for probability outputs but can slow learning due to vanishing gradients. ReLU is common in hidden layers, Sigmoid in binary classification outputs.
+ReLU returns the input if it is positive and zero otherwise. Sigmoid squeezes any number into the range between 0 and 1. Hidden layers usually use ReLU, because its slope stays 1 for positive inputs and the gradient survives many layers. Sigmoid belongs in the output layer, when you need the probability of a yes or no.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/relu-vs-sigmoid-activation-functions/)
 
-<sub>Asked at: Pinterest · Topic: concept</sub>
+<sub>Company: Pinterest · Topic: concept</sub>
 
 ### Describe the MVC framework
 
@@ -1138,7 +1138,7 @@ MVC, or Model-View-Controller, is a design pattern that divides an application i
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/mvc-framework-explained/)
 
-<sub>Asked at: Apple</sub>
+<sub>Company: Apple</sub>
 
 ### Describe the tradeoff between bias and variance
 
@@ -1146,7 +1146,7 @@ The bias-variance tradeoff is about balancing model complexity to avoid underfit
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/bias-variance-tradeoff-explained/)
 
-<sub>Asked at: Amazon, TikTok · Topic: concept</sub>
+<sub>Company: Amazon, TikTok · Topic: concept</sub>
 
 ### Describe transformers
 
@@ -1154,15 +1154,15 @@ Transformers are deep learning models that use self-attention to process sequent
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/transformers-concept-interview/)
 
-<sub>Asked at: TikTok · Topic: concept</sub>
+<sub>Company: TikTok · Topic: concept</sub>
 
 ### Design a Banking System: Accounts, Transfers, Top Accounts
 
-Use object-oriented design with Account and Transaction classes, storing accounts in a hash map and transactions in lists. Parse CSV or JSON commands to process deposits and transfers. Maintain a running total of transaction amounts per account and use a priority queue to identify and display the most active accounts efficiently.
+Keep three parts apart: a parser that turns CSV or JSON lines into commands, a Bank class with the rules, and a report. Store each account's balance and its total activity, in cents. Check a transfer completely before you change anything. Return the most active accounts sorted by activity, with the account ID as the tie-breaker.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/banking-system-account-management/)
 
-<sub>Asked at: Capital One</sub>
+<sub>Company: Capital One</sub>
 
 ### Design a Better Email Experience and Prioritize Ideas
 
@@ -1170,7 +1170,7 @@ To improve the email experience, I would brainstorm user pain points, propose so
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/email-experience-prioritization-approach/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### Design a Book Recommendation System From Amazon Reviews
 
@@ -1178,7 +1178,7 @@ Build a book recommendation system by collecting Amazon reviews through APIs or 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/book-review-collection-system/)
 
-<sub>Asked at: Amazon</sub>
+<sub>Company: Amazon</sub>
 
 ### Design a Cashless Candy Vending Machine
 
@@ -1186,7 +1186,7 @@ I would design a cashless candy vending machine that accepts contactless payment
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/candy-vending-machine-no-cash/)
 
-<sub>Asked at: Amazon</sub>
+<sub>Company: Amazon</sub>
 
 ### Design a Data Structure for a Sparse Vector
 
@@ -1194,11 +1194,11 @@ To efficiently represent a sparse vector, use a HashMap where keys are indices o
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/data-structure-sparse-vector-representation/)
 
-<sub>Asked at: WhatsApp · Topic: data structures</sub>
+<sub>Company: WhatsApp · Topic: data structures</sub>
 
 ### Design a Data Structure With O(1) get() and setAll()
 
-Use a hashmap to store individual values and track a global setAll value with a timestamp. Each get checks if the index's value is newer than the last setAll; if not, return the setAll value. Both get and setall operations are O(1) due to this approach, without updating all elements.
+Store each value together with the time it was written, and store the last setAll value with its time. get(key) returns the setAll value if that call is newer than the write for this key, and the stored value otherwise. A counter that grows with every write serves as the clock, so set, get and setAll are all O(1).
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/custom-data-structure-get-setall/)
 
@@ -1208,7 +1208,7 @@ I would design a food pickup app with personalized restaurant discovery, menu cu
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/food-pickup-app-yelp-engineers/)
 
-<sub>Asked at: Yelp</sub>
+<sub>Company: Yelp</sub>
 
 ### Design a Free Product and Explain How You'd Monetize It
 
@@ -1216,7 +1216,7 @@ I would design a free productivity tool, such as a task manager, that attracts u
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/complimentary-product-revenue-strategies/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### Design a Google Product for Seniors
 
@@ -1224,7 +1224,7 @@ Design a Google Senior Connect device—an easy-to-use smart hub with large icon
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-product-for-seniors/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### Design a New Way for Tourists to Communicate
 
@@ -1232,7 +1232,7 @@ I would design a smartphone app that combines real-time voice translation with a
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/innovative-tourist-communication-method/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### Design a Personal Task Management App
 
@@ -1240,7 +1240,7 @@ Design a personal task management app by first identifying user needs like organ
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/task-management-app-individual-use/)
 
-<sub>Asked at: Microsoft</sub>
+<sub>Company: Microsoft</sub>
 
 ### Design a Product Apple Could Launch in 5–6 Years
 
@@ -1248,7 +1248,7 @@ Apple could launch a wearable health monitoring device, Apple HealthBand, featur
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/apple-future-product-concept/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### Design a Product That Gets People Exercising Again
 
@@ -1256,7 +1256,7 @@ I would design a personalized fitness app that uses habit-forming techniques, so
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-development-exercise-motivation/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### Design a Product to Help Car Salespeople Sell More
 
@@ -1264,7 +1264,7 @@ I would design an AI-powered sales assistant app that helps automotive salespeop
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/automotive-sales-assistant-product/)
 
-<sub>Asked at: Amazon</sub>
+<sub>Company: Amazon</sub>
 
 ### Design a Product to Teach a Musical Instrument (Meta)
 
@@ -1272,7 +1272,7 @@ I would design an interactive app that uses AI and AR to teach musical instrumen
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/teach-musical-instrument-product/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### Design a Push Notification System: Key Components
 
@@ -1280,7 +1280,7 @@ A solid push notification system integrates with APNs for iOS and FCM for Androi
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/push-notification-system-components/)
 
-<sub>Asked at: Capital One, T-Mobile</sub>
+<sub>Company: Capital One, T-Mobile</sub>
 
 ### Design a Rate Limiter for a Freemium App
 
@@ -1294,7 +1294,7 @@ I would design an ergonomic, intuitive remote with large, clearly labeled button
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/remote-control-toy-car-design/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### Design a Rideshare Feature for Older Adults
 
@@ -1302,7 +1302,7 @@ Design a rideshare feature for older adults by simplifying the app interface, ad
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/rideshare-feature-older-adults/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### Design a Surge Pricing System
 
@@ -1312,11 +1312,11 @@ To design a surge pricing system, collect real-time counts of active users and d
 
 ### Design a System That Blocks Requests From Banned IPs
 
-Implement a middleware or proxy server that checks each incoming request's IP against the banned list from security.gov.x, blocking requests from banned IPs. Use caching to reduce external lookups and ensure the system is scalable and secure by handling errors and updating the banned list efficiently.
+Do not ask security.gov.x on every request. Download its list every few minutes, keep it in the memory of each server and check every request before doing any other work. Answer banned addresses with status 403. If the source is down, go on with the last good copy and raise an alert.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/reject-service-requests-banned-ips/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### Design a System to Predict Netflix Watch Time
 
@@ -1330,7 +1330,7 @@ I would design a multi-tiered update system with local lunar servers managing ph
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/moon-machine-enhancement-system/)
 
-<sub>Asked at: Amazon, Google</sub>
+<sub>Company: Amazon, Google</sub>
 
 ### Design a Travel Product for the Revenge-Travel Era
 
@@ -1338,7 +1338,7 @@ I would design a travel platform that curates trending destinations and experien
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/innovative-travel-product-revenge-travel/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### Design a Truck Tracking System
 
@@ -1346,7 +1346,7 @@ Implement a scalable truck tracking system with GPS devices for real-time data, 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/truck-tracking-system-driver-status/)
 
-<sub>Asked at: Uber</sub>
+<sub>Company: Uber</sub>
 
 ### Design a VR Product for People With Disabilities
 
@@ -1354,7 +1354,7 @@ I would design an accessible VR platform tailored for people with mobility impai
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/virtual-reality-product-disabilities/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### Design a Web App for Scheduling Time Off
 
@@ -1362,7 +1362,7 @@ I would design a web app with a clean dashboard where employees can easily reque
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/office-employee-time-off-scheduling/)
 
-<sub>Asked at: UserTesting</sub>
+<sub>Company: UserTesting</sub>
 
 ### Design a Whispersync Protocol for Kindle
 
@@ -1370,7 +1370,7 @@ Design a Whispersync protocol using a client-server model where each device sync
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/whispersync-protocol-kindle-devices/)
 
-<sub>Asked at: Amazon</sub>
+<sub>Company: Amazon</sub>
 
 ### Design an ETA System for a Maps App
 
@@ -1384,7 +1384,7 @@ Design the iron with tactile Braille indicators for temperature settings, distin
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/iron-design-visually-impaired/)
 
-<sub>Asked at: Microsoft</sub>
+<sub>Company: Microsoft</sub>
 
 ### Design an Online Library That Gets Kids Reading
 
@@ -1392,7 +1392,7 @@ Design an online library for kids with a vibrant, intuitive interface, age-appro
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/online-library-promoting-reading-children/)
 
-<sub>Asked at: Microsoft</sub>
+<sub>Company: Microsoft</sub>
 
 ### Design File Recommendations for Dropbox Mobile
 
@@ -1400,7 +1400,7 @@ I would design a recommendation system using a combination of recency, frequency
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/dropbox-mobile-file-recommendation/)
 
-<sub>Asked at: Dropbox</sub>
+<sub>Company: Dropbox</sub>
 
 ### Design Google Photos for Visually Impaired Users
 
@@ -1408,7 +1408,7 @@ To enhance Google Photos for visually impaired users, I would add AI-powered det
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/accessible-photo-app-design/)
 
-<sub>Asked at: Microsoft</sub>
+<sub>Company: Microsoft</sub>
 
 ### Design Indoor Navigation for Cruise Service Garages
 
@@ -1416,7 +1416,7 @@ I would design a sensor-based indoor navigation system using strategically place
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/internal-navigation-system-cruise-garages/)
 
-<sub>Asked at: Cruise</sub>
+<sub>Company: Cruise</sub>
 
 ### Design Payment Collection That Keeps Trust on Airbnb
 
@@ -1424,7 +1424,7 @@ Implement a payment system that is secure, transparent, and easy to use, with cl
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/payment-collection-trust-airbnb/)
 
-<sub>Asked at: Airbnb</sub>
+<sub>Company: Airbnb</sub>
 
 ### Design VR Skills Training for Meta Reality Labs
 
@@ -1432,7 +1432,7 @@ I would design an immersive VR training platform that simulates realistic enviro
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/virtual-learning-environment-meta/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### Determine Conversion Rates
 
@@ -1448,7 +1448,7 @@ To determine the average purchase value, add up the total value of all purchases
 
 ### Determine the count of 1's in a sorted binary array
 
-Use binary search to find the first occurrence of 1 in the sorted binary array. The count of 1s is the length of the array minus this index. This approach is efficient with O(log n) time complexity, leveraging the sorted property of the array for optimal performance.
+Use binary search to find the first 1. Every element after it is also 1, so the count is the length of the array minus that position. This takes O(log n) time and O(1) space. If the array has no 1, the search ends at the end of the array and the count is 0.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/count-ones-sorted-binary-array/)
 
@@ -1464,11 +1464,11 @@ To determine the height of a binary tree, use a recursive approach that computes
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/binary-tree-height-calculation/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### Determine whether a string is a K-Palindrome
 
-To determine if a string is a K-palindrome, use dynamic programming to find the length of its longest palindromic subsequence. If the number of deletions needed (string length minus that subsequence length) is less than or equal to K, the string is a K-palindrome. This approach runs in O(n^2) time.
+A string is a k-palindrome if it becomes a palindrome after you remove at most k characters. Find the smallest number of removals with dynamic programming: if the first and last characters match, drop both, otherwise remove one of them and add 1. Compare the result with k. This takes O(n²) time and O(n) space.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/k-palindrome-string-check/)
 
@@ -1484,7 +1484,7 @@ To diagnose a 20% drop in Facebook Groups usage, analyze user engagement metrics
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-groups-usage-decrease/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### Diagnose a 30% Drop in Apple App Store Usage
 
@@ -1498,7 +1498,7 @@ To diagnose a 45 percent drop in Lyft ride requests, analyze both internal and e
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/lyft-ride-requests-decrease-cause/)
 
-<sub>Asked at: Lyft</sub>
+<sub>Company: Lyft</sub>
 
 ### Discord In-App Game Purchases: How to Measure Success
 
@@ -1506,7 +1506,7 @@ To assess the success of Discord's in-app game purchases, I would track metrics 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/discord-game-purchase-success-metrics/)
 
-<sub>Asked at: Discord</sub>
+<sub>Company: Discord</sub>
 
 ### Discuss a positive collaboration with a colleague
 
@@ -1514,7 +1514,7 @@ I worked closely with a colleague to streamline our team's workflow, combining o
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/positive-collaboration-colleague-interview/)
 
-<sub>Asked at: Nike</sub>
+<sub>Company: Nike</sub>
 
 ### Display the left view of a binary tree
 
@@ -1522,7 +1522,7 @@ To display the left view of a binary tree, use either breadth-first search (leve
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/left-view-binary-tree/)
 
-<sub>Asked at: Amazon, Meta (Facebook), Oracle</sub>
+<sub>Company: Amazon, Meta (Facebook), Oracle</sub>
 
 ### Distribution of the Difference of Two Normal Variables
 
@@ -1536,7 +1536,7 @@ First, analyze app store data and user feedback to identify the cause of the 35 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/doordash-ios-app-install-decline/)
 
-<sub>Asked at: DoorDash</sub>
+<sub>Company: DoorDash</sub>
 
 ### Drive App Adoption in the Slack App Directory
 
@@ -1544,7 +1544,7 @@ I would boost app adoption in Slack's App Directory by improving in-app discover
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/encouraging-apps-slack-directory/)
 
-<sub>Asked at: Slack</sub>
+<sub>Company: Slack</sub>
 
 ### Dropbox Uploads Dropped 50%: How Would You Respond?
 
@@ -1552,7 +1552,7 @@ First, I would analyze data to pinpoint the cause of the 50% drop in Dropbox upl
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/dropbox-upload-decrease-response/)
 
-<sub>Asked at: Dropbox</sub>
+<sub>Company: Dropbox</sub>
 
 ### Elevator Company PM: Features for Skyscrapers
 
@@ -1560,7 +1560,7 @@ I would start by gathering insights from architects, building managers, and user
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/project-manager-elevator-features-skyscrapers/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### Employee Compensation
 
@@ -1574,7 +1574,7 @@ You can encode a list of numbers as a single number by concatenating their strin
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/data-structures-save-numbers/)
 
-<sub>Asked at: Atlassian, Microsoft · Topic: data structures</sub>
+<sub>Company: Atlassian, Microsoft · Topic: data structures</sub>
 
 ### Enhance Discord
 
@@ -1582,7 +1582,7 @@ I would enhance Discord by adding granular notification settings, allowing users
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhance-discord-features/)
 
-<sub>Asked at: Discord</sub>
+<sub>Company: Discord</sub>
 
 ### Enhance ESPN
 
@@ -1590,7 +1590,7 @@ I would enhance ESPN by introducing advanced personalization, allowing users to 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhance-espn-disney-strategy/)
 
-<sub>Asked at: Disney</sub>
+<sub>Company: Disney</sub>
 
 ### Enhance Patreon
 
@@ -1598,7 +1598,7 @@ To enhance Patreon, I would introduce advanced discovery features powered by per
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhance-patreon-spotify/)
 
-<sub>Asked at: Spotify</sub>
+<sub>Company: Spotify</sub>
 
 ### Enhance Pinterest
 
@@ -1606,7 +1606,7 @@ To enhance Pinterest, I would improve search and filtering capabilities using ma
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhance-pinterest-platform/)
 
-<sub>Asked at: Pinterest</sub>
+<sub>Company: Pinterest</sub>
 
 ### Enhance Slack's ability to facilitate collaboration
 
@@ -1614,7 +1614,7 @@ To enhance Slack's collaboration capabilities, I would introduce advanced messag
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhance-slack-collaboration-tools/)
 
-<sub>Asked at: Slack</sub>
+<sub>Company: Slack</sub>
 
 ### Enhance StubHub
 
@@ -1622,7 +1622,7 @@ StubHub can be improved by adding a transparent ticket pricing history feature, 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhance-stubhub-espn-interview/)
 
-<sub>Asked at: ESPN</sub>
+<sub>Company: ESPN</sub>
 
 ### Enhance TED
 
@@ -1630,7 +1630,7 @@ I would enhance TED by introducing interactive Q&A sessions after talks, allowin
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhance-ted-disney-interview/)
 
-<sub>Asked at: Disney</sub>
+<sub>Company: Disney</sub>
 
 ### Enhance the Apple Watch
 
@@ -1638,7 +1638,7 @@ I would enhance the Apple Watch by significantly improving its battery life, ena
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhance-apple-watch-features/)
 
-<sub>Asked at: Apple</sub>
+<sub>Company: Apple</sub>
 
 ### Enhance the Crisis Alert function on Facebook
 
@@ -1646,7 +1646,7 @@ To enhance Facebook's Crisis Alert function, I would improve location accuracy u
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhance-crisis-alert-facebook/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### Enhance the Oculus Go
 
@@ -1654,7 +1654,7 @@ To enhance the Oculus Go, I would upgrade the tracking from 3DOF to 6DOF for gre
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhance-oculus-go/)
 
-<sub>Asked at: Oculus</sub>
+<sub>Company: Oculus</sub>
 
 ### Enhance the Oculus Store
 
@@ -1662,7 +1662,7 @@ I would enhance the Oculus Store by implementing a smarter, personalized recomme
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhance-oculus-store-experience/)
 
-<sub>Asked at: Oculus</sub>
+<sub>Company: Oculus</sub>
 
 ### Establish success criteria for Zoom for Business
 
@@ -1670,7 +1670,7 @@ Success criteria for Zoom for Business include high user engagement (active user
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/success-criteria-zoom-business/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### Estimate Annual Mattress Sales in the US
 
@@ -1678,7 +1678,7 @@ Annual mattress sales in the US are estimated at 30 to 35 million units, based o
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/annual-sales-figures-mattresses-us/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### Estimate Dropbox's Market Size Among SMBs
 
@@ -1686,7 +1686,7 @@ The market size for Dropbox among SMBs is substantial, with millions of potentia
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/dropbox-market-size-smbs/)
 
-<sub>Asked at: Dropbox</sub>
+<sub>Company: Dropbox</sub>
 
 ### Estimate the Annual Cost of Running Google Photos
 
@@ -1694,7 +1694,7 @@ To estimate the annual cost of running Google Photos, consider infrastructure ex
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-photos-yearly-expenses/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### Estimate the Bandwidth of a 747 Full of CD-ROMs
 
@@ -1702,7 +1702,7 @@ The bandwidth of a 747 filled with CD-ROMs flying across the Atlantic is about 1
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/calculate-bandwidth-747-atlantic/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### Estimate the Number of Beds Sold in the UK Next Year
 
@@ -1710,7 +1710,7 @@ Based on roughly 27 million UK households, each with an average of 2 beds replac
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/uk-bed-sales-forecast-next-year/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### Estimate the Total Number of Videos on YouTube
 
@@ -1724,7 +1724,7 @@ The US food delivery market is valued at around $26 billion as of 2020, with maj
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/food-delivery-market-size-us/)
 
-<sub>Asked at: Uber</sub>
+<sub>Company: Uber</sub>
 
 ### Estimate the US Micromobility Market Size
 
@@ -1732,7 +1732,7 @@ The US micromobility market is estimated to be worth between $5 billion and $10 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/micromobility-industry-size-us/)
 
-<sub>Asked at: Lime</sub>
+<sub>Company: Lime</sub>
 
 ### Estimate Uber Eats Deliveries per Day
 
@@ -1740,7 +1740,7 @@ While Uber Eats does not publish exact figures, industry estimates suggest that 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/daily-deliveries-uber-eats/)
 
-<sub>Asked at: Uber</sub>
+<sub>Company: Uber</sub>
 
 ### Evaluate the effectiveness of StickerGiant's website
 
@@ -1748,7 +1748,7 @@ StickerGiant's website effectiveness can be evaluated by analyzing metrics like 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/evaluate-stickergiant-website-effectiveness/)
 
-<sub>Asked at: StickerGiant</sub>
+<sub>Company: StickerGiant</sub>
 
 ### Evaluate the Tesla Cybertruck Announcement
 
@@ -1756,7 +1756,7 @@ The Cybertruck announcement was highly effective, generating massive media cover
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/cybertruck-announcement-effectiveness/)
 
-<sub>Asked at: Apple</sub>
+<sub>Company: Apple</sub>
 
 ### Examine Customer Transactions on a Monthly Basis
 
@@ -1770,7 +1770,7 @@ To execute k-nearest neighbors, calculate distances from the query point to all 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/k-nearest-neighbors-algorithm/)
 
-<sub>Asked at: Pinterest · Topic: concept</sub>
+<sub>Company: Pinterest · Topic: concept</sub>
 
 ### Expected Cost of $5 Coupons With Redemption Probability P
 
@@ -1778,7 +1778,7 @@ The expected cost is N times P times 5 dollars, or Expected cost equals N multip
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/lyft-discount-coupon-cost-analysis/)
 
-<sub>Asked at: Lyft</sub>
+<sub>Company: Lyft</sub>
 
 ### Explain an API to a Five-Year-Old
 
@@ -1786,7 +1786,7 @@ An API is like a helpful waiter in a restaurant. You tell the waiter what food y
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/what-is-an-api-explained/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### Explain Computer Vision to Your Grandmother
 
@@ -1794,7 +1794,7 @@ Computer vision is when computers are taught to see and understand pictures or v
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/computer-vision-explained-simply/)
 
-<sub>Asked at: Google · Topic: concept</sub>
+<sub>Company: Google · Topic: concept</sub>
 
 ### Explain Machine Learning to Your Grandmother
 
@@ -1802,15 +1802,15 @@ Machine learning is like teaching a computer to recognize patterns and make deci
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/explain-machine-learning-simply/)
 
-<sub>Asked at: Apple, Google · Topic: concept</sub>
+<sub>Company: Apple, Google · Topic: concept</sub>
 
 ### Explain Twitter to Someone Who Isn't Tech-Savvy
 
-Twitter is an easy-to-use online platform where you can read and share short messages called tweets. You can follow people, organizations, or topics you care about to get updates in real time. It helps you stay informed, connect with others, and discover new interests, all in a simple format.
+Twitter, called X since July 2023, is like a public bulletin board that never closes. Anyone can pin up a short note, and you can choose whose notes you see. The advantage: news, road closures and answers from companies reach you within minutes. You can just read and never write a word yourself.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/what-is-twitter-advantages/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### Explain Web Cookies to a Non-Technical Person
 
@@ -1818,15 +1818,15 @@ Web cookies are small pieces of data that websites store on your device to remem
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/explaining-web-cookies-simply/)
 
-<sub>Asked at: Airtable</sub>
+<sub>Company: Airtable</sub>
 
 ### Explain what an endpoint is and give two examples
 
-An endpoint is a specific URL or address where an API receives requests and sends responses, serving as a connection point for communication between systems. For example, https://api.example.com/users/123 retrieves information about user 123, while https://api.example.com/products/456 returns details about product 456.
+An endpoint is one operation of an API at a fixed address: an HTTP method plus a path. Example one: GET /users/123 returns the user with ID 123. Example two: POST /users creates a new user. The path /users can serve several endpoints, because the method belongs to the definition as much as the path does.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/what-is-an-endpoint-examples/)
 
-<sub>Asked at: LinkedIn</sub>
+<sub>Company: LinkedIn</sub>
 
 ### Facebook Engagement Fell for 10 Days: Investigate
 
@@ -1840,7 +1840,7 @@ A 100% drop in Facebook event creation could be due to a major technical outage,
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-events-decrease-reasons/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### Find a Pair in an Array With a Given Sum
 
@@ -1848,7 +1848,7 @@ Use a hash table to track seen numbers while iterating through the array. For ea
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/array-pair-sum-problem/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### Find a Pair With a Given Sum in a BST
 
@@ -1856,7 +1856,7 @@ A common approach is to traverse the BST in-order and store the values in a list
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/binary-search-tree-specified-sum/)
 
-<sub>Asked at: Amazon · Topic: data structures</sub>
+<sub>Company: Amazon · Topic: data structures</sub>
 
 ### Find a Path in a Matrix Under Given Conditions
 
@@ -1882,7 +1882,7 @@ Use a hash map or dictionary to count occurrences of each integer in the list, t
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/even-count-integers-list/)
 
-<sub>Asked at: Microsoft</sub>
+<sub>Company: Microsoft</sub>
 
 ### Find Min and Max in an Array With Fewest Comparisons
 
@@ -1896,7 +1896,7 @@ To find non-repeating characters in a string, use a hash map or Python's Counter
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/non-repeating-characters-string/)
 
-<sub>Asked at: Visa</sub>
+<sub>Company: Visa</sub>
 
 ### Find Pairs in an Array With a Difference of K
 
@@ -1916,7 +1916,7 @@ Use depth-first search (DFS) to traverse the node graph, tracking the maximum de
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/greatest-depth-node-dependencies/)
 
-<sub>Asked at: Amazon</sub>
+<sub>Company: Amazon</sub>
 
 ### Find the Rotation Count in a Rotated Sorted Array
 
@@ -1924,15 +1924,15 @@ Use binary search to find the index of the minimum element, which gives the rota
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/circularly-sorted-array-rotations/)
 
-<sub>Asked at: Microsoft · Topic: data structures</sub>
+<sub>Company: Microsoft · Topic: data structures</sub>
 
 ### Find the Single Number in an Array of Pairs
 
-To find the unique number in O(log n) time, use a binary search on the sorted array. At each step, check if the middle index and its neighbor form a pair. If not, the single number is on the left; otherwise, it's on the right. This approach efficiently narrows down the search space.
+O(log n) is possible only if equal numbers sit next to each other, as in a sorted array. Then use binary search on the pairs: before the single number, each pair starts at an even index; after it, at an odd index. In an unsorted array you must read every element, and XOR finds the number in O(n).
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/coding-unique-number-appears-once/)
 
-<sub>Asked at: Meta (Facebook) · Topic: coding</sub>
+<sub>Company: Meta (Facebook) · Topic: coding</sub>
 
 ### Five-Year Vision for a 15-Minute Delivery App
 
@@ -1940,7 +1940,7 @@ Over the next five years, I envision the 15-minute delivery app using AI and aut
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/15-minute-delivery-app-vision/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### Fivetran PM: Present One of Fivetran's Connectors
 
@@ -1948,7 +1948,7 @@ I would focus on Fivetran's Salesforce connector, which automates syncing Salesf
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/fivetran-connector-presentation-guide/)
 
-<sub>Asked at: Fivetran · Topic: concept</sub>
+<sub>Company: Fivetran · Topic: concept</sub>
 
 ### Fix Ticketmaster's Worst Post-Booking Experience
 
@@ -1956,7 +1956,7 @@ I would improve Ticketmaster's post-booking experience by streamlining ticket ac
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/ticketmaster-post-booking-experience/)
 
-<sub>Asked at: DoorDash</sub>
+<sub>Company: DoorDash</sub>
 
 ### Flip One 0 to Get the Longest Run of 1s
 
@@ -1966,7 +1966,7 @@ Use a sliding window approach to track sequences of 1s separated by a single 0. 
 
 ### Floor and Ceiling in a Binary Search Tree
 
-To find the floor and ceiling in a Binary Search Tree, traverse from the root, comparing the key at each node. The floor is the largest value less than or equal to the key, and the ceil is the smallest value greater than or equal to the key. Both can be found in O(h) time.
+Start at the root and move down once. If the node is smaller than the key, it is the best floor so far, so save it and go right. If it is larger, it is the best ceiling so far, so save it and go left. An equal node is both. This takes O(h) time and O(1) space.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/floor-ceiling-binary-search-tree/)
 
@@ -1978,7 +1978,7 @@ A fair coin has a 50 percent chance of landing heads and a 50 percent chance of 
 
 ### Form the Largest Number From a Set of Numbers
 
-To form the largest number from a set of numbers, convert each number to a string and sort them using a custom comparator that orders them by which concatenation yields a larger value. Concatenate the sorted strings to get the final result. This approach ensures the largest possible number and is efficient for typical input sizes.
+To form the largest number by joining the given numbers, sort them with a special rule: a goes before b if the text a + b is larger than b + a. Then join them. For 3, 30, 34, 5 and 9 the result is 9534330. Sorting the numbers by value gives a wrong answer.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/highest-number-from-set/)
 
@@ -1988,7 +1988,7 @@ My four preferred Google products are Gmail, Google Maps, Google Drive, and YouT
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/preferred-google-products-challenges/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### Go-to-Market Strategy for a New Feature in Your Favorite App
 
@@ -2002,7 +2002,7 @@ I would start by identifying the target market and defining our unique selling p
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/go-to-market-strategy-rug-business/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### Goals and Metrics for Lyft's Default Pickup Pin
 
@@ -2010,7 +2010,7 @@ The main objectives are to improve user convenience by accurately predicting the
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/lyft-pickup-location-objectives-indicators/)
 
-<sub>Asked at: Lyft</sub>
+<sub>Company: Lyft</sub>
 
 ### Google Cloud PM: You Can Help Only 3 of 10 Customers
 
@@ -2018,7 +2018,7 @@ I would prioritize customers based on urgency, business impact, and strategic va
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-customer-prioritization/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### Google Docs Opens Dropped 10%: Investigate
 
@@ -2026,7 +2026,7 @@ First, segment the user data to identify where the drop in 'Open' metrics is mos
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-docs-open-metrics-decline/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### Google Photos PM: How Would You Price Photo Storage?
 
@@ -2034,7 +2034,7 @@ To determine the cost of photos in Google Photos, I would analyze storage infras
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-cost-analysis-google-photos/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### Google Product Manager Discussion Forum
 
@@ -2042,7 +2042,7 @@ A strong response to the Google Product Manager Discussion Forum prompt should c
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-product-manager-forum/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### Google Searches Dropped 35%: What Happened?
 
@@ -2050,7 +2050,7 @@ A 35% drop in Google searches could be due to increased competition from other s
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-searches-decrease-causes/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### HelloFresh: Diagnose a 40% Rise in First-Month Churn
 
@@ -2058,7 +2058,7 @@ A 40 percent rise in first-month churn at HelloFresh could be due to poor onboar
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/hello-fresh-churn-rate-increase/)
 
-<sub>Asked at: HelloFresh</sub>
+<sub>Company: HelloFresh</sub>
 
 ### How Did You Reduce Customer Churn for Your Product?
 
@@ -2066,7 +2066,7 @@ To address customer churn, I first analyzed usage data and customer feedback to 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/customer-churn-strategies-product-management/)
 
-<sub>Asked at: Pure Storage</sub>
+<sub>Company: Pure Storage</sub>
 
 ### How Do Amazon Price Tracker Tools Work?
 
@@ -2074,7 +2074,7 @@ Amazon price tracker tools like Aarabuy use web scraping to monitor and record p
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/amazon-price-tracker-tools-functioning/)
 
-<sub>Asked at: HP</sub>
+<sub>Company: HP</sub>
 
 ### How Do You Align Incentives With a Partner Team?
 
@@ -2082,7 +2082,7 @@ Aligning incentives with a partner team starts with setting shared goals, foster
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/aligning-incentives-common-goals/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### How Do You Build a Resource Plan From a Defined Scope?
 
@@ -2090,7 +2090,7 @@ To develop a resource charter from a defined scope, I first break down the proje
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/develop-resource-charter-scope/)
 
-<sub>Asked at: Infosys</sub>
+<sub>Company: Infosys</sub>
 
 ### How Do You Build a Roadmap for a Product You Don't Know?
 
@@ -2098,15 +2098,15 @@ To build a roadmap for an unfamiliar product, I would start by researching the p
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-roadmap-development-steps-1/)
 
-<sub>Asked at: Capital One</sub>
+<sub>Company: Capital One</sub>
 
 ### How Do You Choose a Loss Function?
 
-I choose a loss function based on the type of problem, such as regression or classification, and the distribution of target variables. I also consider the business objectives and the cost of different types of errors. Validating performance with different loss functions helps ensure the best fit for the specific task.
+Start from the decision the prediction feeds. The task narrows the choice: cross-entropy for classes, squared or absolute error for numbers, a ranking loss for ordered lists. Then ask what a mistake costs, how noisy the labels are and whether outliers matter. Last, check that the loss is easy to optimize.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/loss-function-selection-criteria/)
 
-<sub>Asked at: Netflix · Topic: concept</sub>
+<sub>Company: Netflix · Topic: concept</sub>
 
 ### How Do You Choose a Model or Algorithm for a Problem?
 
@@ -2114,7 +2114,7 @@ I start by analyzing the problem type and data characteristics, then shortlist m
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/model-selection-algorithm-process/)
 
-<sub>Asked at: Meta (Facebook) · Topic: concept</sub>
+<sub>Company: Meta (Facebook) · Topic: concept</sub>
 
 ### How Do You Choose K in K-Means?
 
@@ -2122,7 +2122,7 @@ To choose the value of k in k-means, common methods include the Elbow method, wh
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/k-means-algorithm-value-of-k/)
 
-<sub>Asked at: Microsoft · Topic: concept</sub>
+<sub>Company: Microsoft · Topic: concept</sub>
 
 ### How Do You Clean and Prepare Messy Datasets?
 
@@ -2130,7 +2130,7 @@ I start by exploring the dataset to identify missing values, inconsistencies, an
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/cleaning-preparing-challenging-datasets/)
 
-<sub>Asked at: Amazon · Topic: concept</sub>
+<sub>Company: Amazon · Topic: concept</sub>
 
 ### How Do You Decide Whether a Product Is Needed?
 
@@ -2138,7 +2138,7 @@ I assess product necessity by analyzing market data, customer feedback, and comp
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-assessment-criteria/)
 
-<sub>Asked at: JP Morgan Chase</sub>
+<sub>Company: JP Morgan Chase</sub>
 
 ### How Do You Evaluate a Go-to-Market Strategy?
 
@@ -2146,7 +2146,7 @@ I would evaluate a go-to-market strategy by tracking key metrics such as custome
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/evaluate-go-to-market-strategy/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### How Do You Evaluate ML Models for Production?
 
@@ -2154,7 +2154,7 @@ I evaluate machine learning models for production by splitting data into trainin
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/evaluate-machine-learning-models/)
 
-<sub>Asked at: Meta (Facebook) · Topic: concept</sub>
+<sub>Company: Meta (Facebook) · Topic: concept</sub>
 
 ### How Do You Get to Know Your Customers Better?
 
@@ -2162,7 +2162,7 @@ I use a combination of direct customer engagement, such as interviews and survey
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/customer-understanding-strategies/)
 
-<sub>Asked at: Microsoft</sub>
+<sub>Company: Microsoft</sub>
 
 ### How Do You Handle Limited Data Availability?
 
@@ -2170,7 +2170,7 @@ When facing limited data availability, I first assess if alternative data source
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/data-availability-handling-strategies/)
 
-<sub>Asked at: Meta (Facebook) · Topic: concept</sub>
+<sub>Company: Meta (Facebook) · Topic: concept</sub>
 
 ### How Do You Keep a Budget From Hurting the Project?
 
@@ -2178,7 +2178,7 @@ I ensure the budget does not hurt the project by thorough cost estimation, conti
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/budget-management-project-success/)
 
-<sub>Asked at: Infosys</sub>
+<sub>Company: Infosys</sub>
 
 ### How Do You Keep a Distributed Remote Team Communicating?
 
@@ -2192,7 +2192,7 @@ To kick off a new project, I define clear goals, assemble a skilled team, and cr
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/project-initiation-steps-responsibilities/)
 
-<sub>Asked at: Infosys</sub>
+<sub>Company: Infosys</sub>
 
 ### How Do You Know a Product Is High Quality?
 
@@ -2200,7 +2200,7 @@ High-quality products consistently meet or exceed customer needs, demonstrate re
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/high-quality-product-indicators/)
 
-<sub>Asked at: Blend</sub>
+<sub>Company: Blend</sub>
 
 ### How Do You Know When to Kill a Product?
 
@@ -2208,7 +2208,7 @@ I monitor key metrics like user engagement, retention, and revenue trends to ide
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-performance-assessment-milestones/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### How do you manage expectations for a project?
 
@@ -2216,7 +2216,7 @@ I manage project expectations by clearly defining scope, breaking down tasks, an
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/manage-project-expectations/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### How Do You Manage Projects Outside Your Expertise?
 
@@ -2224,7 +2224,7 @@ I manage projects outside my expertise by quickly learning core concepts, collab
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/project-management-outside-expertise/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### How Do You Measure Backlog Health?
 
@@ -2232,7 +2232,7 @@ I assess backlog health by tracking metrics like backlog size, item clarity, and
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/assessing-engineering-product-backlog/)
 
-<sub>Asked at: JP Morgan Chase</sub>
+<sub>Company: JP Morgan Chase</sub>
 
 ### How Do You Measure Product Marketing Success?
 
@@ -2240,7 +2240,7 @@ Success in product marketing is measured by tracking key performance indicators 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/assessing-product-marketing-success/)
 
-<sub>Asked at: Box</sub>
+<sub>Company: Box</sub>
 
 ### How Do You Prevent a Model From Overfitting?
 
@@ -2248,7 +2248,7 @@ To prevent a model from overfitting, I use techniques like regularization (L1, L
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/preventing-model-overfitting-strategies/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### How Do You Resolve Conflicts During a Project?
 
@@ -2256,7 +2256,7 @@ To resolve conflicts during a project, I first listen to all perspectives to ful
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/conflict-resolution-strategies-projects/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### How Do You Stop Under-18s Lying About Age at Signup?
 
@@ -2264,7 +2264,7 @@ To stop under-18s from lying about their age at signup, use a combination of gov
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/prevent-false-age-claims-signup/)
 
-<sub>Asked at: TikTok</sub>
+<sub>Company: TikTok</sub>
 
 ### How Do You Structure and Prioritize a Roadmap?
 
@@ -2272,7 +2272,7 @@ I structure and prioritize roadmaps by aligning customer needs with business goa
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/organizing-prioritizing-roadmaps/)
 
-<sub>Asked at: Databricks</sub>
+<sub>Company: Databricks</sub>
 
 ### How Do You Work With Competing Stakeholders?
 
@@ -2280,7 +2280,7 @@ I collaborate with competing stakeholders by actively listening to their perspec
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/collaborate-competing-stakeholders-priorities/)
 
-<sub>Asked at: LinkedIn</sub>
+<sub>Company: LinkedIn</sub>
 
 ### How Do You Work With Engineering and Data Science?
 
@@ -2294,7 +2294,7 @@ To fit data using logistic regression, first preprocess the data by encoding cat
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/logistic-regression-data-fitting-process/)
 
-<sub>Asked at: Apple · Topic: concept</sub>
+<sub>Company: Apple · Topic: concept</sub>
 
 ### How Does the US–China Trade War Affect Apple?
 
@@ -2302,7 +2302,7 @@ The US-China trade war raises Apple's manufacturing costs due to tariffs on Chin
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/us-china-trade-conflict-apple-effects/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### How Has Data Changed Your Opinion or Decision?
 
@@ -2310,7 +2310,7 @@ I once advocated for a new product feature based on intuition, but after analyzi
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/data-driven-decision-making/)
 
-<sub>Asked at: Amazon, Uber</sub>
+<sub>Company: Amazon, Uber</sub>
 
 ### How Have You Used Data to Build Solutions?
 
@@ -2318,7 +2318,7 @@ I have used data to identify trends and inform decision-making, such as analyzin
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/data-driven-solution-development/)
 
-<sub>Asked at: Microsoft</sub>
+<sub>Company: Microsoft</sub>
 
 ### How Many Barrels of Oil Does the US Import per Year?
 
@@ -2326,7 +2326,7 @@ The United States imports roughly 2.8 to 3 billion barrels of crude oil annually
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/us-annual-oil-import-volume/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### How many breaths do we take each day?
 
@@ -2334,23 +2334,23 @@ On average, a resting adult takes about 12 to 20 breaths per minute. Multiplying
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/daily-breaths-per-person/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### How Many Hershey's Bars Were Sold in the US Last Year?
 
-An estimated 600 million Hershey's chocolate bars are sold annually in the US. This estimate is based on the US population, the proportion of people who eat chocolate, the share who prefer Hershey's, and how often they buy these bars each year. Actual sales may vary.
+There is no published count of Hershey's bars sold in the US each year. Hershey says it makes about 373 million Hershey's Milk Chocolate bars a year, so a sensible estimate for US sales is 300 to 400 million. That is about one bar per American per year.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/hersheys-chocolate-bars-sales-us/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### How Many Pairs of Shoes Do We Own in a Lifetime?
 
-On average, a person might own between 150 and 250 pairs of shoes over their lifetime, depending on factors like lifestyle, income, and personal habits. Estimating based on two to three pairs per year across an 80-year lifespan provides a reasonable ballpark figure.
+About 470 pairs for the average American. The US imported 6 pairs of shoes for every person in 2025, nearly all shoes sold there are imported, and life expectancy is about 79 years: 6 × 79 = 474. Someone who buys two or three pairs a year ends up near 200.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/lifetime-shoe-pairs-ownership/)
 
-<sub>Asked at: Amazon</sub>
+<sub>Company: Amazon</sub>
 
 ### How Many Parking Spaces Are There in San Francisco?
 
@@ -2358,7 +2358,7 @@ Estimating the total number of parking spaces in San Francisco involves logical 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/total-parking-spaces-san-francisco/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### How Many People Are Streaming on Spotify Right Now?
 
@@ -2366,7 +2366,7 @@ Based on Spotify's reported 380 million users, and assuming about 7-10% are stre
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/current-spotify-streaming-users/)
 
-<sub>Asked at: Spotify</sub>
+<sub>Company: Spotify</sub>
 
 ### How Many Users Are Active on Facebook at Any Moment?
 
@@ -2374,7 +2374,7 @@ At any given moment, an estimated 50 to 100 million users are active on Facebook
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-active-users-statistics/)
 
-<sub>Asked at: Amazon</sub>
+<sub>Company: Amazon</sub>
 
 ### How Many Weddings Does a Person Attend in a Lifetime?
 
@@ -2382,7 +2382,7 @@ On average, a person might attend between 40 and 100 weddings in their lifetime,
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/average-weddings-attended-lifetime/)
 
-<sub>Asked at: Amazon</sub>
+<sub>Company: Amazon</sub>
 
 ### How Many Weddings Does an American Attend in a Lifetime?
 
@@ -2390,7 +2390,7 @@ An average American might attend between 40 and 70 weddings in their lifetime. T
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/average-weddings-attended-american/)
 
-<sub>Asked at: Twitch</sub>
+<sub>Company: Twitch</sub>
 
 ### How Should Hoop Enter the South American Market?
 
@@ -2398,7 +2398,7 @@ Hoop should enter the South American market by conducting thorough market resear
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/hoop-south-american-market-entry-strategy/)
 
-<sub>Asked at: Hoop</sub>
+<sub>Company: Hoop</sub>
 
 ### How Should TikTok Make Money?
 
@@ -2406,7 +2406,7 @@ TikTok should diversify its revenue streams by expanding targeted advertising, i
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/tiktok-revenue-generation-strategies/)
 
-<sub>Asked at: Snap</sub>
+<sub>Company: Snap</sub>
 
 ### How Should WeChat Expand in the US?
 
@@ -2414,7 +2414,7 @@ WeChat should focus on localizing its features for American users, building trus
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/wechat-american-market-expansion/)
 
-<sub>Asked at: WhatsApp</sub>
+<sub>Company: WhatsApp</sub>
 
 ### How Should Yelp Enter the Asian Market?
 
@@ -2422,7 +2422,7 @@ Yelp should enter the Asian market by targeting countries with high digital enga
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/yelp-strategies-asian-market-entry/)
 
-<sub>Asked at: Yelp</sub>
+<sub>Company: Yelp</sub>
 
 ### How to 10x Growth for a Seed-Stage Travel Startup
 
@@ -2432,11 +2432,11 @@ To achieve 10x growth for a seed-stage travel startup in 6 months, I would prior
 
 ### How to Check Whether a Graph Is a Tree
 
-A graph is not a tree if it contains cycles or is disconnected. Additionally, if a graph with n nodes does not have exactly n-1 edges, it cannot be a tree. Checking for cycles and connectivity are the two main ways to determine if a graph is not a tree.
+An undirected graph with n nodes is a tree if it is connected and has exactly n − 1 edges. So it is not a tree when any of these is true: the number of edges is not n − 1, some node cannot be reached, or there is a cycle. Counting the edges first often ends the search at once.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/graph-not-a-tree-detection/)
 
-<sub>Asked at: Amazon · Topic: data structures</sub>
+<sub>Company: Amazon · Topic: data structures</sub>
 
 ### How to Communicate Experiment Results to Stakeholders
 
@@ -2444,7 +2444,7 @@ I would tailor experiment result communications for each stakeholder group, usin
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/communicating-experiment-results-stakeholders/)
 
-<sub>Asked at: Whole Foods</sub>
+<sub>Company: Whole Foods</sub>
 
 ### How to Train a Model With Lots of Data but Few Labels
 
@@ -2452,7 +2452,7 @@ I would use semi-supervised learning, combining labeled and unlabeled data to tr
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/model-training-large-dataset-limited-labels/)
 
-<sub>Asked at: Amazon · Topic: concept</sub>
+<sub>Company: Amazon · Topic: concept</sub>
 
 ### How Would Notion Expand in Europe?
 
@@ -2460,7 +2460,7 @@ Notion should grow in Europe by conducting in-depth market research, localizing 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/notion-growth-strategies-europe/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### How Would Snapchat Grow in Indonesia?
 
@@ -2468,7 +2468,7 @@ Snapchat should focus on localization by offering features and content tailored 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/snapchat-growth-strategies-indonesia/)
 
-<sub>Asked at: Snap</sub>
+<sub>Company: Snap</sub>
 
 ### How Would You Bring the Chromebook to a New User Segment?
 
@@ -2476,7 +2476,7 @@ I would first identify a new user segment, such as seniors or young children, an
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/introducing-chromebook-new-users/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### How Would You Code a Weekly Lunch Menu App?
 
@@ -2484,7 +2484,7 @@ I would design a clean, user-friendly interface using a modern framework like Re
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/weekly-lunch-menu-application/)
 
-<sub>Asked at: Gusto</sub>
+<sub>Company: Gusto</sub>
 
 ### How Would You Cross-Promote Amazon Prime to Twitch Users?
 
@@ -2492,7 +2492,7 @@ I would cross-promote Amazon Prime to Twitch users by offering exclusive Twitch 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/cross-promote-amazon-prime-twitch/)
 
-<sub>Asked at: Amazon, Twitch</sub>
+<sub>Company: Amazon, Twitch</sub>
 
 ### How would you describe Coursera's Enterprise offerings?
 
@@ -2500,7 +2500,7 @@ Coursera's Enterprise offerings are designed for organizations and institutions 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/coursera-enterprise-offerings-description/)
 
-<sub>Asked at: Coursera</sub>
+<sub>Company: Coursera</sub>
 
 ### How would you describe your approach to leadership?
 
@@ -2508,7 +2508,7 @@ My leadership style is collaborative and empowering. I encourage open communicat
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/leadership-approach-interview-question/)
 
-<sub>Asked at: Meta (Facebook), Google, LexisNexis, TikTok, Uber, Taxflix</sub>
+<sub>Company: Meta (Facebook), Google, LexisNexis, TikTok, Uber, Taxflix</sub>
 
 ### How Would You Design Search Results Relevance?
 
@@ -2516,7 +2516,7 @@ I would design a relevance algorithm that prioritizes user intent, leverages per
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-search-results-relevance/)
 
-<sub>Asked at: Agoda</sub>
+<sub>Company: Agoda</sub>
 
 ### How Would You Estimate the Number of Slack Users?
 
@@ -2524,7 +2524,7 @@ I would estimate the number of Slack users by segmenting the market into key use
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/assessing-slack-user-numbers/)
 
-<sub>Asked at: Salesforce</sub>
+<sub>Company: Salesforce</sub>
 
 ### How Would You Fix the Worst Experience on Ticketmaster?
 
@@ -2532,7 +2532,7 @@ I would address the lack of transparent pricing by displaying all fees upfront a
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/ticketmaster-user-experience-improvements/)
 
-<sub>Asked at: DoorDash</sub>
+<sub>Company: DoorDash</sub>
 
 ### How Would You Grow LinkedIn's Student User Base?
 
@@ -2540,7 +2540,7 @@ I would partner with universities to run LinkedIn onboarding workshops and creat
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/expand-linkedin-student-user-base/)
 
-<sub>Asked at: LinkedIn</sub>
+<sub>Company: LinkedIn</sub>
 
 ### How Would You Grow Skype's Revenue and Market Share?
 
@@ -2548,7 +2548,7 @@ To grow Skype’s revenue and market share, I would introduce premium business f
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/boost-revenue-expand-market-share-skype/)
 
-<sub>Asked at: Microsoft</sub>
+<sub>Company: Microsoft</sub>
 
 ### How Would You Grow Virtual Card Number Usage?
 
@@ -2556,7 +2556,7 @@ I would grow virtual card number usage by targeting security-conscious online sh
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/expand-virtual-card-number-feature/)
 
-<sub>Asked at: Capital One</sub>
+<sub>Company: Capital One</sub>
 
 ### How Would You Improve a Company's Work-From-Home Policy?
 
@@ -2564,7 +2564,7 @@ I would recommend introducing flexible work hours and providing stipends for hom
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/wfh-policies-employee-productivity-satisfaction/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### How Would You Improve Facebook Login?
 
@@ -2572,7 +2572,7 @@ I would enhance Facebook login by adding seamless cross-device authentication, a
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-login-feature-enhancements/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### How Would You Improve NBA League Pass?
 
@@ -2580,7 +2580,7 @@ I would improve NBA League Pass by simplifying the user interface, adding offlin
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/nba-league-pass-enhancements/)
 
-<sub>Asked at: Disney</sub>
+<sub>Company: Disney</sub>
 
 ### How Would You Improve Shipment Tracking on Amazon?
 
@@ -2588,7 +2588,7 @@ I would enhance Amazon's shipment tracking by introducing real-time map-based tr
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhance-shipment-tracking-amazon/)
 
-<sub>Asked at: Amazon</sub>
+<sub>Company: Amazon</sub>
 
 ### How Would You Improve the Health of the Internet?
 
@@ -2596,7 +2596,7 @@ To enhance the well-being of the internet, I would prioritize improving data pri
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-internet-well-being/)
 
-<sub>Asked at: Microsoft</sub>
+<sub>Company: Microsoft</sub>
 
 ### How Would You Improve Venmo? Which Features and Why?
 
@@ -2604,7 +2604,7 @@ I would add a payment reminder feature to help users manage outstanding payments
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-venmo-functionalities-interview/)
 
-<sub>Asked at: PayPal</sub>
+<sub>Company: PayPal</sub>
 
 ### How Would You Make Pixel the Best Smartphone?
 
@@ -2612,7 +2612,7 @@ I would focus on enhancing the Pixel's camera and computational photography, as 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-pixel-smartphone-success/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### How Would You Market a Career Coaching Mobile App?
 
@@ -2620,7 +2620,7 @@ I would promote the app by targeting professionals on LinkedIn and Facebook with
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/mobile-app-career-coaching-strategies/)
 
-<sub>Asked at: Palo Alto Networks</sub>
+<sub>Company: Palo Alto Networks</sub>
 
 ### How Would You Market GitHub Copilot's Inline Citations?
 
@@ -2628,15 +2628,15 @@ I would promote GitHub Copilot's inline citation feature by creating developer-f
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/promote-github-copilot-inline-citation/)
 
-<sub>Asked at: Grammarly</sub>
+<sub>Company: Grammarly</sub>
 
 ### How Would You Market Premium Bottled Water?
 
-I would focus on highlighting the unique purity and health benefits of the water, targeting health-conscious and upscale consumers. Strategies include influencer partnerships, premium branding, and experiential marketing through events and tastings. Digital campaigns and sustainability messaging would further differentiate the product in a crowded market.
+Sell a reason to choose this water, not purity in general. Pick one group that already pays more, such as restaurant guests, and give it one promise you can prove: the source, the minerals, the taste or the bottle. Let people try it there first, then widen distribution once repeat orders show real demand.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/premium-bottled-water-promotion-strategies/)
 
-<sub>Asked at: Palo Alto Networks</sub>
+<sub>Company: Palo Alto Networks</sub>
 
 ### How Would You Measure Facebook Messenger Improvements?
 
@@ -2644,7 +2644,7 @@ To assess Facebook Messenger improvements, I would track key metrics like user e
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/assessing-facebook-messenger-enhancements/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### How Would You Measure Success for Facebook Portal?
 
@@ -2652,7 +2652,7 @@ I would assess Facebook Portal's success using metrics like sales growth, active
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-portal-success-criteria/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### How Would You Measure Success for FaceTime?
 
@@ -2660,7 +2660,7 @@ I would measure FaceTime's success by tracking user engagement metrics such as d
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facetime-success-evaluation-criteria/)
 
-<sub>Asked at: Apple</sub>
+<sub>Company: Apple</sub>
 
 ### How Would You Measure Success for Google Calendar?
 
@@ -2668,7 +2668,7 @@ I would measure Google Calendar’s success using user engagement metrics such a
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/evaluate-success-google-calendar/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### How Would You Measure Success for LinkedIn Jobs?
 
@@ -2676,7 +2676,7 @@ I would assess LinkedIn's Job feature effectiveness by tracking user engagement 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/assessing-linkedin-job-feature-effectiveness/)
 
-<sub>Asked at: LinkedIn</sub>
+<sub>Company: LinkedIn</sub>
 
 ### How Would You Merge Two Similar Apps (10 vs 3 Years Old)?
 
@@ -2690,7 +2690,7 @@ I would price YouTube Premium by analyzing competitor offerings, understanding u
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/youtube-premium-pricing-strategy/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### How Would You Set Goals and Measure Success for Webex?
 
@@ -2698,7 +2698,7 @@ I would set goals for Webex by focusing on user growth, customer retention, and 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/webex-goals-assessment-strategy/)
 
-<sub>Asked at: Cisco</sub>
+<sub>Company: Cisco</sub>
 
 ### How Would You Tackle the Climate Crisis With a Budget?
 
@@ -2706,7 +2706,7 @@ I would allocate the budget across renewable energy infrastructure, targeted res
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/climate-crisis-budget-approach/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### How Would You Test a Coin Flip Function?
 
@@ -2720,7 +2720,7 @@ Smartphone scent technology could be used for health monitoring by detecting dis
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/smartphone-scent-technology-usage/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### Identify a 15% decrease in video engagement on YouTube
 
@@ -2728,7 +2728,7 @@ To identify a 15% decrease in YouTube video engagement, I would analyze YouTube 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/youtube-video-engagement-decrease/)
 
-<sub>Asked at: Youtube</sub>
+<sub>Company: Youtube</sub>
 
 ### Identify a 25% decline in free sign-ups on Notion
 
@@ -2736,7 +2736,7 @@ I would analyze user data to identify when and where the decline started, check 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/notion-free-signups-decline/)
 
-<sub>Asked at: Notion</sub>
+<sub>Company: Notion</sub>
 
 ### Identify a 25% drop in conversions on Opencare
 
@@ -2744,7 +2744,7 @@ Start by analyzing the conversion funnel data to pinpoint where the drop occurs,
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/opencare-conversion-drop-analysis/)
 
-<sub>Asked at: Opencare</sub>
+<sub>Company: Opencare</sub>
 
 ### Identify a 25% reduction in song plays on Spotify
 
@@ -2752,7 +2752,7 @@ A 25 percent reduction in song plays on Spotify could be due to internal changes
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/spotify-song-plays-reduction/)
 
-<sub>Asked at: Spotify</sub>
+<sub>Company: Spotify</sub>
 
 ### Identify a 35% decline in email open rates on SendGrid
 
@@ -2760,7 +2760,7 @@ To identify the cause of a 35% decline in email open rates on SendGrid, I would 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/sendgrid-email-open-rate-decline/)
 
-<sub>Asked at: SendGrid</sub>
+<sub>Company: SendGrid</sub>
 
 ### Identify a 35% decrease in retention on Salesforce
 
@@ -2768,7 +2768,7 @@ To identify a 35% decrease in retention on Salesforce, I would analyze user acti
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/salesforce-retention-decrease-analysis/)
 
-<sub>Asked at: Salesforce</sub>
+<sub>Company: Salesforce</sub>
 
 ### Identify a 35% decrease in usage on Invision
 
@@ -2776,11 +2776,11 @@ I would analyze user data to identify which segments are affected by the 35 perc
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/usage-decrease-invision-35-percent/)
 
-<sub>Asked at: Invision</sub>
+<sub>Company: Invision</sub>
 
 ### Identify all symmetric pairs within an array of pairs
 
-To find all symmetric pairs in an array of pairs, use a hash map to store each pair. For each pair (a, b), check if (b, a) is already in the map. This approach provides an efficient O(n) solution and demonstrates strong knowledge of hash maps and pair matching.
+Keep a set of the pairs you have already seen. For each pair (a, b), check whether (b, a) is in the set. If it is, you have found a symmetric pair. Then add (a, b). This takes O(n) time and O(n) space, instead of O(n²) for comparing all pairs.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/symmetric-pairs-array/)
 
@@ -2790,27 +2790,27 @@ Evernote could be improved by introducing a more flexible note organization syst
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/evernote-enhancements-interview-question/)
 
-<sub>Asked at: Twitch</sub>
+<sub>Company: Twitch</sub>
 
 ### Identify every potential word for a game of Boggle
 
-To identify all potential words in Boggle, use a depth-first search (DFS) from each cell, tracking visited positions to avoid repeats. Store dictionary words in a Trie for efficient prefix checking, pruning paths early if no valid word can be formed. This approach balances completeness and speed, making it suitable for large dictionaries.
+Put the dictionary into a trie, then run a depth-first search from every cell in all eight directions. Follow a path only while its letters are a prefix in the trie, and never use a cell twice in one word. Without the trie, a 4 by 4 board has more than 12 million paths to check.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/boggle-word-possibilities/)
 
-<sub>Asked at: WhatsApp</sub>
+<sub>Company: WhatsApp</sub>
 
 ### Identify four endpoints on Tinder
 
-Four typical Tinder endpoints are user registration to create an account, user login for authentication, matches to retrieve potential matches, and messaging to send or receive messages. Each endpoint supports a core feature of the app, enabling user interaction and engagement.
+Tinder has no public API documentation, so name endpoints that the app must have: one that returns profiles to swipe, one that records a like or a pass, one that lists matches, and one that sends a message. Mention that these are your assumptions, and add the details that make each one hard.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/tinder-api-endpoints-explained/)
 
-<sub>Asked at: Tinder</sub>
+<sub>Company: Tinder</sub>
 
 ### Identify the longest substring that repeats
 
-To find the longest repeating substring, build a suffix array and compute the longest common prefix (LCP) between adjacent suffixes. The maximum LCP value gives the answer. This approach has a time complexity of O(n log n) and is efficient for large strings.
+If a substring of length L repeats, a substring of length L − 1 repeats too. So search for the length with binary search and check each length with a set of the substrings seen so far. That takes O(n log n) steps with a rolling hash. A suffix array finds the answer as well, by comparing neighbors.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/longest-repeating-substring/)
 
@@ -2820,7 +2820,7 @@ Three likely endpoints in theScore app are /games/today for live game scores, /t
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/thescore-app-endpoints-identification/)
 
-<sub>Asked at: TheScore</sub>
+<sub>Company: TheScore</sub>
 
 ### Improve Airbnb's Quality in the Next Six Months
 
@@ -2828,7 +2828,7 @@ To improve Airbnb's quality in the next six months, I would enhance the search f
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-airbnb-quality-steps/)
 
-<sub>Asked at: DoorDash</sub>
+<sub>Company: DoorDash</sub>
 
 ### Improve Retention for Coursera for Teams Self-Service
 
@@ -2836,7 +2836,7 @@ I would implement personalized learning paths and automated progress nudges to k
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/coursera-team-retention-strategies/)
 
-<sub>Asked at: Coursera</sub>
+<sub>Company: Coursera</sub>
 
 ### Improve the Worst Post-Booking Airline Experience
 
@@ -2844,7 +2844,7 @@ To enhance the worst post-booking airline experience, I would focus on proactive
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/airline-negative-post-booking-strategies/)
 
-<sub>Asked at: DoorDash</sub>
+<sub>Company: DoorDash</sub>
 
 ### In what ways did COVID-19 impact Amazon?
 
@@ -2852,7 +2852,7 @@ COVID-19 led to a surge in Amazon's eCommerce and AWS demand as consumers shifte
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/covid-19-impact-amazon/)
 
-<sub>Asked at: Amazon</sub>
+<sub>Company: Amazon</sub>
 
 ### In what ways did COVID-19 impact HelloFresh?
 
@@ -2860,7 +2860,7 @@ COVID-19 led to a surge in demand for HelloFresh as more people cooked at home d
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/covid-19-impact-hellofresh/)
 
-<sub>Asked at: HelloFresh</sub>
+<sub>Company: HelloFresh</sub>
 
 ### In what ways does the US-China trade war impact Apple?
 
@@ -2868,7 +2868,7 @@ The US-China trade war impacts Apple by increasing tariffs on Chinese-made compo
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/us-china-trade-war-apple-impact/)
 
-<sub>Asked at: Apple</sub>
+<sub>Company: Apple</sub>
 
 ### Increase Engagement for a Real Estate App Like Zillow
 
@@ -2876,7 +2876,7 @@ To enhance user engagement for a real estate app like Zillow, I would implement 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/user-engagement-strategies-real-estate/)
 
-<sub>Asked at: DoorDash</sub>
+<sub>Company: DoorDash</sub>
 
 ### Insertion in a Binary Search Tree (BST)
 
@@ -2890,7 +2890,7 @@ I would develop a dedicated B2B platform for Instacart with features like bulk o
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/instacart-business-customers-expansion/)
 
-<sub>Asked at: Instacart</sub>
+<sub>Company: Instacart</sub>
 
 ### Instagram Reels: How Would You Define and Measure Success?
 
@@ -2898,7 +2898,7 @@ I would define success for Instagram Reels by tracking user engagement metrics l
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-reels-success-evaluation/)
 
-<sub>Asked at: Adobe</sub>
+<sub>Company: Adobe</sub>
 
 ### Intercom SMS Engagement Feature: How to Measure Success
 
@@ -2906,7 +2906,7 @@ To measure the success of Intercom's SMS engagement feature, I would track opt-i
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/user-engagement-sms-metrics/)
 
-<sub>Asked at: Intercom</sub>
+<sub>Company: Intercom</sub>
 
 ### Is a high churn rate acceptable on Shopify?
 
@@ -2914,7 +2914,7 @@ A high churn rate is generally not acceptable on Shopify, as it signals customer
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/high-churn-rate-acceptable-shopify/)
 
-<sub>Asked at: Shopify</sub>
+<sub>Company: Shopify</sub>
 
 ### Key Qualities of a Product Manager, With Examples
 
@@ -2922,15 +2922,15 @@ A Product Manager should possess strong strategic thinking and communication ski
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-key-qualities/)
 
-<sub>Asked at: Capital One</sub>
+<sub>Company: Capital One</sub>
 
 ### Kth Smallest and Kth Largest Element in a BST
 
-Use in-order traversal to find the k-th smallest element in a BST, as it visits nodes in ascending order. For the k-th largest, use reverse in-order traversal. Both methods have O(N) time complexity, but augmenting nodes with subtree sizes can optimize this to O(h), where h is the tree height.
+An inorder walk of a binary search tree visits the values in ascending order. Stop at the k-th one and you have the k-th smallest. For the k-th largest, walk in the opposite direction: right, node, left. Both take O(h + k) time for a tree of height h, because you do not visit the rest.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/kth-smallest-largest-bst/)
 
-<sub>Asked at: LinkedIn · Topic: data structures</sub>
+<sub>Company: LinkedIn · Topic: data structures</sub>
 
 ### Large Quantity, Low Success Rate
 
@@ -2950,7 +2950,7 @@ I would evaluate if the missing component is critical for launch. If not, I’d 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/project-manager-product-launch-strategies/)
 
-<sub>Asked at: Capital One</sub>
+<sub>Company: Capital One</sub>
 
 ### Launch Google Maps in Argentina or Brazil?
 
@@ -2958,7 +2958,7 @@ I would compare Argentina and Brazil based on market size, user needs, competiti
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-maps-launch-argentina-brazil/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### Leading a Project With a Team You've Never Met in Person
 
@@ -2966,7 +2966,7 @@ I would set up clear communication channels with regular check-ins, use collabor
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/remote-team-collaboration-strategies/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### Leading Customer by Number of Orders
 
@@ -2980,7 +2980,7 @@ I would immediately collaborate with the legal team to understand and prioritize
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-launch-legal-concerns/)
 
-<sub>Asked at: Booking.com</sub>
+<sub>Company: Booking.com</sub>
 
 ### Length of Marketing Campaign
 
@@ -2994,7 +2994,7 @@ Linear regression predicts continuous numerical outcomes using a straight-line r
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/linear-vs-logistic-regression/)
 
-<sub>Asked at: Amazon · Topic: concept</sub>
+<sub>Company: Amazon · Topic: concept</sub>
 
 ### LinkedIn iOS App Installs Declined: What Do You Do?
 
@@ -3002,7 +3002,7 @@ First, analyze install trends and segment by region, device, and time to identif
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/declining-installs-linkedin-ios-app/)
 
-<sub>Asked at: LinkedIn</sub>
+<sub>Company: LinkedIn</sub>
 
 ### LinkedIn Project Management Discussion Forum
 
@@ -3010,7 +3010,7 @@ I would prioritize creating a professional, inclusive environment by curating re
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/linkedin-project-management-forum/)
 
-<sub>Asked at: LinkedIn</sub>
+<sub>Company: LinkedIn</sub>
 
 ### Locate a triplet in the provided array that is sorted
 
@@ -3038,7 +3038,7 @@ To find revenue by department, gather sales and income data for each department 
 
 ### Locate the K'th smallest element in an array
 
-To find the K'th smallest element in an array, sort the array in ascending order and return the element at index K minus 1. This approach has a time complexity of O(n log n) due to sorting. Alternatively, use a min heap for O(n log k) complexity if K is much smaller than the array size.
+Keep a max-heap with the k smallest elements seen so far. If a new element is smaller than the largest one in the heap, replace that one. At the end, the top of the heap is the answer, in O(n log k) time. Sorting takes O(n log n), and quickselect takes O(n) on average.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/kth-smallest-element-array/)
 
@@ -3050,15 +3050,15 @@ To find the second highest order, use a subquery to exclude the maximum value, s
 
 ### Log-Likelihood Loss and Maximum Likelihood Estimation
 
-The log-likelihood loss function in logistic regression quantifies how well the model predicts the observed data. Maximizing this log-likelihood is equivalent to using maximum likelihood estimation, which finds the model parameters that make the observed outcomes most probable. Thus, minimizing the negative log-likelihood loss directly implements MLE in logistic regression.
+They are the same thing with the sign flipped. Logistic regression gives each label a probability. Multiply these probabilities and you get the likelihood of the data; its logarithm is the log-likelihood. Log loss is the negative log-likelihood divided by the number of samples, so minimizing log loss is maximum likelihood estimation.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/log-likelihood-loss-logistic-regression/)
 
-<sub>Asked at: LinkedIn · Topic: concept</sub>
+<sub>Company: LinkedIn · Topic: concept</sub>
 
 ### Longest alternating sequence
 
-To solve the longest alternating subsequence problem, use two variables to track the length of increasing and decreasing subsequences as you iterate through the array. Update these values whenever the sequence alternates direction. The answer is the maximum value reached by either counter during the iteration. This approach runs in O(n) time.
+Walk through the array once and keep two numbers: the longest alternating subsequence that ends with a rise, and the longest that ends with a fall. On a rise, set up = down + 1. On a fall, set down = up + 1. Equal neighbors change nothing. The answer is the larger number, in O(n) time and O(1) space.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/longest-alternating-sequence/)
 
@@ -3086,7 +3086,7 @@ Common efficient loss functions in computer vision include Cross-Entropy Loss fo
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/efficient-loss-functions-computer-vision/)
 
-<sub>Asked at: Amazon · Topic: concept</sub>
+<sub>Company: Amazon · Topic: concept</sub>
 
 ### Lowest Common Ancestor of a Binary Tree
 
@@ -3100,7 +3100,7 @@ LSTM networks differ from conventional neural networks by having memory cells an
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/lstm-vs-conventional-neural-networks/)
 
-<sub>Asked at: Amazon · Topic: concept</sub>
+<sub>Company: Amazon · Topic: concept</sub>
 
 ### Lyft and Air Taxis: Market Entry Strategy
 
@@ -3108,7 +3108,7 @@ Lyft should enter the VTOL market with a phased rollout in congested urban areas
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/lyft-vertical-takeoff-vehicle-strategy/)
 
-<sub>Asked at: Lyft</sub>
+<sub>Company: Lyft</sub>
 
 ### Lyft Ride Experience PM: Fix Problems After the Match
 
@@ -3116,7 +3116,7 @@ To address problems after the driver-rider match, I would prioritize improved re
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/ride-experience-driver-rider-matching/)
 
-<sub>Asked at: DoorDash</sub>
+<sub>Company: DoorDash</sub>
 
 ### Make X the Best in the World in Three Years
 
@@ -3124,7 +3124,7 @@ I would start by thoroughly assessing X’s current position, define what 'best 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/best-strategy-establish-x/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### Maps PM: Design a Feature for Farmers
 
@@ -3132,7 +3132,7 @@ I would design a Smart Field Insights feature that overlays real-time weather, s
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/maps-feature-tool-for-farmers/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### Market Entry Strategy for Alexa Guard
 
@@ -3140,7 +3140,7 @@ To enter the market with Alexa Guard, I would define our target audience as tech
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/market-entry-strategy-alexa-guard/)
 
-<sub>Asked at: Amazon</sub>
+<sub>Company: Amazon</sub>
 
 ### Market size of Google in Southeast Asia
 
@@ -3148,7 +3148,7 @@ Google holds a dominant position in Southeast Asia, driven by its search engine,
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/market-size-google-southeast-asia/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### Maximum Product Subarray
 
@@ -3156,7 +3156,7 @@ Use dynamic programming to track both the maximum and minimum product ending at 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/highest-product-subarray/)
 
-<sub>Asked at: Apple</sub>
+<sub>Company: Apple</sub>
 
 ### Maximum Sum of Non-Adjacent Elements
 
@@ -3170,7 +3170,7 @@ I would evaluate EdX's search bar by measuring metrics such as search usage rate
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/edx-search-bar-effectiveness-evaluation/)
 
-<sub>Asked at: Airbnb</sub>
+<sub>Company: Airbnb</sub>
 
 ### Merge two sorted arrays in place
 
@@ -3184,7 +3184,7 @@ Meta developed Meta Pay to diversify revenue and deepen user engagement by offer
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/meta-pay-strategic-motivations-goals/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### Meta PM: Build a Feature for Small and Local Businesses
 
@@ -3192,7 +3192,7 @@ I would develop a Local Spotlight feature on Facebook that highlights small and 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-local-business-support/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### Meta PM: Measure Success of a New Jobs Feature
 
@@ -3200,7 +3200,7 @@ For short-term success, I would monitor metrics like user adoption, number of jo
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-jobs-feature-evaluation/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### Meta PM: Why Tackle Ads That Violate Policy? Which Metrics?
 
@@ -3208,7 +3208,7 @@ Addressing ads that violate community guidelines at Meta is crucial to protect u
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-advertisement-guidelines/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### Metrics for contextual searches on Instagram
 
@@ -3216,7 +3216,7 @@ Key metrics for contextual searches on Instagram include click-through rate, whi
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/metrics-contextual-searches-instagram/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### Metrics for Improvements to Uber's Referral Program
 
@@ -3224,7 +3224,7 @@ To assess improvements to Uber's referral program, I would track metrics like su
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/metrics-assess-uber-referral-system/)
 
-<sub>Asked at: Uber</sub>
+<sub>Company: Uber</sub>
 
 ### Metrics for the Virtual Card Number Feature
 
@@ -3232,7 +3232,7 @@ To assess the effectiveness of the virtual card number feature, I would track us
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/virtual-card-number-effectiveness-metrics/)
 
-<sub>Asked at: Capital One</sub>
+<sub>Company: Capital One</sub>
 
 ### Microsoft Project Management Discussion Forum
 
@@ -3240,7 +3240,7 @@ Managing discussion boards at Microsoft requires fostering inclusive, productive
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/microsoft-project-management-forum/)
 
-<sub>Asked at: Microsoft</sub>
+<sub>Company: Microsoft</sub>
 
 ### Minimum Cost Path in a Matrix
 
@@ -3260,7 +3260,7 @@ Edit distance is the minimum number of insertions, deletions, or substitutions n
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/modification-distance-interview-question/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### Monthly Sales Summary
 
@@ -3274,7 +3274,7 @@ I would start by understanding the user and business goals behind moving the lik
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/relocate-like-button-implementation/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### Multithreading vs Multiprocessing: What's the Difference?
 
@@ -3294,15 +3294,15 @@ Five distinct Spotify APIs are the Playlist API for managing playlists, the Sear
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/spotify-api-list-features/)
 
-<sub>Asked at: Stripe</sub>
+<sub>Company: Stripe</sub>
 
 ### Name Three APIs in theScore's Mobile App
 
-Three APIs featured in theScore's mobile application are the Sports API for retrieving sports categories and details, the Live Scores API for real-time match updates, and the News API for the latest sports news. These APIs work together to deliver up-to-date information and a rich user experience.
+theScore does not publish its API, so derive the endpoints from what the app shows. Three that it must have are live scores for the games of a day, a news feed for the leagues and teams a user follows, and an endpoint that saves favorites and alert settings.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/thescore-mobile-application-apis/)
 
-<sub>Asked at: TheScore</sub>
+<sub>Company: TheScore</sub>
 
 ### Netflix PM: Design the Experience for Kids
 
@@ -3310,7 +3310,7 @@ I would design a dedicated Netflix Kids mode featuring a colorful, intuitive int
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-design-for-children/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### New User Adoption Is Declining: What Do You Do?
 
@@ -3318,7 +3318,7 @@ I would analyze user data to identify where and why adoption is dropping, lookin
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/user-adoption-decline-factors-actions/)
 
-<sub>Asked at: Box</sub>
+<sub>Company: Box</sub>
 
 ### OpenTable PM: Prioritize the Worst Post-Reservation Issues
 
@@ -3326,7 +3326,7 @@ I would identify the most negative post-reservation experiences using user feedb
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-negative-experience-prioritization/)
 
-<sub>Asked at: DoorDash</sub>
+<sub>Company: DoorDash</sub>
 
 ### Per-Transaction Limits on Virtual Cards: Technical Needs
 
@@ -3334,7 +3334,7 @@ To set up a per-transaction limit for virtual cards, you need a secure backend d
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/virtual-card-transaction-limit-setup/)
 
-<sub>Asked at: Capital One</sub>
+<sub>Company: Capital One</sub>
 
 ### Pick a Mobile App and Increase Engagement 100x
 
@@ -3342,7 +3342,7 @@ To increase mobile app engagement by 100x, I would redesign the UI/UX for simpli
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/mobile-app-user-engagement-strategies/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### Pitch a New Database Product to a Database-Focused VC
 
@@ -3350,7 +3350,7 @@ I would focus on clearly articulating the unique technical differentiators of th
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/database-product-presentation-venture-capital/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### Pitch Leadership on a Smartwatch for Seniors
 
@@ -3358,7 +3358,7 @@ Developing a smartwatch for seniors addresses a rapidly growing market with uniq
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/persuading-leadership-senior-wristwatch/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### PMM Forum
 
@@ -3372,11 +3372,11 @@ I would clean and engineer features from the transaction data, then use a classi
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/transaction-dataset-classification-model/)
 
-<sub>Asked at: BCG Gamma</sub>
+<sub>Company: BCG Gamma</sub>
 
 ### Print All Subarrays With Unique Elements
 
-To print all subarrays with unique elements, use a nested loop to generate each subarray and a set to track duplicates. For each starting index, expand the subarray until a repeated element is found. This approach has O(n^2) time complexity and ensures only subarrays with distinct elements are printed.
+Start at each position and extend to the right until a value repeats. Every step on the way is a sub-array with unique elements, so print it. Listing them costs as much as the output itself, up to O(n²) sub-arrays. If only the number or the longest one is needed, a sliding window finds it in O(n).
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/unique-elements-subarrays/)
 
@@ -3392,11 +3392,11 @@ The probability that at least one of N coupons is used is 1 minus the probabilit
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/probability-coupon-utilization-riders/)
 
-<sub>Asked at: Lyft</sub>
+<sub>Company: Lyft</sub>
 
 ### Probability That Two Dice Sum to Less Than 12
 
-The probability that the sum of two fair dice is less than 12 is 35 out of 36, or about 97.22 percent. This is because there are 36 possible outcomes when rolling two dice, and only one outcome gives a sum of 12. All other combinations result in a sum less than 12.
+The probability is 35/36, or about 97.2 percent. Two fair dice have 6 × 6 = 36 equally likely outcomes, and only one of them, a double six, gives 12. No outcome is larger than 12, so "less than 12" is everything except the double six: 1 − 1/36 = 35/36.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/probability-sum-two-dice-less-than-12/)
 
@@ -3412,7 +3412,7 @@ I would promote Borderlands 3 to Twitch Prime subscribers by offering exclusive 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/promote-borderlands3-twitch-prime/)
 
-<sub>Asked at: Amazon, Twitch</sub>
+<sub>Company: Amazon, Twitch</sub>
 
 ### Prototype a Payment Screen With Virtual Card Numbers
 
@@ -3420,7 +3420,7 @@ I would design a payment screen with clearly labeled fields for virtual card num
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/payment-interface-virtual-card-prototype/)
 
-<sub>Asked at: Capital One</sub>
+<sub>Company: Capital One</sub>
 
 ### Provide an example of a single endpoint on Twitch
 
@@ -3428,15 +3428,15 @@ A single endpoint on Twitch is the Get Users endpoint at https://api.twitch.tv/h
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/twitch-single-endpoint-example/)
 
-<sub>Asked at: Twitch</sub>
+<sub>Company: Twitch</sub>
 
 ### Provide an in-depth explanation of a login endpoint
 
-A login endpoint is typically a RESTful POST endpoint that accepts user credentials, verifies them against securely hashed passwords, and returns a session token like JWT upon success. Security measures include HTTPS, password hashing, and rate limiting. Proper error handling returns 401 or 403 status codes for failed attempts without revealing sensitive details.
+A login endpoint receives a user name and password over HTTPS, usually with POST. It checks the password against a slow, salted hash and starts a session, for example with a secure cookie. Wrong name and wrong password must give the same answer, 401. Limits on failed attempts stop guessing, and a second factor stops stolen passwords.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/login-endpoint-explanation/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### Provide three endpoints available on edX
 
@@ -3444,7 +3444,7 @@ Three common edX API endpoints are the Enrollment API for managing user enrollme
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/edx-api-endpoints-overview/)
 
-<sub>Asked at: EdX</sub>
+<sub>Company: EdX</sub>
 
 ### Provide three endpoints on Top Hat
 
@@ -3452,7 +3452,7 @@ Three common endpoints on Top Hat could include api courses for retrieving and m
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/top-hat-three-endpoints/)
 
-<sub>Asked at: Top Hat</sub>
+<sub>Company: Top Hat</sub>
 
 ### Ranking of Campaign Impact
 
@@ -3466,7 +3466,7 @@ To enhance local business engagement on Google Maps, I would introduce a Local E
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/revamp-google-maps-local-businesses/)
 
-<sub>Asked at: Stripe</sub>
+<sub>Company: Stripe</sub>
 
 ### Reduce Instagram Guilt While Growing Revenue
 
@@ -3474,7 +3474,7 @@ I would introduce features that promote mindful usage, such as personalized time
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-instagram-user-guilt/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### Reduce Time to Fix Security Vulnerabilities
 
@@ -3482,7 +3482,7 @@ I would implement security automation in CI/CD pipelines to detect vulnerabiliti
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/strategies-decrease-security-vulnerabilities/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### Reels Watch Time Up 20%, Instagram Posts Down 20%
 
@@ -3490,7 +3490,7 @@ I would analyze user data to determine if Reels' growth is cannibalizing Instagr
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-reels-strategy/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### Removal from a Binary Search Tree (BST)
 
@@ -3504,7 +3504,7 @@ To resolve a Rummy deck of 12 cards, use a recursive backtracking algorithm to f
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/resolve-rummy-deck-cards/)
 
-<sub>Asked at: Google Cloud (GCP)</sub>
+<sub>Company: Google Cloud (GCP)</sub>
 
 ### Revamp a DMV
 
@@ -3512,15 +3512,15 @@ I would revamp the DMV by digitizing routine services, enabling online renewals 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/revamp-dmv-interview-question/)
 
-<sub>Asked at: Capital One</sub>
+<sub>Company: Capital One</sub>
 
 ### Revolut PM: Improve the Referral Program in Three Months
 
-To improve Revolut's referral program in three months, I would first increase in-app and email visibility to boost user awareness. Next, I would simplify the referral process and test new incentive structures based on user data. Finally, I would track results weekly and prioritize changes with the highest impact.
+In the first month, I would measure where invited friends drop out and win back those who had almost finished. In the second, I would test which reward brings customers who stay. In the third, I would roll out the winner country by country. The goal is active new customers, not invitations or sign-ups.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-revolut-referral-program/)
 
-<sub>Asked at: Revolut</sub>
+<sub>Company: Revolut</sub>
 
 ### Safeway PM: What Product Would You Build for Customers?
 
@@ -3528,7 +3528,7 @@ I would develop a personalized meal kit and delivery service that leverages Safe
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-customer-needs-safeway/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### Sales Summary
 
@@ -3542,7 +3542,7 @@ I would segment website visitors by analyzing behavioral data such as pages visi
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/categorize-website-visitors-signups/)
 
-<sub>Asked at: Coursera</sub>
+<sub>Company: Coursera</sub>
 
 ### Self-Driving Vehicles PM: Pick the Next Market Segment
 
@@ -3550,7 +3550,7 @@ I would analyze global market trends, customer needs, and regulatory environment
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/project-manager-autonomous-vehicles-market-segment/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### Serialize and Deserialize a List of Strings
 
@@ -3558,7 +3558,7 @@ A robust solution is to use the JSON format for serialization and deserializatio
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/string-list-serialization-functions/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### Set Matrix Zeroes
 
@@ -3572,7 +3572,7 @@ In a previous role, I introduced a new approach to streamline our workflow by au
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/demonstrating-creativity-in-interviews/)
 
-<sub>Asked at: Amazon, Google</sub>
+<sub>Company: Amazon, Google</sub>
 
 ### Share details about the project you are most proud of
 
@@ -3580,7 +3580,7 @@ I am most proud of leading a team to develop an internal communication platform 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/most-proud-project-details/)
 
-<sub>Asked at: Amazon, AWS, Coinbase</sub>
+<sub>Company: Amazon, AWS, Coinbase</sub>
 
 ### Share with us what your favorite product is
 
@@ -3588,7 +3588,7 @@ My favorite product is Spotify because it seamlessly integrates music discovery 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/favorite-product-interview-question/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### Shift all zeros in the array to the end
 
@@ -3602,7 +3602,7 @@ Agoda should consider launching Agoda Prime if it can offer compelling, travel-r
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/agoda-prime-subscription-service/)
 
-<sub>Asked at: Agoda</sub>
+<sub>Company: Agoda</sub>
 
 ### Should Capital One Invest in a New Mobile App?
 
@@ -3610,7 +3610,7 @@ Capital One should consider investing in a new mobile app if their current app i
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/capital-one-mobile-app-development/)
 
-<sub>Asked at: Capital One</sub>
+<sub>Company: Capital One</sub>
 
 ### Should Facebook Launch Group Video Calling?
 
@@ -3618,7 +3618,7 @@ Yes, Facebook should consider launching group video calling. I would analyze cal
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-group-video-calling-analysis/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### Should Facebook Messenger Add Group Calling?
 
@@ -3626,15 +3626,15 @@ I would assess user demand through surveys, analyze engagement data in group cha
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-messenger-group-calling-criteria/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### Should Google Charge for Gmail?
 
-Charging for Gmail could alienate many users and drive them to free competitors, reducing Google's user base and ad revenue. While it might create a new revenue stream, the risks likely outweigh the benefits. Maintaining a free service supports Google's broader ecosystem and advertising model. A paid tier for premium features is a better approach.
+No. Google should keep Gmail free and charge for extras. For many people a mailbox is the reason to have a Google account, and that account is also used in Search, YouTube and Maps. A fee would send users to free rivals and bring in little. The paid version already exists: more storage and business addresses.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-gmail-user-charges/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### Should LinkedIn create a standalone messaging app?
 
@@ -3642,7 +3642,7 @@ LinkedIn should focus on improving its in-app messaging rather than launching a 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/should-linkedin-create-messaging-app/)
 
-<sub>Asked at: LinkedIn</sub>
+<sub>Company: LinkedIn</sub>
 
 ### Should Meta Build Payments In-House or Partner?
 
@@ -3650,7 +3650,7 @@ I recommend Meta build its own payment system in-house to maintain control over 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/meta-payment-system-collaboration-suggestion/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### Simplify a Dictionary
 
@@ -3666,7 +3666,7 @@ Simulate 25 fair coin flips by generating random outcomes for each flip using Py
 
 ### Simulate Biased Coin Flips and Plot a Histogram
 
-Simulate 20 coin flips using a binomial distribution with a 20 percent chance of heads, and repeat this simulation 1,000 times. Store the number of heads from each run in a list or array. Use a plotting library to generate a histogram showing the distribution of heads across all simulations.
+Write one function that flips the coin 20 times and returns the number of heads, call it 1,000 times, and plot the results with one bar per value. The histogram peaks at 4 heads, because the mean is 20 × 0.2 = 4. About 218 of the 1,000 runs are expected to give exactly 4 heads.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/coin-flip-simulation-histogram/)
 
@@ -3676,7 +3676,7 @@ I am proficient in C++, Python, and JavaScript, having used them to develop auto
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/software-development-skills/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### Software Engineering Forum
 
@@ -3690,7 +3690,7 @@ During my first job, I connected with a senior engineer who became a mentor and 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/professional-influence-meaningful-connections/)
 
-<sub>Asked at: Microsoft</sub>
+<sub>Company: Microsoft</sub>
 
 ### Something You Learned From Media and Applied at Work
 
@@ -3700,11 +3700,11 @@ I read an article about using data visualization tools to simplify complex repor
 
 ### Sort a Doubly Linked List with Merge Sort
 
-To sort a doubly linked list, use merge sort by recursively splitting the list into halves, sorting each half, and merging them. Merge sort is efficient for linked lists with O(n log n) time complexity and does not require extra space for array copying. Carefully update both next and prev pointers during merging.
+Split the list in the middle with a slow and a fast pointer, sort both halves the same way, and merge them by relinking nodes. Set the previous pointers during the merge. Merge sort suits linked lists: it needs no random access, runs in O(n log n) in every case, and keeps equal elements in order.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/sort-doubly-linked-list-merge-sort/)
 
-<sub>Asked at: Meta (Facebook) · Topic: data structures</sub>
+<sub>Company: Meta (Facebook) · Topic: data structures</sub>
 
 ### Sort an integer array and determine its Big O notation
 
@@ -3724,7 +3724,7 @@ The 25% increase in Spotify installations could be attributed to a combination o
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/spotify-installations-growth-factors/)
 
-<sub>Asked at: Spotify</sub>
+<sub>Company: Spotify</sub>
 
 ### Spotify Podcasts: Success Metrics When Music Declines
 
@@ -3732,7 +3732,7 @@ For Spotify Podcasts, I would track metrics like total listening hours, retentio
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/spotify-podcasts-success-metrics/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### SQL Stored Procedures
 
@@ -3746,15 +3746,15 @@ To return a sorted array of squares from a sorted input array, use the two-point
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/square-of-arranged-array/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### Stack vs Heap Memory Allocation
 
-Stack memory is managed automatically and is used for static memory allocation, offering fast access but limited size. Heap memory is manually managed, supports dynamic allocation, and can handle larger, long-lived data, but is slower and prone to memory leaks if not handled properly.
+The stack holds the local variables of running functions. Its memory is reserved when a function is called and released when it returns: fast, but limited in size. The heap holds data that outlives a function or whose size is known only at run time. In C you free it yourself; in Java, Python or Go a garbage collector does.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/stack-vs-heap-memory-allocation/)
 
-<sub>Asked at: Apple, Microsoft · Topic: data structures</sub>
+<sub>Company: Apple, Microsoft · Topic: data structures</sub>
 
 ### Startup PM: MVP for a Remote Shower Water Heater Control
 
@@ -3762,7 +3762,7 @@ The problem is that users waste time and energy manually heating shower water an
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-mvp-shower-heater/)
 
-<sub>Asked at: Cisco</sub>
+<sub>Company: Cisco</sub>
 
 ### State the Value Proposition of Your Favorite Product
 
@@ -3770,7 +3770,7 @@ My favorite product is the Apple iPhone. Its value proposition lies in seamless 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/value-proposition-preferred-product/)
 
-<sub>Asked at: Pure Storage</sub>
+<sub>Company: Pure Storage</sub>
 
 ### Strengths and Challenges of Google Play
 
@@ -3778,7 +3778,7 @@ Google Play's strengths include its vast app selection, global reach, and seamle
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-play-advantages-difficulties/)
 
-<sub>Asked at: Google, Mixpanel</sub>
+<sub>Company: Google, Mixpanel</sub>
 
 ### Success by Age Group
 
@@ -3810,7 +3810,7 @@ I led a project to predict user churn using historical engagement and demographi
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/data-science-project-experience/)
 
-<sub>Asked at: Spotify</sub>
+<sub>Company: Spotify</sub>
 
 ### Tell Me About a Project That Lacked Key Information
 
@@ -3818,7 +3818,7 @@ In a project where key requirements were missing, I proactively identified the g
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/project-management-essential-information/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### Tell Me About a SaaS Product You Love
 
@@ -3826,7 +3826,7 @@ One SaaS product I love is Notion. Its flexibility allows me to manage notes, ta
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/saas-product-user-experience/)
 
-<sub>Asked at: Salesforce</sub>
+<sub>Company: Salesforce</sub>
 
 ### Tell Me About a Successful Marketing Campaign You Built
 
@@ -3834,7 +3834,7 @@ I led a multi-channel campaign for a new product launch, focusing on social medi
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/successful-marketing-campaign-example/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### Tell Me About a Time You Couldn't Launch on Schedule
 
@@ -3842,7 +3842,7 @@ In a previous role, I had to delay a product launch due to critical bugs discove
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-launch-delay-experience/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### Tell Me About a Time You Delivered on a Tight Budget
 
@@ -3850,7 +3850,7 @@ When faced with a limited budget for a product launch, I prioritized high-impact
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/achieving-results-limited-budget/)
 
-<sub>Asked at: Amazon</sub>
+<sub>Company: Amazon</sub>
 
 ### Tell Me About a Time You Grew the Sales Pipeline
 
@@ -3858,7 +3858,7 @@ I expanded the sales pipeline by identifying an untapped market segment and laun
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/sales-pipeline-expansion-experience/)
 
-<sub>Asked at: Stripe</sub>
+<sub>Company: Stripe</sub>
 
 ### Tell Me About a Time You Influenced a Product Roadmap
 
@@ -3866,7 +3866,7 @@ I influenced a product roadmap by identifying an underserved customer segment th
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/impacting-product-roadmap-experience/)
 
-<sub>Asked at: Google, T-Mobile</sub>
+<sub>Company: Google, T-Mobile</sub>
 
 ### Tell Me About a Time You Kept Improving a Project
 
@@ -3874,7 +3874,7 @@ I led a project to improve our deployment pipeline by automating manual steps an
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/project-enhancement-experience/)
 
-<sub>Asked at: Amazon</sub>
+<sub>Company: Amazon</sub>
 
 ### Tell Me About a Time You Resolved a Conflict (Google)
 
@@ -3882,7 +3882,7 @@ I once mediated a conflict between two team members who disagreed on project pri
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/conflict-resolution-experience/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### Tell Me About a Time You Shaped the Product Roadmap
 
@@ -3890,7 +3890,7 @@ At my previous company, I identified a gap in our product offering based on cust
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-roadmap-shaping-experience/)
 
-<sub>Asked at: Pinterest</sub>
+<sub>Company: Pinterest</sub>
 
 ### Tell Me About a Time You Used Technical Judgment
 
@@ -3898,7 +3898,7 @@ While leading a backend migration project, I chose to implement a microservices 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/technical-judgment-example/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### Tell Me About an Experiment That Failed
 
@@ -3918,7 +3918,7 @@ Key success metrics for Tesla's Sales & Delivery app include conversion rate, tr
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/tesla-product-manager-sales-delivery-metrics/)
 
-<sub>Asked at: Tesla</sub>
+<sub>Company: Tesla</sub>
 
 ### The Most Complex Project You've Managed (Amazon)
 
@@ -3926,7 +3926,7 @@ The most complex project I managed was leading a cross-functional team to delive
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/project-management-intricate-details/)
 
-<sub>Asked at: Amazon, GoDaddy, Google, Twitter, Walmart Labs</sub>
+<sub>Company: Amazon, GoDaddy, Google, Twitter, Walmart Labs</sub>
 
 ### The New Yorker's Online Orders Dropped 30%: Why?
 
@@ -3934,7 +3934,7 @@ A 30% drop in The New Yorker's online orders could be due to shifting consumer p
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/new-yorker-online-orders-decline/)
 
-<sub>Asked at: Samsung</sub>
+<sub>Company: Samsung</sub>
 
 ### Three Favorite Apps: Pick One and Name Its Key KPI
 
@@ -3942,7 +3942,7 @@ My three favorite apps are Slack, Google Maps, and Headspace. If I were CEO of H
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/favorite-apps-ceo-kpi/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### Three Products You Love: Pick One and Explain Why
 
@@ -3950,7 +3950,7 @@ Three products I enjoy and know well are the Kindle Paperwhite, Spotify, and the
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/favorite-products-market-adaptation/)
 
-<sub>Asked at: Stripe</sub>
+<sub>Company: Stripe</sub>
 
 ### TikTok DAU Is Declining: How Would You Investigate?
 
@@ -3958,7 +3958,7 @@ I would first analyze DAU trends by segment (region, device, user type) and revi
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/tiktok-product-manager-daily-active-users/)
 
-<sub>Asked at: TikTok</sub>
+<sub>Company: TikTok</sub>
 
 ### TikTok PM: Address Concerns About Addictive Algorithms
 
@@ -3966,7 +3966,7 @@ I would address user worries by implementing enhanced digital wellbeing features
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/tiktok-product-manager-addictive-algorithms/)
 
-<sub>Asked at: TikTok</sub>
+<sub>Company: TikTok</sub>
 
 ### TikTok PM: Design the Journey for Third-Party Services
 
@@ -3974,7 +3974,7 @@ I would create a seamless user journey where viewers can tap a "Shop Now" or "Re
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/user-experience-pathway-tiktok/)
 
-<sub>Asked at: TikTok</sub>
+<sub>Company: TikTok</sub>
 
 ### Time Complexity of Quick Sort vs Merge Sort
 
@@ -4006,7 +4006,7 @@ To assess the effectiveness of the Uber Eats promotional tab, I would track key 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/assessing-uber-eats-promotional-tab/)
 
-<sub>Asked at: Uber Eats</sub>
+<sub>Company: Uber Eats</sub>
 
 ### Uber PM in 2015: Should Uber Introduce Cash Payments?
 
@@ -4020,7 +4020,7 @@ To evaluate Uber's success in a new city, I would track user and driver acquisit
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-uber-success-metrics/)
 
-<sub>Asked at: Swiggy</sub>
+<sub>Company: Swiggy</sub>
 
 ### Use Search and Discovery to Drive Users to TikTok Shop
 
@@ -4028,7 +4028,7 @@ I would leverage TikTok's search and discovery features by optimizing product li
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/tiktok-shop-user-discovery-strategies/)
 
-<sub>Asked at: TikTok</sub>
+<sub>Company: TikTok</sub>
 
 ### Valid Palindrome
 
@@ -4036,7 +4036,7 @@ To check if a string is a valid palindrome, first remove all non-alphanumeric ch
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/valid-palindrome-interview-question/)
 
-<sub>Asked at: Deutsche Bank</sub>
+<sub>Company: Deutsche Bank</sub>
 
 ### Verify whether a subarray with a sum of zero exists
 
@@ -4056,7 +4056,7 @@ I led a go-to-market campaign for a new SaaS tool targeting remote teams. We ide
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/go-to-market-campaign-example/)
 
-<sub>Asked at: Teoco</sub>
+<sub>Company: Teoco</sub>
 
 ### Walk Me Through Your Favorite E-Commerce Platform
 
@@ -4064,7 +4064,7 @@ My favorite e-commerce platform is Amazon because of its intuitive interface, br
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/ecommerce-platform-user-experience/)
 
-<sub>Asked at: TikTok</sub>
+<sub>Company: TikTok</sub>
 
 ### Walk Me Through Your Product Development Process
 
@@ -4072,7 +4072,7 @@ My product development process starts with ideation and user research, followed 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-development-process-steps/)
 
-<sub>Asked at: Blend</sub>
+<sub>Company: Blend</sub>
 
 ### Web Design vs Mobile Design: What's the Difference?
 
@@ -4080,7 +4080,7 @@ Web design emphasizes adaptability to various screen sizes, keyboard and mouse n
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/web-design-vs-mobile-design/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### What actions should America take regarding TikTok?
 
@@ -4088,7 +4088,7 @@ America should implement robust data privacy regulations that apply to all socia
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/america-actions-regarding-tiktok/)
 
-<sub>Asked at: Snap</sub>
+<sub>Company: Snap</sub>
 
 ### What advantages does A/B testing offer?
 
@@ -4096,7 +4096,7 @@ A/B testing offers the advantage of making decisions based on real user data, ra
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/ab-testing-advantages/)
 
-<sub>Asked at: Intercom</sub>
+<sub>Company: Intercom</sub>
 
 ### What Are the Biggest Challenges for Marketers Today?
 
@@ -4104,7 +4104,7 @@ The biggest challenges for marketers today include adapting to rapid technologic
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/marketing-challenges-today/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### What Are the Biggest Risks for Airbnb?
 
@@ -4112,7 +4112,7 @@ The primary risks for Airbnb include navigating complex and evolving regulations
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/airbnb-primary-risks-interview/)
 
-<sub>Asked at: Airbnb</sub>
+<sub>Company: Airbnb</sub>
 
 ### What are the drawbacks of display ads?
 
@@ -4120,7 +4120,7 @@ Display ads are often ignored by users, leading to low engagement and click-thro
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/drawbacks-of-display-ads/)
 
-<sub>Asked at: Uber</sub>
+<sub>Company: Uber</sub>
 
 ### What are the key metrics for Yelp?
 
@@ -4128,7 +4128,7 @@ Key metrics for Yelp include unique visitors, user engagement such as reviews wr
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/key-metrics-for-yelp/)
 
-<sub>Asked at: Yelp</sub>
+<sub>Company: Yelp</sub>
 
 ### What are the primary segments for the Apple Watch?
 
@@ -4142,7 +4142,7 @@ GraphQL allows clients to request exactly the data they need, reducing over-fetc
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/graphql-pros-and-cons/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### What are the reasons to work at PayPal?
 
@@ -4150,7 +4150,7 @@ I want to work at PayPal because it is a global leader in digital payments, know
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/reasons-to-work-at-paypal/)
 
-<sub>Asked at: PayPal</sub>
+<sub>Company: PayPal</sub>
 
 ### What are the reasons to work at Slack?
 
@@ -4158,23 +4158,23 @@ I want to work at Slack because I admire how its platform improves workplace col
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/reasons-to-work-at-slack/)
 
-<sub>Asked at: Slack</sub>
+<sub>Company: Slack</sub>
 
 ### What are the three endpoints of YouTube?
 
-The three main endpoints of the YouTube Data API are search list, which lets you find videos based on keywords; channels list, which retrieves information about specific channels; and playlistItems list, which returns all videos in a given playlist. These endpoints cover core YouTube data retrieval tasks.
+Three common endpoints of the YouTube Data API are search.list, which finds videos, channels and playlists by keyword, videos.list, which returns details and statistics for known video IDs, and channels.list, which returns information about a channel. All three are GET requests under https://www.googleapis.com/youtube/v3/.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/youtube-three-endpoints/)
 
-<sub>Asked at: Youtube</sub>
+<sub>Company: Youtube</sub>
 
 ### What are three endpoints available on Discord?
 
-Three important Discord API endpoints are GET /users/@me, which retrieves the current user's profile information; POST /channels/{channel.id}/messages, used to send messages to a specific channel; and GET /guilds/{guild.id}/members, which returns a list of all members in a given guild. These endpoints enable essential user and server interactions.
+Three useful Discord API endpoints are POST /channels/{channel.id}/messages, which sends a message, GET /channels/{channel.id}/messages, which reads up to 100 recent messages, and GET /guilds/{guild.id}/members, which lists the members of a server. All of them start with https://discord.com/api/ and need an authorization header.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/discord-api-endpoints-overview/)
 
-<sub>Asked at: Discord</sub>
+<sub>Company: Discord</sub>
 
 ### What are three endpoints available on Wayfair?
 
@@ -4182,7 +4182,7 @@ Three common Wayfair API endpoints are the Product Information endpoint for retr
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/wayfair-api-endpoints-overview/)
 
-<sub>Asked at: Wayfair</sub>
+<sub>Company: Wayfair</sub>
 
 ### What attracts you to Grammarly?
 
@@ -4190,7 +4190,7 @@ I am attracted to Grammarly because of its mission to improve written communicat
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/interview-question-attracts-you-grammarly/)
 
-<sub>Asked at: Grammarly</sub>
+<sub>Company: Grammarly</sub>
 
 ### What caused WeWork's failure?
 
@@ -4198,7 +4198,7 @@ WeWork failed because of aggressive expansion without sustainable revenue, poor 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/wework-failure-causes/)
 
-<sub>Asked at: Airbnb</sub>
+<sub>Company: Airbnb</sub>
 
 ### What changes would you make to enhance Day One?
 
@@ -4206,7 +4206,7 @@ To enhance Day One, I would implement a structured onboarding plan that prioriti
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/day-one-enhancement-strategies/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### What changes would you make to enhance Houseparty?
 
@@ -4214,7 +4214,7 @@ I would enhance Houseparty by introducing more interactive games and activities 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-houseparty-experience/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### What changes would you make to enhance Rover?
 
@@ -4222,7 +4222,7 @@ I would enhance Rover by expanding its service availability in underserved rural
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-rover-linkedin-interview/)
 
-<sub>Asked at: LinkedIn</sub>
+<sub>Company: LinkedIn</sub>
 
 ### What changes would you make to enhance Uber Eats?
 
@@ -4230,7 +4230,7 @@ I would enhance Uber Eats by improving order tracking to show real-time updates 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/uber-eats-enhancement-ideas/)
 
-<sub>Asked at: Uber</sub>
+<sub>Company: Uber</sub>
 
 ### What changes would you make to enhance Zoom?
 
@@ -4238,7 +4238,7 @@ I would enhance Zoom by integrating advanced AI noise cancellation to minimize b
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-zoom-experience/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### What distinguishes a join from a union?
 
@@ -4246,7 +4246,7 @@ A JOIN merges rows from two or more tables based on a related column, combining 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/join-vs-union-differences/)
 
-<sub>Asked at: LinkedIn</sub>
+<sub>Company: LinkedIn</sub>
 
 ### What distinguishes a POST request from a GET request?
 
@@ -4254,7 +4254,7 @@ A GET request retrieves data from the server and appends parameters to the URL, 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/post-vs-get-requests-explained/)
 
-<sub>Asked at: Dropbox</sub>
+<sub>Company: Dropbox</sub>
 
 ### What distinguishes an API from a SDK?
 
@@ -4262,7 +4262,7 @@ An API defines how software components interact by specifying protocols and data
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/api-vs-sdk-differences/)
 
-<sub>Asked at: Amazon</sub>
+<sub>Company: Amazon</sub>
 
 ### What distinguishes inheritance from composition?
 
@@ -4270,7 +4270,7 @@ Inheritance creates a new class based on an existing one, forming an is-a relati
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/inheritance-vs-composition-differences/)
 
-<sub>Asked at: Canva · Topic: concept</sub>
+<sub>Company: Canva · Topic: concept</sub>
 
 ### What do you appreciate about Airbnb?
 
@@ -4278,7 +4278,7 @@ I appreciate Airbnb's innovative platform that connects travelers with unique lo
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/appreciate-airbnb-culture-values/)
 
-<sub>Asked at: Airbnb</sub>
+<sub>Company: Airbnb</sub>
 
 ### What does a p-value represent?
 
@@ -4292,7 +4292,7 @@ The Signup endpoint on Facebook is an API endpoint that handles new user registr
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/signup-endpoint-function-facebook/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### What does it mean to be a full-stack developer?
 
@@ -4300,7 +4300,7 @@ A full-stack developer is proficient in both frontend and backend development, h
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/full-stack-developer-meaning/)
 
-<sub>Asked at: Apple, Uber</sub>
+<sub>Company: Apple, Uber</sub>
 
 ### What does product marketing entail?
 
@@ -4308,7 +4308,7 @@ Product marketing focuses on understanding customer needs, defining product posi
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-marketing-essentials/)
 
-<sub>Asked at: Shopify</sub>
+<sub>Company: Shopify</sub>
 
 ### What Does the Confidence Level of an Interval Mean?
 
@@ -4322,7 +4322,7 @@ Robinhood offers API endpoints such as api orders for retrieving and placing ord
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/robinhood-api-endpoints/)
 
-<sub>Asked at: Robinhood</sub>
+<sub>Company: Robinhood</sub>
 
 ### What enhancements would you make to LinkedIn Messaging?
 
@@ -4330,7 +4330,7 @@ I would enhance LinkedIn Messaging by adding message prioritization and filterin
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/linkedin-messaging-enhancements/)
 
-<sub>Asked at: LinkedIn</sub>
+<sub>Company: LinkedIn</sub>
 
 ### What enhancements would you suggest for Amazon Alexa?
 
@@ -4338,7 +4338,7 @@ I would enhance Alexa by improving its ability to understand diverse accents and
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/amazon-alexa-enhancements-suggestions/)
 
-<sub>Asked at: Amazon</sub>
+<sub>Company: Amazon</sub>
 
 ### What exactly is a perceptron?
 
@@ -4346,7 +4346,7 @@ A perceptron is a basic unit of a neural network used for binary classification.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/what-is-a-perceptron/)
 
-<sub>Asked at: Microsoft · Topic: concept</sub>
+<sub>Company: Microsoft · Topic: concept</sub>
 
 ### What Excites You Most About the Design Process?
 
@@ -4360,7 +4360,7 @@ A valuable feature to add to Yelp would be a real-time waitlist and reservation 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/yelp-enhancements-product-features/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### What Happens Technically When You Search on Google?
 
@@ -4368,7 +4368,7 @@ When a person conducts a Google Search, their query is matched against Google's 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-search-technical-process/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### What Happens When You Enter a URL in Your Browser?
 
@@ -4376,7 +4376,7 @@ When you enter a URL in your browser and press Enter, the browser parses the URL
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/url-input-browser-process/)
 
-<sub>Asked at: Google, Uber</sub>
+<sub>Company: Google, Uber</sub>
 
 ### What Happens With 1,000 Concurrent Users on the Site?
 
@@ -4384,7 +4384,7 @@ If 1,000 users access the site simultaneously, performance depends on infrastruc
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/impact-of-1000-simultaneous-users/)
 
-<sub>Asked at: Amazon</sub>
+<sub>Company: Amazon</sub>
 
 ### What impact did COVID-19 have on Uber?
 
@@ -4392,7 +4392,7 @@ COVID-19 led to a major drop in Uber’s ride-sharing demand due to lockdowns, c
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/covid-19-impact-on-uber/)
 
-<sub>Asked at: Uber</sub>
+<sub>Company: Uber</sub>
 
 ### What improvements could Facebook make?
 
@@ -4400,7 +4400,7 @@ Facebook could improve by simplifying and making privacy settings more transpare
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-improvements-suggestions/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### What industry should Facebook explore next?
 
@@ -4408,7 +4408,7 @@ Facebook should explore the health-tech industry, leveraging its AI capabilities
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-next-industry-exploration/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### What is a specific aspect you are working on enhancing?
 
@@ -4416,7 +4416,7 @@ I'm currently working on enhancing my time management skills. I've started using
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-specific-aspects-work/)
 
-<sub>Asked at: Shopify</sub>
+<sub>Company: Shopify</sub>
 
 ### What is an excellent product that is poorly marketed?
 
@@ -4424,7 +4424,7 @@ Google Glass was an innovative product with real-time information display and au
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/poorly-marketed-excellent-products/)
 
-<sub>Asked at: Google, Lyft</sub>
+<sub>Company: Google, Lyft</sub>
 
 ### What is one area where Salesforce could improve?
 
@@ -4432,31 +4432,31 @@ One area where Salesforce could improve is the speed and intuitiveness of its us
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/salesforce-areas-for-improvement/)
 
-<sub>Asked at: Salesforce</sub>
+<sub>Company: Salesforce</sub>
 
 ### What is the daily call volume?
 
-On average, I handle about 60 calls per day, though this can vary depending on peak times or special projects. I prioritize efficient call handling by staying organized, using active listening, and leveraging available resources to resolve issues quickly while maintaining high customer satisfaction.
+Give your real average, the kind of calls and one number for quality. For example: "About 55 calls a day, mostly billing questions, six and a half minutes each, and nine out of ten were solved in the first call." Then ask what a normal day looks like in this team.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/daily-call-volume-interview-question/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### What is the daily count of 'likes' on Instagram?
 
-Instagram sees billions of 'likes' daily, given its user base of over a billion people and high engagement rates. While I don't have the exact number, estimates suggest daily 'likes' likely fall in the multi-billion range. I would consult the latest reports for a precise figure if needed.
+Roughly 20 billion a day as an estimate. The last published figure was 4.2 billion likes a day in June 2016, when 300 million people used Instagram daily: 14 likes per person. Instagram now has 3 billion monthly users. If half of them open it daily and like as much as before, that is 21 billion.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/instagram-daily-likes-count/)
 
-<sub>Asked at: Amazon</sub>
+<sub>Company: Amazon</sub>
 
 ### What is the daily number of 'likes' on Facebook?
 
-While Facebook does not publicly disclose the exact daily number of likes, estimates based on user engagement suggest there are roughly 4 to 6 billion likes each day. This is calculated from the platform's over 1.8 billion daily active users and average engagement rates. Actual numbers may vary due to changing user behavior.
+Roughly 10 billion a day as an estimate. The last figure Facebook published was 3.2 billion likes and comments a day in March 2012, when 526 million people used it daily: about 6 per person. With 2.1 billion daily users the same rate gives 13 billion, and today people post less and watch more.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/daily-facebook-likes-statistics/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### What is the daily number of tweets posted on Twitter?
 
@@ -4464,7 +4464,7 @@ It is estimated that approximately 500 million tweets are posted on Twitter each
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/daily-tweets-posted-on-twitter/)
 
-<sub>Asked at: Twitter</sub>
+<sub>Company: Twitter</sub>
 
 ### What is the daily number of wine bottles opened?
 
@@ -4472,7 +4472,7 @@ In a busy upscale restaurant, the daily number of wine bottles opened typically 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/daily-wine-bottles-opened/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### What is the daily volume of Slack messages sent?
 
@@ -4480,7 +4480,7 @@ A reasonable estimate for the daily volume of Slack messages is between 4 and 5 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/slack-daily-message-volume/)
 
-<sub>Asked at: Microsoft</sub>
+<sub>Company: Microsoft</sub>
 
 ### What is the functioning of Balsamiq?
 
@@ -4488,7 +4488,7 @@ Balsamiq is a wireframing tool used to quickly design and sketch user interfaces
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/balsamiq-functionality-explained/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### What is the method for performing a lookup in SQL?
 
@@ -4496,7 +4496,7 @@ To perform a lookup in SQL, use a SELECT statement with a WHERE clause to filter
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/sql-lookup-methods/)
 
-<sub>Asked at: LinkedIn</sub>
+<sub>Company: LinkedIn</sub>
 
 ### What is the monthly number of rides taken on Uber?
 
@@ -4504,7 +4504,7 @@ Uber facilitated about 7 billion rides globally in 2020, averaging around 580 mi
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/uber-monthly-rides-statistics/)
 
-<sub>Asked at: Uber</sub>
+<sub>Company: Uber</sub>
 
 ### What Is the Most Impressive Thing You've Accomplished?
 
@@ -4512,7 +4512,7 @@ My most impressive accomplishment was leading a cross-functional team to launch 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/remarkable-achievement-interview-question/)
 
-<sub>Asked at: Scale AI</sub>
+<sub>Company: Scale AI</sub>
 
 ### What Is the Most Original Idea You've Ever Had?
 
@@ -4520,15 +4520,15 @@ I developed a peer-to-peer mentorship program at my previous company, connecting
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/original-ideas-interview-question/)
 
-<sub>Asked at: Amazon, Meta (Facebook)</sub>
+<sub>Company: Amazon, Meta (Facebook)</sub>
 
 ### What is the number of rice grains in a 10kg bag?
 
-Assuming an average rice grain weighs about 0.03 to 0.05 grams, a 10kg bag contains between 200,000 and 330,000 grains. The exact number depends on the rice variety and grain size, but this estimate shows how to approach such estimation problems logically and transparently.
+A 10 kg bag of white rice holds about 500,000 grains. One milled grain weighs around 20 milligrams, and 10 kg is 10 million milligrams. Slender grains such as basmati are lighter, and short plump grains are heavier, so real bags range from about 430,000 to 670,000 grains.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/rice-grains-in-10kg-bag/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### What is the total number of chickens in the world?
 
@@ -4536,7 +4536,7 @@ While the exact number is hard to determine, estimates suggest there are between
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/total-number-of-chickens-world/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### What is your approach to managing imbalanced data?
 
@@ -4544,7 +4544,7 @@ To manage imbalanced data, I use techniques like oversampling the minority class
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/imbalanced-data-management-approach/)
 
-<sub>Asked at: JP Morgan Chase · Topic: concept</sub>
+<sub>Company: JP Morgan Chase · Topic: concept</sub>
 
 ### What Is Your Favorite Brand and Why?
 
@@ -4552,7 +4552,7 @@ My favorite brand is Apple because of their consistent focus on user experience,
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/brand-preference-reason-choice/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### What Is Your Favorite Music App and Why?
 
@@ -4560,7 +4560,7 @@ Spotify is my favorite music app because it offers an extensive library of songs
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/favorite-music-app-interview-question/)
 
-<sub>Asked at: DoorDash</sub>
+<sub>Company: DoorDash</sub>
 
 ### What is your preferred physical product?
 
@@ -4568,7 +4568,7 @@ My preferred physical product is the Apple AirPods Pro. I appreciate their seaml
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/preferred-physical-product-interview/)
 
-<sub>Asked at: Tesla</sub>
+<sub>Company: Tesla</sub>
 
 ### What Isn't on Your Resume?
 
@@ -4576,7 +4576,7 @@ A skill not on my resume is my ability to quickly adapt to new challenges and en
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/resume-skills-not-listed/)
 
-<sub>Asked at: PwC, Salesforce, WhatsApp</sub>
+<sub>Company: PwC, Salesforce, WhatsApp</sub>
 
 ### What makes working at Atlassian appealing?
 
@@ -4584,7 +4584,7 @@ Atlassian appeals to me because of its strong focus on innovation, collaboration
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/working-at-atlassian-appeal/)
 
-<sub>Asked at: Atlassian</sub>
+<sub>Company: Atlassian</sub>
 
 ### What methods does Uber Eats use to measure its success?
 
@@ -4592,7 +4592,7 @@ Uber Eats measures its success using key metrics such as active users, order fre
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/uber-eats-success-measurement-methods/)
 
-<sub>Asked at: Uber</sub>
+<sub>Company: Uber</sub>
 
 ### What methods would you use to measure success at Slack?
 
@@ -4600,7 +4600,7 @@ I would measure success at Slack by tracking user engagement metrics like Daily 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/measure-success-at-slack/)
 
-<sub>Asked at: Slack</sub>
+<sub>Company: Slack</sub>
 
 ### What motivated Microsoft to acquire GitHub?
 
@@ -4608,7 +4608,7 @@ Microsoft acquired GitHub to deepen its engagement with the developer community,
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/microsoft-acquire-github-motivation/)
 
-<sub>Asked at: Microsoft</sub>
+<sub>Company: Microsoft</sub>
 
 ### What motivates you to seek a position at Hinge?
 
@@ -4622,7 +4622,7 @@ I am inspired by Salesforce’s reputation for innovation and its commitment to 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/salesforce-job-motivation/)
 
-<sub>Asked at: Salesforce</sub>
+<sub>Company: Salesforce</sub>
 
 ### What motivates you to seek employment at Facebook?
 
@@ -4630,7 +4630,7 @@ I'm motivated to join Facebook because of its global impact and commitment to co
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/interview-question-motivation-facebook/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### What motivates you to seek employment at Google?
 
@@ -4638,7 +4638,7 @@ I am motivated to work at Google because of its reputation for innovation, colla
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/motivation-seeking-employment-google/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### What motivates you to seek employment at Oculus?
 
@@ -4646,7 +4646,7 @@ I'm motivated to join Oculus because of its leadership in virtual reality innova
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/motivation-seeking-employment-oculus/)
 
-<sub>Asked at: Oculus</sub>
+<sub>Company: Oculus</sub>
 
 ### What motivates you to seek employment at Twitch?
 
@@ -4654,7 +4654,7 @@ I am passionate about Twitch's unique community and culture that fosters creativ
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/motivation-seeking-employment-twitch/)
 
-<sub>Asked at: Twitch</sub>
+<sub>Company: Twitch</sub>
 
 ### What motivates you to seek employment at Twitter?
 
@@ -4662,7 +4662,7 @@ Twitter's mission to foster global conversations and its commitment to innovatio
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/interview-question-motivation-twitter/)
 
-<sub>Asked at: Twitter</sub>
+<sub>Company: Twitter</sub>
 
 ### What pricing strategy would you use for Amazon Prime?
 
@@ -4670,7 +4670,7 @@ I would use a value-based pricing strategy for Amazon Prime, factoring in custom
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/amazon-prime-pricing-strategy/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### What recent campaign did you find to be effective?
 
@@ -4678,7 +4678,7 @@ Nike's "You Can't Stop Us" campaign was highly effective due to its creative vis
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/effective-marketing-campaigns/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### What Risks Would Netflix Face Entering China?
 
@@ -4686,7 +4686,7 @@ Netflix would face significant regulatory hurdles, including strict censorship a
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/netflix-chinese-market-risks/)
 
-<sub>Asked at: Netflix</sub>
+<sub>Company: Netflix</sub>
 
 ### What Share of Daily Messenger Users Made a Video Call?
 
@@ -4694,7 +4694,7 @@ To find the share of daily Messenger users who made a video call, divide the num
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/messenger-users-video-call-fraction/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### What Should Apple Announce at Its Next Keynote?
 
@@ -4702,15 +4702,15 @@ Apple should unveil a health-focused wearable, such as a non-invasive glucose mo
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/apple-keynote-product-unveil/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### What strategies would you use to grow Fiverr in China?
 
-To grow Fiverr in China, I would focus on deep localization, including language, payment systems, and user experience, while forming partnerships with local tech firms and influencers. Navigating regulatory requirements and leveraging Chinese social media platforms for targeted marketing would be key to building trust and driving adoption.
+I would not copy the marketplace inside China, where a local site already had nearly 15 million users in 2015. I would serve Chinese companies that sell abroad. They need native English texts, voice-overs and product videos, and Fiverr has those freelancers. Start with online exporters in one city and expand only if they order again.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/fiverr-growth-strategies-china/)
 
-<sub>Asked at: Fiverr</sub>
+<sub>Company: Fiverr</sub>
 
 ### What strategy would you use to launch Messenger Rooms?
 
@@ -4718,7 +4718,7 @@ I would target existing Facebook and Instagram users, leveraging in-app promotio
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/messenger-rooms-launch-strategy/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### What subscription-based product do you like the most?
 
@@ -4726,7 +4726,7 @@ My favorite subscription-based product is Spotify. I appreciate its vast music l
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/favorite-subscription-product/)
 
-<sub>Asked at: Microsoft</sub>
+<sub>Company: Microsoft</sub>
 
 ### What suggestions do you have for enhancing SSENSE?
 
@@ -4734,7 +4734,7 @@ I recommend enhancing SSENSE's personalization by leveraging customer data for t
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-ssense-suggestions/)
 
-<sub>Asked at: Vogue</sub>
+<sub>Company: Vogue</sub>
 
 ### What Technical Obstacle Did You Face on Your Last Project?
 
@@ -4742,7 +4742,7 @@ During a recent project, I faced a technical obstacle when integrating with a th
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/technical-obstacles-last-project/)
 
-<sub>Asked at: Amazon, Microsoft, Stripe</sub>
+<sub>Company: Amazon, Microsoft, Stripe</sub>
 
 ### What Was Facebook's Best Acquisition?
 
@@ -4750,7 +4750,7 @@ Instagram was Facebook's most successful acquisition. It rapidly grew its user b
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-most-successful-acquisition/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### What Would We Do With Terabit Internet Speeds?
 
@@ -4758,7 +4758,7 @@ Terabit internet speeds will enable real-time immersive virtual and augmented re
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/future-internet-speeds-utilization/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### What Would You Build With $1 Billion and Generative AI?
 
@@ -4766,7 +4766,7 @@ With $1 billion, I would build a generative AI platform for personalized educati
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/generative-ai-projects-billion-dollars/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### What Would You Change About Your Design Career?
 
@@ -4780,7 +4780,7 @@ If sales declined in one month, I would first analyze sales data and market tren
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/decline-in-sales-strategies/)
 
-<sub>Asked at: Coursera</sub>
+<sub>Company: Coursera</sub>
 
 ### What Would You Like to Improve About Yourself as a PM?
 
@@ -4788,7 +4788,7 @@ I want to further improve my technical fluency to communicate more effectively w
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/personal-development-product-manager/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### When Not to Use an A/B Test (and What to Use Instead)
 
@@ -4804,19 +4804,19 @@ A/B testing is ideal when you want to compare two versions of a webpage or featu
 
 ### Where Do Vanishing Gradients Occur in a Neural Network?
 
-Vanishing gradients typically occur in the earlier layers of deep neural networks during backpropagation, especially when using activation functions like sigmoid or tanh. As gradients are propagated backward, they can become extremely small, making it difficult for these layers to learn and update their weights effectively.
+In the layers closest to the input, and in recurrent networks at the earliest time steps. The gradient travels backward from the loss and is multiplied by a factor in every layer. If most factors are smaller than 1, little is left at the end of the trip. Sigmoid layers are the classic case, because their slope never exceeds 0.25.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/vanishing-gradients-neural-networks/)
 
-<sub>Asked at: Pinterest · Topic: concept</sub>
+<sub>Company: Pinterest · Topic: concept</sub>
 
 ### Which app on your phone do you like the most?
 
-My favorite app is Google Keep because it helps me quickly capture ideas, create checklists, and set reminders on the go. Its simple interface and seamless syncing across devices make it easy to stay organized and productive in both my personal and professional life.
+Choose an app you really use, and say which problem it solves for whom. Then name one thing it does better than others and one thing you would improve. Which app you choose matters little. For a product role, add how you would measure the improvement. For other jobs, a personal example and one minute are enough.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/favorite-phone-apps-interview-question/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### Which Collaboration Tool Does Your Team Use and Why?
 
@@ -4824,7 +4824,7 @@ My team uses Slack for real-time communication and Trello for project management
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/collaboration-tool-appreciation-invision/)
 
-<sub>Asked at: Invision</sub>
+<sub>Company: Invision</sub>
 
 ### Which Data Tools Have You Used and for What Projects?
 
@@ -4838,7 +4838,7 @@ My favorite e-commerce store is Amazon because of its vast product selection, fa
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/favorite-ecommerce-store-shopify/)
 
-<sub>Asked at: Shopify</sub>
+<sub>Company: Shopify</sub>
 
 ### Which enterprise application do you prefer the most?
 
@@ -4846,7 +4846,7 @@ My preferred enterprise application is Asana. Its intuitive interface makes proj
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enterprise-application-preference/)
 
-<sub>Asked at: Hubspot</sub>
+<sub>Company: Hubspot</sub>
 
 ### Which enterprise product do you admire?
 
@@ -4854,7 +4854,7 @@ I admire Slack for its intuitive user interface and seamless integration with ot
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enterprise-product-admiration-hubspot/)
 
-<sub>Asked at: Hubspot</sub>
+<sub>Company: Hubspot</sub>
 
 ### Which Feature of Your Favorite App Would You Remove?
 
@@ -4862,11 +4862,11 @@ I would remove the Fleets feature from Twitter, as it did not add significant va
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/favorite-app-feature-elimination/)
 
-<sub>Asked at: Mobile.de</sub>
+<sub>Company: Mobile.de</sub>
 
 ### Which Is Larger: log(120) or log(1)+…+log(5)?
 
-Both log(120) and the sum log(1) + log(2) + log(3) + log(4) + log(5) are equal. By the product rule of logarithms, the sum of logs equals the log of the product, so log(1) + log(2) + log(3) + log(4) + log(5) simplifies to log(120).
+They are equal. The sum of logarithms is the logarithm of the product, so log(1) + log(2) + log(3) + log(4) + log(5) = log(1 × 2 × 3 × 4 × 5) = log(120). This holds for every base. With natural logarithms both sides are about 4.787.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/logarithm-comparison-log120-sum/)
 
@@ -4876,7 +4876,7 @@ I prioritize KPIs that align with the product's goals, such as revenue, user ret
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-key-performance-indicators/)
 
-<sub>Asked at: JP Morgan Chase</sub>
+<sub>Company: JP Morgan Chase</sub>
 
 ### Which loyalty program do you prefer the most?
 
@@ -4884,7 +4884,7 @@ I prefer the Starbucks Rewards program because it offers an easy way to earn poi
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/loyalty-program-preference-lyft/)
 
-<sub>Asked at: Lyft</sub>
+<sub>Company: Lyft</sub>
 
 ### Which Marketing Channels Generated the Most Leads?
 
@@ -4892,7 +4892,7 @@ I utilized channels such as SEO, targeted email marketing, and social media. SEO
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/lead-generation-channels-interview/)
 
-<sub>Asked at: Pure Storage</sub>
+<sub>Company: Pure Storage</sub>
 
 ### Which marketplace app do you like the most?
 
@@ -4900,7 +4900,7 @@ My favorite marketplace app is Amazon because of its vast product selection, fas
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/favorite-marketplace-app-wayfair/)
 
-<sub>Asked at: Wayfair</sub>
+<sub>Company: Wayfair</sub>
 
 ### Which Metrics Do You Track After Deploying an ML Model?
 
@@ -4908,7 +4908,7 @@ After deploying a machine learning model, I track metrics like accuracy, precisi
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/metrics-tracking-machine-learning-deployment/)
 
-<sub>Asked at: JP Morgan Chase, Netflix · Topic: concept</sub>
+<sub>Company: JP Morgan Chase, Netflix · Topic: concept</sub>
 
 ### Which Metrics Measure Facebook News Feed Usage?
 
@@ -4916,7 +4916,7 @@ Key metrics to measure Facebook Newsfeed usage include daily active users, avera
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-newsfeed-usage-metrics/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### Which SDLC Models Do You Know and How Would You Apply Them?
 
@@ -4924,15 +4924,15 @@ I am familiar with SDLC models such as Waterfall, Agile, Iterative, V-model, and
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/sdlc-models-insights-application/)
 
-<sub>Asked at: Tesla</sub>
+<sub>Company: Tesla</sub>
 
 ### Why Are Deep Neural Networks Better Than Shallow Ones?
 
-Deep neural networks are superior to shallow ones because their multiple layers can learn hierarchical and abstract features, enabling them to solve complex tasks like image recognition or language processing. This depth allows them to model intricate patterns in large, high-dimensional datasets more effectively than shallow networks.
+Depth lets a network build complex features out of simple ones, so it can represent some functions with far fewer units than a shallow network. A single hidden layer can approximate any continuous function, but it may need exponentially many units. Deep networks win on images, sound and text; on small tables they often do not.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/deep-vs-shallow-neural-networks/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### Why Did Amazon Start With Books?
 
@@ -4940,7 +4940,7 @@ Amazon started with books because they are standardized, easy to ship, and offer
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/amazon-initial-focus-books/)
 
-<sub>Asked at: Amazon</sub>
+<sub>Company: Amazon</sub>
 
 ### Why Did Facebook Build Portal?
 
@@ -4948,7 +4948,7 @@ Facebook created the Portal to enter the smart home device market and enhance vi
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-portal-creation-reason/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### Why Did Google Acquire Fitbit?
 
@@ -4956,7 +4956,7 @@ Google acquired Fitbit to strengthen its position in the wearable technology mar
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-acquisition-fitbit-motivations/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### Why Did Google Buy YouTube?
 
@@ -4964,7 +4964,7 @@ Google acquired YouTube in 2006 to capitalize on the explosive growth of online 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-acquisition-youtube-reason/)
 
-<sub>Asked at: Pinterest</sub>
+<sub>Company: Pinterest</sub>
 
 ### Why Did Instagram Hide Like Counts?
 
@@ -4972,7 +4972,7 @@ Instagram decided to hide like counts to reduce social comparison and the pressu
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/instagram-remove-like-count-reason/)
 
-<sub>Asked at: Instagram</sub>
+<sub>Company: Instagram</sub>
 
 ### Why Did Microsoft Acquire LinkedIn?
 
@@ -4980,7 +4980,7 @@ Microsoft acquired LinkedIn to strengthen its position in the enterprise market 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/microsoft-acquisition-linkedin-reason/)
 
-<sub>Asked at: Microsoft</sub>
+<sub>Company: Microsoft</sub>
 
 ### Why Did PayPal Acquire Honey?
 
@@ -4988,7 +4988,7 @@ PayPal acquired Honey to enhance its consumer shopping experience, drive user en
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/paypal-acquisition-honey-reason/)
 
-<sub>Asked at: PayPal</sub>
+<sub>Company: PayPal</sub>
 
 ### Why Did Salesforce Acquire Tableau?
 
@@ -4996,7 +4996,7 @@ Salesforce acquired Tableau to strengthen its analytics and data visualization c
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/salesforce-acquisition-of-tableau/)
 
-<sub>Asked at: Salesforce</sub>
+<sub>Company: Salesforce</sub>
 
 ### Why Did Stripe Launch Atlas and Press and Buy Indie Hackers?
 
@@ -5004,7 +5004,7 @@ Stripe launched Atlas to simplify global company formation for entrepreneurs, Pr
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/stripe-atlas-press-indie-hackers/)
 
-<sub>Asked at: Stripe</sub>
+<sub>Company: Stripe</sub>
 
 ### Why Did Twilio Acquire SendGrid?
 
@@ -5012,7 +5012,7 @@ Twilio acquired SendGrid to expand its communication platform by adding email ca
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/twilio-acquisition-sendgrid-reason/)
 
-<sub>Asked at: Twilio</sub>
+<sub>Company: Twilio</sub>
 
 ### Why Did Yelp Sell Eat24?
 
@@ -5020,7 +5020,7 @@ Yelp sold Eat24 to Grubhub to focus on its core business of local advertising an
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/yelp-sell-eat24-reason/)
 
-<sub>Asked at: Uber Eats</sub>
+<sub>Company: Uber Eats</sub>
 
 ### Why Does Amazon Let Acquired Retailers Run Independently?
 
@@ -5034,7 +5034,7 @@ Airbnb is a beneficial application because it provides travelers with a wide var
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/airbnb-benefits-for-users/)
 
-<sub>Asked at: Microsoft</sub>
+<sub>Company: Microsoft</sub>
 
 ### Why Should a Bank Build a Mobile Banking App?
 
@@ -5042,7 +5042,7 @@ A bank benefits from a mobile app by enhancing customer convenience, reducing op
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/banking-app-advantages-strategic-motivations/)
 
-<sub>Asked at: Capital One</sub>
+<sub>Company: Capital One</sub>
 
 ### Why Use a Control Group in an Experiment?
 
@@ -5050,7 +5050,7 @@ A control group provides a baseline for comparison, helping to isolate the effec
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/control-group-advantages-testing/)
 
-<sub>Asked at: Yelp</sub>
+<sub>Company: Yelp</sub>
 
 ### Write a Program Overview for a Technical Initiative
 
@@ -5058,7 +5058,7 @@ Program overview: Smart Workspace Scheduler improves office space utilization us
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/technical-initiative-program-overview/)
 
-<sub>Asked at: Slack</sub>
+<sub>Company: Slack</sub>
 
 ### Your Best and Worst Experiences With Project Managers
 
@@ -5066,7 +5066,7 @@ I've had great experiences with project managers who foster open communication a
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/collaborating-with-project-managers-experiences/)
 
-<sub>Asked at: Pure Storage</sub>
+<sub>Company: Pure Storage</sub>
 
 ### Your Favorite Health App and How You'd Grow It
 
@@ -5074,7 +5074,7 @@ My favorite health app is Headspace because of its effective guided meditations 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/health-app-growth-enhancement/)
 
-<sub>Asked at: 23andMe</sub>
+<sub>Company: 23andMe</sub>
 
 ### Your Favorite Non-Tech Product You Use Regularly
 
@@ -5082,7 +5082,7 @@ My favorite non-tech product is my reusable water bottle. I use it throughout th
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/preferred-non-tech-item-interview/)
 
-<sub>Asked at: Apple</sub>
+<sub>Company: Apple</sub>
 
 ### Your Tech Lead Always Plays Devil's Advocate
 
@@ -5090,7 +5090,7 @@ I would acknowledge the tech lead's devil’s advocate approach as a way to stre
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/project-manager-devils-advocate/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### Zepto PM: Increase Average Order Value
 
@@ -5098,7 +5098,7 @@ To increase average order value at Zepto, I would analyze user purchase data, im
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-average-order-value-strategy/)
 
-<sub>Asked at: Uber</sub>
+<sub>Company: Uber</sub>
 
 ### Zillow: Which Model Would You Use to Predict Home Prices?
 
@@ -5112,4 +5112,4 @@ As Zoom's Product Manager, I would focus on user growth, meeting reliability, an
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-zoom-kpis-objectives/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>

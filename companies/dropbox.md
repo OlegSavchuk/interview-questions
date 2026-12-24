@@ -1,8 +1,8 @@
 # Dropbox Interview Questions
 
-Interview questions reported at Dropbox, with short sample answers.
+Interview questions tagged Dropbox in Prepin's question bank, with short sample answers.
 
-**29 questions.** Each has a short answer here; the full page on Prepin has two sample answers and what the interviewer is checking. Browse them all on [Dropbox Interview Questions](https://prepin.ai/questions/company/dropbox/).
+**29 questions.** Each has a short answer here; the full page on Prepin has longer sample answers and what the interviewer is checking. Browse them all on [Dropbox Interview Questions](https://prepin.ai/questions/company/dropbox/).
 
 Practice them out loud with a free AI interviewer: [prepin.ai/ai-mock-interview](https://prepin.ai/ai-mock-interview/)
 
@@ -14,7 +14,7 @@ I once disagreed with a teammate about the best way to approach a project deadli
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-disagreement-resolution-insights/)
 
-<sub>Asked at: Amazon, Asana, Better.com, Dropbox, Expedia, Meta (Facebook), Google, Microsoft, Rakuten, Slack · Topic: behavioral</sub>
+<sub>Company: Amazon, Asana, Better.com, Dropbox, Expedia, Meta (Facebook), Google, Microsoft, Rakuten, Slack · Topic: behavioral</sub>
 
 ### A Technical Challenge You Overcame (Dropbox)
 
@@ -22,7 +22,7 @@ I once led a migration of our legacy data system to a new cloud platform, facing
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/technical-difficulty-successful-navigation/)
 
-<sub>Asked at: Dropbox, Meta (Facebook), Plaid, Slack · Topic: technical</sub>
+<sub>Company: Dropbox, Meta (Facebook), Plaid, Slack · Topic: technical</sub>
 
 ### A Time You Dealt With a Difficult Person at Work
 
@@ -30,7 +30,7 @@ I once worked with a colleague who often interrupted team meetings and dismissed
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/handling-challenging-workplace-individuals/)
 
-<sub>Asked at: Amazon, Dropbox, Meta (Facebook) · Topic: behavioral</sub>
+<sub>Company: Amazon, Dropbox, Meta (Facebook) · Topic: behavioral</sub>
 
 ### A Time You Found a Creative Solution to a Problem
 
@@ -38,15 +38,15 @@ When our team struggled with missed deadlines due to unclear priorities, I intro
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-creative-problem-solving/)
 
-<sub>Asked at: Amazon, Dropbox · Topic: behavioral</sub>
+<sub>Company: Amazon, Dropbox · Topic: behavioral</sub>
 
-### Best Time to Buy and Sell Stock: Maximize Profit
+### Best Time to Buy and Sell Stock II: Many Trades
 
-Sum all positive differences between consecutive days' prices to maximize profit. This greedy approach runs in O(n) time and ensures you capture every upward price movement. You don't need to track buy or sell days explicitly, just accumulate profits whenever today's price exceeds yesterday's.
+If you may trade at most one share per day but hold several, use a min-heap with regret. Push every price. If today's price is higher than the cheapest one in the heap, sell that share, add the difference, and push today's price again, so that the sale can be undone later. This takes O(n log n).
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/maximize-stock-profit-n-days/)
 
-<sub>Asked at: Apple, Dropbox · Topic: algorithms</sub>
+<sub>Company: Apple, Dropbox · Topic: algorithms</sub>
 
 ### Create a design for Dropbox
 
@@ -54,7 +54,7 @@ To design Dropbox, I would use a client-server architecture with distributed blo
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/dropbox-system-design-interview/)
 
-<sub>Asked at: Dropbox, Meta (Facebook) · Topic: system design</sub>
+<sub>Company: Dropbox, Meta (Facebook) · Topic: system design</sub>
 
 ### Design a Unique User ID Allocator With a Reusable Pool
 
@@ -62,7 +62,7 @@ Use a set or queue to manage available User IDs, allowing O(1) allocation and re
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/unique-user-id-retrieval-module/)
 
-<sub>Asked at: Dropbox · Topic: technical</sub>
+<sub>Company: Dropbox · Topic: technical</sub>
 
 ### Design an Executive Metrics Dashboard
 
@@ -70,7 +70,7 @@ I would start by identifying the most critical KPIs for executives, then design 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/executive-metrics-dashboard-approach/)
 
-<sub>Asked at: Dropbox · Topic: program sense</sub>
+<sub>Company: Dropbox · Topic: program sense</sub>
 
 ### Design File Recommendations for Dropbox Mobile
 
@@ -78,7 +78,7 @@ I would design a recommendation system using a combination of recency, frequency
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/dropbox-mobile-file-recommendation/)
 
-<sub>Asked at: Dropbox</sub>
+<sub>Company: Dropbox</sub>
 
 ### Dropbox Uploads Dropped 50%: How Would You Respond?
 
@@ -86,7 +86,7 @@ First, I would analyze data to pinpoint the cause of the 50% drop in Dropbox upl
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/dropbox-upload-decrease-response/)
 
-<sub>Asked at: Dropbox</sub>
+<sub>Company: Dropbox</sub>
 
 ### Estimate Dropbox's Market Size Among SMBs
 
@@ -94,7 +94,7 @@ The market size for Dropbox among SMBs is substantial, with millions of potentia
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/dropbox-market-size-smbs/)
 
-<sub>Asked at: Dropbox</sub>
+<sub>Company: Dropbox</sub>
 
 ### How Do You Create and Manage a Project Timeline?
 
@@ -102,7 +102,7 @@ Start by defining project goals and deliverables, then break down the work into 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/project-timeline-creation-steps/)
 
-<sub>Asked at: Dropbox · Topic: program sense</sub>
+<sub>Company: Dropbox · Topic: program sense</sub>
 
 ### How Have You Persuaded Others to Act?
 
@@ -110,7 +110,7 @@ I persuaded my team to adopt a new bug tracking process by demonstrating how unr
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/persuasion-techniques-behavioral-interview/)
 
-<sub>Asked at: Amazon, Dropbox · Topic: behavioral</sub>
+<sub>Company: Amazon, Dropbox · Topic: behavioral</sub>
 
 ### How Would You Build a Three-Year Product Plan?
 
@@ -118,7 +118,7 @@ I would start by analyzing current product performance and market trends, then a
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-team-three-year-plan/)
 
-<sub>Asked at: Dropbox · Topic: behavioral</sub>
+<sub>Company: Dropbox · Topic: behavioral</sub>
 
 ### How Would You Grow Dropbox in Education?
 
@@ -126,15 +126,15 @@ I would expand Dropbox in education by creating tailored packages with collabora
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/dropbox-education-sector-strategies/)
 
-<sub>Asked at: Dropbox · Topic: product design</sub>
+<sub>Company: Dropbox · Topic: product design</sub>
 
 ### Identify duplicate files within a file system
 
-To identify duplicate files by content, traverse the file system and compute a hash (such as SHA256) for each file. Store hashes in a hashmap with file paths. If a hash already exists, the file is a duplicate. This approach is efficient for large file systems and avoids unnecessary file comparisons.
+Group the files by size first, because files of different size cannot be equal. Inside each group, compare a hash of the first few kilobytes, and only then hash the whole files that still match. This reads almost nothing for most files. Read large files in chunks, and compare byte by byte if a mistake would be costly.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/identify-duplicate-files-algorithms/)
 
-<sub>Asked at: Dropbox · Topic: algorithms</sub>
+<sub>Company: Dropbox · Topic: algorithms</sub>
 
 ### In what ways do you promote diversity and inclusion?
 
@@ -142,15 +142,15 @@ I promote diversity and inclusion by encouraging open dialogue and ensuring ever
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/promoting-diversity-inclusion/)
 
-<sub>Asked at: DoorDash, Dropbox · Topic: behavioral</sub>
+<sub>Company: DoorDash, Dropbox · Topic: behavioral</sub>
 
 ### Smallest Substring Containing All Characters
 
-Apply the sliding window technique with two pointers and a hashtable to track required character frequencies. Expand the window to include all characters from the target string, then contract it to find the minimum valid substring. This solution runs in O(n) time, where n is the length of the main string.
+Use a sliding window. Move the right end until the window contains every required character, including repeats. Then move the left end as far as possible while it still does, and remember the shortest window. Each end only moves forward, so the search takes O(n + m) time instead of checking all O(n²) substrings.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/smallest-substring-containing-all-characters/)
 
-<sub>Asked at: Dropbox · Topic: algorithms</sub>
+<sub>Company: Dropbox · Topic: algorithms</sub>
 
 ### Tell Me About a Difficult Decision on a Project (Amazon)
 
@@ -158,7 +158,7 @@ During a product launch project, I discovered a critical bug close to release. I
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/difficult-decision-project-experience/)
 
-<sub>Asked at: Amazon, Dropbox · Topic: behavioral</sub>
+<sub>Company: Amazon, Dropbox · Topic: behavioral</sub>
 
 ### Tell Me About a Major Project You Led
 
@@ -166,7 +166,7 @@ I led a cross-functional team to develop and launch a new cloud-based collaborat
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-project-direction-example/)
 
-<sub>Asked at: Dropbox, Google Cloud (GCP), JP Morgan Chase · Topic: behavioral</sub>
+<sub>Company: Dropbox, Google Cloud (GCP), JP Morgan Chase · Topic: behavioral</sub>
 
 ### Tell Me About a Time You Gave Someone Tough Feedback
 
@@ -174,7 +174,7 @@ A teammate's reports often missed key data, impacting our project. I privately e
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-feedback-significant-instance/)
 
-<sub>Asked at: Dropbox · Topic: behavioral</sub>
+<sub>Company: Dropbox · Topic: behavioral</sub>
 
 ### Three Consumer Apps You Use Often and Why
 
@@ -182,7 +182,7 @@ I use Spotify daily for music because it helps me focus and relax with personali
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-consumer-app-usage/)
 
-<sub>Asked at: Dropbox · Topic: behavioral</sub>
+<sub>Company: Dropbox · Topic: behavioral</sub>
 
 ### Three Improvements for Your Favorite Product
 
@@ -190,7 +190,7 @@ I use Dropbox daily and would improve its file search speed, add built-in docume
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/three-improvements-preferred-product/)
 
-<sub>Asked at: Blend, Dropbox, Google · Topic: behavioral</sub>
+<sub>Company: Blend, Dropbox, Google · Topic: behavioral</sub>
 
 ### What changes would you make to enhance Slack?
 
@@ -198,7 +198,7 @@ I would enhance Slack by introducing a built-in lightweight project management t
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-slack-product-design/)
 
-<sub>Asked at: Dropbox, Microsoft · Topic: product design</sub>
+<sub>Company: Dropbox, Microsoft · Topic: product design</sub>
 
 ### What distinguishes a POST request from a GET request?
 
@@ -206,7 +206,7 @@ A GET request retrieves data from the server and appends parameters to the URL, 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/post-vs-get-requests-explained/)
 
-<sub>Asked at: Dropbox</sub>
+<sub>Company: Dropbox</sub>
 
 ### What is the process for phasing out a project?
 
@@ -214,7 +214,7 @@ Phasing out a project involves confirming all deliverables are complete, notifyi
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/project-phasing-out-process/)
 
-<sub>Asked at: Dropbox · Topic: program sense</sub>
+<sub>Company: Dropbox · Topic: program sense</sub>
 
 ### What steps should you take to develop a project plan?
 
@@ -222,7 +222,7 @@ First, define project goals and deliverables with stakeholders. Break the projec
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/project-plan-development-steps/)
 
-<sub>Asked at: Dropbox · Topic: program sense</sub>
+<sub>Company: Dropbox · Topic: program sense</sub>
 
 ### Which KPIs Show the Health of Your Project?
 
@@ -230,7 +230,7 @@ To assess project well-being, I would track KPIs such as schedule adherence, bud
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/key-performance-indicators-project-well-being/)
 
-<sub>Asked at: Dropbox · Topic: program sense</sub>
+<sub>Company: Dropbox · Topic: program sense</sub>
 
 ### Which project are you the most proud of?
 
@@ -238,4 +238,4 @@ I am most proud of leading a team to automate our quality control system, which 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-proudest-projects-interview/)
 
-<sub>Asked at: Amazon, Atlassian, Dropbox, Uber, Gordian Software · Topic: behavioral</sub>
+<sub>Company: Amazon, Atlassian, Dropbox, Uber, Gordian Software · Topic: behavioral</sub>

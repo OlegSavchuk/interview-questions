@@ -2,9 +2,11 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24909845.svg)](https://doi.org/10.5281/zenodo.24909845)
 
-3,001 real interview questions with short sample answers: behavioral, product, system design, algorithms, SQL, machine learning and more, grouped by company (Google, Meta, Amazon, Microsoft…) and by topic.
+3,001 interview questions with short sample answers: behavioral, product, system design, algorithms, SQL, machine learning and more, grouped by company (Google, Meta, Amazon, Microsoft…) and by topic.
 
-Every answer is 40–60 words and was checked for accuracy. Each question links to a full page with two longer sample answers and what the interviewer is looking for. Want to practice saying them out loud? [Prepin](https://prepin.ai/ai-mock-interview/) has a free AI interviewer that gives written feedback on each answer.
+Answers are about 40–60 words. In December 2026 we rewrote 164 of them, for the questions people look up most, and checked their facts, numbers and code; they have a date in the `reviewed` field. The other answers have only had automated checks, so verify a number before you rely on it. Company names are tags from Prepin's question bank, not a record of what an employer asked.
+
+Each question links to a full page with longer sample answers and what the interviewer is looking for. Want to practice saying them out loud? [Prepin](https://prepin.ai/ai-mock-interview/) has a free AI interviewer that gives written feedback on each answer.
 
 ## By company
 
@@ -52,25 +54,25 @@ Every answer is 40–60 words and was checked for accuracy. Each question links 
 
 ## Example
 
-### Check If Parentheses Are Balanced in a String
+### Reverse a linked list
 
-Use a stack to check if parentheses are balanced by pushing for each opening parenthesis and popping for each closing one. If the stack is empty at the end and never negative during the scan, the string is balanced. This approach runs in linear time and is optimal for this problem.
+Walk through the list once with two pointers. For every node, remember its next node, point the node back to the previous one, and move both pointers forward. When the current pointer reaches the end, the previous pointer is the new head. This takes O(n) time and O(1) extra memory.
 
-[Full sample answer and what the interviewer checks](https://prepin.ai/questions/balanced-parentheses-check-algorithm/)
+[Full sample answer and what the interviewer checks](https://prepin.ai/questions/reverse-linked-list-algorithm/)
 
-<sub>Asked at: Meta (Facebook) · Topic: algorithms</sub>
+<sub>Company: Meta (Facebook), Google · Topic: algorithms</sub>
 
 ## Data
 
 - [`data/questions.json`](data/questions.json) and [`data/questions.csv`](data/questions.csv): every question with its short answer, topic, companies and a link to the full page.
-- Fields: `slug`, `title`, `question`, `short_answer`, `category`, `companies`, `url`.
-- Updated 2026-11-28. Questions come from Prepin's public question bank at [prepin.ai/questions](https://prepin.ai/questions/).
+- Fields: `slug`, `title`, `question`, `short_answer`, `category`, `companies`, `url`, `reviewed` (the date an answer was rewritten and checked; empty for the others).
+- Updated 2026-12-24. The [archived version 1.0.0](https://doi.org/10.5281/zenodo.24909845) has the answers from before this update. Questions come from Prepin's public question bank at [prepin.ai/questions](https://prepin.ai/questions/).
 
 ## How to use this for interview prep
 
 1. Pick the company or topic you're interviewing for.
 2. Read the question, answer it out loud *before* reading the short answer.
-3. Compare, then open the full page for two complete sample answers.
+3. Compare, then open the full page for complete sample answers.
 4. Rehearse with a [free AI mock interview](https://prepin.ai/ai-mock-interview/) and get feedback on your delivery.
 
 ## Contributing

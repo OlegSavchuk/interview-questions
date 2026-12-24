@@ -1,8 +1,8 @@
 # Google Interview Questions
 
-Interview questions reported at Google, with short sample answers.
+Interview questions tagged Google in Prepin's question bank, with short sample answers.
 
-**728 questions.** Each has a short answer here; the full page on Prepin has two sample answers and what the interviewer is checking. Browse them all on [Google Interview Questions](https://prepin.ai/questions/company/google/).
+**728 questions.** Each has a short answer here; the full page on Prepin has longer sample answers and what the interviewer is checking. Browse them all on [Google Interview Questions](https://prepin.ai/questions/company/google/).
 
 Practice them out loud with a free AI interviewer: [prepin.ai/ai-mock-interview](https://prepin.ai/ai-mock-interview/)
 
@@ -14,7 +14,7 @@ Email is still highly relevant, especially in professional and business contexts
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/email-relevance-product-strategy/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### A Bad Experience With a Simple Tech Product
 
@@ -22,7 +22,7 @@ I once struggled with a basic stapler that frequently jammed and misaligned stap
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/negative-experience-technology-product/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### A Broken Process at Your Company and How You Fixed It
 
@@ -30,7 +30,7 @@ I identified that our team's project handoff process was causing delays due to u
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/flawed-process-resolution-steps/)
 
-<sub>Asked at: Expedia, Google</sub>
+<sub>Company: Expedia, Google</sub>
 
 ### A Customer Executive Questions Your Experience at Scale
 
@@ -38,7 +38,7 @@ I would address the executive's concerns by outlining my track record managing l
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/customer-executive-first-impression/)
 
-<sub>Asked at: Google · Topic: program sense</sub>
+<sub>Company: Google · Topic: program sense</sub>
 
 ### A Data Center Is on Fire: What Do You Do?
 
@@ -46,7 +46,7 @@ First, ensure everyone evacuates safely and alert emergency services. Activate f
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/data-center-fire-response/)
 
-<sub>Asked at: Google · Topic: technical</sub>
+<sub>Company: Google · Topic: technical</sub>
 
 ### A Developer Disagrees With Your UX Suggestions
 
@@ -54,7 +54,7 @@ When a developer disagrees with my UX suggestions, I listen to their concerns an
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-ux-suggestions-differing-opinion/)
 
-<sub>Asked at: Google · Topic: behavioral</sub>
+<sub>Company: Google · Topic: behavioral</sub>
 
 ### A Developer Isn't Testing Their Code: What Do You Do?
 
@@ -62,7 +62,7 @@ I would approach the developer privately to discuss the importance of testing an
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-developer-testing-issues/)
 
-<sub>Asked at: Google · Topic: behavioral</sub>
+<sub>Company: Google · Topic: behavioral</sub>
 
 ### A Disagreement With Someone and What You Learned
 
@@ -70,7 +70,7 @@ I once disagreed with a teammate about the best way to approach a project deadli
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-disagreement-resolution-insights/)
 
-<sub>Asked at: Amazon, Asana, Better.com, Dropbox, Expedia, Meta (Facebook), Google, Microsoft, Rakuten, Slack · Topic: behavioral</sub>
+<sub>Company: Amazon, Asana, Better.com, Dropbox, Expedia, Meta (Facebook), Google, Microsoft, Rakuten, Slack · Topic: behavioral</sub>
 
 ### A Gas Station Suddenly Has 4x Customers: What Do You Do?
 
@@ -78,7 +78,7 @@ I would gather data to confirm the surge and pinpoint when it occurs, then inves
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/gas-station-customer-increase-strategy/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### A Great Product That Is Poorly Marketed
 
@@ -86,7 +86,7 @@ A great product that is poorly marketed is the e-reader Kobo. It offers excellen
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/excellent-products-poor-marketing/)
 
-<sub>Asked at: Amazon, Google</sub>
+<sub>Company: Amazon, Google</sub>
 
 ### A Hidden Bug Is Raising Returns: How Do You Handle It?
 
@@ -94,7 +94,7 @@ I would quickly assemble a cross-functional team to assess the bug's impact, com
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/hidden-field-bug-customer-impact/)
 
-<sub>Asked at: Google · Topic: behavioral</sub>
+<sub>Company: Google · Topic: behavioral</sub>
 
 ### A Key Feature Breaks on Launch Day: What Do You Do?
 
@@ -102,7 +102,7 @@ I would quickly assess the malfunction, gather the technical team to triage the 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-product-launch-crisis-management/)
 
-<sub>Asked at: Google · Topic: behavioral</sub>
+<sub>Company: Google · Topic: behavioral</sub>
 
 ### A Major Flaw You Found Right Before a Big Release
 
@@ -110,7 +110,7 @@ Right before a major release at my previous company, I found a critical bug that
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-flaw-discovery-release/)
 
-<sub>Asked at: Google · Topic: behavioral</sub>
+<sub>Company: Google · Topic: behavioral</sub>
 
 ### A Non-Tech Product You Love and What You'd Change
 
@@ -118,7 +118,7 @@ I recently bought a high-quality chef’s knife and love its balance, sharpness,
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/non-tech-product-enjoyment-feedback/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### A Non-Tech Product You Use Often: How Would You Improve It?
 
@@ -126,7 +126,7 @@ A non-technical product I use often is my umbrella. While it works well for rain
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/non-technical-product-enhancements/)
 
-<sub>Asked at: Google, Waymo · Topic: product design</sub>
+<sub>Company: Google, Waymo · Topic: product design</sub>
 
 ### A NUC Fails in a Data Center: How Do You Troubleshoot?
 
@@ -134,7 +134,7 @@ First, identify the failing NUC and check basic hardware aspects like power, con
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/troubleshoot-nuc-failure-data-center/)
 
-<sub>Asked at: Google · Topic: technical</sub>
+<sub>Company: Google · Topic: technical</sub>
 
 ### A Poorly Designed Product and How You'd Fix It
 
@@ -142,7 +142,7 @@ A poorly designed product is the traditional microwave interface, which often fe
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/poorly-designed-product-examples/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### A Popular App You Dislike and Why
 
@@ -150,7 +150,7 @@ Facebook is a popular app I dislike due to its cluttered interface and overwhelm
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/popular-apps-disliked-by-users/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### A Popular Product With Untapped Potential: Add 3 Features
 
@@ -158,7 +158,7 @@ I would choose smartwatches, which are popular but underutilized. Three new feat
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-design-potential-features/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### A Product That Doesn't Live Up to Its Promise
 
@@ -166,7 +166,7 @@ Google Buzz is an example of a product that failed to deliver on its promise of 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-design-failure-analysis/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### A Product With Poor Accessibility: How Would You Fix It?
 
@@ -174,7 +174,7 @@ An example is a smart thermostat that lacks screen reader compatibility and tact
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-design-accessibility-improvements/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### A Project That Didn't Go as Planned (Google)
 
@@ -182,7 +182,7 @@ I once managed a software rollout that failed to meet user needs due to insuffic
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-project-failure-experience-2/)
 
-<sub>Asked at: Google · Topic: behavioral</sub>
+<sub>Company: Google · Topic: behavioral</sub>
 
 ### A Project That Fell Short of the Client's Expectations
 
@@ -190,7 +190,7 @@ In a past project, our initial deliverable didn't meet the client's expectations
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/project-failure-client-expectations/)
 
-<sub>Asked at: Google · Topic: program sense</sub>
+<sub>Company: Google · Topic: program sense</sub>
 
 ### A SaaS Pricing and Packaging Project You Led
 
@@ -198,7 +198,7 @@ I led a SaaS pricing and packaging project to increase revenue and better serve 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/saas-pricing-packaging-strategy/)
 
-<sub>Asked at: Google, Salesforce</sub>
+<sub>Company: Google, Salesforce</sub>
 
 ### A Software Product That Gave You a Bad Experience
 
@@ -206,7 +206,7 @@ I recently had a negative experience with a note-taking app that frequently cras
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/negative-software-experience-user-feedback/)
 
-<sub>Asked at: Google · Topic: program sense</sub>
+<sub>Company: Google · Topic: program sense</sub>
 
 ### A Strategy You Built to Close a Technology Gap
 
@@ -214,7 +214,7 @@ To address a technology gap, I first assess our internal capabilities and busine
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/technology-gap-strategy-build-buy-partner/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### A Teammate Is Out Sick Right Before a Deadline
 
@@ -222,7 +222,7 @@ When a teammate was out sick right before a deadline, I quickly reassessed our p
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/team-member-sick-leave-impact/)
 
-<sub>Asked at: Google · Topic: behavioral</sub>
+<sub>Company: Google · Topic: behavioral</sub>
 
 ### A Teammate Isn't Being Inclusive: What Do You Do?
 
@@ -230,15 +230,15 @@ When I noticed a teammate excluding others in meetings, I spoke with them privat
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/teammate-inclusivity-diversity-steps/)
 
-<sub>Asked at: Google · Topic: behavioral</sub>
+<sub>Company: Google · Topic: behavioral</sub>
 
 ### A Technical Problem You Helped Solve in Your Current Role
 
-I helped resolve a critical bug in our deployment pipeline that was causing failed releases. I traced the issue to a misconfigured environment variable, corrected it, and implemented automated tests to prevent recurrence. Our deployment success rate improved, and the team could deliver updates more reliably.
+Choose a problem in which your own part is clear, even if others helped. Say what broke and who noticed it, how you narrowed down the cause, what you changed and how you keep it from coming back. Mention one wrong guess. It makes the story believable and shows how you think.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/technical-problem-solving-example/)
 
-<sub>Asked at: Google · Topic: behavioral</sub>
+<sub>Company: Google · Topic: behavioral</sub>
 
 ### A Time a Software Release Hurt Another Team
 
@@ -246,7 +246,7 @@ I released a new feature that unintentionally disrupted an API relied on by the 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/software-release-impact-on-teams/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### A Time You Aligned Stakeholders With Conflicting Priorities
 
@@ -254,7 +254,7 @@ When faced with conflicting stakeholder priorities, I first gathered input from 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/managing-conflicting-priorities-stakeholders/)
 
-<sub>Asked at: Meta (Facebook), Google, Microsoft, TikTok · Topic: program sense</sub>
+<sub>Company: Meta (Facebook), Google, Microsoft, TikTok · Topic: program sense</sub>
 
 ### A Time You Aligned Teams With Different Opinions
 
@@ -262,7 +262,7 @@ I once led a project where the marketing and engineering teams disagreed on prod
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-team-unity-differing-opinions/)
 
-<sub>Asked at: Google · Topic: behavioral</sub>
+<sub>Company: Google · Topic: behavioral</sub>
 
 ### A Time You Developed and Retained Team Members
 
@@ -270,7 +270,7 @@ I fostered team growth by launching a mentorship program and organizing regular 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/team-growth-retention-experience/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### A Time You Disagreed With Your Manager's Strong Opinion
 
@@ -278,7 +278,7 @@ I once disagreed with my manager about using a particular tool for a project. I 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-manager-different-viewpoint/)
 
-<sub>Asked at: Google · Topic: behavioral</sub>
+<sub>Company: Google · Topic: behavioral</sub>
 
 ### A Time You Exceeded a Customer's Expectations (Amazon)
 
@@ -286,7 +286,7 @@ A customer needed a product urgently due to a shipping error, so I coordinated w
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/customer-expectations-exceeded-experience/)
 
-<sub>Asked at: Amazon, Google · Topic: behavioral</sub>
+<sub>Company: Amazon, Google · Topic: behavioral</sub>
 
 ### A Time You Faced Technical and People Problems at Once
 
@@ -294,7 +294,7 @@ I once led a project to integrate a new API where the team struggled with the un
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-technical-interpersonal-challenges/)
 
-<sub>Asked at: Amazon, Google · Topic: behavioral</sub>
+<sub>Company: Amazon, Google · Topic: behavioral</sub>
 
 ### A Time You Found an Inefficient Process Mid-Project
 
@@ -302,7 +302,7 @@ Midway through a project, I noticed our feedback loop was slowing us down due to
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/project-management-process-improvement/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### A Time You Led a Project Without the PM Title
 
@@ -310,7 +310,7 @@ I led a cross-functional team to deliver a key project when our project manager 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/project-management-without-title/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### A Time You Managed a Difficult Stakeholder (Amazon)
 
@@ -318,7 +318,7 @@ I once managed a project where a stakeholder was resistant to a new process. I l
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-stakeholder-management-experience/)
 
-<sub>Asked at: Amazon, Capital One, Coursera, Google, JP Morgan Chase · Topic: behavioral</sub>
+<sub>Company: Amazon, Capital One, Coursera, Google, JP Morgan Chase · Topic: behavioral</sub>
 
 ### A Time You Motivated a Team After a Setback (Amazon)
 
@@ -326,7 +326,7 @@ After a failed product launch, my team was demoralized. I led an open discussion
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/inspiring-team-after-setback/)
 
-<sub>Asked at: Amazon, Google · Topic: behavioral</sub>
+<sub>Company: Amazon, Google · Topic: behavioral</sub>
 
 ### A Time You Persuaded a Team That Disagreed (Google)
 
@@ -334,7 +334,7 @@ I once led a team split between two technical approaches for a project. I facili
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-team-persuasion-experience-1/)
 
-<sub>Asked at: Google, Peloton · Topic: behavioral</sub>
+<sub>Company: Google, Peloton · Topic: behavioral</sub>
 
 ### A Time You Persuaded Engineers to Build a Feature
 
@@ -342,7 +342,7 @@ At my last company, I convinced engineers to build a new reporting dashboard by 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-persuading-engineers-feature/)
 
-<sub>Asked at: Blend, Google · Topic: behavioral</sub>
+<sub>Company: Blend, Google · Topic: behavioral</sub>
 
 ### A Time You Pushed an Idea Through Despite Opposition
 
@@ -350,7 +350,7 @@ I once proposed switching our team's project management tool to a more efficient
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-opposition-successful-implementation/)
 
-<sub>Asked at: Google · Topic: behavioral</sub>
+<sub>Company: Google · Topic: behavioral</sub>
 
 ### A Time You Relied on Data and Were Wrong (Amazon)
 
@@ -358,7 +358,7 @@ I once launched a marketing campaign based on data showing high engagement in a 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/data-driven-decision-making-failure/)
 
-<sub>Asked at: Amazon, Google · Topic: behavioral</sub>
+<sub>Company: Amazon, Google · Topic: behavioral</sub>
 
 ### A Time You Struggled to Communicate With Key Stakeholders
 
@@ -366,7 +366,7 @@ I once struggled to align stakeholders from different departments on a project t
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/stakeholder-communication-challenges-alignment/)
 
-<sub>Asked at: Google · Topic: behavioral</sub>
+<sub>Company: Google · Topic: behavioral</sub>
 
 ### A Time You Worked on a Project With a Tight Deadline
 
@@ -374,7 +374,7 @@ I once led a team to deliver a software update in just two weeks, half the usual
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-project-deadline-experience/)
 
-<sub>Asked at: Amazon, Google · Topic: behavioral</sub>
+<sub>Company: Amazon, Google · Topic: behavioral</sub>
 
 ### A Time Your Technical Judgment Changed a Program's Scope
 
@@ -382,7 +382,7 @@ During a large-scale migration project, I identified that our initial data pipel
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/technical-judgment-project-impact/)
 
-<sub>Asked at: Google · Topic: program sense</sub>
+<sub>Company: Google · Topic: program sense</sub>
 
 ### A User Insight That Changed Your Product
 
@@ -390,7 +390,7 @@ While developing a productivity app, I noticed through user analytics that many 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/user-insight-product-transformation/)
 
-<sub>Asked at: Google · Topic: behavioral</sub>
+<sub>Company: Google · Topic: behavioral</sub>
 
 ### A VC Gives You $20M: What Do You Build First?
 
@@ -398,7 +398,7 @@ First, I would identify a pressing problem and validate it with potential users.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/venture-capitalist-product-development/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### Ads vs Friend Suggestions in the Facebook News Feed
 
@@ -406,7 +406,7 @@ I would prioritize a balanced approach, aiming to maximize both user engagement 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/ads-vs-friend-suggestions-facebook/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### Alaska Airlines PM: Improve the In-Flight Experience
 
@@ -414,7 +414,7 @@ I would start by gathering passenger feedback to identify key pain points, then 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-inflight-experience-alaska-airlines/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Amazon Offers Free Photo Storage: Google Photos' Response
 
@@ -422,7 +422,7 @@ I would analyze Amazon's free photo storage to understand its appeal, then focus
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-photos-product-strategy/)
 
-<sub>Asked at: Amazon, Google · Topic: product strategy</sub>
+<sub>Company: Amazon, Google · Topic: product strategy</sub>
 
 ### An Idea You Championed and How It Turned Out (Amazon)
 
@@ -430,7 +430,7 @@ I noticed our team struggled with inefficient manual reporting, so I proposed au
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-supporting-ideas-outcomes/)
 
-<sub>Asked at: Amazon, Asana, Meta (Facebook), Google, Polarr · Topic: behavioral</sub>
+<sub>Company: Amazon, Asana, Meta (Facebook), Google, Polarr · Topic: behavioral</sub>
 
 ### Another Team Is Building the Same Project: What Now?
 
@@ -438,7 +438,7 @@ When I learned another team was working on the same project, I immediately reach
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-project-management-collaboration/)
 
-<sub>Asked at: Google · Topic: behavioral</sub>
+<sub>Company: Google · Topic: behavioral</sub>
 
 ### Another Team's Resource Has No Time for Your Project
 
@@ -446,7 +446,7 @@ I would communicate with the other team's resource to understand their constrain
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/program-sense-team-contribution-issues/)
 
-<sub>Asked at: Google · Topic: program sense</sub>
+<sub>Company: Google · Topic: program sense</sub>
 
 ### As a manager, how do you navigate trade-offs?
 
@@ -454,7 +454,7 @@ When faced with trade-offs, I gather input from my team, analyze the pros and co
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/manager-navigating-trade-offs/)
 
-<sub>Asked at: Amazon, Google, LinkedIn · Topic: behavioral</sub>
+<sub>Company: Amazon, Google, LinkedIn · Topic: behavioral</sub>
 
 ### As Microsoft's CEO, How Would You Grow Internet Explorer?
 
@@ -462,7 +462,7 @@ To grow Internet Explorer as Microsoft's CEO, I would focus on dramatically impr
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/microsoft-ceo-strategies-internet-explorer/)
 
-<sub>Asked at: Google, Microsoft · Topic: product strategy</sub>
+<sub>Company: Google, Microsoft · Topic: product strategy</sub>
 
 ### Assess the required storage capacity for Google Photos
 
@@ -470,7 +470,7 @@ Estimate the required storage for Google Photos by assuming an average photo siz
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-photos-storage-capacity-estimation/)
 
-<sub>Asked at: Google · Topic: estimation</sub>
+<sub>Company: Google · Topic: estimation</sub>
 
 ### Assess the total count of Google Drive users
 
@@ -478,7 +478,7 @@ I estimate Google Drive has around 1 to 1.2 billion users globally. This is base
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-drive-user-estimation/)
 
-<sub>Asked at: Google · Topic: estimation</sub>
+<sub>Company: Google · Topic: estimation</sub>
 
 ### Assess the total count of motels in the United States
 
@@ -486,7 +486,7 @@ I estimate there are about 60,000 to 100,000 motels in the United States. This i
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/total-count-motels-united-states/)
 
-<sub>Asked at: Google · Topic: estimation</sub>
+<sub>Company: Google · Topic: estimation</sub>
 
 ### Automotive PM: Is Generative AI a Good Fit for Us?
 
@@ -494,7 +494,7 @@ I would assess generative AI for our automotive firm by evaluating its alignment
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-generative-ai-assessment/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### Best Ways to Join SQL Tables and Why
 
@@ -502,7 +502,7 @@ Using language-specific database drivers, like JDBC for Java or psycopg2 for Pyt
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/optimal-sql-database-connection-methods/)
 
-<sub>Asked at: Google · Topic: technical</sub>
+<sub>Company: Google · Topic: technical</sub>
 
 ### Binary Search
 
@@ -510,7 +510,7 @@ Binary Search is an efficient algorithm for finding a target value in a sorted a
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/binary-search-interview-question/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### Bring Amazon Alexa to Cars Without Software Integration
 
@@ -518,7 +518,7 @@ I would design a standalone Alexa device powered by the car’s 12V outlet, posi
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/amazon-alexa-vehicle-positioning-strategy/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Build a Strategy for Google to Enter Television
 
@@ -526,7 +526,7 @@ Google should leverage its strengths in software, AI, and data analytics to ente
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-television-industry-strategy/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### Build an OLTP Database Product With $100M in VC Funding
 
@@ -534,7 +534,7 @@ I would allocate the $100M across R&D, talent acquisition, and go-to-market effo
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/venture-capital-oltp-database-growth/)
 
-<sub>Asked at: Google, Google Cloud (GCP)</sub>
+<sub>Company: Google, Google Cloud (GCP)</sub>
 
 ### Calculate the daily number of posts made on Instagram
 
@@ -542,15 +542,15 @@ Instagram likely sees between 100 million and 300 million posts per day. This es
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/instagram-daily-posts-calculation/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### Calculate the daily number of videos viewed on YouTube
 
-To estimate daily YouTube video views, assume about 2 billion daily users each watching 5 videos on average, resulting in roughly 10 billion videos viewed per day. This approach uses global population, internet penetration, and typical user behavior to arrive at a reasonable estimate.
+More than 200 billion a day. YouTube said in June 2025 that Shorts alone average over 200 billion daily views. Regular videos add about 12 billion. The definition matters: since August 2026 YouTube counts a view from the first frame, so a Short that you scroll past also counts.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/youtube-daily-video-views-estimation/)
 
-<sub>Asked at: Google, Youtube · Topic: estimation</sub>
+<sub>Company: Google, Youtube · Topic: estimation</sub>
 
 ### Calculate the overall addressable market for Slack
 
@@ -558,7 +558,7 @@ To estimate Slack's total addressable market, use either a top-down approach wit
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/overall-addressable-market-slack/)
 
-<sub>Asked at: Google, Slack · Topic: estimation</sub>
+<sub>Company: Google, Slack · Topic: estimation</sub>
 
 ### Calculate the revenue generated from Google ads
 
@@ -566,15 +566,15 @@ To estimate Google's ad revenue, start with the number of daily searches, estima
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/calculate-google-ads-revenue/)
 
-<sub>Asked at: Google · Topic: estimation</sub>
+<sub>Company: Google · Topic: estimation</sub>
 
 ### Calculate the weight of a school bus
 
-An empty school bus typically weighs between 10,000 and 15,000 pounds. If you add 60 children at about 70 pounds each, that’s an extra 4,200 pounds, so a fully loaded bus would weigh roughly 14,000 to 19,000 pounds. This estimate uses logical comparisons and basic assumptions.
+An empty full-size school bus weighs about 20,000 pounds, or 10 US tons. With 72 students and a driver on board it weighs about 29,000 pounds. Small 35-passenger buses start near 15,000 pounds empty, and the largest 83-to-90-passenger buses weigh 22,000 to 26,000 pounds empty.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/calculate-school-bus-weight/)
 
-<sub>Asked at: Google · Topic: estimation</sub>
+<sub>Company: Google · Topic: estimation</sub>
 
 ### Can Two Strings Be Split to Form a Palindrome?
 
@@ -582,7 +582,7 @@ To determine if two equal-length strings can be split and combined to form a pal
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/palindrome-creation-string-split/)
 
-<sub>Asked at: Google · Topic: algorithms</sub>
+<sub>Company: Google · Topic: algorithms</sub>
 
 ### Can you describe your most recent position to me?
 
@@ -590,7 +590,7 @@ In my most recent role as a Senior Data Analyst at a fintech company, I led a te
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/describe-recent-position-interview/)
 
-<sub>Asked at: Amazon, Google · Topic: behavioral</sub>
+<sub>Company: Amazon, Google · Topic: behavioral</sub>
 
 ### Check If a Binary Tree Is Complete
 
@@ -598,15 +598,15 @@ To check if a binary tree is complete, perform a level order traversal using a q
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/complete-binary-tree-verification/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### CNN vs RNN: What Is the Difference?
 
-CNNs are best for spatial data like images, using convolutional layers to detect local patterns. RNNs excel at sequential data such as text or time series, using recurrent connections to remember previous inputs. Use CNNs for image tasks and RNNs for language or sequence modeling.
+A CNN slides small filters over its input and looks for local patterns wherever they appear, so it fits images. An RNN reads a sequence step by step and carries a hidden state, so its output depends on order. CNNs process all positions in parallel; RNNs cannot. For text, transformers have largely replaced RNNs.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/cnn-vs-rnn-differences/)
 
-<sub>Asked at: Apple, Google · Topic: concept</sub>
+<sub>Company: Apple, Google · Topic: concept</sub>
 
 ### Combine K sorted linked lists
 
@@ -614,7 +614,7 @@ Use a min-heap (priority queue) to efficiently merge K sorted linked lists in O(
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/combine-k-sorted-linked-lists/)
 
-<sub>Asked at: Meta (Facebook), Google</sub>
+<sub>Company: Meta (Facebook), Google</sub>
 
 ### Competing Against a Dominant Player With One Great Component
 
@@ -622,7 +622,7 @@ I would emphasize how our best-in-class display technology can enhance their pro
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/persuading-competitor-acquire-product/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### Continuous Subarray Sum: Multiple of K
 
@@ -630,7 +630,7 @@ Apply the prefix sum method with modular arithmetic, using a hash map to store t
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/subarray-sum-multiple-of-k/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### Convert a Binary Tree From Preorder to Inorder Array
 
@@ -638,7 +638,7 @@ To convert a binary tree from a pre-order array to an in-order array, first reco
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/binary-tree-preorder-to-inorder/)
 
-<sub>Asked at: Google · Topic: data structures</sub>
+<sub>Company: Google · Topic: data structures</sub>
 
 ### Create a 10-year plan for Google Maps
 
@@ -646,7 +646,7 @@ Develop a phased 10-year plan for Google Maps focusing on real-time data, AI-dri
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-maps-10-year-plan/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### Create a bathroom tailored for a single mother
 
@@ -654,7 +654,7 @@ Design a bathroom for a single mother by prioritizing a functional layout, abund
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/bathroom-design-single-mother/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Create a bike-sharing program for your city
 
@@ -662,7 +662,7 @@ I would design a city-wide bike-sharing system with strategically placed hubs ne
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/bike-sharing-program-design/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Create a bookshelf tailored for senior citizens
 
@@ -670,7 +670,7 @@ Design a bookshelf with adjustable shelf heights, integrated LED lighting, and l
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/bookshelf-design-senior-citizens/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Create a cache controller
 
@@ -678,7 +678,7 @@ I would design a cache controller using a Least Recently Used (LRU) strategy, co
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/cache-controller-system-design/)
 
-<sub>Asked at: Google · Topic: system design</sub>
+<sub>Company: Google · Topic: system design</sub>
 
 ### Create a camera specifically for seniors
 
@@ -686,7 +686,7 @@ Design a camera for seniors with large, clearly labeled buttons, a simple interf
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/camera-design-for-seniors/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Create a camera tailored for Instagram users
 
@@ -694,7 +694,7 @@ Design a compact, high-resolution camera with built-in Instagram filters, a touc
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/camera-design-instagram-users/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### Create a cereal dispenser
 
@@ -702,7 +702,7 @@ I would design a cereal dispenser using a clear, airtight container to maintain 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/cereal-dispenser-design-interview/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### Create a companion application for a zoo
 
@@ -710,7 +710,7 @@ I would design a modular zoo companion app focused on user personas like familie
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/zoo-companion-app-design/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Create a competing product to Spotify
 
@@ -718,7 +718,7 @@ I would design a music platform called Pulse that focuses on live event streamin
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-spotify-competitor-analysis/)
 
-<sub>Asked at: Google · Topic: analytical</sub>
+<sub>Company: Google · Topic: analytical</sub>
 
 ### Create a Content Delivery Network (CDN)
 
@@ -726,7 +726,7 @@ Design a CDN using globally distributed edge servers for low latency, caching po
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/create-content-delivery-network-cdn/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### Create a cutting-edge car wash concept
 
@@ -734,7 +734,7 @@ My cutting-edge car wash concept features a fully automated, AI-driven system ut
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/cutting-edge-car-wash-concept/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Create a design for a car door handle
 
@@ -742,7 +742,7 @@ I would design a car door handle with an ergonomic grip, using weather-resistant
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/car-door-handle-design/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Create a design for the United States flag
 
@@ -750,7 +750,7 @@ The United States flag design consists of thirteen alternating red and white hor
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/design-united-states-flag/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Create a device for monitoring animal movements
 
@@ -758,7 +758,7 @@ I would design a lightweight GPS-enabled collar with long battery life and durab
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/animal-movement-monitoring-device/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Create a digital marketplace for fruits and vegetables
 
@@ -766,7 +766,7 @@ I would design a user-friendly digital marketplace connecting local farmers and 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/digital-marketplace-fruits-vegetables/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Create a direct rival to your preferred product
 
@@ -774,7 +774,7 @@ To create a direct rival to my preferred product, I would first analyze its stre
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-design-competitor-analysis/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Create a distributed file system
 
@@ -782,7 +782,7 @@ A distributed file system should use a metadata server to track file locations a
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/distributed-file-system-design/)
 
-<sub>Asked at: Google · Topic: system design</sub>
+<sub>Company: Google · Topic: system design</sub>
 
 ### Create a functionality for autonomous vehicles
 
@@ -790,7 +790,7 @@ I would design a Dynamic Passenger Personalization System that adjusts in-car se
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/autonomous-vehicle-functionality-design/)
 
-<sub>Asked at: Meta (Facebook), Google, Waymo · Topic: product design</sub>
+<sub>Company: Meta (Facebook), Google, Waymo · Topic: product design</sub>
 
 ### Create a garage door opener
 
@@ -798,7 +798,7 @@ Design a modular garage door opener using a remote or smartphone app, a receiver
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/garage-door-opener-design/)
 
-<sub>Asked at: Google, Google Cloud (GCP)</sub>
+<sub>Company: Google, Google Cloud (GCP)</sub>
 
 ### Create a Google Pixel Tablet tailored for restaurants
 
@@ -806,7 +806,7 @@ I would design a Google Pixel Tablet for restaurants with a rugged, water-resist
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-pixel-tablet-restaurant-design/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Create a group messaging application
 
@@ -814,7 +814,7 @@ I would design a group messaging app using a client-server model with WebSockets
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/group-messaging-app-design/)
 
-<sub>Asked at: Google · Topic: system design</sub>
+<sub>Company: Google · Topic: system design</sub>
 
 ### Create a key-value database
 
@@ -822,7 +822,7 @@ To create a key-value database, I would use a hashmap or dictionary data structu
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/key-value-database-creation/)
 
-<sub>Asked at: Canva, Google · Topic: technical</sub>
+<sub>Company: Canva, Google · Topic: technical</sub>
 
 ### Create a lawn mower
 
@@ -830,7 +830,7 @@ I would design an electric, self-propelled lawn mower with adjustable cutting he
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/lawn-mower-product-design/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Create a load balancer
 
@@ -838,7 +838,7 @@ To create a load balancer, I would design a system that distributes incoming tra
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/create-load-balancer-system-design/)
 
-<sub>Asked at: Google · Topic: system design</sub>
+<sub>Company: Google · Topic: system design</sub>
 
 ### Create a mobile application for Disney theme parks
 
@@ -846,7 +846,7 @@ Design a Disney theme park mobile app with features like real-time interactive m
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/mobile-app-disney-theme-parks/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Create a mobile application to commemorate birthdays
 
@@ -854,7 +854,7 @@ I would design a birthday app that syncs with contacts and calendars to send rem
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/mobile-app-birthday-commemoration/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Create a mobile phone tailored for developing markets
 
@@ -862,7 +862,7 @@ Design a durable, affordable phone with long battery life, dual SIM support, and
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/mobile-phone-developing-markets/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Create a mobile phone tailored for urban families
 
@@ -870,7 +870,7 @@ I would design a mobile phone for urban families with features like a shared fam
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/mobile-phone-urban-families-design/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Create a monitoring system for a thousand web servers
 
@@ -878,7 +878,7 @@ I would deploy lightweight monitoring agents like Prometheus Node Exporter on ea
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/monitoring-system-thousand-web-servers/)
 
-<sub>Asked at: Google · Topic: system design</sub>
+<sub>Company: Google · Topic: system design</sub>
 
 ### Create a new application for dog walking
 
@@ -886,7 +886,7 @@ I would design a dog walking app that connects owners with local walkers, offers
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/dog-walking-application-design/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Create a new cane design
 
@@ -894,7 +894,7 @@ I would design a lightweight, retractable cane made from carbon fiber, featuring
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/new-cane-design-product-design/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Create a news app tailored for developing markets
 
@@ -902,7 +902,7 @@ Design a lightweight news app for developing markets that works offline, support
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/news-app-developing-markets/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Create a platform for experimentation for Google
 
@@ -910,7 +910,7 @@ Design a cloud-native, scalable experimentation platform leveraging Google Cloud
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-experimentation-platform/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### Create a product intended for board meetings
 
@@ -918,7 +918,7 @@ I would design a smart board meeting platform that streamlines agenda management
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/board-meeting-product-ideas/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### Create a product intended for use in airports
 
@@ -926,7 +926,7 @@ I would design a smart luggage tracking system using RFID tags and a mobile app,
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/airport-product-design-google/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### Create a product that Google Cloud should provide
 
@@ -934,7 +934,7 @@ I propose Google Cloud develop a fully managed, no-code data integration platfor
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-cloud-product-ideas/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Create a product to commemorate pets that have died
 
@@ -942,7 +942,7 @@ I would design a customizable memorial kit for pets, featuring a biodegradable u
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/pet-memorial-product-design/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Create a rate limiting system
 
@@ -950,7 +950,7 @@ A common approach to rate limiting is the Token Bucket algorithm, which allows b
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/rate-limiting-system-design/)
 
-<sub>Asked at: Amazon, Google · Topic: system design</sub>
+<sub>Company: Amazon, Google · Topic: system design</sub>
 
 ### Create a service for metrics and logging
 
@@ -958,7 +958,7 @@ I would design a distributed, scalable service using a message queue like Kafka 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/metrics-logging-service-design/)
 
-<sub>Asked at: Google · Topic: system design</sub>
+<sub>Company: Google · Topic: system design</sub>
 
 ### Create a strategy for the launch of Google Glass
 
@@ -966,7 +966,7 @@ I would launch Google Glass with a phased approach, starting with early adopters
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-glass-launch-strategy/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### Create a system for in-flight entertainment
 
@@ -974,7 +974,7 @@ I would design an in-flight entertainment system with a user-friendly, multiling
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/in-flight-entertainment-system-design/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Create a system for managing a parking lot
 
@@ -982,7 +982,7 @@ I would design a modular system using classes for ParkingLot, ParkingSpot, and V
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/parking-lot-management-system-design/)
 
-<sub>Asked at: Amazon, Google · Topic: system design</sub>
+<sub>Company: Amazon, Google · Topic: system design</sub>
 
 ### Create a system for recognizing visual landmarks
 
@@ -990,7 +990,7 @@ Design a visual landmark recognition system using deep convolutional neural netw
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/visual-landmark-recognition-system/)
 
-<sub>Asked at: Google · Topic: system design</sub>
+<sub>Company: Google · Topic: system design</sub>
 
 ### Create a tangible product for Airbnb
 
@@ -998,7 +998,7 @@ I would design a Smart Welcome Box for Airbnb hosts to provide guests with essen
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/airbnb-tangible-product-creation/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### Create a task scheduler using Python
 
@@ -1006,7 +1006,7 @@ To create a task scheduler in Python, use the time or threading modules for simp
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/python-task-scheduler-algorithm/)
 
-<sub>Asked at: Google · Topic: algorithms</sub>
+<sub>Company: Google · Topic: algorithms</sub>
 
 ### Create a ticketing service for concerts
 
@@ -1014,7 +1014,7 @@ Design a scalable, secure concert ticketing service with a user-friendly interfa
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/concert-ticketing-service-design/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Create a toothbrush specifically for young children
 
@@ -1022,7 +1022,7 @@ Design a toothbrush for young children with a chunky, ergonomic handle for easy 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/toothbrush-design-young-children/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Create a vehicle tailored for older adults
 
@@ -1030,7 +1030,7 @@ Design a car for seniors by focusing on easy entry and exit, intuitive controls 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/vehicle-design-older-adults/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Create a vending machine tailored for a hotel setting
 
@@ -1038,7 +1038,7 @@ Design a hotel vending machine with a multilingual touch interface, diverse prod
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/hotel-vending-machine-design/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Create a version of Google Maps suitable for children
 
@@ -1046,7 +1046,7 @@ I would redesign Google Maps for children by simplifying the interface with bold
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-maps-for-children-design/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Create a video recommendation system for YouTube
 
@@ -1054,7 +1054,7 @@ I would design a two-stage recommendation system using candidate generation and 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/youtube-video-recommendation-system/)
 
-<sub>Asked at: Google · Topic: technical</sub>
+<sub>Company: Google · Topic: technical</sub>
 
 ### Create a washing machine for Google
 
@@ -1062,7 +1062,7 @@ I would design a Google washing machine as a smart, IoT-enabled device with Goog
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/create-washing-machine-google/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### Create a wearable device
 
@@ -1070,7 +1070,7 @@ I would design a smart ring for diabetics that monitors blood glucose non-invasi
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/wearable-device-product-design/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Create a web scraper
 
@@ -1078,7 +1078,7 @@ To create a web scraper, design components for URL management, HTTP fetching, HT
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/create-web-scraper-system-design/)
 
-<sub>Asked at: Meta (Facebook), Google · Topic: system design</sub>
+<sub>Company: Meta (Facebook), Google · Topic: system design</sub>
 
 ### Create a website that generates GIFs
 
@@ -1086,7 +1086,7 @@ I would design a user-friendly website for GIF creation, allowing users to uploa
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/website-gif-generator-design/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Create an advanced elevator for the future
 
@@ -1094,7 +1094,7 @@ Design a future elevator using AI for predictive scheduling, IoT sensors for mai
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/advanced-elevator-design-future/)
 
-<sub>Asked at: Meta (Facebook), Google</sub>
+<sub>Company: Meta (Facebook), Google</sub>
 
 ### Create an advanced technology gym
 
@@ -1102,7 +1102,7 @@ Design an advanced technology gym by integrating IoT-enabled equipment for real-
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/advanced-technology-gym-design/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Create an aircraft specifically for pets
 
@@ -1110,7 +1110,7 @@ Design a modular aircraft with separate zones for different pet sizes, soundproo
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/aircraft-design-for-pets/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Create an application for a remote-controlled toy car
 
@@ -1118,7 +1118,7 @@ I would design a mobile app with a simple, intuitive interface featuring large d
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/remote-controlled-toy-car-design/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Create an application for an amusement park
 
@@ -1126,7 +1126,7 @@ I would design an app for amusement park visitors that combines real-time naviga
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/amusement-park-application-design/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### Create an application for individuals visiting museums
 
@@ -1134,7 +1134,7 @@ I would design a museum visitor app that offers personalized exhibit recommendat
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/museum-visitor-application-design/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Create an application for restaurant menus
 
@@ -1142,7 +1142,7 @@ I would design a restaurant menu app with intuitive navigation, clear dish categ
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/restaurant-menu-application-design/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Create an application for voting
 
@@ -1150,7 +1150,7 @@ I would design a secure, user-friendly voting app with clear registration, candi
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/voting-application-product-design/)
 
-<sub>Asked at: Meta (Facebook), Google · Topic: product design</sub>
+<sub>Company: Meta (Facebook), Google · Topic: product design</sub>
 
 ### Create an application intended for use in a theme park
 
@@ -1158,7 +1158,7 @@ I would design a theme park app with features like interactive maps, real-time r
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/theme-park-application-design/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Create an ATM for Heathrow Airport in London
 
@@ -1166,7 +1166,7 @@ Design an ATM for Heathrow Airport with multilingual support, currency exchange,
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/atm-design-heathrow-airport/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Create an ATM specifically for visually impaired users
 
@@ -1174,7 +1174,7 @@ Design an ATM for visually impaired users by integrating voice guidance, tactile
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/atm-design-visually-impaired-users/)
 
-<sub>Asked at: Google, Microsoft</sub>
+<sub>Company: Google, Microsoft</sub>
 
 ### Create an educational resource for YouTube
 
@@ -1182,7 +1182,7 @@ I propose an interactive video series called Learning Journeys, using YouTube's 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/educational-resource-youtube-product-design/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Create an exceptional gas station design
 
@@ -1190,7 +1190,7 @@ Design an intuitive gas station layout with clear signage, multiple fuel types i
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/exceptional-gas-station-design/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Create an improved alarm clock
 
@@ -1198,7 +1198,7 @@ I would redesign the alarm clock to include a sleep tracker that wakes users dur
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/improved-alarm-clock-design/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Create an intelligent footwear design
 
@@ -1206,7 +1206,7 @@ I would design a smart shoe with embedded sensors to track steps, gait, and pres
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/intelligent-footwear-design/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Create an intelligent furniture piece for Google
 
@@ -1214,7 +1214,7 @@ I would design a Smart Collaboration Table that integrates interactive touch dis
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/intelligent-furniture-design-google/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Create an intelligent hat
 
@@ -1222,7 +1222,7 @@ I would design a smart hat with integrated environmental sensors, health monitor
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/intelligent-hat-product-design/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Create an intelligent refrigerator?
 
@@ -1230,7 +1230,7 @@ Design an intelligent refrigerator with internal cameras, sensors, and AI to tra
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/intelligent-refrigerator-product-design/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Create an intelligent robotic vacuum cleaner
 
@@ -1238,7 +1238,7 @@ Design a smart robotic vacuum cleaner using lidar and advanced sensors for navig
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/intelligent-robotic-vacuum-design/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Create an intelligent wardrobe
 
@@ -1246,7 +1246,7 @@ Design an intelligent wardrobe that uses RFID tags or image recognition to track
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/intelligent-wardrobe-product-design/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Create Parentheses
 
@@ -1254,7 +1254,7 @@ The optimal approach is to use backtracking or depth-first search to generate al
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/create-parentheses-algorithms/)
 
-<sub>Asked at: Google · Topic: algorithms</sub>
+<sub>Company: Google · Topic: algorithms</sub>
 
 ### Create pens intended for kids
 
@@ -1262,15 +1262,15 @@ Design pens for kids with safety as the top priority, using non-toxic materials,
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/create-kids-pens-product-design/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Create SQL code to generate the Fibonacci series
 
-To generate the Fibonacci series in SQL, use a recursive common table expression (CTE). The CTE starts with two seed values and recursively adds the previous two numbers to produce the next term. This approach demonstrates understanding of recursion in SQL and avoids procedural loops, which SQL does not support.
+Use a recursive common table expression. Start with one row that holds the first two Fibonacci numbers, 0 and 1. Each new row takes the second number as its value and the sum of both as the next. Stop at a row number. This works in PostgreSQL, MySQL 8, SQLite and, without the word RECURSIVE, SQL Server.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/sql-fibonacci-series-code/)
 
-<sub>Asked at: Google, Microsoft · Topic: sql</sub>
+<sub>Company: Google, Microsoft · Topic: sql</sub>
 
 ### Current Trends and Challenges in Your ML Specialty
 
@@ -1278,7 +1278,7 @@ I have noticed a surge in the use of large language models and self-supervised l
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/machine-learning-trends-challenges/)
 
-<sub>Asked at: Google · Topic: behavioral</sub>
+<sub>Company: Google · Topic: behavioral</sub>
 
 ### Design a Bike Program for Google's Mountain View Campus
 
@@ -1286,7 +1286,7 @@ I would design a campus-wide bike sharing program with durable, easy-to-use bike
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/bicycle-program-mountain-view-google/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Design a Billing System for a Two-Office Medical Practice
 
@@ -1294,7 +1294,7 @@ Design a secure, cloud-based billing system with a centralized database to suppo
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/billing-system-medical-practice-bay-area/)
 
-<sub>Asked at: Google · Topic: technical</sub>
+<sub>Company: Google · Topic: technical</sub>
 
 ### Design a Biometric Wearable Device
 
@@ -1302,7 +1302,7 @@ I would design a biometric wearable focused on mental health, using sensors to m
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/biometric-device-product-design/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Design a Children's Alarm Clock 100 Years From Now
 
@@ -1310,7 +1310,7 @@ I would design a children's alarm clock for 100 years from now as an interactive
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/childrens-alarm-clock-future-design/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Design a Coffee Machine for the Space Station
 
@@ -1318,7 +1318,7 @@ I would design a closed, pressurized coffee system using sealed pouches or capsu
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/coffee-machine-design-space-station/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Design a Communal Laundry Experience
 
@@ -1326,7 +1326,7 @@ I would design a communal laundry experience by introducing a digital reservatio
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/communal-laundry-product-design/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Design a Communication System for Google's CEO
 
@@ -1334,7 +1334,7 @@ I would design an AI-powered communication platform with real-time translation, 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/communication-system-international-partners/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Design a Competitor to Ticketmaster
 
@@ -1342,7 +1342,7 @@ I would design a ticketing platform focused on transparency, low fees, and a sea
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-strategy-ticketing-service/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### Design a Convenience Store for a Retirement Community
 
@@ -1350,7 +1350,7 @@ Design the store with wide, accessible aisles, clear signage, and shelves at rea
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/convenience-store-retirement-community/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Design a Driverless Ride App for Kids Under 16
 
@@ -1358,7 +1358,7 @@ Design a driverless ride app for kids by prioritizing safety, parental controls,
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/driverless-car-app-design-children/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Design a Fire Alarm for Deaf People
 
@@ -1366,7 +1366,7 @@ Design a fire alarm for deaf people using high-intensity strobe lights for visua
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/deaf-friendly-fire-alarm-design/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Design a Free Product and Explain How You'd Monetize It
 
@@ -1374,7 +1374,7 @@ I would design a free productivity tool, such as a task manager, that attracts u
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/complimentary-product-revenue-strategies/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### Design a Fridge for Blind Users (Google)
 
@@ -1382,7 +1382,7 @@ Design a fridge for blind users by adding tactile and braille labels for food id
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/refrigerator-design-visually-impaired/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Design a GDPR Program for Google Services
 
@@ -1390,7 +1390,7 @@ I would start by mapping all personal data flows across Google Services, then im
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/gdpr-program-approach-google/)
 
-<sub>Asked at: Google · Topic: program sense</sub>
+<sub>Company: Google · Topic: program sense</sub>
 
 ### Design a Gift-Giving Service for Google
 
@@ -1398,7 +1398,7 @@ I would design an intuitive UI integrated with Google accounts, featuring wishli
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/gift-giving-service-google/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Design a Google In-Flight Entertainment System
 
@@ -1406,7 +1406,7 @@ I would design a Google-branded in-flight entertainment system by integrating Go
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-inflight-entertainment-system/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Design a Google Nest Setup for a Senior Citizen
 
@@ -1414,7 +1414,7 @@ Design a Google Nest setup for seniors with large displays, voice-first controls
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-nest-home-setup-seniors/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Design a Google Product for Finding Lost Items
 
@@ -1422,7 +1422,7 @@ A Google solution could be a smart locator app that uses AI and integrates with 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/item-tracking-product-features/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Design a Google Product for Retirement Communities
 
@@ -1430,7 +1430,7 @@ I would create Google Connect, a user-friendly app designed for retirement commu
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-product-retirement-communities/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Design a Google Product for Seniors
 
@@ -1438,7 +1438,7 @@ Design a Google Senior Connect device—an easy-to-use smart hub with large icon
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-product-for-seniors/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### Design a Google Refrigerator and Forecast Year-One Sales
 
@@ -1446,7 +1446,7 @@ Design a Google refrigerator with integrated Google Assistant, smart inventory t
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-refrigerator-product-strategy/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### Design a Hangman Game for Airplane Screens
 
@@ -1454,7 +1454,7 @@ Design a Hangman game with a simple, touch-friendly interface, large buttons, an
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/hangman-game-airplane-screens/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Design a Hearing Health Campaign Using Google Apps
 
@@ -1462,7 +1462,7 @@ I would enhance Google Fit by adding a feature to monitor daily noise exposure u
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/public-health-hearing-damage-google/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Design a High-Speed Network to the Moon
 
@@ -1470,7 +1470,7 @@ I would establish a high-speed lunar network using laser communication systems f
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/high-speed-network-moon-communication/)
 
-<sub>Asked at: Google · Topic: technical</sub>
+<sub>Company: Google · Topic: technical</sub>
 
 ### Design a Hotel Lobby for Seniors
 
@@ -1478,7 +1478,7 @@ Designing a hotel lobby for seniors requires prioritizing accessibility, safety,
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/senior-hotel-lobby-design-considerations/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Design a Hotel Vending Machine and Size the Market
 
@@ -1486,7 +1486,7 @@ Design a compact, quiet vending machine for hotels with cashless payment, custom
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/hotel-vending-machine-market-assessment/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Design a Kids' Product for Your Favorite Museum
 
@@ -1494,7 +1494,7 @@ I would design an interactive scavenger hunt app for children visiting the museu
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/children-product-design-museum/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Design a Monitoring Device for Seniors
 
@@ -1502,7 +1502,7 @@ I would design a user-friendly wearable device for seniors that monitors vital s
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/monitoring-device-senior-citizens/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Design a New Line of Vending Machines for Hotels
 
@@ -1510,7 +1510,7 @@ I would begin by researching hotel guest needs and space constraints, then defin
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/vending-machine-design-hotels/)
 
-<sub>Asked at: Google, Microsoft · Topic: product design</sub>
+<sub>Company: Google, Microsoft · Topic: product design</sub>
 
 ### Design a Parking Garage for a Modern Shopping Mall
 
@@ -1518,7 +1518,7 @@ Design a multi-level parking garage with smart sensors, real-time space availabi
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/modern-parking-facility-design/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Design a Payment System for Teenage Boys in Italy
 
@@ -1526,7 +1526,7 @@ I would design a mobile-first payment app with gamified features to engage teena
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/payment-system-teenage-boys-italy/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Design a Prize for Google's 5 Trillionth Search
 
@@ -1534,7 +1534,7 @@ I would design a user-focused, privacy-compliant system to identify the 5 trilli
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/design-solution-google-search-prize/)
 
-<sub>Asked at: Google · Topic: technical</sub>
+<sub>Company: Google · Topic: technical</sub>
 
 ### Design a Product for Drivers in Rush Hour Traffic
 
@@ -1542,7 +1542,7 @@ I would design an AI-powered in-car assistant that provides real-time traffic up
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/rush-hour-traffic-product-design/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Design a Product for People With Dietary Restrictions
 
@@ -1550,7 +1550,7 @@ I would design a mobile app that helps users with dietary restrictions find safe
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/dietary-restrictions-product-design/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Design a Product That Gets People to Read More
 
@@ -1558,7 +1558,7 @@ I would design a mobile app that delivers personalized reading recommendations a
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-design-encourage-reading/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Design a Product That Helps Chefs Cook Faster
 
@@ -1566,7 +1566,7 @@ I would design a modular prep station that integrates automated chopping, weighi
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/chef-product-design-cooking-acceleration/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Design a Product That Helps People Rest Better
 
@@ -1574,7 +1574,7 @@ I would create a smart sleep system featuring a sensor-enabled pillow and a comp
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-design-greater-restfulness/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Design a Product to Get Google's CEO to Tokyo in 5 Minutes
 
@@ -1582,7 +1582,7 @@ I would design an ultra-realistic holographic telepresence system that projects 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-design-remote-meeting-solution/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Design a Product to Increase Fruit Consumption in the US
 
@@ -1590,7 +1590,7 @@ I would first identify barriers to fruit consumption, such as cost, convenience,
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-design-higher-fruit-consumption/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Design a Program to Repair City Roads
 
@@ -1598,7 +1598,7 @@ I would create a system that gathers road condition data from sensors and public
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/city-roads-repair-program-steps/)
 
-<sub>Asked at: Google · Topic: program sense</sub>
+<sub>Company: Google · Topic: program sense</sub>
 
 ### Design a Radio Station Next-Song Algorithm
 
@@ -1606,7 +1606,7 @@ Filter the song database using the single user input, such as mood or genre, the
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/algorithm-radio-station-song-selection/)
 
-<sub>Asked at: Google · Topic: technical</sub>
+<sub>Company: Google · Topic: technical</sub>
 
 ### Design a Refrigerator for the Visually Impaired
 
@@ -1614,7 +1614,7 @@ Create a refrigerator with tactile and Braille labels, textured shelves for orie
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/refrigerator-design-visual-impairments/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Design a Remote Control for a Toy Car
 
@@ -1622,7 +1622,7 @@ I would design an ergonomic, intuitive remote with large, clearly labeled button
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/remote-control-toy-car-design/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### Design a Ride-Hailing App for Visually Impaired Users
 
@@ -1630,7 +1630,7 @@ Design the ride-hailing app with voice command support, text-to-speech feedback,
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/ride-hailing-app-visually-impaired/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Design a Smartphone for Senior Citizens
 
@@ -1638,7 +1638,7 @@ Design a smartphone for seniors with a large, high-contrast screen, adjustable f
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/smartphone-design-for-seniors/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Design a Smartphone for the Visually Impaired
 
@@ -1646,7 +1646,7 @@ Design a smartphone with a tactile Braille keyboard, robust haptic feedback, and
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/smartphone-design-visual-impairments/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Design a Spice Rack for the Visually Impaired
 
@@ -1654,7 +1654,7 @@ Design a spice rack for the visually impaired by using tactile labels like Brail
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/spice-rack-design-visually-impaired/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Design a Studio Apartment for Three People
 
@@ -1662,7 +1662,7 @@ I would use multifunctional furniture like loft beds with storage and foldable t
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/studio-apartment-design-three-occupants/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Design a System for X-Ray Upload and ML Diagnosis
 
@@ -1670,15 +1670,15 @@ I would design a system with a secure web interface for doctors to upload X-ray 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/mini-system-design-doctor-xray-diagnosis/)
 
-<sub>Asked at: Google · Topic: system design</sub>
+<sub>Company: Google · Topic: system design</sub>
 
 ### Design a System That Blocks Requests From Banned IPs
 
-Implement a middleware or proxy server that checks each incoming request's IP against the banned list from security.gov.x, blocking requests from banned IPs. Use caching to reduce external lookups and ensure the system is scalable and secure by handling errors and updating the banned list efficiently.
+Do not ask security.gov.x on every request. Download its list every few minutes, keep it in the memory of each server and check every request before doing any other work. Answer banned addresses with status 403. If the source is down, go on with the last good copy and raise an alert.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/reject-service-requests-banned-ips/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### Design a System to Update Thousands of Machines on the Moon
 
@@ -1686,7 +1686,7 @@ I would design a multi-tiered update system with local lunar servers managing ph
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/moon-machine-enhancement-system/)
 
-<sub>Asked at: Amazon, Google</sub>
+<sub>Company: Amazon, Google</sub>
 
 ### Design a Ticketing Site That Handles Concurrent Purchases
 
@@ -1694,7 +1694,7 @@ I would use a combination of load balancing, a first-come-first-served queuing s
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/ticketing-website-system-design/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Design a Vending Machine for a Luxury Hotel
 
@@ -1702,7 +1702,7 @@ Design a vending machine that complements a luxury hotel's ambiance, offering pr
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/luxury-hotel-vending-machine-market/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Design a VR Product for People With Disabilities
 
@@ -1710,7 +1710,7 @@ I would design an accessible VR platform tailored for people with mobility impai
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/virtual-reality-product-disabilities/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### Design a Web App for Selling Tickets
 
@@ -1718,7 +1718,7 @@ I would design a scalable, fault-tolerant web application using a three-tier arc
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/web-application-ticket-sales-design/)
 
-<sub>Asked at: Amazon, Google · Topic: technical</sub>
+<sub>Company: Amazon, Google · Topic: technical</sub>
 
 ### Design A/B Tests to Improve Google Maps Satisfaction
 
@@ -1726,7 +1726,7 @@ To enhance user satisfaction with Google Maps, I would identify a frustration li
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/ab-testing-user-satisfaction-google-maps/)
 
-<sub>Asked at: Google · Topic: analytical</sub>
+<sub>Company: Google · Topic: analytical</sub>
 
 ### Design an A/B Testing and Experimentation Platform
 
@@ -1734,7 +1734,7 @@ I would build an A/B testing platform using feature flags to randomly assign use
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/experiment-system-ab-testing/)
 
-<sub>Asked at: Google · Topic: technical</sub>
+<sub>Company: Google · Topic: technical</sub>
 
 ### Design an Alarm Clock for the Visually Impaired
 
@@ -1742,7 +1742,7 @@ Design an alarm clock for the visually impaired using tactile controls with Brai
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/alarm-clock-visually-impaired-design/)
 
-<sub>Asked at: Google, Microsoft · Topic: product design</sub>
+<sub>Company: Google, Microsoft · Topic: product design</sub>
 
 ### Design an App for the DMV
 
@@ -1750,7 +1750,7 @@ I would design a DMV app with separate user and staff portals, enabling license 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/dmv-application-product-design/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Design an App That Helps a Museum Make Money
 
@@ -1758,7 +1758,7 @@ I would design an app with features like virtual exhibit access, interactive map
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/museum-revenue-generation-app/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Design an ATM That Works During Natural Disasters
 
@@ -1766,7 +1766,7 @@ Design the ATM with rugged, weatherproof hardware, backup power, and offline tra
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/atm-system-natural-disasters/)
 
-<sub>Asked at: Google, MongoDB · Topic: product design</sub>
+<sub>Company: Google, MongoDB · Topic: product design</sub>
 
 ### Design an Autocomplete Search Results Page
 
@@ -1774,7 +1774,7 @@ I would use a Trie data structure to efficiently store and retrieve prefix match
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/autocomplete-search-results-approach/)
 
-<sub>Asked at: Google · Topic: technical</sub>
+<sub>Company: Google · Topic: technical</sub>
 
 ### Design an Elevator Scheduling Algorithm
 
@@ -1782,7 +1782,7 @@ A common approach is the SCAN or elevator algorithm, where the elevator serves a
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/elevator-algorithm-passenger-pickup/)
 
-<sub>Asked at: ADP, Google · Topic: analytical</sub>
+<sub>Company: ADP, Google · Topic: analytical</sub>
 
 ### Design an Emergency Response System for the Olympics
 
@@ -1790,7 +1790,7 @@ I would design a centralized digital emergency response system with a mobile app
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/emergency-response-system-design/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Design Google Docs for Collaborative Photo Editing
 
@@ -1798,7 +1798,7 @@ I would design a cloud-based photo editor supporting real-time multi-user collab
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/collaborative-photo-editing-tool/)
 
-<sub>Asked at: Google · Topic: technical</sub>
+<sub>Company: Google · Topic: technical</sub>
 
 ### Design Google Maps to Load in Under 100 ms
 
@@ -1806,15 +1806,15 @@ To load Google Maps in under 100 ms, use a global CDN for map tiles and vector d
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-maps-architecture-performance/)
 
-<sub>Asked at: Google · Topic: technical</sub>
+<sub>Company: Google · Topic: technical</sub>
 
 ### Design Google Street View With 1,000 Cars
 
-Design a scalable system using 1,000 camera-equipped vehicles for global coverage, leveraging optimized routing, distributed data processing, and storage. Implement real-time data uploads, image stitching, and a user-friendly interface for exploring mapped addresses. Prioritize efficiency, reliability, and data consistency across the platform.
+1,000 cars could drive every mapped road in the world once in about 105 days: 21 million kilometers at 200 kilometers per car and day. Weather, permits and repeat visits make it longer. Plan routes that repeat few roads, ship disks instead of uploading, then stitch, blur, connect and publish the pictures.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-street-view-system-design/)
 
-<sub>Asked at: Google · Topic: system design</sub>
+<sub>Company: Google · Topic: system design</sub>
 
 ### Design Image Upload and Tagging for a Travel Site
 
@@ -1822,7 +1822,7 @@ Use scalable cloud storage like AWS S3 for image uploads, with automatic compres
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/image-upload-tagging-service/)
 
-<sub>Asked at: Google · Topic: system design</sub>
+<sub>Company: Google · Topic: system design</sub>
 
 ### Design LinkedIn for People With Disabilities
 
@@ -1830,7 +1830,7 @@ I would start by conducting user research with individuals with various disabili
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-design-disabilities-linkedin/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Design Notification Recommendations for a News App
 
@@ -1838,7 +1838,7 @@ A news app gathers articles via APIs, stores user data, and uses machine learnin
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/news-app-notification-system/)
 
-<sub>Asked at: Google · Topic: program sense</sub>
+<sub>Company: Google · Topic: program sense</sub>
 
 ### Design Onboarding for a Company New to Google Cloud
 
@@ -1846,7 +1846,7 @@ Begin with a detailed assessment of current systems and business needs, then dev
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/onboarding-google-cloud-platform/)
 
-<sub>Asked at: Google, Google Cloud (GCP) · Topic: product strategy</sub>
+<sub>Company: Google, Google Cloud (GCP) · Topic: product strategy</sub>
 
 ### Design the Interface for a Time Machine
 
@@ -1854,7 +1854,7 @@ I would design an intuitive interface featuring a timeline slider for date selec
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/time-machine-interface-design/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### Design the UI for a Doctor Consultation App
 
@@ -1862,7 +1862,7 @@ Design the UI by mapping out key screens: login, dashboard, patient profiles, co
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/doctor-consultation-app-design/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Desired Total
 
@@ -1870,7 +1870,7 @@ Use a hash table to store numbers as you iterate through the array, checking if 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/desired-total-algorithms-interview/)
 
-<sub>Asked at: Meta (Facebook), Google · Topic: algorithms</sub>
+<sub>Company: Meta (Facebook), Google · Topic: algorithms</sub>
 
 ### Detect Bald Eagle Photos Taken in National Parks
 
@@ -1878,7 +1878,7 @@ I would use a convolutional neural network to detect bald eagles in images and c
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/image-recognition-bald-eagle-national-park/)
 
-<sub>Asked at: Google · Topic: technical</sub>
+<sub>Company: Google · Topic: technical</sub>
 
 ### Determine how many methods exist to divide a string
 
@@ -1886,7 +1886,7 @@ To count the ways to divide a string into non-overlapping substrings, use combin
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/string-division-methods-algorithms/)
 
-<sub>Asked at: Google · Topic: algorithms</sub>
+<sub>Company: Google · Topic: algorithms</sub>
 
 ### Determine the height of a binary tree
 
@@ -1894,7 +1894,7 @@ To determine the height of a binary tree, use a recursive approach that computes
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/binary-tree-height-calculation/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### Determine the total ways to ascend a staircase
 
@@ -1902,7 +1902,7 @@ Use dynamic programming to solve this problem efficiently. The number of ways to
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/staircase-ascend-ways-algorithms/)
 
-<sub>Asked at: Google · Topic: algorithms</sub>
+<sub>Company: Google · Topic: algorithms</sub>
 
 ### Develop a new feature for YouTube
 
@@ -1910,7 +1910,7 @@ I would introduce a collaborative playlists feature, allowing multiple users to 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/youtube-new-feature-product-design/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Diagnose a Sales Drop at a Burger Restaurant
 
@@ -1918,7 +1918,7 @@ I would analyze sales data to identify trends and involve staff to gather frontl
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/burger-restaurant-sales-decline-analysis/)
 
-<sub>Asked at: Google · Topic: execution</sub>
+<sub>Company: Google · Topic: execution</sub>
 
 ### Diameter of a Binary Tree
 
@@ -1926,7 +1926,7 @@ Use depth-first search to compute the height of each subtree and update the diam
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/binary-tree-diameter-length/)
 
-<sub>Asked at: Amazon, Google · Topic: algorithms</sub>
+<sub>Company: Amazon, Google · Topic: algorithms</sub>
 
 ### Distance of Edits
 
@@ -1934,7 +1934,7 @@ To solve the edit distance problem, use dynamic programming with a table to stor
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/distance-of-edits-algorithms-google/)
 
-<sub>Asked at: Google · Topic: algorithms</sub>
+<sub>Company: Google · Topic: algorithms</sub>
 
 ### E-Commerce Sales Dropped 7%: Find the Root Cause
 
@@ -1942,7 +1942,7 @@ A 7% sales drop could be caused by technical website issues, inventory shortages
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/decline-in-ecommerce-sales/)
 
-<sub>Asked at: Google · Topic: execution</sub>
+<sub>Company: Google · Topic: execution</sub>
 
 ### Elevator Company PM: Features for Skyscrapers
 
@@ -1950,7 +1950,7 @@ I would start by gathering insights from architects, building managers, and user
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/project-manager-elevator-features-skyscrapers/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### Enhance a product that you utilize every day
 
@@ -1958,7 +1958,7 @@ I would enhance my daily-used email app by adding an AI-powered smart sorting fe
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhance-everyday-product-design/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Enhance Google Maps for elderly users
 
@@ -1966,7 +1966,7 @@ To enhance Google Maps for elderly users, I would create a simplified interface 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-google-maps-elderly-users/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Enhance Google Maps for traveling with groups
 
@@ -1974,7 +1974,7 @@ I would enhance Google Maps for group travel by adding collaborative route plann
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhance-google-maps-group-travel/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Enhance Google Photos by a factor of ten
 
@@ -1982,7 +1982,7 @@ To enhance Google Photos by a factor of ten, I would introduce advanced AI-power
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhance-google-photos-product-design/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Enhance the OEM strategy for Android
 
@@ -1990,7 +1990,7 @@ To enhance Android's OEM strategy, I would introduce a certification program to 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/oem-strategy-enhancement-android/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### Enhance the search functionality of Google Maps
 
@@ -1998,7 +1998,7 @@ To enhance Google Maps search, I would implement smarter autocomplete using user
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhance-google-maps-search-functionality/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Enter a New Market With YouTube or Google Maps?
 
@@ -2006,7 +2006,7 @@ I would choose YouTube if the emerging market has low literacy or limited access
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-product-strategy-youtube-maps/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### Establish a Google campus on the moon in 2020
 
@@ -2014,7 +2014,7 @@ To establish a Google campus on the moon in 2020, I would prioritize partnership
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-moon-campus-product-design/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Establish what success looks like for YouTube search
 
@@ -2022,7 +2022,7 @@ Success for YouTube search is defined by delivering fast, relevant, and safe res
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/youtube-search-success-criteria-1/)
 
-<sub>Asked at: Google · Topic: analytical</sub>
+<sub>Company: Google · Topic: analytical</sub>
 
 ### Estimate Annual Shampoo Bottle Sales in the US
 
@@ -2030,7 +2030,7 @@ Assuming a U.S. population of 330 million and that most people use shampoo, with
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/annual-sales-volume-shampoo-us/)
 
-<sub>Asked at: Google · Topic: estimation</sub>
+<sub>Company: Google · Topic: estimation</sub>
 
 ### Estimate AR Glasses Sales in 2031
 
@@ -2038,7 +2038,7 @@ I estimate that around 1 to 1.5 billion AR glasses could be sold globally in 203
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/ar-glasses-sales-estimation-2031/)
 
-<sub>Asked at: Google · Topic: estimation</sub>
+<sub>Company: Google · Topic: estimation</sub>
 
 ### Estimate Daily Passengers Through Airport Metal Detectors
 
@@ -2046,7 +2046,7 @@ At a major airport like LAX, approximately 140,000 to 170,000 individuals pass t
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/airport-daily-passenger-estimation/)
 
-<sub>Asked at: Google · Topic: estimation</sub>
+<sub>Company: Google · Topic: estimation</sub>
 
 ### Estimate Daily Passengers Through Airport Security
 
@@ -2054,7 +2054,7 @@ For a large international airport like JFK, estimate around 192,000 people pass 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/airport-security-screening-estimation/)
 
-<sub>Asked at: Google · Topic: estimation</sub>
+<sub>Company: Google · Topic: estimation</sub>
 
 ### Estimate Google Photos Storage for Pixel Devices
 
@@ -2062,7 +2062,7 @@ Pixel devices initially offered unlimited free Google Photos storage: original P
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-photos-storage-pixel-devices/)
 
-<sub>Asked at: Google · Topic: estimation</sub>
+<sub>Company: Google · Topic: estimation</sub>
 
 ### Estimate How Many People Search Google for Jobs
 
@@ -2070,7 +2070,7 @@ Globally, about 4.8 billion people use the internet, with Google commanding roug
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-search-employment-estimation/)
 
-<sub>Asked at: Google · Topic: estimation</sub>
+<sub>Company: Google · Topic: estimation</sub>
 
 ### Estimate Internet Bandwidth for 1,000 Graduate Students
 
@@ -2078,7 +2078,7 @@ Estimate average bandwidth per student, such as 1-2 Mbps during peak usage. For 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/internet-bandwidth-estimation-campus/)
 
-<sub>Asked at: Google · Topic: estimation</sub>
+<sub>Company: Google · Topic: estimation</sub>
 
 ### Estimate Meta's Cost to Acquire One New User
 
@@ -2086,7 +2086,7 @@ To estimate Meta's cost to acquire one new user, divide their annual marketing s
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/meta-user-acquisition-cost/)
 
-<sub>Asked at: Google · Topic: estimation</sub>
+<sub>Company: Google · Topic: estimation</sub>
 
 ### Estimate Monthly Pixel Phone Sales in Africa
 
@@ -2094,15 +2094,15 @@ Pixel phones likely account for less than 1% of smartphone sales in Africa due t
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/monthly-sales-figure-pixel-phones-africa/)
 
-<sub>Asked at: Google · Topic: estimation</sub>
+<sub>Company: Google · Topic: estimation</sub>
 
 ### Estimate Movie Tickets Sold in the US per Year
 
-A reasonable estimate is that about 1 billion movie tickets are sold annually in the United States. This is based on the US population, the percentage of people who go to the movies, and the average number of visits per person each year.
+About 730 million. The Numbers estimates that 728.8 million movie tickets were sold in the US and Canada in 2025, or about two per person. Before the pandemic the figure was 1.2 billion, so older answers of a billion or more are out of date.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/movie-tickets-sold-us-year/)
 
-<sub>Asked at: Google · Topic: estimation</sub>
+<sub>Company: Google · Topic: estimation</sub>
 
 ### Estimate Network Bandwidth for Gmail on a Mars Colony
 
@@ -2110,7 +2110,7 @@ Estimate the average email size (e.g., 75 KB) and daily emails per user (e.g., 4
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/project-management-gmail-bandwidth-estimation/)
 
-<sub>Asked at: Google · Topic: estimation</sub>
+<sub>Company: Google · Topic: estimation</sub>
 
 ### Estimate NYC Online Fruit and Vegetable Sales
 
@@ -2118,7 +2118,7 @@ The estimated annual online revenue for fruits and vegetables in New York City r
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/annual-revenue-online-fruit-vegetable-sales-nyc/)
 
-<sub>Asked at: Google · Topic: estimation</sub>
+<sub>Company: Google · Topic: estimation</sub>
 
 ### Estimate Productivity Hours Lost to Traffic Each Year
 
@@ -2126,7 +2126,7 @@ Assuming an average daily round-trip commute of one hour over 240 working days, 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/annual-loss-productivity-traffic/)
 
-<sub>Asked at: Google · Topic: estimation</sub>
+<sub>Company: Google · Topic: estimation</sub>
 
 ### Estimate Productivity Lost During the Holidays
 
@@ -2134,7 +2134,7 @@ Productivity at a medium-sized company typically drops by 20-30% during the holi
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/holiday-season-productivity-estimation/)
 
-<sub>Asked at: Google · Topic: estimation</sub>
+<sub>Company: Google · Topic: estimation</sub>
 
 ### Estimate Storage Needed for a Day of Your Brain's Data
 
@@ -2142,7 +2142,7 @@ Estimating the storage needed for a day's worth of brain data, a reasonable rang
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/estimation-brain-storage-capacity/)
 
-<sub>Asked at: Google · Topic: estimation</sub>
+<sub>Company: Google · Topic: estimation</sub>
 
 ### Estimate the Annual Cost of Running Google Photos
 
@@ -2150,15 +2150,15 @@ To estimate the annual cost of running Google Photos, consider infrastructure ex
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-photos-yearly-expenses/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### Estimate the Annual Cost of Running YouTube
 
-The annual cost of running YouTube is estimated to be around $3 billion. This includes expenses for server infrastructure, employee salaries, content payments, and other operational costs such as marketing, office space, and legal fees. The estimate is based on logical assumptions about YouTube's scale within Google.
+Roughly $40 to $50 billion a year. The largest item is what YouTube pays to creators, artists and media companies: over $100 billion in the four years to 2025, or $25 billion a year and rising. Servers, bandwidth, staff, rights and marketing plausibly add $15 billion. Alphabet does not publish the total.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/annual-expenses-youtube-operation/)
 
-<sub>Asked at: Google · Topic: estimation</sub>
+<sub>Company: Google · Topic: estimation</sub>
 
 ### Estimate the Autonomous Vehicle Market Size
 
@@ -2166,7 +2166,7 @@ The autonomous vehicle market is projected to reach approximately $115 to $120 b
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/autonomous-vehicles-market-size-2025/)
 
-<sub>Asked at: Google · Topic: estimation</sub>
+<sub>Company: Google · Topic: estimation</sub>
 
 ### Estimate the Bandwidth of a 747 Full of CD-ROMs
 
@@ -2174,7 +2174,7 @@ The bandwidth of a 747 filled with CD-ROMs flying across the Atlantic is about 1
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/calculate-bandwidth-747-atlantic/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### Estimate the Candy Handed Out in Your City
 
@@ -2182,7 +2182,7 @@ Estimate the number of households in your city, determine what percentage hand o
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/estimation-candy-distribution-city/)
 
-<sub>Asked at: Google · Topic: estimation</sub>
+<sub>Company: Google · Topic: estimation</sub>
 
 ### Estimate the Cost of Storing Google Earth Imagery
 
@@ -2190,7 +2190,7 @@ Estimate the total storage required by considering the types of Google Earth ima
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-earth-image-storage-costs/)
 
-<sub>Asked at: Google · Topic: estimation</sub>
+<sub>Company: Google · Topic: estimation</sub>
 
 ### Estimate the Cost of Street View for Manhattan
 
@@ -2198,7 +2198,7 @@ Estimating the cost to collect Street View data for Manhattan involves calculati
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-maps-street-view-manhattan-cost/)
 
-<sub>Asked at: Google · Topic: estimation</sub>
+<sub>Company: Google · Topic: estimation</sub>
 
 ### Estimate the Cost to Rebuild Street View for New York
 
@@ -2206,7 +2206,7 @@ Restoring Google Maps Street View for New York would cost several million dollar
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/cost-estimate-restore-google-maps-street-view/)
 
-<sub>Asked at: Google · Topic: estimation</sub>
+<sub>Company: Google · Topic: estimation</sub>
 
 ### Estimate the Distance Run by Joggers in Central Park
 
@@ -2214,15 +2214,15 @@ Assuming about 80,000 joggers use Central Park, each running an average of 3 mil
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/total-distance-joggers-central-park/)
 
-<sub>Asked at: Google · Topic: estimation</sub>
+<sub>Company: Google · Topic: estimation</sub>
 
 ### Estimate the Earth's Circumference at the Equator
 
-The Earth's circumference at the Equator is approximately 40,000 kilometers. This is calculated using the formula 2 times Pi times the Earth's radius, where the radius is about 6,371 kilometers. Multiplying these values gives a rough estimate near 40,000 kilometers, which is commonly accepted.
+The Equator is about 40,075 kilometers, or 24,901 miles, long. Multiply 2π by the radius at the Equator, 6,378 kilometers. If you do not remember the radius, use time zones: New York and Los Angeles are three hours and about 3,900 kilometers apart, which leads to roughly 39,000 kilometers.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/circumference-earth-equator-calculation/)
 
-<sub>Asked at: Google · Topic: estimation</sub>
+<sub>Company: Google · Topic: estimation</sub>
 
 ### Estimate the In-Flight Advertising Market
 
@@ -2230,7 +2230,7 @@ The global in-flight advertising market can be estimated by multiplying the tota
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/in-flight-advertising-market-size/)
 
-<sub>Asked at: Google · Topic: estimation</sub>
+<sub>Company: Google · Topic: estimation</sub>
 
 ### Estimate the Market for Bicycle Food Delivery
 
@@ -2238,7 +2238,7 @@ To estimate the scale of the bicycle food delivery industry, first determine the
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/food-delivery-industry-estimation-bicycles/)
 
-<sub>Asked at: Google · Topic: estimation</sub>
+<sub>Company: Google · Topic: estimation</sub>
 
 ### Estimate the market size for Google Fi?
 
@@ -2246,7 +2246,7 @@ To estimate the market size for Google Fi, start by identifying the number of po
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-fi-market-size-estimation/)
 
-<sub>Asked at: Google · Topic: estimation</sub>
+<sub>Company: Google · Topic: estimation</sub>
 
 ### Estimate the Number of Beds Sold in the UK Next Year
 
@@ -2254,7 +2254,7 @@ Based on roughly 27 million UK households, each with an average of 2 beds replac
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/uk-bed-sales-forecast-next-year/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### Estimate the Number of Gmail Users in the US
 
@@ -2262,7 +2262,7 @@ Based on the US population of about 330 million, with roughly 80% having interne
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/gmail-users-estimation-united-states/)
 
-<sub>Asked at: Google · Topic: estimation</sub>
+<sub>Company: Google · Topic: estimation</sub>
 
 ### Estimate the Number of High School Students in the US
 
@@ -2270,7 +2270,7 @@ There are approximately 16 to 17 million high school students in the United Stat
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/estimation-high-school-students-usa/)
 
-<sub>Asked at: Google · Topic: estimation</sub>
+<sub>Company: Google · Topic: estimation</sub>
 
 ### Estimate the Number of Millennial Homeowners in the US
 
@@ -2278,7 +2278,7 @@ There are about 72 million millennials in the US, and the homeownership rate for
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/millennial-homeowners-estimation-us/)
 
-<sub>Asked at: Google · Topic: estimation</sub>
+<sub>Company: Google · Topic: estimation</sub>
 
 ### Estimate the Number of People Who Regularly Go to Bars
 
@@ -2286,7 +2286,7 @@ To estimate how many people regularly go to bars, start by defining 'regularly' 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/estimating-bar-visitor-numbers/)
 
-<sub>Asked at: Google · Topic: estimation</sub>
+<sub>Company: Google · Topic: estimation</sub>
 
 ### Estimate the Number of Potholes in the US
 
@@ -2294,15 +2294,15 @@ A reasonable estimate for the number of potholes in the continental United State
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/pothole-estimation-united-states/)
 
-<sub>Asked at: Google · Topic: estimation</sub>
+<sub>Company: Google · Topic: estimation</sub>
 
 ### Estimate the Number of Restaurants in San Francisco
 
-I estimate San Francisco has between 4,000 and 6,000 restaurants. This is based on the city's population of about 880,000, a high restaurant-to-resident ratio due to tourism and dining culture, and comparisons to similar cities. The exact number depends on how broadly we define 'restaurant.'
+About 4,000. The city Controller's Office counted 3,932 restaurants, pop-ups and food trucks that paid sales tax in the last quarter of 2023, against 4,116 before the pandemic. An estimate from population works as well: 830,000 residents at one restaurant per 200 people gives 4,150.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/restaurant-count-estimation-san-francisco/)
 
-<sub>Asked at: Google, Google X · Topic: estimation</sub>
+<sub>Company: Google, Google X · Topic: estimation</sub>
 
 ### Estimate the Number of Trains in the NYC Subway
 
@@ -2310,7 +2310,7 @@ A reasonable estimate is that around 3,000 to 3,500 trains run in the NYC subway
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/nyc-subway-train-estimation/)
 
-<sub>Asked at: Google · Topic: estimation</sub>
+<sub>Company: Google · Topic: estimation</sub>
 
 ### Estimate the TAM for Google Translate
 
@@ -2318,7 +2318,7 @@ The total addressable market (TAM) for Google Translate can be estimated as the 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/total-addressable-market-google-translate/)
 
-<sub>Asked at: Google · Topic: estimation</sub>
+<sub>Company: Google · Topic: estimation</sub>
 
 ### Estimate the US Bicycle Market Size
 
@@ -2326,7 +2326,7 @@ The US bicycle market size can be estimated by multiplying the number of annual 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/market-size-bicycle-industry-us/)
 
-<sub>Asked at: Google · Topic: estimation</sub>
+<sub>Company: Google · Topic: estimation</sub>
 
 ### Estimate the US Paint Market Size
 
@@ -2334,7 +2334,7 @@ I would estimate the US paint market size by segmenting it into residential, com
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/paint-market-size-assessment/)
 
-<sub>Asked at: Google · Topic: estimation</sub>
+<sub>Company: Google · Topic: estimation</sub>
 
 ### Estimate Time Wasted in Meetings Across the US
 
@@ -2342,7 +2342,7 @@ To estimate time wasted in meetings across the US, assume the workforce size, av
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/time-lost-in-us-meetings/)
 
-<sub>Asked at: Google · Topic: estimation</sub>
+<sub>Company: Google · Topic: estimation</sub>
 
 ### Estimate YouTube's Yearly Cost of Storing New Uploads
 
@@ -2350,7 +2350,7 @@ Estimate the yearly cost by calculating total video hours uploaded to YouTube, m
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/youtube-video-storage-cost-estimation/)
 
-<sub>Asked at: Google · Topic: estimation</sub>
+<sub>Company: Google · Topic: estimation</sub>
 
 ### Evaluate the bandwidth required for Google Maps
 
@@ -2358,15 +2358,15 @@ To estimate the bandwidth required for Google Maps, consider the number of concu
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-maps-bandwidth-estimation/)
 
-<sub>Asked at: Google · Topic: estimation</sub>
+<sub>Company: Google · Topic: estimation</sub>
 
 ### Explain a Complex Technical Problem in Simple Terms
 
-I once fixed a major website outage caused by too much unwanted traffic, similar to uninvited guests overwhelming a party. I identified and blocked the disruptive traffic, restoring normal access for real users. I explained the issue using everyday analogies so everyone could understand what happened and how I solved it.
+Use one picture from daily life and no technical words. Say what people noticed, what was wrong, what you changed and why it will not return. For example, a slow website can be like a library without a catalog: all the books are there, but somebody walks along every shelf. I wrote the catalog.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/technical-issue-resolution-explained/)
 
-<sub>Asked at: Google · Topic: analytical</sub>
+<sub>Company: Google · Topic: analytical</sub>
 
 ### Explain a project you were involved in
 
@@ -2374,7 +2374,7 @@ I led a team to develop an internal dashboard that consolidated data from multip
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-project-involvement-example/)
 
-<sub>Asked at: Meta (Facebook), Google · Topic: behavioral</sub>
+<sub>Company: Meta (Facebook), Google · Topic: behavioral</sub>
 
 ### Explain an API to a Five-Year-Old
 
@@ -2382,7 +2382,7 @@ An API is like a helpful waiter in a restaurant. You tell the waiter what food y
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/what-is-an-api-explained/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### Explain Cloud Computing to Your Grandmother
 
@@ -2390,7 +2390,7 @@ Cloud computing is like keeping your important things in a safe deposit box at t
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/cloud-computing-explained-simply/)
 
-<sub>Asked at: Google, Google Cloud (GCP) · Topic: technical</sub>
+<sub>Company: Google, Google Cloud (GCP) · Topic: technical</sub>
 
 ### Explain Computer Vision to Your Grandmother
 
@@ -2398,7 +2398,7 @@ Computer vision is when computers are taught to see and understand pictures or v
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/computer-vision-explained-simply/)
 
-<sub>Asked at: Google · Topic: concept</sub>
+<sub>Company: Google · Topic: concept</sub>
 
 ### Explain Deep Learning to a Non-Technical Audience
 
@@ -2406,7 +2406,7 @@ Deep learning is a type of artificial intelligence where computers learn to reco
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/deep-learning-explained-non-technical/)
 
-<sub>Asked at: Google, LendingClub · Topic: technical</sub>
+<sub>Company: Google, LendingClub · Topic: technical</sub>
 
 ### Explain Machine Learning to a 5-Year-Old
 
@@ -2414,7 +2414,7 @@ I would say machine learning is like teaching a puppy new tricks. At first, the 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/machine-learning-explained-for-kids/)
 
-<sub>Asked at: Google · Topic: behavioral</sub>
+<sub>Company: Google · Topic: behavioral</sub>
 
 ### Explain Machine Learning to Your Grandmother
 
@@ -2422,15 +2422,15 @@ Machine learning is like teaching a computer to recognize patterns and make deci
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/explain-machine-learning-simply/)
 
-<sub>Asked at: Apple, Google · Topic: concept</sub>
+<sub>Company: Apple, Google · Topic: concept</sub>
 
 ### Explain Twitter to Someone Who Isn't Tech-Savvy
 
-Twitter is an easy-to-use online platform where you can read and share short messages called tweets. You can follow people, organizations, or topics you care about to get updates in real time. It helps you stay informed, connect with others, and discover new interests, all in a simple format.
+Twitter, called X since July 2023, is like a public bulletin board that never closes. Anyone can pin up a short note, and you can choose whose notes you see. The advantage: news, road closures and answers from companies reach you within minutes. You can just read and never write a word yourself.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/what-is-twitter-advantages/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### Facebook CAC, Database Migration and LinkedIn Homepage
 
@@ -2438,7 +2438,7 @@ To calculate Facebook CAC, sum all marketing and advertising costs and divide by
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-customer-acquisition-strategy/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### Find All Distinct Substrings of a String
 
@@ -2446,15 +2446,15 @@ To find all distinct substrings of a string, use a nested loop to generate every
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/distinct-substrings-from-string/)
 
-<sub>Asked at: Google, Robinhood · Topic: algorithms</sub>
+<sub>Company: Google, Robinhood · Topic: algorithms</sub>
 
 ### Find Common Free Time Slots Across Calendars
 
-To find common free time slots across calendars, first merge all busy intervals from each person's schedule, then identify the gaps between these merged intervals. This approach efficiently finds overlapping free times and handles edge cases, such as no overlap. The overall complexity is O(N log N) due to sorting intervals.
+Put all busy intervals of all people into one list, sort it by start time and walk through it. Remember the latest end seen so far. If the next meeting starts after that moment, the gap is free for everyone. Sorting n meetings takes O(n log n), the walk O(n). Add the working hours as limits.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/algorithm-identify-free-times/)
 
-<sub>Asked at: Google · Topic: technical</sub>
+<sub>Company: Google · Topic: technical</sub>
 
 ### Find the Line Through the Most Points on a 2D Plane
 
@@ -2462,7 +2462,7 @@ Use a hash map to group points by the slope and intercept of the line passing th
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/algorithm-intersecting-points-2d-plane/)
 
-<sub>Asked at: Google · Topic: technical</sub>
+<sub>Company: Google · Topic: technical</sub>
 
 ### First PM at a Teleportation Startup: Your Strategy
 
@@ -2470,7 +2470,7 @@ My first steps would be to deeply understand the teleportation technology’s cu
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-teleportation-strategy/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### Five-Year Vision for a 15-Minute Delivery App
 
@@ -2478,7 +2478,7 @@ Over the next five years, I envision the 15-minute delivery app using AI and aut
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/15-minute-delivery-app-vision/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### Food Delivery Times Are Getting Longer: What Do You Do?
 
@@ -2486,7 +2486,7 @@ I would systematically analyze each step of the delivery process to identify whe
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/food-delivery-longer-times-response/)
 
-<sub>Asked at: DoorDash, Google · Topic: execution</sub>
+<sub>Company: DoorDash, Google · Topic: execution</sub>
 
 ### Four Favorite Google Products and One's Challenges
 
@@ -2494,7 +2494,7 @@ My four preferred Google products are Gmail, Google Maps, Google Drive, and YouT
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/preferred-google-products-challenges/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### Gmail PM: How Would You Respond to a Competitor?
 
@@ -2502,7 +2502,7 @@ I would analyze the competitor’s strengths and weaknesses, gather user feedbac
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-rival-response/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### Gmail PM: Plan Storage Purchases for Next Year
 
@@ -2510,7 +2510,7 @@ I would estimate Gmail's total user base and average storage usage per user, pro
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/gmail-storage-purchasing-plan/)
 
-<sub>Asked at: Google · Topic: estimation</sub>
+<sub>Company: Google · Topic: estimation</sub>
 
 ### Gmail: Two Users Claim the Same Username at Once
 
@@ -2518,7 +2518,7 @@ Gmail uses atomic operations and distributed locking to ensure username uniquene
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/gmail-username-conflict-resolution/)
 
-<sub>Asked at: Google · Topic: system design</sub>
+<sub>Company: Google · Topic: system design</sub>
 
 ### Go-to-Market Strategy for a Rug Business
 
@@ -2526,7 +2526,7 @@ I would start by identifying the target market and defining our unique selling p
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/go-to-market-strategy-rug-business/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### Google Builds a Bridge From Africa to the US: What Next?
 
@@ -2534,7 +2534,7 @@ After building the bridge, Google should focus on maximizing its value by foster
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-product-strategy-bridge-africa-us/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### Google Cloud PM: Which Product Would You Build First?
 
@@ -2542,7 +2542,7 @@ I would focus on developing an Edge Computing platform that enables real-time da
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-cloud-product-manager-focus/)
 
-<sub>Asked at: Google, Google Cloud (GCP) · Topic: product strategy</sub>
+<sub>Company: Google, Google Cloud (GCP) · Topic: product strategy</sub>
 
 ### Google Cloud PM: You Can Help Only 3 of 10 Customers
 
@@ -2550,7 +2550,7 @@ I would prioritize customers based on urgency, business impact, and strategic va
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-customer-prioritization/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### Google Docs Opens Dropped 10%: Investigate
 
@@ -2558,7 +2558,7 @@ First, segment the user data to identify where the drop in 'Open' metrics is mos
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-docs-open-metrics-decline/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### Google Drive PM: Which Metrics Would You Prioritize?
 
@@ -2566,7 +2566,7 @@ I would prioritize metrics such as daily and monthly active users, file upload a
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-drive-product-manager-metrics/)
 
-<sub>Asked at: Google · Topic: execution</sub>
+<sub>Company: Google · Topic: execution</sub>
 
 ### Google Geo PM: Design a New Travel Product
 
@@ -2574,7 +2574,7 @@ I would design Google Trip Planner, an integrated tool combining Google Maps and
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-geo-team-travel-product/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Google Glass Now Costs $10 to Make: What Do You Do?
 
@@ -2582,7 +2582,7 @@ With production costs at $10, I would explore lowering the retail price to expan
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-glass-production-cost-strategy/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### Google Hardware PM With Unlimited Resources: What to Build?
 
@@ -2590,7 +2590,7 @@ I would develop a seamless, AI-powered augmented reality device that overlays re
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-hardware-product-ideas/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Google LeetCode Medium: Permutations With Dynamic Programming
 
@@ -2598,7 +2598,7 @@ To generate all permutations using dynamic programming, iteratively build permut
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/leetcode-medium-dynamic-programming-permutations/)
 
-<sub>Asked at: Google · Topic: technical</sub>
+<sub>Company: Google · Topic: technical</sub>
 
 ### Google Maps: Collect and Verify Restaurant Hours
 
@@ -2606,7 +2606,7 @@ I would gather restaurant hours by partnering with business owners, leveraging u
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/project-manager-restaurant-hours-verification/)
 
-<sub>Asked at: Google · Topic: analytical</sub>
+<sub>Company: Google · Topic: analytical</sub>
 
 ### Google Photos PM: How Would You Price Photo Storage?
 
@@ -2614,7 +2614,7 @@ To determine the cost of photos in Google Photos, I would analyze storage infras
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-cost-analysis-google-photos/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### Google PM Elimination Round: Questions Asked
 
@@ -2622,7 +2622,7 @@ The most technically complex project I managed involved re-architecting a legacy
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-interview-questions/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Google PM: A Device That Predicts Weather for 30 Days
 
@@ -2630,7 +2630,7 @@ I would evaluate key user segments like agriculture, logistics, and travel, then
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-weather-forecasting-relic/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Google PM: Design a Product for Air Travelers
 
@@ -2638,7 +2638,7 @@ I would design Google Travel Companion, an app that centralizes flight updates, 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-design-air-travelers-google/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Google PM: Help People Become Financially Savvy
 
@@ -2646,7 +2646,7 @@ I would create an AI-driven financial education platform that offers personalize
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-product-manager-financial-savvy/)
 
-<sub>Asked at: Google · Topic: program sense</sub>
+<sub>Company: Google · Topic: program sense</sub>
 
 ### Google PM: How Would You Sunset YouTube?
 
@@ -2654,7 +2654,7 @@ To sunset YouTube, I would develop a phased transition plan, communicate proacti
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-strategy-phasing-out-youtube/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### Google PM: Recruit Tutors for a New Online Tutoring Service
 
@@ -2662,7 +2662,7 @@ I would define the ideal tutor profile, partner with universities and education 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-hiring-strategies-tutors/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### Google PM: What Hardware Would You Launch Next?
 
@@ -2670,7 +2670,7 @@ I would launch a Google-branded smart home health monitor that integrates with e
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-product-manager-hardware-pricing-strategy/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### Google PM: Which Product Would You Choose to Work On?
 
@@ -2678,7 +2678,7 @@ I would choose to work on Google Maps, focusing on enhancing its integration wit
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-google-product-selection/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### Google Product Manager Discussion Forum
 
@@ -2686,7 +2686,7 @@ A strong response to the Google Product Manager Discussion Forum prompt should c
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-product-manager-forum/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### Google Replaces Shuttles With Carpools: What Data Do You Need?
 
@@ -2694,7 +2694,7 @@ To implement a carpool program replacing Google shuttles, I would need employee 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-carpool-program-data-requirements/)
 
-<sub>Asked at: Google · Topic: analytical</sub>
+<sub>Company: Google · Topic: analytical</sub>
 
 ### Google Search PM: How Would You Grow the Product?
 
@@ -2702,7 +2702,7 @@ I would leverage AI to deliver more personalized and predictive search results, 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-search-product-growth-strategies/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### Google Search Volume Fell in Parts of the US: Investigate
 
@@ -2710,7 +2710,7 @@ I would start by forming hypotheses about why search volume dropped, such as inc
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-search-query-volume-decline/)
 
-<sub>Asked at: Google · Topic: execution</sub>
+<sub>Company: Google · Topic: execution</sub>
 
 ### Google Searches Dropped 35%: What Happened?
 
@@ -2718,7 +2718,7 @@ A 35% drop in Google searches could be due to increased competition from other s
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-searches-decrease-causes/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### Google TV Gets Polarized Reviews: What Would You Do?
 
@@ -2726,7 +2726,7 @@ I would analyze both the 1-star and 5-star reviews to identify recurring issues 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-tv-customer-feedback-strategy/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### Google Wants to Enter Grocery: Design the Strategy
 
@@ -2734,7 +2734,7 @@ Leverage Google's AI and data capabilities to create a personalized grocery shop
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-grocery-market-entry-strategy/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### Google Wants to Sell Kids' Bikes: Where Do You Start?
 
@@ -2742,7 +2742,7 @@ Begin by conducting thorough market research to understand customer needs, compe
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-bicycle-market-entry-strategy/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### Google Web Answers PM: Which Metrics Matter Most?
 
@@ -2750,7 +2750,7 @@ I would prioritize user satisfaction metrics such as Net Promoter Score and answ
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-google-web-answers-metrics/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Google's strategy for high-performance computing
 
@@ -2758,7 +2758,7 @@ Google's strategy for high-performance computing focuses on leveraging custom ha
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-high-performance-computing-strategy/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### Grow Market Share for Google Products in Cuba
 
@@ -2766,7 +2766,7 @@ To grow market share for Google products in Cuba, I would prioritize partnership
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/increase-google-market-share-cuba/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### Handle Inappropriate YouTube Videos in a Family Setting
 
@@ -2774,7 +2774,7 @@ I would enhance YouTube's content filtering algorithms, require stricter content
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/handling-inappropriate-youtube-videos/)
 
-<sub>Asked at: Google, Youtube · Topic: product design</sub>
+<sub>Company: Google, Youtube · Topic: product design</sub>
 
 ### Handle Negative Feedback on Chrome Video Ad Auto-Play
 
@@ -2782,7 +2782,7 @@ I would analyze user feedback to identify specific pain points with auto-play, p
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/negative-feedback-autoplay-video-ads/)
 
-<sub>Asked at: Google · Topic: analytical</sub>
+<sub>Company: Google · Topic: analytical</sub>
 
 ### Handle Negative YouTube Feedback With Engineering
 
@@ -2790,7 +2790,7 @@ I would first clarify the user's feedback to fully understand the issue, then do
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/manage-negative-feedback-youtube/)
 
-<sub>Asked at: Google, Youtube · Topic: technical</sub>
+<sub>Company: Google, Youtube · Topic: technical</sub>
 
 ### Hangouts Got Polarized Play Store Reviews: Analyze Why
 
@@ -2798,7 +2798,7 @@ I would analyze the 1-star and 5-star reviews to identify key pain points and ap
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/hangouts-product-manager-feedback-analysis/)
 
-<sub>Asked at: Google · Topic: analytical</sub>
+<sub>Company: Google · Topic: analytical</sub>
 
 ### HBO Max PM: Should Roku Remotes Get an HBO Button?
 
@@ -2806,7 +2806,7 @@ A fair price for HBO to pay Roku for a branded remote button should be based on 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/project-manager-hbo-roku-partnership/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### Healthtech CEO: Your Tech Detects 20 Diseases. What Next?
 
@@ -2814,7 +2814,7 @@ I would focus on defining our unique value proposition, identifying key healthca
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/healthtech-startup-disease-identification-strategy/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### Help Visually Impaired People Navigate Public Spaces
 
@@ -2822,7 +2822,7 @@ I would design a Smart Cane equipped with sensors to detect obstacles and GPS fo
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-design-visual-navigation-assist/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Home Appliance PM: Propose Three Features
 
@@ -2830,7 +2830,7 @@ For a smart washing machine, I would suggest automatic detergent dispensing for 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-home-appliance-features/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### How Can a New Restaurant Increase Its Revenue?
 
@@ -2838,7 +2838,7 @@ To increase revenue, a new restaurant should focus on excellent customer service
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/restaurant-revenue-boosting-tips/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### How Can Android Gain Market Share From iOS?
 
@@ -2846,7 +2846,7 @@ Android can increase its market share over iOS by focusing on affordable device 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/android-market-share-strategies/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### How Can Google Partner With Film Studios on Streaming?
 
@@ -2854,7 +2854,7 @@ Google can partner with film studios to co-produce exclusive content and leverag
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-film-industry-streaming-collaboration/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### How Can Google Shopping Sell to People While Driving?
 
@@ -2862,7 +2862,7 @@ Google Shopping can boost sales while people are driving by integrating with car
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-shopping-sales-strategy/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### How Can Google Stay Relevant for the Next Decade?
 
@@ -2870,7 +2870,7 @@ Google should invest in advancing artificial intelligence and privacy-focused te
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-product-strategy-future-steps/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### How Could Google Enter Food Delivery?
 
@@ -2878,7 +2878,7 @@ Google could enter food delivery by leveraging its platforms like Maps and Searc
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-food-delivery-strategy/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### How Could Google Use an ML Text Summarizer?
 
@@ -2886,7 +2886,7 @@ Google could integrate an ML text summarizer into Search to provide concise over
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-machine-learning-text-summarization/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### How Do 15-Minute Delivery Apps Work?
 
@@ -2894,7 +2894,7 @@ Google could integrate an ML text summarizer into Search to provide concise over
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/15-minute-rapid-delivery-apps/)
 
-<sub>Asked at: Google · Topic: program sense</sub>
+<sub>Company: Google · Topic: program sense</sub>
 
 ### How Do Image and Text Compression Work?
 
@@ -2902,7 +2902,7 @@ Image compression reduces file size by removing redundant or less important visu
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/image-text-compression-process/)
 
-<sub>Asked at: Google · Topic: technical</sub>
+<sub>Company: Google · Topic: technical</sub>
 
 ### How Do You Align Incentives With a Partner Team?
 
@@ -2910,7 +2910,7 @@ Aligning incentives with a partner team starts with setting shared goals, foster
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/aligning-incentives-common-goals/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### How Do You Balance Engineering Constraints and Customer Needs?
 
@@ -2918,7 +2918,7 @@ I balance engineering constraints and customer needs by actively listening to cl
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/engineering-constraints-customer-needs/)
 
-<sub>Asked at: Google · Topic: behavioral</sub>
+<sub>Company: Google · Topic: behavioral</sub>
 
 ### How Do You Choose and Improve a KPI for a System?
 
@@ -2926,7 +2926,7 @@ I determine a KPI by aligning it with the system's core objectives and user need
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/determining-kpi-system-development/)
 
-<sub>Asked at: Google · Topic: program sense</sub>
+<sub>Company: Google · Topic: program sense</sub>
 
 ### How Do You Choose the Right ML Algorithm?
 
@@ -2934,7 +2934,7 @@ I first determine the problem type, like classification or regression, and asses
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/ml-algorithm-selection-steps/)
 
-<sub>Asked at: Google · Topic: technical</sub>
+<sub>Company: Google · Topic: technical</sub>
 
 ### How Do You Deal With People Who Aren't Team Players?
 
@@ -2942,7 +2942,7 @@ I once worked with a team member who struggled to collaborate. I scheduled a one
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-team-collaboration-strategies/)
 
-<sub>Asked at: Google · Topic: behavioral</sub>
+<sub>Company: Google · Topic: behavioral</sub>
 
 ### How Do You Evaluate a Go-to-Market Strategy?
 
@@ -2950,7 +2950,7 @@ I would evaluate a go-to-market strategy by tracking key metrics such as custome
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/evaluate-go-to-market-strategy/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### How Do You Handle Conflicting Product Requirements?
 
@@ -2958,7 +2958,7 @@ When faced with conflicting product requirements, I gather input from stakeholde
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/conflicting-product-requirements-resolution/)
 
-<sub>Asked at: Google · Topic: behavioral</sub>
+<sub>Company: Google · Topic: behavioral</sub>
 
 ### How Do You Know When a Design Review Is Done?
 
@@ -2966,7 +2966,7 @@ A design review is finished when all requirements are met, key issues are resolv
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/design-review-finished-determination/)
 
-<sub>Asked at: Google · Topic: execution</sub>
+<sub>Company: Google · Topic: execution</sub>
 
 ### How Do You Know When to Kill a Product?
 
@@ -2974,7 +2974,7 @@ I monitor key metrics like user engagement, retention, and revenue trends to ide
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-performance-assessment-milestones/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### How Do You Learn a New Technology and Know You've Mastered It?
 
@@ -2982,7 +2982,7 @@ When I encounter new technology, I start by researching and experimenting with h
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-new-technology-mastery/)
 
-<sub>Asked at: Google · Topic: behavioral</sub>
+<sub>Company: Google · Topic: behavioral</sub>
 
 ### How Do You Learn a New Technology for a New Program?
 
@@ -2990,7 +2990,7 @@ To learn a new technology, I start with thorough research and foundational tutor
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/learning-new-technology-steps/)
 
-<sub>Asked at: Google · Topic: technical</sub>
+<sub>Company: Google · Topic: technical</sub>
 
 ### How Do You Manage Projects Outside Your Expertise?
 
@@ -2998,7 +2998,7 @@ I manage projects outside my expertise by quickly learning core concepts, collab
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/project-management-outside-expertise/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### How Do You Measure the Success of a Program?
 
@@ -3006,7 +3006,7 @@ I would assess a program's effectiveness by first defining clear objectives, the
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/assessing-program-effectiveness-methods/)
 
-<sub>Asked at: Google · Topic: program sense</sub>
+<sub>Company: Google · Topic: program sense</sub>
 
 ### How Do You Measure the Success of a Project?
 
@@ -3014,7 +3014,7 @@ I measure project success by tracking if we deliver on time and within budget, w
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/project-success-assessment-criteria/)
 
-<sub>Asked at: Amazon, Google · Topic: behavioral</sub>
+<sub>Company: Amazon, Google · Topic: behavioral</sub>
 
 ### How Do You Present an Idea to Senior Management?
 
@@ -3022,7 +3022,7 @@ I once presented a new workflow automation idea to senior management by focusing
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/presenting-ideas-to-senior-management/)
 
-<sub>Asked at: Google · Topic: behavioral</sub>
+<sub>Company: Google · Topic: behavioral</sub>
 
 ### How Do You Prioritize Five Projects at Once?
 
@@ -3030,7 +3030,7 @@ I start by evaluating each project's goals, deadlines, and impact on company obj
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/project-prioritization-techniques/)
 
-<sub>Asked at: Amazon, Google · Topic: behavioral</sub>
+<sub>Company: Amazon, Google · Topic: behavioral</sub>
 
 ### How Do You Recruit Usability Testers Without Local Clients?
 
@@ -3038,7 +3038,7 @@ I would use remote usability testing to reach participants beyond the local area
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/usability-testing-participant-recruitment/)
 
-<sub>Asked at: Google · Topic: execution</sub>
+<sub>Company: Google · Topic: execution</sub>
 
 ### How Do You Reduce Risk on High-Profile Projects?
 
@@ -3046,7 +3046,7 @@ To reduce risk on high-profile projects, I start with a thorough risk assessment
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/risk-reduction-strategies-high-profile-projects/)
 
-<sub>Asked at: Google · Topic: execution</sub>
+<sub>Company: Google · Topic: execution</sub>
 
 ### How Do You Resolve Conflicts During a Project?
 
@@ -3054,7 +3054,7 @@ To resolve conflicts during a project, I first listen to all perspectives to ful
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/conflict-resolution-strategies-projects/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### How Do YouTube Video Recommendations Work?
 
@@ -3062,7 +3062,7 @@ YouTube's video recommendation system uses user profiling, content analysis, and
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/youtube-video-recommendation-feature/)
 
-<sub>Asked at: Google · Topic: technical</sub>
+<sub>Company: Google · Topic: technical</sub>
 
 ### How Does Communication Between Mars and Earth Work?
 
@@ -3070,15 +3070,15 @@ Communication between Mars and Earth relies on radio waves, transmitted via NASA
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/mars-earth-communication-process/)
 
-<sub>Asked at: Google · Topic: technical</sub>
+<sub>Company: Google · Topic: technical</sub>
 
 ### How Does Google Maps Calculate ETA?
 
-Google Maps calculates ETA by first finding the optimal route with algorithms like Dijkstra's or A star. It then adjusts the estimate using real-time traffic data, historical travel times, and live user location data. Machine learning models help predict future traffic, making the ETA accurate and dynamic.
+Google Maps splits a route into road segments, predicts how fast traffic will move on each one at the moment you reach it, and adds up the times. The prediction combines live traffic with historical patterns through machine learning. Google says it has been accurate for over 97 percent of trips.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-maps-estimated-time-arrival/)
 
-<sub>Asked at: Google, Funding Societies · Topic: technical</sub>
+<sub>Company: Google, Funding Societies · Topic: technical</sub>
 
 ### How Does the US–China Trade War Affect Apple?
 
@@ -3086,7 +3086,7 @@ The US-China trade war raises Apple's manufacturing costs due to tariffs on Chin
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/us-china-trade-conflict-apple-effects/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### How Have You Managed Risk on a Project?
 
@@ -3094,7 +3094,7 @@ To manage risk in a project, I start by identifying potential issues early throu
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/project-risk-management-strategies/)
 
-<sub>Asked at: Amazon, Meta (Facebook), Google · Topic: program sense</sub>
+<sub>Company: Amazon, Meta (Facebook), Google · Topic: program sense</sub>
 
 ### How Many Airplanes Are Flying Over the Bay Area Now?
 
@@ -3102,7 +3102,7 @@ A reasonable estimate is that there are typically between 20 and 60 airplanes fl
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/current-airplanes-bay-area/)
 
-<sub>Asked at: Google · Topic: estimation</sub>
+<sub>Company: Google · Topic: estimation</sub>
 
 ### How Many Apps Are in the Google Play Store?
 
@@ -3110,7 +3110,7 @@ The estimated number of apps available in the Google Play Store is around 2 to 3
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/estimated-apps-play-store/)
 
-<sub>Asked at: Google, Stripe · Topic: estimation</sub>
+<sub>Company: Google, Stripe · Topic: estimation</sub>
 
 ### How Many Barrels of Oil Does the US Import per Year?
 
@@ -3118,7 +3118,7 @@ The United States imports roughly 2.8 to 3 billion barrels of crude oil annually
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/us-annual-oil-import-volume/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### How Many Bikes to Launch Bike-Sharing in NYC?
 
@@ -3126,7 +3126,7 @@ To launch a bike-sharing service in New York City, you would need an estimated 2
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/bike-sharing-service-requirements-nyc/)
 
-<sub>Asked at: Google · Topic: estimation</sub>
+<sub>Company: Google · Topic: estimation</sub>
 
 ### How many breaths do we take each day?
 
@@ -3134,7 +3134,7 @@ On average, a resting adult takes about 12 to 20 breaths per minute. Multiplying
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/daily-breaths-per-person/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### How Many Drivers Does Uber Need in the Bay Area?
 
@@ -3142,7 +3142,7 @@ Uber likely needs between 100,000 and 150,000 drivers to operate in the San Fran
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/uber-drivers-requirements-san-francisco/)
 
-<sub>Asked at: Google · Topic: estimation</sub>
+<sub>Company: Google · Topic: estimation</sub>
 
 ### How Many Drivers to Capture Street View of San Francisco?
 
@@ -3150,7 +3150,7 @@ To capture Street View of San Francisco, you would need about 3 to 5 drivers wor
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/estimation-drivers-street-view-san-francisco/)
 
-<sub>Asked at: Google · Topic: estimation</sub>
+<sub>Company: Google · Topic: estimation</sub>
 
 ### How Many Drones to Deliver All FedEx Packages in the US?
 
@@ -3158,15 +3158,15 @@ To estimate the number of drones needed to deliver all FedEx packages in the US,
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/estimation-drones-fedex-delivery/)
 
-<sub>Asked at: Google · Topic: estimation</sub>
+<sub>Company: Google · Topic: estimation</sub>
 
 ### How Many Elevators Does a 100-Floor Building Need?
 
-The number of elevators needed for a 100-floor building depends on factors like occupancy, usage patterns, and elevator speed. For a commercial high-rise, typically 10 to 20 elevators are used, often grouped into zones to optimize efficiency and minimize wait times.
+About 50 for a 100-floor office tower, and more for a very large one. Real towers of that height show the range: 875 North Michigan Avenue in Chicago has 50 elevators, the Empire State Building has 73, and Willis Tower has 104. The number follows from the busiest five minutes of the morning.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/elevator-requirements-100-floor-building/)
 
-<sub>Asked at: Google · Topic: analytical</sub>
+<sub>Company: Google · Topic: analytical</sub>
 
 ### How Many Face Masks Should a New Company Produce?
 
@@ -3174,15 +3174,15 @@ Start by estimating your target market and their likely usage rate, such as one 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/face-mask-production-estimation/)
 
-<sub>Asked at: Google · Topic: estimation</sub>
+<sub>Company: Google · Topic: estimation</sub>
 
 ### How Many Gmail Messages Are Sent per Second?
 
-A reasonable estimate is that Gmail processes between 80,000 and 350,000 messages per second, depending on user activity and time of day. To arrive at this, consider Gmail's user base, average emails sent per user per day, and divide by the number of seconds in a day.
+Roughly 60,000 per second on average, and about twice that at the peak. Gmail has more than 2.5 billion users. If 20 percent send email on a given day and each sends 10 messages, that is 5 billion a day, or 58,000 per second. Google does not publish the real number.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/gmail-messages-sent-per-second/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### How Many Grocery Stores Does a Metro Area Need?
 
@@ -3190,15 +3190,15 @@ To estimate the number of grocery stores needed in a metropolitan area, divide t
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/grocery-stores-metropolitan-estimation/)
 
-<sub>Asked at: Google · Topic: estimation</sub>
+<sub>Company: Google · Topic: estimation</sub>
 
 ### How Many Hershey's Bars Were Sold in the US Last Year?
 
-An estimated 600 million Hershey's chocolate bars are sold annually in the US. This estimate is based on the US population, the proportion of people who eat chocolate, the share who prefer Hershey's, and how often they buy these bars each year. Actual sales may vary.
+There is no published count of Hershey's bars sold in the US each year. Hershey says it makes about 373 million Hershey's Milk Chocolate bars a year, so a sensible estimate for US sales is 300 to 400 million. That is about one bar per American per year.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/hersheys-chocolate-bars-sales-us/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### How Many Parking Spaces Are There in San Francisco?
 
@@ -3206,7 +3206,7 @@ Estimating the total number of parking spaces in San Francisco involves logical 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/total-parking-spaces-san-francisco/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### How Many People Fly In and Out of SFO Each Day?
 
@@ -3214,31 +3214,31 @@ An estimated 150,000 to 240,000 people travel to and from SFO by air each day. T
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/daily-travelers-sfo-airport-estimation/)
 
-<sub>Asked at: Google · Topic: estimation</sub>
+<sub>Company: Google · Topic: estimation</sub>
 
 ### How Many Ping Pong Balls Fit in a Helicopter?
 
-Assuming a standard helicopter interior volume of about 1,000 cubic feet and a ping pong ball volume of roughly 33.5 cubic centimeters, you could fit approximately 840,000 ping pong balls inside. The exact number depends on the helicopter model and packing efficiency, but this estimation shows clear reasoning and calculation.
+About 210,000 ping pong balls fit in the cabin of a UH-60M Black Hawk. Its cabin holds 396 cubic feet, or 11.2 cubic meters, a ball takes up 33.5 cubic centimeters, and loose balls fill about 64 percent of a space. A small four-seat helicopter holds roughly 40,000.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/helicopter-capacity-ping-pong-balls/)
 
-<sub>Asked at: Google · Topic: estimation</sub>
+<sub>Company: Google · Topic: estimation</sub>
 
 ### How many planes are currently in the air over the US?
 
-At any given moment, there are roughly 3,000 to 5,000 planes in the air over the US. This estimate is based on daily flight numbers, average flight durations, and FAA data. The exact number fluctuates depending on time of day and travel demand.
+About 5,500 at the busiest times of day, according to the FAA, and about 3,700 on average over 24 hours. The average follows from 44,360 flights a day that last about two hours each: 44,360 × 2 ÷ 24 ≈ 3,700. Late at night the number is much lower.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/current-planes-in-air-us/)
 
-<sub>Asked at: Google · Topic: estimation</sub>
+<sub>Company: Google · Topic: estimation</sub>
 
 ### How Many Quarters Stack to the Empire State Building?
 
-It would take roughly 250,000 to 280,000 quarters stacked to match the height of the Empire State Building. This estimate is based on the building being about 1,400 to 1,500 feet tall and a quarter being about 0.06 to 0.07 inches thick. The key is breaking down the problem and making reasonable assumptions.
+About 218,000 quarters stacked flat reach the top floor of the Empire State Building, 1,250 feet up. To reach the antenna tip at 1,454 feet you need about 253,000. A quarter is 1.75 millimeters thick, so the shorter stack is worth about $54,000 and weighs 2,700 pounds.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/quarters-height-empire-state-building/)
 
-<sub>Asked at: Google · Topic: estimation</sub>
+<sub>Company: Google · Topic: estimation</sub>
 
 ### How Many Scooters for 2,000 Employees on 4 Floors?
 
@@ -3246,7 +3246,7 @@ Assuming 10% of employees need scooters at peak times and each scooter can serve
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/estimation-scooter-requirements-google/)
 
-<sub>Asked at: Google · Topic: estimation</sub>
+<sub>Company: Google · Topic: estimation</sub>
 
 ### How Many Self-Checkout Machines Does a Grocery Store Need?
 
@@ -3254,7 +3254,7 @@ To decide the number of self-checkout machines, I would analyze average customer
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/self-checkout-machines-factors/)
 
-<sub>Asked at: Google · Topic: analytical</sub>
+<sub>Company: Google · Topic: analytical</sub>
 
 ### How Many Self-Driving Cars Would the US Need?
 
@@ -3262,7 +3262,7 @@ To meet US transportation needs with self-driving cars, we would need around 40 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/self-driving-cars-vehicle-estimation/)
 
-<sub>Asked at: Google · Topic: estimation</sub>
+<sub>Company: Google · Topic: estimation</sub>
 
 ### How Many SMS Messages Are Sent Daily in the US?
 
@@ -3270,7 +3270,7 @@ An estimated 5 to 6 billion SMS messages are sent daily in the US. This figure i
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/daily-sms-messages-united-states/)
 
-<sub>Asked at: Google · Topic: estimation</sub>
+<sub>Company: Google · Topic: estimation</sub>
 
 ### How Much Does Google Photos Cost to Run?
 
@@ -3278,7 +3278,7 @@ Google Photos' main expenses include cloud storage for billions of users, data c
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-photos-operating-expenses/)
 
-<sub>Asked at: Google · Topic: estimation</sub>
+<sub>Company: Google · Topic: estimation</sub>
 
 ### How Much of Your Life Do You Spend at Traffic Lights?
 
@@ -3286,7 +3286,7 @@ Assuming a person drives from age 18 to 65 and spends about 10-30 minutes daily 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/traffic-intersection-time-analysis/)
 
-<sub>Asked at: Google · Topic: analytical</sub>
+<sub>Company: Google · Topic: analytical</sub>
 
 ### How Much Should Google Bid to Be Firefox's Default Search?
 
@@ -3294,15 +3294,15 @@ Google should evaluate the revenue generated from Firefox users, the risk of los
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-default-search-engine-bid/)
 
-<sub>Asked at: Google · Topic: analytical</sub>
+<sub>Company: Google · Topic: analytical</sub>
 
 ### How Much Storage Does Google Street View Need?
 
-Google Maps Street View likely requires between 6 and 20 petabytes of storage, depending on image resolution and coverage density. This estimate factors in billions of high-resolution panoramic images captured worldwide, with storage needs varying by image size and frequency of capture along mapped roads.
+The images you can browse need roughly 50 petabytes: 10 million miles of road, a panorama every 10 meters, about 22 megabytes each, plus smaller zoom levels. The full archive is much larger. At 1 to 3 megabytes per image, Google's 220 billion images take 220 to 660 petabytes.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-maps-street-view-storage-requirements/)
 
-<sub>Asked at: Google · Topic: estimation</sub>
+<sub>Company: Google · Topic: estimation</sub>
 
 ### How Should Google Enter the Streaming Market?
 
@@ -3310,7 +3310,7 @@ Google should leverage YouTube’s massive user base and infrastructure to launc
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-streaming-market-entry-strategy/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### How Should Google Launch a Teleportation Product?
 
@@ -3318,7 +3318,7 @@ Google should launch a teleportation product by identifying high-impact use case
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-teleportation-product-introduction/)
 
-<sub>Asked at: Google · Topic: execution</sub>
+<sub>Company: Google · Topic: execution</sub>
 
 ### How Would Google Fight Counterfeit Medicine?
 
@@ -3326,7 +3326,7 @@ I would develop an AI-powered platform that lets users scan medication packaging
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-counterfeit-medications-project/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### How Would MS Paint Features Work Inside Google Docs?
 
@@ -3334,7 +3334,7 @@ Integrate a Drawing Mode in Google Docs using HTML5 Canvas or SVG for MS Paint-l
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-docs-paint-functionality/)
 
-<sub>Asked at: Google · Topic: technical</sub>
+<sub>Company: Google · Topic: technical</sub>
 
 ### How Would You 10x Google Home Sales?
 
@@ -3342,7 +3342,7 @@ To 10x Google Home sales, I would enhance product differentiation by leveraging 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-home-sales-strategies/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### How Would You Bring the Chromebook to a New User Segment?
 
@@ -3350,7 +3350,7 @@ I would first identify a new user segment, such as seniors or young children, an
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/introducing-chromebook-new-users/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### How Would You Build an Autonomous Vehicle Business?
 
@@ -3358,7 +3358,7 @@ I would focus on a B2B subscription model offering autonomous vehicle fleets to 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/autonomous-vehicles-business-strategy/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### How Would You Choose a Programming Language for a Product?
 
@@ -3366,7 +3366,7 @@ I would evaluate the product’s technical requirements, such as performance, sc
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/selecting-programming-language-google/)
 
-<sub>Asked at: Google · Topic: technical</sub>
+<sub>Company: Google · Topic: technical</sub>
 
 ### How Would You Choose Between Two Routing Algorithms?
 
@@ -3374,7 +3374,7 @@ I would compare the algorithms based on efficiency, scalability, and ability to 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/routing-algorithms-selection-criteria/)
 
-<sub>Asked at: Google · Topic: analytical</sub>
+<sub>Company: Google · Topic: analytical</sub>
 
 ### How would you construct an ATM for airports?
 
@@ -3382,7 +3382,7 @@ I would design an airport ATM with multi-language support, currency exchange, ro
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/atm-design-airport-product/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### How would you create a database for Google Translate?
 
@@ -3390,7 +3390,7 @@ I would use a NoSQL document-oriented database to store translation pairs, metad
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/database-design-google-translate/)
 
-<sub>Asked at: Google · Topic: technical</sub>
+<sub>Company: Google · Topic: technical</sub>
 
 ### How would you describe Twitter to an older individual?
 
@@ -3398,7 +3398,7 @@ Twitter is like a digital bulletin board where people post short messages, calle
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/twitter-explanation-for-seniors/)
 
-<sub>Asked at: Google · Topic: technical</sub>
+<sub>Company: Google · Topic: technical</sub>
 
 ### How would you describe your approach to leadership?
 
@@ -3406,7 +3406,7 @@ My leadership style is collaborative and empowering. I encourage open communicat
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/leadership-approach-interview-question/)
 
-<sub>Asked at: Meta (Facebook), Google, LexisNexis, TikTok, Uber, Taxflix</sub>
+<sub>Company: Meta (Facebook), Google, LexisNexis, TikTok, Uber, Taxflix</sub>
 
 ### How Would You Design a Gardening App?
 
@@ -3414,7 +3414,7 @@ I would start by identifying the target users and their gardening needs, then de
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/gardening-app-product-design/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### How Would You Design a News Feed Algorithm for Google?
 
@@ -3422,7 +3422,7 @@ I would design a newsfeed algorithm using machine learning models that focus on 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/newsfeed-algorithm-approach-google/)
 
-<sub>Asked at: Google, Waymo · Topic: technical</sub>
+<sub>Company: Google, Waymo · Topic: technical</sub>
 
 ### How Would You Design a Smart Refrigerator?
 
@@ -3430,7 +3430,7 @@ I would start by identifying user pain points like tracking food freshness and m
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/smart-refrigerator-design-process/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### How Would You Disrupt the Film Industry With YouTube?
 
@@ -3438,7 +3438,7 @@ I would disrupt the film industry by leveraging YouTube to democratize film prod
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/youtube-film-industry-disruption/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### How Would You Double Google Maps Revenue?
 
@@ -3446,7 +3446,7 @@ To double Google Maps revenue, I would expand local advertising solutions for bu
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-maps-revenue-strategies/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### How Would You Evaluate a Major Ranking Algorithm Change?
 
@@ -3454,7 +3454,7 @@ I would assess the modification by defining clear success metrics, running exten
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/ranking-algorithm-modification-criteria/)
 
-<sub>Asked at: Google · Topic: technical</sub>
+<sub>Company: Google · Topic: technical</sub>
 
 ### How would you generate revenue from Spotify?
 
@@ -3462,7 +3462,7 @@ To generate more revenue from Spotify, I would introduce new subscription tiers,
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/revenue-generation-spotify-product-design/)
 
-<sub>Asked at: Google, Spotify · Topic: product design</sub>
+<sub>Company: Google, Spotify · Topic: product design</sub>
 
 ### How Would You Grow Gmail Ads Revenue by 20%?
 
@@ -3470,7 +3470,7 @@ To boost Gmail ads revenue by 20%, I would enhance ad personalization using Goog
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/boost-gmail-ads-revenue-strategies/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### How Would You Grow Google Pixel's Market Share?
 
@@ -3478,7 +3478,7 @@ To grow Pixel's market share, I would focus on product differentiation through u
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/boost-pixel-market-share-strategies/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### How Would You Grow YouTube's User Base?
 
@@ -3486,7 +3486,7 @@ To grow YouTube's user base, I would focus on expanding into underserved markets
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/boost-user-count-youtube-strategies/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### How Would You Help a Teammate Feel More Comfortable?
 
@@ -3494,7 +3494,7 @@ I noticed a teammate seemed uncomfortable during meetings, so I reached out priv
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-team-inclusion-support/)
 
-<sub>Asked at: Google · Topic: behavioral</sub>
+<sub>Company: Google · Topic: behavioral</sub>
 
 ### How Would You Improve a Company's Work-From-Home Policy?
 
@@ -3502,7 +3502,7 @@ I would recommend introducing flexible work hours and providing stipends for hom
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/wfh-policies-employee-productivity-satisfaction/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### How Would You Improve Google Assistant?
 
@@ -3510,7 +3510,7 @@ I would enhance Google Assistant by improving its multilingual support and accen
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-google-assistant-tips/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### How Would You Improve Google Docs? Key Metrics
 
@@ -3518,7 +3518,7 @@ I would enhance Google Docs by improving real-time collaboration features, such 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-google-docs-performance-indicators/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### How Would You Improve Google Maps?
 
@@ -3526,7 +3526,7 @@ To enhance Google Maps, I would improve offline map capabilities and introduce p
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-google-maps-product-strategy/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### How Would You Improve Google Translate With Unlimited Resources?
 
@@ -3534,7 +3534,7 @@ I would leverage advanced AI to enable Google Translate to fully understand cont
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-google-translate-2025/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### How Would You Improve Internet Access in Africa?
 
@@ -3542,7 +3542,7 @@ To enhance internet access in Africa, I would invest in scalable wireless and sa
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-internet-access-africa/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### How Would You Improve Pinterest?
 
@@ -3550,7 +3550,7 @@ I would enhance Pinterest by improving its search functionality with smarter fil
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-pinterest-user-experience/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### How Would You Improve the DMV Experience?
 
@@ -3558,7 +3558,7 @@ To enhance the DMV experience, I would implement a user-friendly digital appoint
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/dmv-experience-enhancement-steps/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### How Would You Improve Your Favorite Product?
 
@@ -3566,7 +3566,7 @@ I would enhance my favorite product, the Kindle, by adding color e-ink technolog
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-favorite-product-design/)
 
-<sub>Asked at: eBay, Google, Microsoft · Topic: product design</sub>
+<sub>Company: eBay, Google, Microsoft · Topic: product design</sub>
 
 ### How Would You Improve YouTube for Creators?
 
@@ -3574,7 +3574,7 @@ I would enhance YouTube for creators by introducing a dedicated discovery sectio
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-youtube-for-creators/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### How Would You Increase Total Watch Time on YouTube?
 
@@ -3582,7 +3582,7 @@ To increase YouTube's overall watch time, I would enhance the recommendation alg
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/increase-youtube-watch-time-strategies/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### How Would You Launch a New Drone?
 
@@ -3590,7 +3590,7 @@ To launch a new drone, I would start with in-depth market research to identify c
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/introducing-new-drone-product-strategy/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### How Would You Launch P2P Payments in a Chat App?
 
@@ -3598,7 +3598,7 @@ To launch P2P payments in a chat app, I would first assess user needs and compli
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/peer-to-peer-payments-chat-app/)
 
-<sub>Asked at: Google · Topic: analytical</sub>
+<sub>Company: Google · Topic: analytical</sub>
 
 ### How Would You Launch Scheduled Rides for Uber or Lyft?
 
@@ -3606,7 +3606,7 @@ To launch scheduled rides for Uber or Lyft, I would first define user personas a
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/scheduled-rides-feature-introduction/)
 
-<sub>Asked at: Bolt, Google · Topic: product design</sub>
+<sub>Company: Bolt, Google · Topic: product design</sub>
 
 ### How Would You Localize a Mobile App for a New Country?
 
@@ -3614,7 +3614,7 @@ I would start by analyzing market data to identify the country with the highest 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-mobile-app-localization-strategies/)
 
-<sub>Asked at: Google · Topic: behavioral</sub>
+<sub>Company: Google · Topic: behavioral</sub>
 
 ### How Would You Make Money From WhatsApp? (Meta)
 
@@ -3622,7 +3622,7 @@ I would focus on monetizing WhatsApp through business solutions like the WhatsAp
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/whatsapp-revenue-generation-strategies-1/)
 
-<sub>Asked at: Meta (Facebook), Google, WhatsApp · Topic: product design</sub>
+<sub>Company: Meta (Facebook), Google, WhatsApp · Topic: product design</sub>
 
 ### How Would You Make Pixel the Best Smartphone?
 
@@ -3630,7 +3630,7 @@ I would focus on enhancing the Pixel's camera and computational photography, as 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-pixel-smartphone-success/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### How Would You Measure Success for Google Calendar?
 
@@ -3638,7 +3638,7 @@ I would measure Google Calendar’s success using user engagement metrics such a
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/evaluate-success-google-calendar/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### How Would You Measure Success of a New VR Feature?
 
@@ -3646,7 +3646,7 @@ I would evaluate the success of a new VR feature by tracking user engagement met
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/evaluate-success-vr-feature/)
 
-<sub>Asked at: Google · Topic: analytical</sub>
+<sub>Company: Google · Topic: analytical</sub>
 
 ### How Would You Monetize a 100-Meter Teleportation Device?
 
@@ -3654,7 +3654,7 @@ I would monetize the 100-meter teleportation device through direct sales, leasin
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/teleportation-device-revenue-applications/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### How Would You Monetize a Google Messaging Service?
 
@@ -3662,7 +3662,7 @@ I would monetize a Google messaging service by combining targeted, privacy-consc
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-messaging-service-revenue-strategy/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### How Would You Monetize Google Assistant?
 
@@ -3670,7 +3670,7 @@ I would monetize Google Assistant through a combination of premium subscription 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/revenue-strategies-google-assistant/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### How Would You Open a Restaurant on a Business Campus?
 
@@ -3678,7 +3678,7 @@ I would start by researching the preferences and habits of the business campus p
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/restaurant-business-campus-strategy/)
 
-<sub>Asked at: Google · Topic: program sense</sub>
+<sub>Company: Google · Topic: program sense</sub>
 
 ### How Would You Prevent Inappropriate Content on Social Media?
 
@@ -3686,7 +3686,7 @@ I would implement automated content moderation using AI to detect and filter ina
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/stop-inappropriate-content-social-media/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### How Would You Price a Season of a Show on YouTube?
 
@@ -3694,7 +3694,7 @@ I would analyze content acquisition costs, benchmark against competitor pricing,
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/youtube-show-pricing-strategy/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### How Would You Price a Self-Driving Car?
 
@@ -3702,7 +3702,7 @@ I would use a value-based pricing approach, starting with a detailed analysis of
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/self-driving-car-pricing-strategy/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### How Would You Price Insurance for Waymo?
 
@@ -3710,7 +3710,7 @@ I would use a data-driven risk assessment model that leverages Waymo's autonomou
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/insurance-pricing-assessment-waymo/)
 
-<sub>Asked at: Google · Topic: analytical</sub>
+<sub>Company: Google · Topic: analytical</sub>
 
 ### How Would You Price the Amazon Kindle at Launch?
 
@@ -3718,7 +3718,7 @@ I would use a value-based pricing strategy for the Kindle launch, analyzing cust
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/pricing-strategy-amazon-kindle-launch/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### How Would You Price YouTube Premium?
 
@@ -3726,7 +3726,7 @@ I would price YouTube Premium by analyzing competitor offerings, understanding u
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/youtube-premium-pricing-strategy/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### How Would You Put a Newly Discovered Language Online?
 
@@ -3734,7 +3734,7 @@ I would start by collaborating with linguists to document the language’s alpha
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/publish-new-language-online/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### How Would You Rebuild WordPerfect With Today's Technology?
 
@@ -3742,7 +3742,7 @@ I would rebuild WordPerfect as a cloud-based, cross-platform word processor with
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/redesign-wordperfect-market-share/)
 
-<sub>Asked at: Google · Topic: technical</sub>
+<sub>Company: Google · Topic: technical</sub>
 
 ### How Would You Reimagine the Gas Station Experience?
 
@@ -3750,7 +3750,7 @@ I would reimagine the gas station experience by integrating a seamless mobile ap
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/reimagining-gas-station-experience/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### How Would You Reinvent the Car Wash?
 
@@ -3758,7 +3758,7 @@ I would reinvent the car wash by creating a mobile, on-demand service using auto
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/innovative-car-wash-transformation/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### How Would You Stop Cyberbullying on Reddit?
 
@@ -3766,7 +3766,7 @@ To stop cyberbullying on Reddit, I would enhance reporting and moderation tools,
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/stop-cyberbullying-reddit-product-design/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### How Would You Tackle Misleading Videos on YouTube?
 
@@ -3774,7 +3774,7 @@ I would combine advanced AI to detect deceptive videos, strengthen community rep
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/deceptive-videos-youtube-solutions/)
 
-<sub>Asked at: Google, Youtube · Topic: analytical</sub>
+<sub>Company: Google, Youtube · Topic: analytical</sub>
 
 ### How Would You Tackle the Climate Crisis With a Budget?
 
@@ -3782,7 +3782,7 @@ I would allocate the budget across renewable energy infrastructure, targeted res
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/climate-crisis-budget-approach/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### How Would You Take a Successful US Product Global?
 
@@ -3790,7 +3790,7 @@ To globalize a successful US product, I would start with deep market research to
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/globalize-us-product-strategy/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### How Would You Take Waymo to Market in Five Years?
 
@@ -3798,7 +3798,7 @@ I would launch Waymo by first targeting commercial partnerships in logistics and
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/waymo-market-launch-strategy/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### How would you utilize smartphone scent technology?
 
@@ -3806,7 +3806,7 @@ Smartphone scent technology could be used for health monitoring by detecting dis
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/smartphone-scent-technology-usage/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### How You Ran Product Design From Concept to Launch
 
@@ -3814,7 +3814,7 @@ I led the product design process from ideation to launch by coordinating cross-f
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-design-process-oversight/)
 
-<sub>Asked at: Google · Topic: execution</sub>
+<sub>Company: Google · Topic: execution</sub>
 
 ### If You Were an Object That Floats, What Would You Be?
 
@@ -3822,7 +3822,7 @@ I would choose to be a kayak because it is agile and can navigate both calm and 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-interview-floating-object-choice/)
 
-<sub>Asked at: Google · Topic: behavioral</sub>
+<sub>Company: Google · Topic: behavioral</sub>
 
 ### Improve a System Using Recommendations, NLP or Vision
 
@@ -3830,7 +3830,7 @@ I would enhance the system by integrating a hybrid recommendation engine that co
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-systems-nlp-computer-vision/)
 
-<sub>Asked at: Google · Topic: system design</sub>
+<sub>Company: Google · Topic: system design</sub>
 
 ### Improve Google's Hiring to Reduce False Negatives
 
@@ -3838,7 +3838,7 @@ I would introduce structured interviewer training to reduce bias and use data-dr
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-recruiting-strategies-minimize-false-negatives/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Improve LinkedIn for Gen Y and Gen Z
 
@@ -3846,7 +3846,7 @@ To enhance LinkedIn for Gen Y and Gen Z, introduce interactive video profiles an
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-linkedin-gen-y-gen-z/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Improve Real-Time Collaboration in Google Docs
 
@@ -3854,7 +3854,7 @@ I would add a live activity sidebar that shows who is editing which part of the 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-google-docs-collaboration/)
 
-<sub>Asked at: Google · Topic: technical</sub>
+<sub>Company: Google · Topic: technical</sub>
 
 ### Improve Smartphones for Users With Poor Data Coverage
 
@@ -3862,7 +3862,7 @@ Enhance smartphones for users with poor data coverage by optimizing apps for off
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-smartphone-experience-limited-data/)
 
-<sub>Asked at: Google · Topic: technical</sub>
+<sub>Company: Google · Topic: technical</sub>
 
 ### Improve the Music Listening Experience on YouTube
 
@@ -3870,7 +3870,7 @@ I would introduce a dedicated music mode with a simplified interface, improved p
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-music-experience-youtube/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Increase your favorite product by ten times
 
@@ -3878,7 +3878,7 @@ To 10X my favorite product, the Kindle, I would add AI-powered summarization, ad
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/increase-product-value-ten-times/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Invert a string
 
@@ -3886,7 +3886,7 @@ Reverse a string by iterating from the end to the start and building a new strin
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/invert-a-string-algorithm/)
 
-<sub>Asked at: Apple, Google · Topic: algorithms</sub>
+<sub>Company: Apple, Google · Topic: algorithms</sub>
 
 ### Investigate a 3% CTR Decline in Google Shopping Ads
 
@@ -3894,7 +3894,7 @@ I would analyze historical CTR data to determine if the decline is sudden or gra
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-shopping-ads-ctr-decline/)
 
-<sub>Asked at: Google · Topic: execution</sub>
+<sub>Company: Google · Topic: execution</sub>
 
 ### Is it advisable for Google to purchase iRobot?
 
@@ -3902,7 +3902,7 @@ Google could benefit from acquiring iRobot by leveraging its robotics expertise 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-irobot-acquisition-advisable/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### It is the year 2050. Create a teleportation device
 
@@ -3910,7 +3910,7 @@ I would design a teleportation device as a secure booth network, using biometric
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/teleportation-device-product-design/)
 
-<sub>Asked at: Meta (Facebook), Google · Topic: product design</sub>
+<sub>Company: Meta (Facebook), Google · Topic: product design</sub>
 
 ### Key Success Metrics for Google Sheets
 
@@ -3918,7 +3918,7 @@ Key metrics to assess Google Sheets' success include daily and monthly active us
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-sheets-success-metrics/)
 
-<sub>Asked at: Google · Topic: analytical</sub>
+<sub>Company: Google · Topic: analytical</sub>
 
 ### Kids' Meditation App Has 3 Stars: Improve the Rating
 
@@ -3926,7 +3926,7 @@ Analyze user reviews to pinpoint key issues, such as app crashes or poor usabili
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/meditation-app-kids-rating-improvement/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Launch a Digital Library Product as a Google PM
 
@@ -3934,7 +3934,7 @@ I would define the target audience and their needs, then collaborate with engine
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/digital-library-launch-strategy/)
 
-<sub>Asked at: Google · Topic: execution</sub>
+<sub>Company: Google · Topic: execution</sub>
 
 ### Launch a Product Recommendation Carousel on Amazon
 
@@ -3942,7 +3942,7 @@ Start by researching user needs and analyzing data to define goals for the produ
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-recommendation-carousel-strategy/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### Launch Google Maps in Argentina or Brazil?
 
@@ -3950,7 +3950,7 @@ I would compare Argentina and Brazil based on market size, user needs, competiti
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-maps-launch-argentina-brazil/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### Leading a Project With a Team You've Never Met in Person
 
@@ -3958,7 +3958,7 @@ I would set up clear communication channels with regular check-ins, use collabor
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/remote-team-collaboration-strategies/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### Leisure Travel PM: Improve the Travel Experience
 
@@ -3966,7 +3966,7 @@ I would enhance the leisure travel user experience by personalizing recommendati
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/project-manager-leisure-travel-strategies/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### LinkedIn: 64% of Messages Get No Reply. What Do You Do?
 
@@ -3974,7 +3974,7 @@ I would analyze the reasons behind the 64% unanswered messages on LinkedIn by co
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-outbound-messages-strategy/)
 
-<sub>Asked at: Google · Topic: execution</sub>
+<sub>Company: Google · Topic: execution</sub>
 
 ### Linux Debugging Interview Questions
 
@@ -3982,7 +3982,7 @@ For Linux debugging, I use tools like gdb for application crashes, strace for tr
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/linux-debugging-interview-questions/)
 
-<sub>Asked at: Google · Topic: technical</sub>
+<sub>Company: Google · Topic: technical</sub>
 
 ### Lyft PM: Design a Dashboard to Monitor the App
 
@@ -3990,7 +3990,7 @@ I would design a dashboard that tracks key metrics like daily active users, trip
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/lyft-product-manager-performance-dashboard/)
 
-<sub>Asked at: Google, Lyft · Topic: analytical</sub>
+<sub>Company: Google, Lyft · Topic: analytical</sub>
 
 ### Make Google Micro-Kitchens More Inclusive and Accessible
 
@@ -3998,7 +3998,7 @@ Redesign Google micro-kitchens with adjustable-height counters, wider aisles, an
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-inclusivity-google-micro-kitchens/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Make X the Best in the World in Three Years
 
@@ -4006,7 +4006,7 @@ I would start by thoroughly assessing X’s current position, define what 'best 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/best-strategy-establish-x/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### Manage a Project With Many Stakeholders and a Vague Goal
 
@@ -4014,7 +4014,7 @@ I start by meeting each stakeholder individually to understand their priorities 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/managing-project-stakeholders-ambiguity/)
 
-<sub>Asked at: Google · Topic: behavioral</sub>
+<sub>Company: Google · Topic: behavioral</sub>
 
 ### Market size of Google in Southeast Asia
 
@@ -4022,7 +4022,7 @@ Google holds a dominant position in Southeast Asia, driven by its search engine,
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/market-size-google-southeast-asia/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### Merge Numbers and Their Squares in Sorted Order
 
@@ -4030,7 +4030,7 @@ Combine the list of natural numbers and their squares, then sort the merged list
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/efficiently-organize-natural-numbers-squares/)
 
-<sub>Asked at: Google · Topic: algorithms</sub>
+<sub>Company: Google · Topic: algorithms</sub>
 
 ### Metrics for a "Tinder for Musicians" Startup
 
@@ -4038,7 +4038,7 @@ To measure the success of a Tinder for Musicians platform, I would focus on user
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-metrics-success-music-platform/)
 
-<sub>Asked at: Google · Topic: analytical</sub>
+<sub>Company: Google · Topic: analytical</sub>
 
 ### Metrics for COVID-Related Google Searches
 
@@ -4046,7 +4046,7 @@ Key metrics for COVID-related Google searches include search volume to gauge pub
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-covid-search-metrics/)
 
-<sub>Asked at: Google · Topic: analytical</sub>
+<sub>Company: Google · Topic: analytical</sub>
 
 ### Mobile Game Lost 10% of Users Overnight: What Do You Do?
 
@@ -4054,7 +4054,7 @@ First, I would analyze user data to identify the root cause of the 10% drop, che
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-user-base-drop/)
 
-<sub>Asked at: Google · Topic: execution</sub>
+<sub>Company: Google · Topic: execution</sub>
 
 ### Modification Distance
 
@@ -4062,7 +4062,7 @@ Edit distance is the minimum number of insertions, deletions, or substitutions n
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/modification-distance-interview-question/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### Multiply Two Numbers Represented as Arrays
 
@@ -4070,7 +4070,7 @@ The best approach is to convert each array into its integer value, multiply the 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/array-product-of-integers/)
 
-<sub>Asked at: Google · Topic: technical</sub>
+<sub>Company: Google · Topic: technical</sub>
 
 ### Museum Startup Founder: Design a Product for Visitors
 
@@ -4078,7 +4078,7 @@ I would start by researching museum visitor needs and pain points, then design a
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/startup-product-design-museum-visitors/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Nest PM: Design a Product for Millennials
 
@@ -4086,7 +4086,7 @@ To engage millennials, I would design a smart, eco-friendly home device that int
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/millennial-product-design-strategies/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Netflix PM: How Would You Increase TV Viewing Time?
 
@@ -4094,7 +4094,7 @@ I would improve the content discovery experience on TV by enhancing personalized
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-netflix-viewing-strategies/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Netflix: 1M Paying Subscribers Aren't Watching. What Now?
 
@@ -4102,7 +4102,7 @@ First, analyze user data to identify patterns among inactive subscribers, such a
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/investigating-netflix-user-engagement/)
 
-<sub>Asked at: Google · Topic: analytical</sub>
+<sub>Company: Google · Topic: analytical</sub>
 
 ### Office 365 vs Exchange Online: What's the Difference?
 
@@ -4110,7 +4110,7 @@ Office 365 is a comprehensive suite of Microsoft productivity tools, including W
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/office-365-vs-exchange-online/)
 
-<sub>Asked at: Google · Topic: technical</sub>
+<sub>Company: Google · Topic: technical</sub>
 
 ### Organize a binary array in linear time
 
@@ -4118,7 +4118,7 @@ To sort a binary array in linear time, use the counting method or the two-pointe
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/organize-binary-array-linear-time/)
 
-<sub>Asked at: Apple, Google · Topic: algorithms</sub>
+<sub>Company: Apple, Google · Topic: algorithms</sub>
 
 ### Pick a Favorite Product and 10x Its Impact
 
@@ -4126,7 +4126,7 @@ My top three favorite products are the iPhone, Kindle, and Google Maps. I would 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/top-three-favorite-products-strategy/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Pick a Mobile App and Increase Engagement 100x
 
@@ -4134,7 +4134,7 @@ To increase mobile app engagement by 100x, I would redesign the UI/UX for simpli
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/mobile-app-user-engagement-strategies/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### Pick a Modern Problem and Design a Solution
 
@@ -4142,7 +4142,7 @@ To address the modern problem of food waste, I would design a smart kitchen syst
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/contemporary-issue-solution-product-design/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Pick a Product: Its Goals and Your Monthly Business Review
 
@@ -4150,7 +4150,7 @@ I would choose YouTube, which aims to provide a platform for users to share and 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-selection-business-review/)
 
-<sub>Asked at: Google · Topic: execution</sub>
+<sub>Company: Google · Topic: execution</sub>
 
 ### Pitch a New Database Product to a Database-Focused VC
 
@@ -4158,7 +4158,7 @@ I would focus on clearly articulating the unique technical differentiators of th
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/database-product-presentation-venture-capital/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### Pitch Leadership on a Smartwatch for Seniors
 
@@ -4166,7 +4166,7 @@ Developing a smartwatch for seniors addresses a rapidly growing market with uniq
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/persuading-leadership-senior-wristwatch/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### Please share some information about yourself
 
@@ -4174,7 +4174,7 @@ I am a software engineer with five years of experience building scalable web app
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-interview-self-introduction/)
 
-<sub>Asked at: Apple, Capital One, DoorDash, Meta (Facebook), Google, LinkedIn, Microsoft, Salesforce, Service Now, Uber, Visa · Topic: behavioral</sub>
+<sub>Company: Apple, Capital One, DoorDash, Meta (Facebook), Google, LinkedIn, Microsoft, Salesforce, Service Now, Uber, Visa · Topic: behavioral</sub>
 
 ### Product-Market Fit for a Mentor–Mentee Platform
 
@@ -4182,7 +4182,7 @@ To determine product-market fit for a mentor–mentee platform, I would conduct 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/market-product-fit-mentorship-mvp/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Project 25% Done With 75% of Resources Used: What Next?
 
@@ -4190,15 +4190,15 @@ I would immediately analyze why 75% of resources have been used for only 25% com
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/project-management-resource-allocation/)
 
-<sub>Asked at: Google · Topic: program sense</sub>
+<sub>Company: Google · Topic: program sense</sub>
 
 ### Provide an in-depth explanation of a login endpoint
 
-A login endpoint is typically a RESTful POST endpoint that accepts user credentials, verifies them against securely hashed passwords, and returns a session token like JWT upon success. Security measures include HTTPS, password hashing, and rate limiting. Proper error handling returns 401 or 403 status codes for failed attempts without revealing sensitive details.
+A login endpoint receives a user name and password over HTTPS, usually with POST. It checks the password against a slow, salted hash and starts a session, for example with a secure cookie. Wrong name and wrong password must give the same answer, 401. Limits on failed attempts stop guessing, and a second factor stops stolen passwords.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/login-endpoint-explanation/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### Pull USDA Data Into Google Nutrition: Design the Algorithm
 
@@ -4206,7 +4206,7 @@ I would design an algorithm that fetches nutrition data from the USDA API, parse
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/usda-data-retrieval-algorithm/)
 
-<sub>Asked at: Google · Topic: technical</sub>
+<sub>Company: Google · Topic: technical</sub>
 
 ### Reduce Bandwidth Usage in a Video Streaming App
 
@@ -4214,7 +4214,7 @@ To decrease bandwidth usage in a video streaming app, I would implement adaptive
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/decrease-bandwidth-video-streaming/)
 
-<sub>Asked at: Google · Topic: technical</sub>
+<sub>Company: Google · Topic: technical</sub>
 
 ### Reduce Instagram Guilt While Growing Revenue
 
@@ -4222,7 +4222,7 @@ I would introduce features that promote mindful usage, such as personalized time
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-instagram-user-guilt/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### Reduce Time to Fix Security Vulnerabilities
 
@@ -4230,7 +4230,7 @@ I would implement security automation in CI/CD pipelines to detect vulnerabiliti
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/strategies-decrease-security-vulnerabilities/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### Release and Branching Approach
 
@@ -4238,7 +4238,7 @@ A strong release and branching approach, like Git Flow or GitHub Flow, ensures c
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/release-branching-approach/)
 
-<sub>Asked at: Google, Toptal · Topic: technical</sub>
+<sub>Company: Google, Toptal · Topic: technical</sub>
 
 ### Revamp the bicycles used on Google's campus
 
@@ -4246,7 +4246,7 @@ I would revamp Google's campus bikes by introducing adjustable, ergonomic design
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/revamp-google-campus-bicycles/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Revamp the in-flight experience
 
@@ -4254,15 +4254,15 @@ I would revamp the in-flight experience by focusing on seamless digital check-in
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/revamp-inflight-experience-design/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Reverse a linked list
 
-Reverse a singly linked list by iteratively updating each node's next pointer to point to its previous node. Use three pointers: previous, current, and next, and traverse the list in O(n) time and O(1) space. Alternatively, use recursion to reverse the pointers as you unwind the call stack.
+Walk through the list once with two pointers. For every node, remember its next node, point the node back to the previous one, and move both pointers forward. When the current pointer reaches the end, the previous pointer is the new head. This takes O(n) time and O(1) extra memory.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/reverse-linked-list-algorithm/)
 
-<sub>Asked at: Meta (Facebook), Google · Topic: algorithms</sub>
+<sub>Company: Meta (Facebook), Google · Topic: algorithms</sub>
 
 ### Run an ML Model on the Server or on the Client?
 
@@ -4270,7 +4270,7 @@ For an application serving millions of users, I would deploy the ML model on the
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/ml-model-server-client-implementation/)
 
-<sub>Asked at: Google · Topic: technical</sub>
+<sub>Company: Google · Topic: technical</sub>
 
 ### Select your preferred product and enhance it
 
@@ -4278,7 +4278,7 @@ I would enhance Google Calendar by adding an AI-powered scheduling assistant tha
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/preferred-product-enhancement-techniques/)
 
-<sub>Asked at: Google, LinkedIn, Stripe, TikTok · Topic: product design</sub>
+<sub>Company: Google, LinkedIn, Stripe, TikTok · Topic: product design</sub>
 
 ### Self-Driving Vehicles PM: Pick the Next Market Segment
 
@@ -4286,7 +4286,7 @@ I would analyze global market trends, customer needs, and regulatory environment
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/project-manager-autonomous-vehicles-market-segment/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### Serialize and Deserialize a List of Strings
 
@@ -4294,7 +4294,7 @@ A robust solution is to use the JSON format for serialization and deserializatio
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/string-list-serialization-functions/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### Share an experience when you demonstrated creativity
 
@@ -4302,7 +4302,7 @@ In a previous role, I introduced a new approach to streamline our workflow by au
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/demonstrating-creativity-in-interviews/)
 
-<sub>Asked at: Amazon, Google</sub>
+<sub>Company: Amazon, Google</sub>
 
 ### Share an experience when you earned someone's trust
 
@@ -4310,7 +4310,7 @@ When I joined a new team, a colleague was hesitant to share project details due 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/earned-trust-experience-interview/)
 
-<sub>Asked at: Google, Microsoft · Topic: behavioral</sub>
+<sub>Company: Google, Microsoft · Topic: behavioral</sub>
 
 ### Share an experience when you made a mistake
 
@@ -4318,7 +4318,7 @@ I once underestimated the time needed for a code migration, which led to project
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-interview-mistake-experience/)
 
-<sub>Asked at: Amazon, Google · Topic: behavioral</sub>
+<sub>Company: Amazon, Google · Topic: behavioral</sub>
 
 ### Should a Car Maker Add Generative AI to Its Products?
 
@@ -4326,7 +4326,7 @@ Generative AI and LLMs can provide value to an automotive manufacturer by improv
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/generative-ai-automotive-product-design/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Should Amazon Add Free Gift Wrapping to Prime?
 
@@ -4334,7 +4334,7 @@ I would analyze the cost of free gift wrapping versus the potential benefits, su
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/analytical-prime-gift-wrapping-costs/)
 
-<sub>Asked at: Amazon, Google · Topic: analytical</sub>
+<sub>Company: Amazon, Google · Topic: analytical</sub>
 
 ### Should Apple Enter the Modular Phone Market?
 
@@ -4342,7 +4342,7 @@ Apple should be cautious about entering the modular phone market, as it could co
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/apple-modular-phone-market-strategy/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### Should Apple Make the iPhone a Subscription?
 
@@ -4350,7 +4350,7 @@ Apple should cautiously explore a subscription-based iPhone model by piloting it
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/apple-iphone-subscription-model/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### Should Facebook merge its messaging applications?
 
@@ -4358,7 +4358,7 @@ Merging Facebook's messaging applications could streamline user experience and r
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-messaging-apps-merge/)
 
-<sub>Asked at: Meta (Facebook), Google · Topic: product strategy</sub>
+<sub>Company: Meta (Facebook), Google · Topic: product strategy</sub>
 
 ### Should Google Add "Ad Quality" to YouTube Videos?
 
@@ -4366,7 +4366,7 @@ Yes, Google should integrate Ad Quality into YouTube videos to improve user expe
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-ad-quality-youtube-integration/)
 
-<sub>Asked at: Google · Topic: analytical</sub>
+<sub>Company: Google · Topic: analytical</sub>
 
 ### Should Google Build a Hotel Product on Google Assistant?
 
@@ -4374,7 +4374,7 @@ Google should explore a hotel-focused product with Google Assistant, as it could
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-assistant-hotel-product-strategy/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### Should Google Build Self-Driving Rides for Kids Under 16?
 
@@ -4382,7 +4382,7 @@ I would not recommend Google launch a self-driving ride service for kids under 1
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-uber-app-self-driving-cars/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### Should Google Build Wi-Fi Quality Ratings for Places?
 
@@ -4390,15 +4390,15 @@ Google should consider building Wi-Fi quality ratings if user research shows str
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/wi-fi-quality-assessment-feature/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### Should Google Charge for Gmail?
 
-Charging for Gmail could alienate many users and drive them to free competitors, reducing Google's user base and ad revenue. While it might create a new revenue stream, the risks likely outweigh the benefits. Maintaining a free service supports Google's broader ecosystem and advertising model. A paid tier for premium features is a better approach.
+No. Google should keep Gmail free and charge for extras. For many people a mailbox is the reason to have a Google account, and that account is also used in Search, YouTube and Maps. A fee would send users to free rivals and bring in little. The paid version already exists: more storage and business addresses.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-gmail-user-charges/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### Should Google create a competitor to Airbnb?
 
@@ -4406,7 +4406,7 @@ Google should carefully consider entering the home-sharing market, leveraging it
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-competitor-to-airbnb/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### Should Google develop a gaming feature for Google Home?
 
@@ -4414,7 +4414,7 @@ Google should consider developing a gaming feature for Google Home, starting wit
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-home-gaming-feature/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### Should Google develop a rival to Slack?
 
@@ -4422,7 +4422,7 @@ Google should focus on enhancing Google Chat and its integration with Workspace 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-rival-slack-product-strategy/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### Should Google enter the alarm clock market?
 
@@ -4430,7 +4430,7 @@ Google should consider entering the alarm clock market only if it can leverage i
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-alarm-clock-market-entry/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### Should Google Enter the Metaverse?
 
@@ -4438,7 +4438,7 @@ Yes, Google should enter the Metaverse by leveraging its strengths in AI, cloud 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-metaverse-product-strategy/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### Should Google enter the ridesharing industry?
 
@@ -4446,15 +4446,15 @@ Google should carefully consider entering the ridesharing industry, leveraging i
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-ridesharing-industry-strategy/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### Should Google establish a new GCP region in Portugal?
 
-Google should consider establishing a new GCP region in Portugal if market analysis shows strong demand, limited latency from existing regions, and a growing local tech ecosystem. Evaluating regulatory requirements, competitive presence, and infrastructure costs will be key to making a strategic decision.
+Not yet. Google already has a cloud region in Madrid, about 500 kilometers from Lisbon, so speed is no reason to build. A region in Portugal makes sense once a law or large customers require data to stay in the country. Until then, I would serve Portugal from Madrid and offer Google hardware in local data centers.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-gcp-region-portugal/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### Should Google Keep Both Chrome OS and Android?
 
@@ -4462,7 +4462,7 @@ Google should continue supporting both Chrome OS and Android OS because they tar
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-chrome-os-android-os-support/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### Should Google Keep Investing in Pixel Phones?
 
@@ -4470,7 +4470,7 @@ Google should continue investing in the Pixel smartphone line, but with a focus 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-pixel-smartphone-investment-strategy/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### Should Google Put Google Home in Hotel Rooms?
 
@@ -4478,7 +4478,7 @@ Google should consider distributing Google Home devices in hotel rooms as a way 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-home-hotel-guest-strategy/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### Should Google Sell Furniture Online?
 
@@ -4486,7 +4486,7 @@ Google should not directly sell furniture online, as it would divert focus from 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-furniture-online-market/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### Should Google Show Ads in Google Flights?
 
@@ -4494,7 +4494,7 @@ Google should only implement ads in Google Flights if they are highly relevant a
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-flights-advertisements-evaluation/)
 
-<sub>Asked at: Google · Topic: analytical</sub>
+<sub>Company: Google · Topic: analytical</sub>
 
 ### Should Samsung Enter the Game Console Market?
 
@@ -4502,7 +4502,7 @@ Samsung should carefully evaluate entering the gaming console market due to stro
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/samsung-gaming-console-strategy/)
 
-<sub>Asked at: Google, Samsung · Topic: product strategy</sub>
+<sub>Company: Google, Samsung · Topic: product strategy</sub>
 
 ### Should Tesla Autopilot Become a Subscription?
 
@@ -4510,7 +4510,7 @@ I would consider transitioning Tesla's autopilot to a subscription model, as it 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/tesla-autopilot-subscription-model/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### Should Waymo Show Ads on Its Self-Driving Cars?
 
@@ -4518,7 +4518,7 @@ I would weigh potential ad revenue against impacts on customer experience, brand
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-strategy-waymo-ad-display/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### Size the Market for a Smell-Detection Company
 
@@ -4526,7 +4526,7 @@ I would estimate the market potential by analyzing industries where odor detecti
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/market-potential-odor-detection/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### software development ability
 
@@ -4534,7 +4534,7 @@ I am proficient in C++, Python, and JavaScript, having used them to develop auto
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/software-development-skills/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### Spotify PM: How Would You 5x Revenue in Five Years?
 
@@ -4542,7 +4542,7 @@ To 5x Spotify's revenue in five years, I would expand into new global markets, i
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-revenue-boost-strategies/)
 
-<sub>Asked at: DoorDash, Google · Topic: product strategy</sub>
+<sub>Company: DoorDash, Google · Topic: product strategy</sub>
 
 ### Spotify PM: Should You Launch a New Recommendation Algorithm?
 
@@ -4550,7 +4550,7 @@ To determine whether to launch a new song recommendation algorithm at Spotify, I
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-song-recommendation-criteria/)
 
-<sub>Asked at: Google · Topic: analytical</sub>
+<sub>Company: Google · Topic: analytical</sub>
 
 ### Spotify PM: Which Metrics Would You Prioritize?
 
@@ -4558,7 +4558,7 @@ I would prioritize metrics such as daily and monthly active users, user retentio
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-metrics-spotify/)
 
-<sub>Asked at: Google, Spotify · Topic: analytical</sub>
+<sub>Company: Google, Spotify · Topic: analytical</sub>
 
 ### Spread Information Through a Large N-ary Tree
 
@@ -4566,7 +4566,7 @@ The minimum number of iterations required to spread information through a large 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/n-ary-tree-information-dissemination/)
 
-<sub>Asked at: Google · Topic: algorithms</sub>
+<sub>Company: Google · Topic: algorithms</sub>
 
 ### Start a cookie business
 
@@ -4574,7 +4574,7 @@ To start a cookie business, I would identify a target market, develop a unique p
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/start-cookie-business-strategy/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### Storage for a Google Contact Lens That Records HD Video
 
@@ -4582,7 +4582,7 @@ Assuming the contact lens records 1080p HD video at 200 MB per minute and a user
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-contact-lens-storage-estimation/)
 
-<sub>Asked at: Google · Topic: estimation</sub>
+<sub>Company: Google · Topic: estimation</sub>
 
 ### Strengths and Challenges of Google Play
 
@@ -4590,7 +4590,7 @@ Google Play's strengths include its vast app selection, global reach, and seamle
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-play-advantages-difficulties/)
 
-<sub>Asked at: Google, Mixpanel</sub>
+<sub>Company: Google, Mixpanel</sub>
 
 ### System architecture: timer
 
@@ -4598,15 +4598,15 @@ I would design a timer system with a scalable backend, using a distributed datab
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/system-architecture-timer-design/)
 
-<sub>Asked at: Google · Topic: system design</sub>
+<sub>Company: Google · Topic: system design</sub>
 
 ### System Design: A Peer-to-Peer Mobile Chess App
 
-I would use a peer-to-peer architecture with WebRTC for real-time communication between devices, Flutter for the mobile front end, and local storage like SQLite for game state persistence. Game logic would run on each device, ensuring moves are validated and synchronized. The system must handle reconnection and game recovery gracefully.
+Let the two phones talk directly over a WebRTC data channel. You still need a small server to introduce them, and a relay for networks that block direct connections. Both phones check every move and keep the same numbered log. Without a neutral referee, disputes about time and cheating stay unsolved.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/mobile-app-peer-to-peer-chess/)
 
-<sub>Asked at: Google · Topic: technical</sub>
+<sub>Company: Google · Topic: technical</sub>
 
 ### System Design: Sentence Completion Suggestions
 
@@ -4614,7 +4614,7 @@ I would design a sentence completion suggestion system using deep learning langu
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/system-design-sentence-completion/)
 
-<sub>Asked at: Google · Topic: system design</sub>
+<sub>Company: Google · Topic: system design</sub>
 
 ### Tell Me About a Complex Program You Managed
 
@@ -4622,7 +4622,7 @@ I led the development of a distributed data processing system that integrated mu
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/complex-program-management-approach/)
 
-<sub>Asked at: Google · Topic: program sense</sub>
+<sub>Company: Google · Topic: program sense</sub>
 
 ### Tell Me About a Conflict With Your Manager (Amazon)
 
@@ -4630,7 +4630,7 @@ I once disagreed with my manager about the timeline for a product launch. I gath
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-conflict-with-manager/)
 
-<sub>Asked at: Amazon, Google, Uber, Gameberry Labs · Topic: behavioral</sub>
+<sub>Company: Amazon, Google, Uber, Gameberry Labs · Topic: behavioral</sub>
 
 ### Tell Me About a Data-Heavy Project You Worked On
 
@@ -4638,7 +4638,7 @@ I led a team project analyzing millions of user interactions to optimize product
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/data-heavy-project-experience/)
 
-<sub>Asked at: Google · Topic: behavioral</sub>
+<sub>Company: Google · Topic: behavioral</sub>
 
 ### Tell Me About a Hard Roadmap Tradeoff You Made
 
@@ -4646,7 +4646,7 @@ I led a project where we had to choose between launching a new feature or fixing
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/trade-off-decision-roadmap/)
 
-<sub>Asked at: DocuSign, Google · Topic: behavioral</sub>
+<sub>Company: DocuSign, Google · Topic: behavioral</sub>
 
 ### Tell Me About a Machine Learning Project (Capital One)
 
@@ -4654,7 +4654,7 @@ I developed a machine learning model to predict customer churn, using Random For
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/machine-learning-project-experience/)
 
-<sub>Asked at: Capital One, Google, Netflix, Pinterest · Topic: machine learning</sub>
+<sub>Company: Capital One, Google, Netflix, Pinterest · Topic: machine learning</sub>
 
 ### Tell Me About a Project That Lacked Key Information
 
@@ -4662,7 +4662,7 @@ In a project where key requirements were missing, I proactively identified the g
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/project-management-essential-information/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### Tell Me About a Time You Couldn't Launch on Schedule
 
@@ -4670,7 +4670,7 @@ In a previous role, I had to delay a product launch due to critical bugs discove
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-launch-delay-experience/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### Tell Me About a Time You Designed for Accessibility
 
@@ -4678,7 +4678,7 @@ I redesigned a web dashboard to meet WCAG 2.1 standards by improving color contr
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/accessibility-in-product-design/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Tell Me About a Time You Handled a Conflict (DoorDash)
 
@@ -4686,7 +4686,7 @@ I once disagreed with a teammate about how to prioritize tasks for a product lau
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-conflict-resolution-experience/)
 
-<sub>Asked at: DoorDash, Google, Microsoft, Stripe · Topic: behavioral</sub>
+<sub>Company: DoorDash, Google, Microsoft, Stripe · Topic: behavioral</sub>
 
 ### Tell Me About a Time You Influenced a Product Roadmap
 
@@ -4694,7 +4694,7 @@ I influenced a product roadmap by identifying an underserved customer segment th
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/impacting-product-roadmap-experience/)
 
-<sub>Asked at: Google, T-Mobile</sub>
+<sub>Company: Google, T-Mobile</sub>
 
 ### Tell Me About a Time You Launched a Product
 
@@ -4702,7 +4702,7 @@ I led the launch of a new SaaS tool by identifying our target users, collaborati
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/introducing-product-to-market-experience/)
 
-<sub>Asked at: Amazon, Capital One, DoorDash, Google, Shopify · Topic: behavioral</sub>
+<sub>Company: Amazon, Capital One, DoorDash, Google, Shopify · Topic: behavioral</sub>
 
 ### Tell Me About a Time You Missed a Deadline (Google)
 
@@ -4710,7 +4710,7 @@ In a previous role, I missed a project deadline due to unforeseen data delays fr
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-deadline-miss-experience/)
 
-<sub>Asked at: Google, MasterClass, Walmart Labs · Topic: behavioral</sub>
+<sub>Company: Google, MasterClass, Walmart Labs · Topic: behavioral</sub>
 
 ### Tell Me About a Time You Overcame a Challenge (Google)
 
@@ -4718,7 +4718,7 @@ When a critical team member left mid-project, I quickly reassigned tasks, stream
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-challenge-conquering-experience/)
 
-<sub>Asked at: Google · Topic: behavioral</sub>
+<sub>Company: Google · Topic: behavioral</sub>
 
 ### Tell Me About a Time You Resolved a Conflict (Google)
 
@@ -4726,15 +4726,15 @@ I once mediated a conflict between two team members who disagreed on project pri
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/conflict-resolution-experience/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### Tell Me About a Time You Showed Googleyness
 
-I noticed our team was struggling to communicate effectively on a complex project, so I initiated a new collaborative workflow using shared documents and regular check-ins. This improved transparency and engagement, leading to us finishing the project ahead of schedule and with higher quality than expected.
+Googleyness is Google's word for how you work with others. Tell a story in which you helped a colleague without being asked, changed your mind after better evidence, or acted while the goal was unclear. Say what you did, what you gave up and what the team gained. Avoid stories in which only you were right.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/googliness-behavioral-interview-example/)
 
-<sub>Asked at: Google · Topic: behavioral</sub>
+<sub>Company: Google · Topic: behavioral</sub>
 
 ### Tell Me About a Time You Taught Yourself a Skill
 
@@ -4742,7 +4742,7 @@ I needed to automate repetitive tasks at work, so I taught myself Python using o
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/self-taught-skill-experience/)
 
-<sub>Asked at: Amazon, Google, SiriusXM · Topic: behavioral</sub>
+<sub>Company: Amazon, Google, SiriusXM · Topic: behavioral</sub>
 
 ### Tell Me About a Time You Took an Idea to Launch
 
@@ -4750,7 +4750,7 @@ I noticed our onboarding process was confusing for new users, so I proposed crea
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-initiating-idea-launch/)
 
-<sub>Asked at: Google · Topic: behavioral</sub>
+<sub>Company: Google · Topic: behavioral</sub>
 
 ### Tell Me About a Time You Used Technical Judgment
 
@@ -4758,7 +4758,7 @@ While leading a backend migration project, I chose to implement a microservices 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/technical-judgment-example/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### The Most Complex Product You've Built
 
@@ -4766,7 +4766,7 @@ I developed a scalable recommendation engine for an e-commerce platform, leading
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/intricate-product-creation-experience/)
 
-<sub>Asked at: Meta (Facebook), Google · Topic: behavioral</sub>
+<sub>Company: Meta (Facebook), Google · Topic: behavioral</sub>
 
 ### The Most Complex Project You've Managed (Amazon)
 
@@ -4774,7 +4774,7 @@ The most complex project I managed was leading a cross-functional team to delive
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/project-management-intricate-details/)
 
-<sub>Asked at: Amazon, GoDaddy, Google, Twitter, Walmart Labs</sub>
+<sub>Company: Amazon, GoDaddy, Google, Twitter, Walmart Labs</sub>
 
 ### The Most Technical Project You've Managed (Google)
 
@@ -4782,7 +4782,7 @@ I managed a complex migration of our on-premise infrastructure to Google Cloud, 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/technical-project-management-experience/)
 
-<sub>Asked at: Google · Topic: behavioral</sub>
+<sub>Company: Google · Topic: behavioral</sub>
 
 ### The Most Technically Complex Project You've Worked On
 
@@ -4790,7 +4790,7 @@ I led the development of a real-time analytics platform that processed millions 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-technical-complex-projects/)
 
-<sub>Asked at: Meta (Facebook), Google · Topic: behavioral</sub>
+<sub>Company: Meta (Facebook), Google · Topic: behavioral</sub>
 
 ### Three Biggest Pain Points for Train Commuters
 
@@ -4798,7 +4798,7 @@ The three main challenges faced by train commuters are overcrowding during peak 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/train-commuters-main-challenges/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Three Favorite Apps: Pick One and Name Its Key KPI
 
@@ -4806,7 +4806,7 @@ My three favorite apps are Slack, Google Maps, and Headspace. If I were CEO of H
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/favorite-apps-ceo-kpi/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### Three Improvements for Your Favorite Product
 
@@ -4814,7 +4814,7 @@ I use Dropbox daily and would improve its file search speed, add built-in docume
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/three-improvements-preferred-product/)
 
-<sub>Asked at: Blend, Dropbox, Google · Topic: behavioral</sub>
+<sub>Company: Blend, Dropbox, Google · Topic: behavioral</sub>
 
 ### Three Products You Love and Three You Dislike
 
@@ -4822,7 +4822,7 @@ Three products I enjoy are the iPhone for its intuitive design, Spotify for its 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/three-favorite-and-least-favorite-products/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Three Products You Started Using Recently: Monitor One
 
@@ -4830,7 +4830,7 @@ In the past three months, I started using Notion, Google Meet, and the Apple Wat
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/monitoring-user-engagement-products/)
 
-<sub>Asked at: Google · Topic: analytical</sub>
+<sub>Company: Google · Topic: analytical</sub>
 
 ### Three Technology Trends That Will Shape the Next Decade
 
@@ -4838,7 +4838,7 @@ The three leading technology trends set to transform industries over the next de
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/technology-trends-transform-industries/)
 
-<sub>Asked at: Amazon, Google · Topic: technical</sub>
+<sub>Company: Amazon, Google · Topic: technical</sub>
 
 ### Tilt Brush PM: How Do You Prioritize Features?
 
@@ -4846,7 +4846,7 @@ I prioritize Tilt Brush features by combining user feedback, business goals, and
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-tiltbrush-prioritization/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### Train and Deploy a License Plate Detection Model
 
@@ -4854,7 +4854,7 @@ I would collect and label a diverse dataset of license plate images, train a con
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/machine-learning-license-plate-detection/)
 
-<sub>Asked at: Google · Topic: technical</sub>
+<sub>Company: Google · Topic: technical</sub>
 
 ### Transform the airport experience
 
@@ -4862,7 +4862,7 @@ To transform the airport experience, I would focus on streamlining check-in and 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/transforming-airport-experience/)
 
-<sub>Asked at: Meta (Facebook), Google, Uber · Topic: product design</sub>
+<sub>Company: Meta (Facebook), Google, Uber · Topic: product design</sub>
 
 ### triple the revenue of Google Photos
 
@@ -4870,7 +4870,7 @@ To triple Google Photos' revenue, introduce premium AI-powered editing and organ
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/triple-revenue-google-photos-strategy/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### Troubleshoot a Slow Build or CI System
 
@@ -4878,7 +4878,7 @@ To troubleshoot a slow build or CI system, first analyze logs and recent changes
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/troubleshoot-ci-build-processes/)
 
-<sub>Asked at: Google · Topic: technical</sub>
+<sub>Company: Google · Topic: technical</sub>
 
 ### Two Features You'd Add to a Car Garage
 
@@ -4886,7 +4886,7 @@ I would add a smart vehicle monitoring system that automatically checks for main
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/car-garage-additional-features/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Unlimited Resources at Google: What Would You Build?
 
@@ -4894,7 +4894,7 @@ I would build a global, free internet access network using advanced satellites a
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-product-strategy-innovation/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### Valid Parentheses: Check Brackets in a String
 
@@ -4902,7 +4902,7 @@ Use a stack to check valid parentheses: push opening brackets, pop for closing o
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/verify-parentheses-arrangement-string/)
 
-<sub>Asked at: Google · Topic: algorithms</sub>
+<sub>Company: Google · Topic: algorithms</sub>
 
 ### Web Design vs Mobile Design: What's the Difference?
 
@@ -4910,7 +4910,7 @@ Web design emphasizes adaptability to various screen sizes, keyboard and mouse n
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/web-design-vs-mobile-design/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### What achievements in your career are you most proud of?
 
@@ -4918,7 +4918,7 @@ I am most proud of leading a cross-functional team to deliver a new analytics da
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/career-achievements-proud-of/)
 
-<sub>Asked at: Google, Mixpanel, Peloton, Twilio · Topic: behavioral</sub>
+<sub>Company: Google, Mixpanel, Peloton, Twilio · Topic: behavioral</sub>
 
 ### What approach would you take to create TinyURL?
 
@@ -4926,15 +4926,15 @@ To create TinyURL, I would use base62 encoding to generate a unique short key fo
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/system-design-tinyurl-approach/)
 
-<sub>Asked at: Google, Plaid · Topic: system design</sub>
+<sub>Company: Google, Plaid · Topic: system design</sub>
 
 ### What approach would you take to design an elevator?
 
-I would start by clarifying user needs and building requirements, then define key specifications like capacity, speed, and safety features. I’d design for accessibility, energy efficiency, and intuitive controls. I’d iterate on the layout and user interface, ensuring compliance with safety and accessibility standards.
+I would start with the building and its busiest five minutes, not with the cabin. The number of people decides how many cars are needed and how big they are. Then I would design the ride for everyone, including people in wheelchairs, choose the rule for the next floor, and plan for a power outage and a fire.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/elevator-design-approach/)
 
-<sub>Asked at: Google, Microsoft · Topic: product design</sub>
+<sub>Company: Google, Microsoft · Topic: product design</sub>
 
 ### What are your strengths and weaknesses?
 
@@ -4942,7 +4942,7 @@ One of my strengths is problem-solving; I quickly analyze issues and find effect
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/strengths-weaknesses-interview-questions/)
 
-<sub>Asked at: Meta (Facebook), Google, Mixpanel, Match Group · Topic: behavioral</sub>
+<sub>Company: Meta (Facebook), Google, Mixpanel, Match Group · Topic: behavioral</sub>
 
 ### What Are Your Two Favorite Interview Questions to Ask?
 
@@ -4950,7 +4950,7 @@ I like to ask candidates to describe a time they solved a difficult problem at w
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/top-interview-questions-candidates/)
 
-<sub>Asked at: Google · Topic: behavioral</sub>
+<sub>Company: Google · Topic: behavioral</sub>
 
 ### What changes would you make to enhance Day One?
 
@@ -4958,7 +4958,7 @@ To enhance Day One, I would implement a structured onboarding plan that prioriti
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/day-one-enhancement-strategies/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### What changes would you make to enhance Facebook's feed?
 
@@ -4966,7 +4966,7 @@ I would introduce a customizable feed that lets users prioritize content from fr
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-feed-enhancements-interview/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### What changes would you make to enhance Gmail?
 
@@ -4974,7 +4974,7 @@ I would enhance Gmail by improving its search functionality with a more intuitiv
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-gmail-product-design/)
 
-<sub>Asked at: Google, Monday · Topic: product design</sub>
+<sub>Company: Google, Monday · Topic: product design</sub>
 
 ### What changes would you make to enhance Google Maps?
 
@@ -4982,7 +4982,7 @@ I would enhance Google Maps by integrating more accurate real-time incident repo
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-maps-product-design-enhancements/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### What changes would you make to enhance Google News?
 
@@ -4990,7 +4990,7 @@ To enhance Google News, I would implement more granular personalization, allowin
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-google-news-product-design/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### What changes would you make to enhance Uber?
 
@@ -4998,7 +4998,7 @@ I would enhance Uber by introducing a loyalty rewards program to increase rider 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-uber-product-design/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### What changes would you make to enhance YouTube?
 
@@ -5006,7 +5006,7 @@ I would enhance YouTube by improving content discovery with smarter, context-awa
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-youtube-product-design/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### What Could Google Build for People Who Go to Bars?
 
@@ -5014,7 +5014,7 @@ Google could build an AR-powered app that lets users preview bar atmospheres, se
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-product-design-bar-visitors/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### What could you create using the global traffic data?
 
@@ -5022,7 +5022,7 @@ Using global traffic data, I could design a real-time traffic prediction and rou
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-design-global-traffic-data/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### What Could You Make With Plastic Straws?
 
@@ -5030,7 +5030,7 @@ With plastic straws, I could design modular building kits for educational toys o
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-design-plastic-straws-ideas/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### What do creators feel is lacking on YouTube?
 
@@ -5038,7 +5038,7 @@ Creators often feel YouTube lacks diverse monetization options and more direct s
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/creators-feedback-youtube-product-strategy/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### What Do You Like and Dislike About Product Management?
 
@@ -5046,7 +5046,7 @@ I enjoy shaping a product’s vision and collaborating with diverse teams to sol
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-management-enjoy-unappealing-aspects/)
 
-<sub>Asked at: Google · Topic: behavioral</sub>
+<sub>Company: Google · Topic: behavioral</sub>
 
 ### What does the future hold for microwaves?
 
@@ -5054,7 +5054,7 @@ The future of microwaves will involve smarter connectivity, AI-driven cooking cu
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/future-of-microwaves-product-strategy/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### What Does Your Day Look Like as a TPM?
 
@@ -5062,7 +5062,7 @@ I start my day by reviewing project statuses and addressing urgent issues, then 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/tpm-daily-responsibilities-interview/)
 
-<sub>Asked at: Google · Topic: behavioral</sub>
+<sub>Company: Google · Topic: behavioral</sub>
 
 ### What Drove Amazon Prime's Growth in 2008–2009?
 
@@ -5070,7 +5070,7 @@ Amazon Prime's growth in 2008–2009 was driven by its compelling value proposit
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/amazon-prime-subscriber-growth-factors/)
 
-<sub>Asked at: Amazon, Google · Topic: product strategy</sub>
+<sub>Company: Amazon, Google · Topic: product strategy</sub>
 
 ### What enhancements would you make to Google Translate?
 
@@ -5078,7 +5078,7 @@ I would enhance Google Translate by improving its contextual understanding using
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-translate-enhancements-interview/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### What enhancements would you suggest for AirPods Pro?
 
@@ -5086,7 +5086,7 @@ I would enhance AirPods Pro by improving battery life through more efficient com
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/airpods-pro-design-enhancements/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### What factors contribute to an outstanding product?
 
@@ -5094,7 +5094,7 @@ Outstanding products solve a real user need, offer an intuitive and enjoyable ex
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/factors-outstanding-product-design/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### What Happens Technically When You Search on Google?
 
@@ -5102,7 +5102,7 @@ When a person conducts a Google Search, their query is matched against Google's 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-search-technical-process/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### What Happens When You Enter a URL in Your Browser?
 
@@ -5110,7 +5110,7 @@ When you enter a URL in your browser and press Enter, the browser parses the URL
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/url-input-browser-process/)
 
-<sub>Asked at: Google, Uber</sub>
+<sub>Company: Google, Uber</sub>
 
 ### What Improves a Website's Response Time and Latency?
 
@@ -5118,7 +5118,7 @@ Key elements to improve website response time and latency include using a conten
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/website-response-time-latency/)
 
-<sub>Asked at: Google · Topic: technical</sub>
+<sub>Company: Google · Topic: technical</sub>
 
 ### What Is a DoS Attack and How Do You Mitigate It?
 
@@ -5126,7 +5126,7 @@ A DoS attack is a cyberattack where an attacker floods a system or network with 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/dos-attack-mitigation-strategies/)
 
-<sub>Asked at: Google · Topic: technical</sub>
+<sub>Company: Google · Topic: technical</sub>
 
 ### What Is an Efficient Way to Sort a List of Numbers?
 
@@ -5134,7 +5134,7 @@ An efficient way to sort a list of numbers is to use Timsort, which is Python’
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/effective-method-sorting-numbers/)
 
-<sub>Asked at: Google · Topic: analytical</sub>
+<sub>Company: Google · Topic: analytical</sub>
 
 ### What is an excellent product that is poorly marketed?
 
@@ -5142,7 +5142,7 @@ Google Glass was an innovative product with real-time information display and au
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/poorly-marketed-excellent-products/)
 
-<sub>Asked at: Google, Lyft</sub>
+<sub>Company: Google, Lyft</sub>
 
 ### What is Exchange Online?
 
@@ -5150,7 +5150,7 @@ Exchange Online is a cloud-based email and calendaring service that is part of t
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/what-is-exchange-online/)
 
-<sub>Asked at: Google · Topic: technical</sub>
+<sub>Company: Google · Topic: technical</sub>
 
 ### What Is Google Maps For? Opportunities and Challenges
 
@@ -5158,7 +5158,7 @@ Google Maps exists to help users navigate and explore the world by providing acc
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-maps-purpose-opportunities-challenges/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### What is prompting your departure from consulting?
 
@@ -5166,31 +5166,31 @@ I enjoyed the variety and fast pace of consulting, but I realized I wanted to fo
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/consulting-departure-reasons/)
 
-<sub>Asked at: Google · Topic: behavioral</sub>
+<sub>Company: Google · Topic: behavioral</sub>
 
 ### What is the annual revenue generated by the Play Store?
 
-The Play Store's annual revenue is estimated to be around $8-10 billion, mainly from Google's share of app sales, in-app purchases, and subscriptions. Actual numbers are not public, so this estimate relies on industry reports and logical assumptions about transaction volumes and user engagement.
+Roughly $12 to $17 billion a year for Google itself, after developers get their share. Court filings showed $11.2 billion of Google Play revenue in 2019. Consumers spend far more: about $156 billion went through the App Store and Google Play together in 2025, according to Appfigures.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/annual-revenue-play-store-estimation/)
 
-<sub>Asked at: Google · Topic: estimation</sub>
+<sub>Company: Google · Topic: estimation</sub>
 
 ### What is the daily call volume?
 
-On average, I handle about 60 calls per day, though this can vary depending on peak times or special projects. I prioritize efficient call handling by staying organized, using active listening, and leveraging available resources to resolve issues quickly while maintaining high customer satisfaction.
+Give your real average, the kind of calls and one number for quality. For example: "About 55 calls a day, mostly billing questions, six and a half minutes each, and nine out of ten were solved in the first call." Then ask what a normal day looks like in this team.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/daily-call-volume-interview-question/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### What is the daily number of 'likes' on Facebook?
 
-While Facebook does not publicly disclose the exact daily number of likes, estimates based on user engagement suggest there are roughly 4 to 6 billion likes each day. This is calculated from the platform's over 1.8 billion daily active users and average engagement rates. Actual numbers may vary due to changing user behavior.
+Roughly 10 billion a day as an estimate. The last figure Facebook published was 3.2 billion likes and comments a day in March 2012, when 526 million people used it daily: about 6 per person. With 2.1 billion daily users the same rate gives 13 billion, and today people post less and watch more.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/daily-facebook-likes-statistics/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### What is the daily number of wine bottles opened?
 
@@ -5198,7 +5198,7 @@ In a busy upscale restaurant, the daily number of wine bottles opened typically 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/daily-wine-bottles-opened/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### What is the functionality of Google Docs?
 
@@ -5206,7 +5206,7 @@ Google Docs is a web-based word processor that allows users to create, edit, and
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-docs-functionality-explained/)
 
-<sub>Asked at: Google · Topic: technical</sub>
+<sub>Company: Google · Topic: technical</sub>
 
 ### What is the functioning of an Android application?
 
@@ -5214,7 +5214,7 @@ An Android application is built using the Android SDK with Java or Kotlin, organ
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/android-application-functioning/)
 
-<sub>Asked at: Google · Topic: technical</sub>
+<sub>Company: Google · Topic: technical</sub>
 
 ### What is the functioning of Balsamiq?
 
@@ -5222,7 +5222,7 @@ Balsamiq is a wireframing tool used to quickly design and sketch user interfaces
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/balsamiq-functionality-explained/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### What is the greatest danger facing YouTube?
 
@@ -5230,7 +5230,7 @@ The greatest danger facing YouTube is the rapid evolution of competing platforms
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/greatest-danger-youtube-product-strategy/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### What is the meaning of MTBF, and why is it important?
 
@@ -5238,23 +5238,23 @@ MTBF stands for Mean Time Between Failures and measures the average time a syste
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/mtbf-meaning-importance-system-design/)
 
-<sub>Asked at: Google · Topic: system design</sub>
+<sub>Company: Google · Topic: system design</sub>
 
 ### What is the number of Pixel users in the United States?
 
-There are an estimated 10 to 13 million Pixel users in the United States. This is based on a U.S. population of about 330 million, with roughly 80% owning smartphones, and Pixel holding about 4-5% of the smartphone market share.
+About 9 to 12 million. Around 263 million Americans use a smartphone, and Google phones had 3.5 percent of US mobile web traffic in November 2026, according to Statcounter: about 9 million people. An estimate from yearly sales gives a little more, about 12 million.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/pixel-users-estimation-united-states/)
 
-<sub>Asked at: Google · Topic: estimation</sub>
+<sub>Company: Google · Topic: estimation</sub>
 
 ### What is the number of rice grains in a 10kg bag?
 
-Assuming an average rice grain weighs about 0.03 to 0.05 grams, a 10kg bag contains between 200,000 and 330,000 grains. The exact number depends on the rice variety and grain size, but this estimate shows how to approach such estimation problems logically and transparently.
+A 10 kg bag of white rice holds about 500,000 grains. One milled grain weighs around 20 milligrams, and 10 kg is 10 million milligrams. Slender grains such as basmati are lighter, and short plump grains are heavier, so real bags range from about 430,000 to 670,000 grains.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/rice-grains-in-10kg-bag/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### What is the process for creating metrics for a project?
 
@@ -5262,7 +5262,7 @@ To create metrics for a project, I start by aligning them with the project's obj
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/creating-metrics-for-projects/)
 
-<sub>Asked at: Google · Topic: technical</sub>
+<sub>Company: Google · Topic: technical</sub>
 
 ### What is the purpose of a Weibull distribution?
 
@@ -5270,7 +5270,7 @@ The Weibull distribution is a flexible probability distribution used to model li
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/weibull-distribution-purpose/)
 
-<sub>Asked at: Google · Topic: technical</sub>
+<sub>Company: Google · Topic: technical</sub>
 
 ### What is the purpose of Google Maps?
 
@@ -5278,7 +5278,7 @@ The purpose of Google Maps is to help users navigate the world efficiently by pr
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-maps-purpose-product-strategy/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### What is the size of the Android market in India?
 
@@ -5286,15 +5286,15 @@ The Android market size in India can be estimated by multiplying the total numbe
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/android-market-size-india/)
 
-<sub>Asked at: Google · Topic: estimation</sub>
+<sub>Company: Google · Topic: estimation</sub>
 
 ### What is the storage requirement for offline maps?
 
-The storage needed for offline maps depends on the area covered, map detail, and file format. High-detail maps or larger regions require more space, while compressed formats reduce size. Storage can range from a few megabytes for simple maps to several gigabytes for detailed, extensive coverage.
+A street map of one large city takes about 60 megabytes as vector data and about 2 gigabytes as image tiles with building-level detail. A vector map of the whole planet is about 120 gigabytes. The size depends on the area, how dense it is, the deepest zoom level and the format.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/offline-maps-storage-requirements/)
 
-<sub>Asked at: Google · Topic: technical</sub>
+<sub>Company: Google · Topic: technical</sub>
 
 ### What is the total number of chickens in the world?
 
@@ -5302,7 +5302,7 @@ While the exact number is hard to determine, estimates suggest there are between
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/total-number-of-chickens-world/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### What is the worth of a Google Photos user to Google?
 
@@ -5310,7 +5310,7 @@ A Google Photos user is valuable to Google because their data helps train AI and
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-photos-user-worth/)
 
-<sub>Asked at: Google · Topic: execution</sub>
+<sub>Company: Google · Topic: execution</sub>
 
 ### What Is Your Biggest Failure as a Product Manager?
 
@@ -5318,7 +5318,7 @@ At a previous company, I launched a product that didn’t gain traction because 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/greatest-failure-product-manager/)
 
-<sub>Asked at: Google, Qualtrics · Topic: behavioral</sub>
+<sub>Company: Google, Qualtrics · Topic: behavioral</sub>
 
 ### What Is Your Favorite Brand and Why?
 
@@ -5326,15 +5326,15 @@ My favorite brand is Apple because of their consistent focus on user experience,
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/brand-preference-reason-choice/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
-### What Is Your Favorite Product and Why? (Amazon)
+### What Is Your Favorite Product and Why?
 
 My favorite product is the Kindle because it offers a distraction-free reading experience, excellent battery life, and portability. Its e-ink display reduces eye strain and mimics real paper. I appreciate how it syncs across devices and makes accessing books easy. I would improve it by integrating more robust audiobook features.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/favorite-product-choice-reasons/)
 
-<sub>Asked at: Amazon, Atlassian, Blend, Chime, Cruise, DoorDash, Meta (Facebook), Google, Google Cloud (GCP), Grubhub, Instacart, LinkedIn, MasterClass, Microsoft, Peloton, SAP, Spotify, Tesla, Unity, Walmart Labs, Mobile.de, Palo Alto Networks · Topic: product design</sub>
+<sub>Company: Amazon, Atlassian, Blend, Chime, Cruise, DoorDash, Meta (Facebook), Google, Google Cloud (GCP), Grubhub, Instacart, LinkedIn, MasterClass, Microsoft, Peloton, SAP, Spotify, Tesla, Unity, Walmart Labs, Mobile.de, Palo Alto Networks · Topic: product design</sub>
 
 ### What Is Your Top Priority in a Data Center?
 
@@ -5342,7 +5342,7 @@ My top priority in a data center is ensuring high reliability and uptime through
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/data-center-top-priority/)
 
-<sub>Asked at: Google · Topic: technical</sub>
+<sub>Company: Google · Topic: technical</sub>
 
 ### What issue would you opt to address?
 
@@ -5350,7 +5350,7 @@ I would address the lack of diversity in tech by creating mentorship programs fo
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-interview-issue-address/)
 
-<sub>Asked at: Google · Topic: behavioral</sub>
+<sub>Company: Google · Topic: behavioral</sub>
 
 ### What issues arise with Agile?
 
@@ -5358,15 +5358,15 @@ Common issues with Agile include lack of detailed planning, which can lead to un
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/agile-issues-challenges-google/)
 
-<sub>Asked at: Google · Topic: program sense</sub>
+<sub>Company: Google · Topic: program sense</sub>
 
 ### What key metrics are essential for DoorDash?
 
-Key metrics essential for DoorDash include Customer Acquisition Cost, Customer Lifetime Value, order fulfillment time, and partner retention rate. These metrics help measure growth, profitability, customer satisfaction, and the strength of business partnerships, all of which are critical for DoorDash's ongoing success.
+The key metric for DoorDash is Total Orders, because an order happens only when a customer, a restaurant and a Dasher are all served. Support it with Marketplace GOV, Net Revenue Margin and orders per customer. Watch late deliveries, cancellations and Dasher earnings, so that growth does not hurt any side.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/key-metrics-doordash-analytics/)
 
-<sub>Asked at: Google · Topic: analytical</sub>
+<sub>Company: Google · Topic: analytical</sub>
 
 ### What Makes a Good Go-to-Market Strategy?
 
@@ -5374,7 +5374,7 @@ An effective go-to-market strategy involves clearly defining the product’s val
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/effective-go-to-market-strategy/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### What makes Android a strategic asset for Google?
 
@@ -5382,7 +5382,7 @@ Android is a strategic asset for Google because it ensures Google's dominance in
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/android-strategic-asset-google/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### What makes you the ideal candidate for this position?
 
@@ -5390,7 +5390,7 @@ I am the ideal candidate because I have successfully led cross-functional teams 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/ideal-candidate-behavioral-interview/)
 
-<sub>Asked at: Google, HBO, Microsoft · Topic: behavioral</sub>
+<sub>Company: Google, HBO, Microsoft · Topic: behavioral</sub>
 
 ### What method do you use to prioritize?
 
@@ -5398,7 +5398,7 @@ I prioritize by assessing urgency and impact, often using the Eisenhower Matrix 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/prioritization-methods-interview-question/)
 
-<sub>Asked at: Amazon, Asana, Blend, Google, Google Cloud (GCP), JP Morgan Chase, Lightbox, Uber, Gladly · Topic: behavioral</sub>
+<sub>Company: Amazon, Asana, Blend, Google, Google Cloud (GCP), JP Morgan Chase, Lightbox, Uber, Gladly · Topic: behavioral</sub>
 
 ### What motivates you to seek employment at Google?
 
@@ -5406,7 +5406,7 @@ I am motivated to work at Google because of its reputation for innovation, colla
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/motivation-seeking-employment-google/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### What new product should Google develop next?
 
@@ -5414,7 +5414,7 @@ Google should develop a unified AI-powered project management platform that seam
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-new-product-ideas/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### What occurs when you visit a website?
 
@@ -5422,7 +5422,7 @@ When you visit a website, your browser performs a DNS lookup to find the server'
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/what-happens-when-visiting-website/)
 
-<sub>Asked at: Blend, Google, LinkedIn, Microsoft, Ramp · Topic: technical</sub>
+<sub>Company: Blend, Google, LinkedIn, Microsoft, Ramp · Topic: technical</sub>
 
 ### What pricing strategy would you use for Amazon Prime?
 
@@ -5430,7 +5430,7 @@ I would use a value-based pricing strategy for Amazon Prime, factoring in custom
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/amazon-prime-pricing-strategy/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### What Product Would You Build With a Teleportation Device?
 
@@ -5438,7 +5438,7 @@ I would design a secure, user-friendly teleportation platform for both individua
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-design-teleportation-device/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### What prompted you to leave your previous position?
 
@@ -5446,7 +5446,7 @@ I left my previous position because, after several years of growth and learning,
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-interview-leaving-position/)
 
-<sub>Asked at: Capital One, Google, Grammarly, Stripe · Topic: behavioral</sub>
+<sub>Company: Capital One, Google, Grammarly, Stripe · Topic: behavioral</sub>
 
 ### What qualities contribute to a successful TPM?
 
@@ -5454,7 +5454,7 @@ I believe a successful TPM combines strong technical understanding with excellen
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/successful-tpm-qualities/)
 
-<sub>Asked at: Google · Topic: behavioral</sub>
+<sub>Company: Google · Topic: behavioral</sub>
 
 ### What qualities define an effective product manager?
 
@@ -5462,7 +5462,7 @@ I believe an effective product manager combines strong communication, strategic 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/effective-product-manager-qualities/)
 
-<sub>Asked at: Google, Google Cloud (GCP), JP Morgan Chase, LinkedIn · Topic: behavioral</sub>
+<sub>Company: Google, Google Cloud (GCP), JP Morgan Chase, LinkedIn · Topic: behavioral</sub>
 
 ### What Should a Self-Driving Car Do After an Accident?
 
@@ -5470,7 +5470,7 @@ After an accident, the self-driving car should immediately stop, activate hazard
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/self-driving-car-accident-algorithm/)
 
-<sub>Asked at: Google · Topic: technical</sub>
+<sub>Company: Google · Topic: technical</sub>
 
 ### What should be the primary guiding metrics for Airbnb?
 
@@ -5478,7 +5478,7 @@ The main guiding metric for Airbnb should be the number of successful stays, as 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/primary-metrics-for-airbnb/)
 
-<sub>Asked at: Airbnb, Google · Topic: analytical</sub>
+<sub>Company: Airbnb, Google · Topic: analytical</sub>
 
 ### What Should Google Photos' North Star Metric Be?
 
@@ -5486,15 +5486,15 @@ The primary metric guiding Google Photos should be Weekly Active Users engaging 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-photos-primary-metric/)
 
-<sub>Asked at: Google · Topic: analytical</sub>
+<sub>Company: Google · Topic: analytical</sub>
 
 ### What sparked your interest in technology?
 
-My interest in technology began when I built my first computer as a teenager, amazed by how hardware and software worked together. This hands-on experience led me to study computer science, where I developed a passion for solving real-world problems with code. Now, I stay motivated by the constant innovation in the field.
+Tell one real moment, and then prove that the interest lasted. Say what you saw or built, what surprised you and what you have done with it since. Forty seconds are enough. The moment may be small, such as a spreadsheet that saved an hour. The line from that moment to this job is what counts.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/what-sparked-your-interest-technology/)
 
-<sub>Asked at: Google · Topic: behavioral</sub>
+<sub>Company: Google · Topic: behavioral</sub>
 
 ### What steps do you follow to develop a product roadmap?
 
@@ -5502,7 +5502,7 @@ I start by aligning the roadmap with company and product goals, then gather inpu
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-roadmap-development-steps/)
 
-<sub>Asked at: Google, Nest · Topic: behavioral</sub>
+<sub>Company: Google, Nest · Topic: behavioral</sub>
 
 ### What steps would you take to address a latency issue?
 
@@ -5510,7 +5510,7 @@ To address a latency issue, I would first use network monitoring and diagnostic 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/address-latency-issues-technical/)
 
-<sub>Asked at: Google · Topic: technical</sub>
+<sub>Company: Google · Topic: technical</sub>
 
 ### What strategies do you use to inspire your team?
 
@@ -5518,7 +5518,7 @@ I inspire my team by recognizing individual achievements and aligning tasks with
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/inspiring-team-strategies/)
 
-<sub>Asked at: Google, Tableau · Topic: behavioral</sub>
+<sub>Company: Google, Tableau · Topic: behavioral</sub>
 
 ### What technical input have you provided to a project?
 
@@ -5526,7 +5526,7 @@ I contributed to a cloud migration project by designing the data transfer pipeli
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/technical-input-project-contribution/)
 
-<sub>Asked at: Amazon, Google, Infosys · Topic: technical</sub>
+<sub>Company: Amazon, Google, Infosys · Topic: technical</sub>
 
 ### What was the outcome of your most recent project?
 
@@ -5534,7 +5534,7 @@ In my last project as a team lead, we successfully launched a new internal tool 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/recent-project-outcome-interview/)
 
-<sub>Asked at: Google · Topic: execution</sub>
+<sub>Company: Google · Topic: execution</sub>
 
 ### What were the reasons for Sears' failure?
 
@@ -5542,7 +5542,7 @@ Sears failed primarily due to its slow adaptation to changing retail trends and 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/sears-failure-reasons-product-strategy/)
 
-<sub>Asked at: Amazon, Google · Topic: product strategy</sub>
+<sub>Company: Amazon, Google · Topic: product strategy</sub>
 
 ### What Would We Do With Terabit Internet Speeds?
 
@@ -5550,7 +5550,7 @@ Terabit internet speeds will enable real-time immersive virtual and augmented re
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/future-internet-speeds-utilization/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### What Would You Build With $1 Billion and Generative AI?
 
@@ -5558,7 +5558,7 @@ With $1 billion, I would build a generative AI platform for personalized educati
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/generative-ai-projects-billion-dollars/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### What Would You Do About an Overpriced Drugstore Product?
 
@@ -5566,7 +5566,7 @@ I would first double-check the price for accuracy, then investigate the reasons 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-response-expensive-product/)
 
-<sub>Asked at: Google · Topic: behavioral</sub>
+<sub>Company: Google · Topic: behavioral</sub>
 
 ### What Would You Like to Improve About Yourself as a PM?
 
@@ -5574,7 +5574,7 @@ I want to further improve my technical fluency to communicate more effectively w
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/personal-development-product-manager/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### WhatsApp PM: What Would You Focus On Next Quarter?
 
@@ -5582,7 +5582,7 @@ I would focus on enhancing user privacy controls and improving business messagin
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/whatsapp-product-manager-quarter-focus/)
 
-<sub>Asked at: Meta (Facebook), Google, WhatsApp · Topic: product strategy</sub>
+<sub>Company: Meta (Facebook), Google, WhatsApp · Topic: product strategy</sub>
 
 ### Where did you find out about this job opportunity?
 
@@ -5590,7 +5590,7 @@ I learned about this job from a friend who works at Google. She shared her posit
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/job-opportunity-source-interview/)
 
-<sub>Asked at: Google · Topic: behavioral</sub>
+<sub>Company: Google · Topic: behavioral</sub>
 
 ### Where Do You See Yourself in Five Years?
 
@@ -5598,15 +5598,15 @@ In five years, I see myself leading innovative projects that drive real impact f
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-interview-five-year-vision/)
 
-<sub>Asked at: Amazon, Apple, Meta (Facebook), Google, Yelp · Topic: behavioral</sub>
+<sub>Company: Amazon, Apple, Meta (Facebook), Google, Yelp · Topic: behavioral</sub>
 
 ### Which app on your phone do you like the most?
 
-My favorite app is Google Keep because it helps me quickly capture ideas, create checklists, and set reminders on the go. Its simple interface and seamless syncing across devices make it easy to stay organized and productive in both my personal and professional life.
+Choose an app you really use, and say which problem it solves for whom. Then name one thing it does better than others and one thing you would improve. Which app you choose matters little. For a product role, add how you would measure the improvement. For other jobs, a personal example and one minute are enough.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/favorite-phone-apps-interview-question/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### Which Global Problems Would You Solve With Wearables?
 
@@ -5614,7 +5614,7 @@ I would use wearable technologies to address global health monitoring, enabling 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/global-issues-wearable-technologies/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Which Google Product Would You Discontinue and Why?
 
@@ -5622,7 +5622,7 @@ I would discontinue Google Currents, as it has low adoption and overlaps with mo
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/discontinue-google-product-strategy/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### Which US Dollar Bill Would You Eliminate and Why?
 
@@ -5630,7 +5630,7 @@ I would eliminate the $1 bill and transition to a $1 coin. Coins last much longe
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/eliminate-usd-bill-reasoning/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### Why and How Would Google Build a Robotic Refrigerator?
 
@@ -5638,15 +5638,15 @@ I would justify a robotic refrigerator at Google by highlighting benefits like a
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/robotic-refrigerator-product-design/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Why Are Deep Neural Networks Better Than Shallow Ones?
 
-Deep neural networks are superior to shallow ones because their multiple layers can learn hierarchical and abstract features, enabling them to solve complex tasks like image recognition or language processing. This depth allows them to model intricate patterns in large, high-dimensional datasets more effectively than shallow networks.
+Depth lets a network build complex features out of simple ones, so it can represent some functions with far fewer units than a shallow network. A single hidden layer can approximate any continuous function, but it may need exponentially many units. Deep networks win on images, sound and text; on small tables they often do not.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/deep-vs-shallow-neural-networks/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### Why Did Facebook Launch Dating?
 
@@ -5654,7 +5654,7 @@ Facebook introduced its dating feature to boost user engagement and enter the lu
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-dating-feature-reason/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### Why Did Google Acquire Fitbit?
 
@@ -5662,7 +5662,7 @@ Google acquired Fitbit to strengthen its position in the wearable technology mar
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-acquisition-fitbit-motivations/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### Why Does Video Compress Better Than Still Images?
 
@@ -5670,7 +5670,7 @@ Video can be compressed more than still images because consecutive frames often 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/video-compression-vs-still-image/)
 
-<sub>Asked at: Google · Topic: technical</sub>
+<sub>Company: Google · Topic: technical</sub>
 
 ### Why Is Gmail Search Slower Than Google Search?
 
@@ -5678,7 +5678,7 @@ Gmail search is slower than Google search because it must index and search perso
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/gmail-search-vs-google-search/)
 
-<sub>Asked at: Google · Topic: technical</sub>
+<sub>Company: Google · Topic: technical</sub>
 
 ### Why Is Google Maps Successful, and What Comes Next?
 
@@ -5686,7 +5686,7 @@ Google Maps is successful thanks to its global coverage, real-time updates, user
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-maps-success-future-plans/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Why Prime Minister?
 
@@ -5694,7 +5694,7 @@ I want to be a product manager because I love connecting user needs with busines
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-interview-why-prime-minister/)
 
-<sub>Asked at: Asana, Duolingo, Meta (Facebook), Google, Klarna, LinkedIn, Microsoft, TikTok, Uber, Gladly · Topic: behavioral</sub>
+<sub>Company: Asana, Duolingo, Meta (Facebook), Google, Klarna, LinkedIn, Microsoft, TikTok, Uber, Gladly · Topic: behavioral</sub>
 
 ### Yelp Recommendations Feel Impersonal: What Would You Do?
 
@@ -5702,7 +5702,7 @@ I would validate the feedback with user research, then work with the team to add
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-design-user-feedback-response/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Your Biggest Challenge as a PM and How You Overcame It
 
@@ -5710,7 +5710,7 @@ I faced a major challenge when a project was derailed by sudden resource shortag
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-challenges-overcoming/)
 
-<sub>Asked at: Better.com, Google, Peloton, TikTok, Concentrix · Topic: behavioral</sub>
+<sub>Company: Better.com, Google, Peloton, TikTok, Concentrix · Topic: behavioral</sub>
 
 ### Your Biggest Client Demands a Feature Not on the Roadmap
 
@@ -5718,7 +5718,7 @@ I would assess the feature's impact and urgency, then bring together sales, engi
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/client-request-feature-roadmap/)
 
-<sub>Asked at: Google · Topic: execution</sub>
+<sub>Company: Google · Topic: execution</sub>
 
 ### Your Favorite Airport: Estimate Daily Arrivals and Departures
 
@@ -5726,7 +5726,7 @@ My favorite international airport is Incheon International Airport in Seoul due 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/international-airport-arrivals-departures/)
 
-<sub>Asked at: Google · Topic: estimation</sub>
+<sub>Company: Google · Topic: estimation</sub>
 
 ### Your Favorite Google Product and How You'd Improve It
 
@@ -5734,7 +5734,7 @@ Google Photos is my favorite product because of its powerful search and organiza
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-product-preferences-enhancements/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Your Favorite Physical Product and What You'd Launch Next
 
@@ -5742,7 +5742,7 @@ My favorite physical product is the Swiss Army Knife because of its versatility,
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/favorite-physical-product-interview-question/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### Your Supermarket's Revenue Jumps 500%: What Do You Do?
 
@@ -5750,7 +5750,7 @@ First, I would analyze the factors behind the 500% revenue jump to ensure it is 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/supermarket-revenue-increase-strategies/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### Your Team Isn't Innovating: How Would You Fix It?
 
@@ -5758,7 +5758,7 @@ I would start by meeting with the team to understand any barriers to innovation,
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-innovation-team-assessment/)
 
-<sub>Asked at: Google · Topic: behavioral</sub>
+<sub>Company: Google · Topic: behavioral</sub>
 
 ### Your Tech Lead Always Plays Devil's Advocate
 
@@ -5766,7 +5766,7 @@ I would acknowledge the tech lead's devil’s advocate approach as a way to stre
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/project-manager-devils-advocate/)
 
-<sub>Asked at: Google</sub>
+<sub>Company: Google</sub>
 
 ### YouTube Buffering Time Rose 10%: Diagnose and Fix
 
@@ -5774,7 +5774,7 @@ I would start by analyzing server logs, CDN performance, and user data to pinpoi
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/youtube-video-buffering-issues/)
 
-<sub>Asked at: Google · Topic: execution</sub>
+<sub>Company: Google · Topic: execution</sub>
 
 ### YouTube Comments Up, Watch Time Down: What Do You Do?
 
@@ -5782,7 +5782,7 @@ I would first analyze which videos have high comments but low watch time and rev
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/youtube-comments-view-time-strategy/)
 
-<sub>Asked at: Google, Youtube · Topic: execution</sub>
+<sub>Company: Google, Youtube · Topic: execution</sub>
 
 ### YouTube DAU Is Declining: How Do You Respond?
 
@@ -5790,7 +5790,7 @@ I would investigate analytics to pinpoint why YouTube's daily active users are d
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/youtube-daily-active-users-decline-response/)
 
-<sub>Asked at: Google · Topic: execution</sub>
+<sub>Company: Google · Topic: execution</sub>
 
 ### YouTube Had an Outage: What Could Have Caused It?
 
@@ -5798,7 +5798,7 @@ A YouTube outage could result from server overload due to unexpected traffic spi
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/youtube-outage-contributing-factors/)
 
-<sub>Asked at: Google, Youtube · Topic: technical</sub>
+<sub>Company: Google, Youtube · Topic: technical</sub>
 
 ### YouTube Music PM: 10x Monthly Users in Five Years
 
@@ -5806,7 +5806,7 @@ To 10x YouTube Music's monthly users in five years, I would prioritize personali
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/youtube-music-user-growth-strategies/)
 
-<sub>Asked at: Google · Topic: product design</sub>
+<sub>Company: Google · Topic: product design</sub>
 
 ### YouTube PM: Which Metrics Would You Prioritize?
 
@@ -5814,7 +5814,7 @@ I would focus on user engagement metrics like watch time, daily active users, an
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/youtube-product-manager-metrics/)
 
-<sub>Asked at: Google, Youtube · Topic: analytical</sub>
+<sub>Company: Google, Youtube · Topic: analytical</sub>
 
 ### YouTube TV Subscriber Pays but Doesn't Watch: What Now?
 
@@ -5822,7 +5822,7 @@ To boost engagement, I would send personalized YouTube TV recommendations and re
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/boost-youtube-tv-engagement-strategies/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>
 
 ### YouTube: Should You Build an AI Idea and Script Tool for Creators?
 
@@ -5830,4 +5830,4 @@ I would assess the need among creators for AI-generated ideas and scripts, valid
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/youtube-content-creator-tool/)
 
-<sub>Asked at: Google · Topic: product strategy</sub>
+<sub>Company: Google · Topic: product strategy</sub>

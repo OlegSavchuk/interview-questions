@@ -2,7 +2,7 @@
 
 Execution questions from product manager interviews: choose the right metrics, set goals, and work out why a metric moved.
 
-**164 questions.** Each has a short answer here; the full page on Prepin has two sample answers and what the interviewer is checking. Browse them all on [Execution Interview Questions](https://prepin.ai/questions/topic/execution/).
+**164 questions.** Each has a short answer here; the full page on Prepin has longer sample answers and what the interviewer is checking. Browse them all on [Execution Interview Questions](https://prepin.ai/questions/topic/execution/).
 
 Practice them out loud with a free AI interviewer: [prepin.ai/ai-mock-interview](https://prepin.ai/ai-mock-interview/)
 
@@ -14,7 +14,7 @@ I would first clarify the definition of inactivity, then segment users by tenure
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/netflix-user-engagement-strategies/)
 
-<sub>Asked at: Netflix · Topic: execution</sub>
+<sub>Company: Netflix · Topic: execution</sub>
 
 ### A Stripe Merchant Sees Rising Fraud: What Do You Do?
 
@@ -22,7 +22,7 @@ I would analyze transaction data to identify fraud patterns, implement advanced 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/fraudulent-activity-prevention-strategy/)
 
-<sub>Asked at: Stripe · Topic: execution</sub>
+<sub>Company: Stripe · Topic: execution</sub>
 
 ### Alexa PM: Which Metrics Would You Focus On?
 
@@ -30,7 +30,7 @@ I would focus on user activation rate to ensure new users successfully set up an
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-alexa-metrics/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### Amazon Website Performance Dropped: How to Investigate
 
@@ -38,7 +38,7 @@ I would start by analyzing monitoring data to identify which part of Amazon's we
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/amazon-website-performance-investigation/)
 
-<sub>Asked at: Twitter · Topic: execution</sub>
+<sub>Company: Twitter · Topic: execution</sub>
 
 ### Back Market: Should You Build Bulk Checkout?
 
@@ -52,7 +52,7 @@ My approach to executing programs involves thorough planning, clear delegation, 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/execution-approach-programs/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### Case Study: Airline Business Class Bookings Are Falling
 
@@ -66,7 +66,7 @@ I would analyze visitor data and feedback to identify why engagement is falling,
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/visitor-engagement-strategies-childrens-museum/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### Choose a North Star Metric for Facebook Stories
 
@@ -74,7 +74,7 @@ For Facebook Stories, I would choose Daily Active Users and Story Completion Rat
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-story-metrics-guiding-principles/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### Choose Key Metrics for Glassdoor and Improve Them
 
@@ -82,7 +82,7 @@ Key metrics for Glassdoor include user engagement (active users, reviews submitt
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/glassdoor-metrics-enhancement-steps/)
 
-<sub>Asked at: Pathmotion · Topic: execution</sub>
+<sub>Company: Pathmotion · Topic: execution</sub>
 
 ### Coinbase DAU Dropped 10%: How Would You Investigate?
 
@@ -90,7 +90,7 @@ I would start by segmenting users to identify where the DAU drop is most pronoun
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/coinbase-product-manager-dau-decrease/)
 
-<sub>Asked at: Coinbase · Topic: execution</sub>
+<sub>Company: Coinbase · Topic: execution</sub>
 
 ### Create a system for managing tables
 
@@ -98,7 +98,7 @@ I would design a table management system with a centralized database to track ta
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/table-management-system-execution/)
 
-<sub>Asked at: Bentobox · Topic: execution</sub>
+<sub>Company: Bentobox · Topic: execution</sub>
 
 ### Define Metrics for Meaningful Social Interactions
 
@@ -106,7 +106,7 @@ To establish metrics for meaningful social interactions, I would combine quantit
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/establish-metrics-social-interactions/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### Describe a feature that you have introduced
 
@@ -114,7 +114,7 @@ I led the rollout of a personalized recommendations engine for our mobile app, u
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/execution-feature-introduction-capital-one/)
 
-<sub>Asked at: Capital One · Topic: execution</sub>
+<sub>Company: Capital One · Topic: execution</sub>
 
 ### Describe Your Most Successful Team and Why It Worked
 
@@ -122,7 +122,7 @@ My most successful team excelled due to clear communication, defined roles, and 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/successful-team-effectiveness-strategies/)
 
-<sub>Asked at: Block · Topic: execution</sub>
+<sub>Company: Block · Topic: execution</sub>
 
 ### Design a Hospital Dashboard for a Cancer Research Tool
 
@@ -130,7 +130,7 @@ My dashboard would focus on key cancer care metrics like patient outcomes, survi
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/chief-quality-officer-cancer-dashboard/)
 
-<sub>Asked at: Flatiron Health · Topic: execution</sub>
+<sub>Company: Flatiron Health · Topic: execution</sub>
 
 ### Design a Netflix Dashboard With Only Three Metrics
 
@@ -138,15 +138,15 @@ I would choose Monthly Active Users to track user base growth, Average Viewing T
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/netflix-dashboard-metrics-design/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### Design Price Alert Notifications for Coinbase
 
-I would design a customizable price alert system where users set specific price or percentage change thresholds for each cryptocurrency. Notifications would be timely, actionable, and consolidated to prevent overload. Users could manage alert frequency and delivery channels, ensuring a user-friendly experience across all Coinbase platforms.
+Users choose a coin, a price or a percentage, and how they want to be told. The alert fires once when the price crosses the line. It becomes active again only after the price has clearly moved back, so a nervous market does not send twenty messages. The message states a fact and never tells people to buy.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/coinbase-price-alert-notifications/)
 
-<sub>Asked at: Coinbase · Topic: execution</sub>
+<sub>Company: Coinbase · Topic: execution</sub>
 
 ### Diagnose a Sales Drop at a Burger Restaurant
 
@@ -154,7 +154,7 @@ I would analyze sales data to identify trends and involve staff to gather frontl
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/burger-restaurant-sales-decline-analysis/)
 
-<sub>Asked at: Google · Topic: execution</sub>
+<sub>Company: Google · Topic: execution</sub>
 
 ### E-Commerce Sales Dropped 7%: Find the Root Cause
 
@@ -162,7 +162,7 @@ A 7% sales drop could be caused by technical website issues, inventory shortages
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/decline-in-ecommerce-sales/)
 
-<sub>Asked at: Google · Topic: execution</sub>
+<sub>Company: Google · Topic: execution</sub>
 
 ### Enhance Facebook Buy and Sell Groups
 
@@ -170,7 +170,7 @@ To enhance Facebook Buy and Sell Groups, I would implement advanced filtering an
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhance-facebook-buy-sell-groups/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### Establish the performance indicators for Google Maps
 
@@ -178,7 +178,7 @@ Key performance indicators for Google Maps include user engagement metrics like 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-maps-performance-indicators/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### Events Product PM: Define Success and Set Goals
 
@@ -186,7 +186,7 @@ Success for an events product means driving user growth, engagement, and satisfa
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-success-objectives/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### Facebook Ads Manager Publish Rate Dropped: What Now?
 
@@ -194,7 +194,7 @@ I would start by analyzing data to pinpoint the cause of the drop, checking for 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-ad-manager-rate-decrease/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### Facebook Audio Rooms PM: Which Metrics Would You Track?
 
@@ -202,7 +202,7 @@ I would track metrics such as daily and monthly active users, session duration, 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-audio-room-metrics/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### Facebook DAU Spiked in Indonesia: Investigate
 
@@ -210,7 +210,7 @@ I would analyze user data before and after the spike to identify patterns, segme
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/investigating-increase-daily-active-users/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### Facebook Events Metrics Fell for Two Weeks: What Now?
 
@@ -218,7 +218,7 @@ I would start by analyzing data to identify the root causes of the decline, such
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-events-performance-improvement/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### Facebook Events Startup Time Increased: How to Respond
 
@@ -226,7 +226,7 @@ First, I would verify the increased startup time for Facebook Events using monit
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-events-startup-time-issue/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### Facebook Friend Requests Dropped 10%: What Do You Do?
 
@@ -234,7 +234,7 @@ I would analyze data to pinpoint which user groups or regions are most impacted,
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-friend-request-decline/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### Facebook Fundraisers PM: What Goals Would You Set?
 
@@ -242,7 +242,7 @@ I would set objectives to increase the number of successful fundraising campaign
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-fundraising-objectives/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### Facebook Groups Engagement Dropped 25%: Investigate
 
@@ -250,7 +250,7 @@ I would first analyze engagement metrics to identify when and where the drop occ
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-groups-engagement-decline/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### Facebook Groups Usage on Android Fell 1%: What Now?
 
@@ -258,7 +258,7 @@ I would first analyze data to pinpoint the cause of the 1% drop in Facebook Grou
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-groups-android-decline-response/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### Facebook Lite Opens Dropped 10% Overnight: Investigate
 
@@ -266,7 +266,7 @@ I would start by checking for recent app updates or deployments that could have 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-lite-android-drop-openings/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### Facebook logins are decreasing. How would you respond?
 
@@ -274,7 +274,7 @@ I would start by analyzing login data to identify affected demographics, regions
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-login-decline-response/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### Facebook Marketplace PM: What Goals Would You Set?
 
@@ -282,7 +282,7 @@ I would set goals to boost user engagement by making it easier to list and find 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-facebook-marketplace-objectives/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### Facebook Marketplace Traffic Fell 10%: Investigate
 
@@ -290,7 +290,7 @@ I would quickly review analytics to pinpoint when and where the 10% drop occurre
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-marketplace-traffic-decline/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### Facebook Reactions Up 20%, Comments Down 10%: What Now?
 
@@ -298,7 +298,7 @@ I would analyze user behavior to understand why reactions are up but comments ar
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-facebook-reactions-strategy/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### Facebook Rooms PM: Goals for the Next Six Months
 
@@ -306,7 +306,7 @@ My key objectives for Facebook Rooms over the next six months would be to increa
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-facebook-rooms-objectives/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### Facebook Signup: Test Removing the Profile Photo Step
 
@@ -314,7 +314,7 @@ Making the profile photo optional could increase signups by lowering friction, e
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-profile-picture-requirement-1/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### Facebook Splits News Feed in Two: Which Metrics Matter?
 
@@ -322,7 +322,7 @@ To assess splitting Facebook's News Feed, I would track user engagement metrics 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-news-feed-metrics-assessment/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### Fewer Venmo Users Are Linking Bank Accounts: Why?
 
@@ -330,7 +330,7 @@ A decline in Venmo users linking bank accounts could be due to increased competi
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/venmo-bank-account-linking-decline/)
 
-<sub>Asked at: PayPal · Topic: execution</sub>
+<sub>Company: PayPal · Topic: execution</sub>
 
 ### Five Metrics for TikTok's Customer Service Platform
 
@@ -338,7 +338,7 @@ I would select First Contact Resolution, Average Handle Time, Customer Satisfact
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/tiktok-customer-service-metrics/)
 
-<sub>Asked at: TikTok · Topic: execution</sub>
+<sub>Company: TikTok · Topic: execution</sub>
 
 ### Flipkart: Diagnose a 15% Drop in Add-to-Cart
 
@@ -346,7 +346,7 @@ A 15% drop in cart additions on Flipkart could be due to recent changes in the u
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/cart-additions-drop-flipkart/)
 
-<sub>Asked at: Flipkart · Topic: execution</sub>
+<sub>Company: Flipkart · Topic: execution</sub>
 
 ### Food Delivery App: Restaurant Availability Fell 10%
 
@@ -354,7 +354,7 @@ I would analyze data to identify why restaurant availability dropped 10%, such a
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/project-manager-restaurant-availability/)
 
-<sub>Asked at: DoorDash · Topic: execution</sub>
+<sub>Company: DoorDash · Topic: execution</sub>
 
 ### Food Delivery Times Are Getting Longer: What Do You Do?
 
@@ -362,7 +362,7 @@ I would systematically analyze each step of the delivery process to identify whe
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/food-delivery-longer-times-response/)
 
-<sub>Asked at: DoorDash, Google · Topic: execution</sub>
+<sub>Company: DoorDash, Google · Topic: execution</sub>
 
 ### Gmail Traffic Dropped 10% on Monday: What Do You Do?
 
@@ -370,7 +370,7 @@ First, I would analyze analytics to identify where the 10% Gmail traffic drop oc
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/gmail-product-manager-traffic-decrease/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### Go-to-Market Strategy for a Web Document Editor
 
@@ -378,7 +378,7 @@ To launch our web-based document editor, I would identify unique features like a
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/go-to-market-strategy-document-app/)
 
-<sub>Asked at: Lucid Software · Topic: execution</sub>
+<sub>Company: Lucid Software · Topic: execution</sub>
 
 ### Google Drive PM: Which Metrics Would You Prioritize?
 
@@ -386,7 +386,7 @@ I would prioritize metrics such as daily and monthly active users, file upload a
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-drive-product-manager-metrics/)
 
-<sub>Asked at: Google · Topic: execution</sub>
+<sub>Company: Google · Topic: execution</sub>
 
 ### Google Pay India: Respond to a New Demonetisation
 
@@ -400,7 +400,7 @@ I would start by forming hypotheses about why search volume dropped, such as inc
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-search-query-volume-decline/)
 
-<sub>Asked at: Google · Topic: execution</sub>
+<sub>Company: Google · Topic: execution</sub>
 
 ### How Did You Make This Program Better or Worse?
 
@@ -408,7 +408,7 @@ I improved the program by identifying communication gaps and introducing structu
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/program-impact-execution-snowflake/)
 
-<sub>Asked at: Snowflake · Topic: execution</sub>
+<sub>Company: Snowflake · Topic: execution</sub>
 
 ### How Do You Know When a Design Review Is Done?
 
@@ -416,7 +416,7 @@ A design review is finished when all requirements are met, key issues are resolv
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/design-review-finished-determination/)
 
-<sub>Asked at: Google · Topic: execution</sub>
+<sub>Company: Google · Topic: execution</sub>
 
 ### How Do You Prioritize Engineering Work, Bugs and Roadmap?
 
@@ -424,7 +424,7 @@ I prioritize engineering tasks by evaluating urgency, impact, and alignment with
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/engineering-task-prioritization-bug-management/)
 
-<sub>Asked at: Dell · Topic: execution</sub>
+<sub>Company: Dell · Topic: execution</sub>
 
 ### How Do You Recruit Usability Testers Without Local Clients?
 
@@ -432,7 +432,7 @@ I would use remote usability testing to reach participants beyond the local area
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/usability-testing-participant-recruitment/)
 
-<sub>Asked at: Google · Topic: execution</sub>
+<sub>Company: Google · Topic: execution</sub>
 
 ### How Do You Reduce Risk on High-Profile Projects?
 
@@ -440,7 +440,7 @@ To reduce risk on high-profile projects, I start with a thorough risk assessment
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/risk-reduction-strategies-high-profile-projects/)
 
-<sub>Asked at: Google · Topic: execution</sub>
+<sub>Company: Google · Topic: execution</sub>
 
 ### How Do You Write Effective User Stories?
 
@@ -448,7 +448,7 @@ I develop effective user stories by collaborating closely with stakeholders, foc
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/effective-user-stories-strategies/)
 
-<sub>Asked at: Booking.com · Topic: execution</sub>
+<sub>Company: Booking.com · Topic: execution</sub>
 
 ### How Many Notifications Are Too Many?
 
@@ -456,7 +456,7 @@ I would analyze user engagement data and feedback to set clear objectives for no
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/notifications-project-manager-balance/)
 
-<sub>Asked at: Wish · Topic: execution</sub>
+<sub>Company: Wish · Topic: execution</sub>
 
 ### How Should Google Launch a Teleportation Product?
 
@@ -464,7 +464,7 @@ Google should launch a teleportation product by identifying high-impact use case
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-teleportation-product-introduction/)
 
-<sub>Asked at: Google · Topic: execution</sub>
+<sub>Company: Google · Topic: execution</sub>
 
 ### How Would You Choose Which Facebook Reactions to Add?
 
@@ -472,7 +472,7 @@ I would analyze user engagement data to identify common emotional responses, stu
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-reactions-decision-making/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### How Would You Define Success for Facebook Sprouts?
 
@@ -480,7 +480,7 @@ Success for Facebook Sprouts means achieving high engagement and completion rate
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/definition-of-success-facebook-sprouts/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### How would you define success for Instagram Reels?
 
@@ -488,7 +488,7 @@ Success for Instagram Reels can be defined by high user engagement, increased co
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/success-definition-instagram-reels/)
 
-<sub>Asked at: Meta (Facebook), Instagram · Topic: execution</sub>
+<sub>Company: Meta (Facebook), Instagram · Topic: execution</sub>
 
 ### How would you describe success for Facebook Pages?
 
@@ -496,7 +496,7 @@ Success for Facebook Pages is defined by meaningful audience growth, high engage
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/success-definition-facebook-pages/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### How Would You Handle API Rate Limits?
 
@@ -504,7 +504,7 @@ I would monitor API usage closely, implement caching and batching to reduce call
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/api-limitations-management-strategies/)
 
-<sub>Asked at: Twilio · Topic: execution</sub>
+<sub>Company: Twilio · Topic: execution</sub>
 
 ### How Would You Improve OpenTable's Post-Booking Experience?
 
@@ -512,7 +512,7 @@ To enhance OpenTable's post-booking experience, I would add personalized recomme
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-post-booking-experience/)
 
-<sub>Asked at: DoorDash · Topic: execution</sub>
+<sub>Company: DoorDash · Topic: execution</sub>
 
 ### How Would You Measure Success for Facebook Dating?
 
@@ -520,7 +520,7 @@ I would assess Facebook Dating's success by tracking user adoption and engagemen
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-dating-success-criteria/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### How Would You Measure Success for Facebook Events?
 
@@ -528,7 +528,7 @@ I would measure Facebook Events' success by tracking user engagement metrics lik
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/evaluate-success-facebook-events/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### How Would You Measure Success for Facebook Fundraisers?
 
@@ -536,7 +536,7 @@ I would measure Facebook Fundraisers' success by tracking total funds raised, do
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/evaluate-success-facebook-fundraisers/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### How Would You Measure Success for Facebook Groups?
 
@@ -544,7 +544,7 @@ To evaluate the success of Facebook Groups, I would track metrics like active me
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/evaluate-success-facebook-groups/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### How Would You Measure Success for Facebook Rooms?
 
@@ -552,7 +552,7 @@ I would evaluate Facebook Rooms' success by tracking engagement metrics such as 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/evaluate-success-facebook-rooms/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### How Would You Measure Success of a National Park System?
 
@@ -560,7 +560,7 @@ I would measure the success of a national park system by its effectiveness in co
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/national-park-success-criteria/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### How Would You Measure the Success of Facebook Live?
 
@@ -568,7 +568,7 @@ To assess Facebook Live's effectiveness, I would track user engagement metrics l
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/assessing-facebook-live-effectiveness/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### How Would You Set a Goal for Facebook Marketplace?
 
@@ -576,7 +576,7 @@ I would start by defining the primary business objectives for Facebook Marketpla
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/goal-setting-facebook-marketplace/)
 
-<sub>Asked at: Meta (Facebook), Age of Learning · Topic: execution</sub>
+<sub>Company: Meta (Facebook), Age of Learning · Topic: execution</sub>
 
 ### How Would You Set a Quarterly Goal for Stripe Atlas?
 
@@ -584,7 +584,7 @@ I would start by aligning the quarterly goal with Stripe Atlas’s broader busin
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/quarterly-goal-setting-stripe-atlas/)
 
-<sub>Asked at: Stripe · Topic: execution</sub>
+<sub>Company: Stripe · Topic: execution</sub>
 
 ### How Would You Set Goals for Instagram Shop?
 
@@ -592,7 +592,7 @@ To set goals for an Instagram shop, I would establish specific, measurable targe
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/instagram-shop-goal-setting/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### How You Ran Product Design From Concept to Launch
 
@@ -600,7 +600,7 @@ I led the product design process from ideation to launch by coordinating cross-f
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-design-process-oversight/)
 
-<sub>Asked at: Google · Topic: execution</sub>
+<sub>Company: Google · Topic: execution</sub>
 
 ### Identify a 15% decrease in active users on Disney+
 
@@ -608,7 +608,7 @@ To identify a 15% decrease in active users on Disney+, I would analyze user enga
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/disney-plus-active-users-decrease/)
 
-<sub>Asked at: Disney · Topic: execution</sub>
+<sub>Company: Disney · Topic: execution</sub>
 
 ### Identify the cause of TikTok's decrease in usage
 
@@ -622,7 +622,7 @@ Facebook would likely focus on metrics such as user engagement, task completion 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-robot-creation-criteria/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### Improve Airbnb After a Bad Booking Experience
 
@@ -630,7 +630,7 @@ I would quickly address the guest’s issue by offering a refund, credit, or an 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/airbnb-user-experience-improvement/)
 
-<sub>Asked at: DoorDash · Topic: execution</sub>
+<sub>Company: DoorDash · Topic: execution</sub>
 
 ### Improve the Seller Drop-Off Experience in the GOAT App
 
@@ -650,7 +650,7 @@ I would start by analyzing customer retention data to identify key drop-off poin
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/customer-retention-strategies-instacart/)
 
-<sub>Asked at: Instacart · Topic: execution</sub>
+<sub>Company: Instacart · Topic: execution</sub>
 
 ### Instacart PM: What Can Go Wrong After an Order Is Placed?
 
@@ -658,7 +658,7 @@ After a customer submits an order on Instacart, issues can include product unava
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/project-manager-order-issues/)
 
-<sub>Asked at: DoorDash · Topic: execution</sub>
+<sub>Company: DoorDash · Topic: execution</sub>
 
 ### Instagram Reels PM: Metrics for New Ad Formats
 
@@ -666,7 +666,7 @@ To evaluate new ad formats on Instagram Reels, I would monitor metrics like reac
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/instagram-reels-advertising-metrics/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### Instagram Store: Purchases Up, Engagement Down
 
@@ -674,7 +674,7 @@ Objectives for the Instagram Store should include sales growth, conversion rate,
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/instagram-store-objectives-metrics/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### Instagram Stories Creation Dropped 5%: Find the Cause
 
@@ -682,7 +682,7 @@ I would first clarify what the 5% decline represents and segment the data by use
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-instagram-stories-decline/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### Instagram Stories PM: What Goals Would You Set?
 
@@ -690,7 +690,7 @@ I would set goals focused on increasing daily active users of Stories, boosting 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-instagram-stories-goals/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### Instagram Stories PM: What Is Your Primary Success Metric?
 
@@ -698,7 +698,7 @@ The primary success metric for Instagram Stories should be Daily Active Users vi
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/instagram-stories-success-metrics/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### Integrate an Email Marketing Platform With a CRM
 
@@ -712,7 +712,7 @@ I would analyze historical CTR data to determine if the decline is sudden or gra
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-shopping-ads-ctr-decline/)
 
-<sub>Asked at: Google · Topic: execution</sub>
+<sub>Company: Google · Topic: execution</sub>
 
 ### It's Wednesday and a Critical Release Is Due Friday
 
@@ -720,7 +720,7 @@ First, assess the severity and impact of the bug with the engineering team. Comm
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/release-management-bug-fix-strategy/)
 
-<sub>Asked at: Cisco · Topic: execution</sub>
+<sub>Company: Cisco · Topic: execution</sub>
 
 ### Key Metrics for a Food Delivery App
 
@@ -728,7 +728,7 @@ Key metrics for a food delivery app include order volume, average delivery time,
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/food-delivery-app-key-metrics/)
 
-<sub>Asked at: Lyft · Topic: execution</sub>
+<sub>Company: Lyft · Topic: execution</sub>
 
 ### Key Metrics You Track for Your Current Product
 
@@ -736,7 +736,7 @@ I monitor key metrics such as Daily Active Users (DAUs), Monthly Active Users (M
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/essential-product-metrics-monitoring/)
 
-<sub>Asked at: Adobe · Topic: execution</sub>
+<sub>Company: Adobe · Topic: execution</sub>
 
 ### Launch a Digital Library Product as a Google PM
 
@@ -744,7 +744,7 @@ I would define the target audience and their needs, then collaborate with engine
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/digital-library-launch-strategy/)
 
-<sub>Asked at: Google · Topic: execution</sub>
+<sub>Company: Google · Topic: execution</sub>
 
 ### LinkedIn: 64% of Messages Get No Reply. What Do You Do?
 
@@ -752,15 +752,15 @@ I would analyze the reasons behind the 64% unanswered messages on LinkedIn by co
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-outbound-messages-strategy/)
 
-<sub>Asked at: Google · Topic: execution</sub>
+<sub>Company: Google · Topic: execution</sub>
 
 ### Live Streaming Falls in the US but Grows in Spain
 
-I would conduct detailed market research in both regions to understand the causes behind the trends. In the US, I'd identify and address reasons for declining engagement, such as content fatigue or competition. In Spain, I'd scale successful strategies and invest in local partnerships to fuel further growth. Continuous monitoring and adaptation are key.
+First make sure the drop is real: check what counts as participation, the tracking and the calendar. Then split participation into steps, from opening a stream to commenting, and compare the two countries step by step. Repair the step that fell in the US with small tests, and find out why Spain grows before copying it.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/live-streaming-participation-strategies/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### Lyft PM: Improve the Default Pickup Location
 
@@ -768,7 +768,7 @@ To improve Lyft's default pick-up location, I would analyze user trip data and f
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/lyft-product-manager-pickup-location/)
 
-<sub>Asked at: Lyft · Topic: execution</sub>
+<sub>Company: Lyft · Topic: execution</sub>
 
 ### Lyft Ride Requests Fell 5% in One City: Why?
 
@@ -776,7 +776,7 @@ A 5 percent drop in Lyft ride requests could be due to increased competition, se
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-ride-request-decline/)
 
-<sub>Asked at: Stripe · Topic: execution</sub>
+<sub>Company: Stripe · Topic: execution</sub>
 
 ### Lyft Rider Cancellations Spiked: Analyze and Fix
 
@@ -784,7 +784,7 @@ I would start by analyzing cancellation data to identify patterns by time, locat
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/lyft-ride-cancellation-analysis/)
 
-<sub>Asked at: Lyft, Stripe · Topic: execution</sub>
+<sub>Company: Lyft, Stripe · Topic: execution</sub>
 
 ### Measure Facebook's Efforts Against Misinformation
 
@@ -792,7 +792,7 @@ To assess Facebook's efforts against misinformation, I would track metrics like 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/assessing-misinformation-effectiveness-facebook/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### Measure Instagram Shops Success Beyond Ad Revenue
 
@@ -800,7 +800,7 @@ I would measure Instagram Shops success by tracking the number of completed purc
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/evaluate-instagram-shops-success/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### Measure Real Estate Agents' Satisfaction With Redfin Mortgage
 
@@ -808,7 +808,7 @@ I would use a combination of quantitative surveys and qualitative interviews to 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/real-estate-agent-satisfaction-assessment/)
 
-<sub>Asked at: Redfin · Topic: execution</sub>
+<sub>Company: Redfin · Topic: execution</sub>
 
 ### Measure Success of Instagram Discovery Features
 
@@ -816,7 +816,7 @@ I would assess Instagram discovery features by tracking engagement metrics such 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/assessing-instagram-discovery-features/)
 
-<sub>Asked at: Meta (Facebook), Instagram · Topic: execution</sub>
+<sub>Company: Meta (Facebook), Instagram · Topic: execution</sub>
 
 ### Messenger DAU Dropped Sharply: Find the Root Cause
 
@@ -824,7 +824,7 @@ I would analyze usage metrics to identify which user segments or features are mo
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/pm-messenger-user-decline-strategies/)
 
-<sub>Asked at: Meta (Facebook), TikTok · Topic: execution</sub>
+<sub>Company: Meta (Facebook), TikTok · Topic: execution</sub>
 
 ### Meta PM: Goals and KPIs for Horizon Worlds
 
@@ -832,7 +832,7 @@ I would set objectives to increase user engagement and drive product growth for 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-horizon-worlds-metrics/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### Meta PM: How Would You Measure Instagram Live?
 
@@ -840,7 +840,7 @@ I would evaluate Instagram Live by tracking key metrics like daily active broadc
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/evaluate-instagram-live-effectiveness/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### Meta PM: Set Goals for Facebook Pay for the Next Year
 
@@ -848,7 +848,7 @@ I would set goals to increase Facebook Pay's user base by 25% and expand merchan
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-pay-objectives-execution/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### Meta PM: Success Metrics for a New Video Conferencing Tool
 
@@ -856,7 +856,7 @@ Success for a new Meta video conferencing tool should be measured by user acquis
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-video-conferencing-success/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### Meta Verified Badge: Why Build It and How to Measure It
 
@@ -864,7 +864,7 @@ Meta would build the Verified Badge to increase user trust, reduce impersonation
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/meta-verified-badge-objectives-success/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### Mobile Game Lost 10% of Users Overnight: What Do You Do?
 
@@ -872,7 +872,7 @@ First, I would analyze user data to identify the root cause of the 10% drop, che
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-user-base-drop/)
 
-<sub>Asked at: Google · Topic: execution</sub>
+<sub>Company: Google · Topic: execution</sub>
 
 ### Netflix ACH Payments: How Would You Test the Launch?
 
@@ -880,7 +880,7 @@ I would conduct an A/B test by offering ACH as a payment option to a subset of u
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/ach-payment-launch-testing/)
 
-<sub>Asked at: Plaid · Topic: execution</sub>
+<sub>Company: Plaid · Topic: execution</sub>
 
 ### Netflix Home Page PM: How Would You Measure Success?
 
@@ -888,7 +888,7 @@ To evaluate the success of the Netflix home page, I would track key metrics such
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-home-page-success/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### News Feed PM: Show More Videos or More Events?
 
@@ -896,7 +896,7 @@ I would analyze user engagement data for videos and events, align with business 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-newsfeed-prioritization/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### OpenTable Booking PM: Solve the Biggest Challenge
 
@@ -904,7 +904,7 @@ To address OpenTable's biggest challenge, I would identify key pain points in th
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-booking-experience-challenges/)
 
-<sub>Asked at: DoorDash · Topic: execution</sub>
+<sub>Company: DoorDash · Topic: execution</sub>
 
 ### OpenTable Conversion Dropped 10% in a Day: Why?
 
@@ -912,7 +912,7 @@ A 10% drop in OpenTable conversion rate in one day could be due to a technical i
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/conversion-rate-decrease-reasons/)
 
-<sub>Asked at: DoorDash · Topic: execution</sub>
+<sub>Company: DoorDash · Topic: execution</sub>
 
 ### Pick a Product: Its Goals and Your Monthly Business Review
 
@@ -920,7 +920,7 @@ I would choose YouTube, which aims to provide a platform for users to share and 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-selection-business-review/)
 
-<sub>Asked at: Google · Topic: execution</sub>
+<sub>Company: Google · Topic: execution</sub>
 
 ### Pinterest WAU Up 5%, Email Open Rate Down 2%: Why?
 
@@ -928,7 +928,7 @@ The rise in Pinterest's WAU alongside a drop in email open rates could be due to
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/pinterest-weekly-active-users-email-rates/)
 
-<sub>Asked at: Pinterest · Topic: execution</sub>
+<sub>Company: Pinterest · Topic: execution</sub>
 
 ### Prioritize Features for a Content Moderation Tool
 
@@ -936,7 +936,7 @@ I would prioritize features for a content moderation tool by evaluating their im
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/prioritizing-features-content-moderation/)
 
-<sub>Asked at: TikTok · Topic: execution</sub>
+<sub>Company: TikTok · Topic: execution</sub>
 
 ### Prioritize TaskRabbit's Post-Booking Problems
 
@@ -944,7 +944,7 @@ I would first prioritize reducing last-minute Tasker cancellations, as they seve
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/post-booking-experience-prioritization/)
 
-<sub>Asked at: DoorDash · Topic: execution</sub>
+<sub>Company: DoorDash · Topic: execution</sub>
 
 ### Raise Onboarding Funnel Conversion 15% in Three Months
 
@@ -952,7 +952,7 @@ To increase the onboarding funnel conversion rate by 15% in three months, I woul
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/project-manager-onboarding-conversion-rate/)
 
-<sub>Asked at: Revolut · Topic: execution</sub>
+<sub>Company: Revolut · Topic: execution</sub>
 
 ### Rider Cancellations Rose 5%: Investigate
 
@@ -960,7 +960,7 @@ To investigate the 5% rise in rider cancellations, I would analyze recent produc
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/rider-cancellations-increase-analysis/)
 
-<sub>Asked at: Lyft · Topic: execution</sub>
+<sub>Company: Lyft · Topic: execution</sub>
 
 ### Sales Says a KPI Dropped: How Do You Find the Problem?
 
@@ -968,7 +968,7 @@ First, I would verify which KPI dropped and gather relevant data to understand t
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/sales-kpi-decrease-problem-solving/)
 
-<sub>Asked at: Yelp · Topic: execution</sub>
+<sub>Company: Yelp · Topic: execution</sub>
 
 ### Set Goals and a North Star Metric for DoorDash
 
@@ -976,7 +976,7 @@ I would set a North Star metric around increasing completed orders per active us
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/door-dash-objectives-prioritization/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### Set Goals and Metrics for Facebook Work Chat
 
@@ -984,7 +984,7 @@ I would start by defining clear, business-aligned goals for Facebook Work Chat, 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/establish-goals-metrics-facebook-work-chat/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### Should Facebook Add a Seventh Reaction?
 
@@ -992,15 +992,15 @@ To assess the need for a seventh reaction, analyze user feedback, engagement dat
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-seventh-reaction-assessment/)
 
-<sub>Asked at: Coinbase · Topic: execution</sub>
+<sub>Company: Coinbase · Topic: execution</sub>
 
 ### Should Facebook Drop the Profile Photo Requirement?
 
-Making the profile photo optional during Facebook sign-up improves user experience and respects privacy, while encouraging uploads later. This balances user comfort with the platform’s goals of community, authenticity, and engagement, but requires additional measures to prevent fake or spam accounts.
+Facebook does not require a photo at sign-up today: it asks for a name, contact, password, birthday and gender. If the requirement existed, I would remove it from sign-up and ask for the photo later, when it helps the user, for example before the first friend request. Then I would test the effect on activation and fake accounts.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-profile-picture-requirement/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### Should Facebook introduce a 2D gaming product?
 
@@ -1008,7 +1008,7 @@ Facebook should introduce a 2D gaming product if it can leverage its large user 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-2d-gaming-product-introduction/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### Should Facebook News Feed Videos Auto-Play?
 
@@ -1016,7 +1016,7 @@ I would use criteria such as user experience impact, data consumption, privacy c
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-video-autoplay-criteria/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### Should Instagram Store Allow Purchases Without Login?
 
@@ -1024,7 +1024,7 @@ Allowing purchases without login could improve conversion rates by reducing fric
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/instagram-store-purchase-without-login/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### Should Instagram Stories Last Longer? Which Metrics?
 
@@ -1032,7 +1032,7 @@ I would analyze metrics like average Story views, completion rates, and user eng
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/instagram-stories-duration-metrics/)
 
-<sub>Asked at: Meta (Facebook), Instagram · Topic: execution</sub>
+<sub>Company: Meta (Facebook), Instagram · Topic: execution</sub>
 
 ### Should Ride-Hailing Uber Have Expanded Into Uber Eats?
 
@@ -1040,15 +1040,15 @@ Yes, I would consider expanding into Uber Eats, leveraging Uber's existing logis
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-uber-eats-trade-offs/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### Should Uber Eats Be a Separate App From Uber Rides?
 
-Uber Eats should remain integrated with Uber Rides to maximize cross-selling opportunities and simplify the user experience. However, if user feedback or operational data shows that app complexity is hurting engagement, a separate app could allow for more focused features and branding. The decision should be data-driven and aligned with business goals.
+Do both, as Uber does: keep a separate Uber Eats app for people who order food often, and offer Eats inside the main Uber app for riders who have not tried it. Uber began embedding Eats in its main app in 2019. The choice depends on how often people order and how much the two audiences overlap.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/uber-eats-separate-app-debate/)
 
-<sub>Asked at: Meta (Facebook), Uber · Topic: execution</sub>
+<sub>Company: Meta (Facebook), Uber · Topic: execution</sub>
 
 ### Spotify Podcasts: Why Podcasts Before Audiobooks?
 
@@ -1056,7 +1056,7 @@ We introduced podcasts on Spotify to tap into the fast-growing spoken audio mark
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-spotify-podcasts-strategy/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### Square Waitlist Feature for Salons: Execution Case
 
@@ -1064,7 +1064,7 @@ I would start by segmenting our salon customers and crafting targeted messaging 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/launching-salon-waitlist-feature/)
 
-<sub>Asked at: Square · Topic: execution</sub>
+<sub>Company: Square · Topic: execution</sub>
 
 ### Tell Me About a Time You Felt Highly Challenged
 
@@ -1084,7 +1084,7 @@ My three favorite products are the iPhone, Spotify, and Tesla Model S. I would e
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/favorite-products-evaluation-criteria/)
 
-<sub>Asked at: Twilio · Topic: execution</sub>
+<sub>Company: Twilio · Topic: execution</sub>
 
 ### Thumbtack Revenue Fell 4% Week Over Week: Why?
 
@@ -1092,7 +1092,7 @@ To identify the cause of Thumbtack's 4% revenue decline, analyze recent trends i
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/thumbtack-revenue-decline-analysis/)
 
-<sub>Asked at: Thumbtack · Topic: execution</sub>
+<sub>Company: Thumbtack · Topic: execution</sub>
 
 ### Thumbtack Revenue Fell 5% in a Week: Find the Cause
 
@@ -1100,7 +1100,7 @@ I would start by analyzing revenue data across different service categories and 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/thumbtack-revenue-decrease-reason/)
 
-<sub>Asked at: Thumbtack · Topic: execution</sub>
+<sub>Company: Thumbtack · Topic: execution</sub>
 
 ### Tool Usage Dropped 20% in Two Weeks: Troubleshoot
 
@@ -1108,7 +1108,7 @@ I would first analyze usage data to determine if the drop is widespread or isola
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/troubleshooting-tool-utilization-decrease/)
 
-<sub>Asked at: Flatiron Health · Topic: execution</sub>
+<sub>Company: Flatiron Health · Topic: execution</sub>
 
 ### Toshiba Self-Checkout: How Would You Measure Success?
 
@@ -1116,7 +1116,7 @@ To evaluate Toshiba's self-checkout success, I would track customer satisfaction
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/toshiba-self-checkout-success-metrics/)
 
-<sub>Asked at: Toshiba · Topic: execution</sub>
+<sub>Company: Toshiba · Topic: execution</sub>
 
 ### Troubleshoot a Metric That Is Off by X Percent
 
@@ -1124,7 +1124,7 @@ To troubleshoot a metric that is off by x percent, I first clarify the expected 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/troubleshooting-metric-accuracy-databricks/)
 
-<sub>Asked at: Databricks · Topic: execution</sub>
+<sub>Company: Databricks · Topic: execution</sub>
 
 ### Uber Eats PM: What Goals Would You Set?
 
@@ -1132,7 +1132,7 @@ I would set objectives such as increasing active user growth by 20% in a year, r
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-objectives-uber-eats/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### Video Conferencing App: Define Success Metrics
 
@@ -1140,7 +1140,7 @@ To measure the success of a video conferencing app, I would track metrics like d
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/video-conferencing-app-success-metrics/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### What goals would you establish for Facebook hashtags?
 
@@ -1148,7 +1148,7 @@ My main goals for Facebook hashtags would be to increase user engagement and con
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-hashtag-goals-execution/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### What Goals Would You Set for Facebook Marketplace?
 
@@ -1156,7 +1156,7 @@ My top objectives for Facebook Marketplace would be to increase user engagement 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-marketplace-objectives-execution/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### What Goals Would You Set for Reels Recommendations?
 
@@ -1164,7 +1164,7 @@ I would focus on maximizing user engagement and retention by improving the relev
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/reels-recommendation-engine-objectives/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### What is the key metric for Instagram's verified badges?
 
@@ -1172,7 +1172,7 @@ The key metric for Instagram's verified badges is 'Notability.' An account must 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/instagram-verified-badge-metrics/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### What is the objective of Airbnb hosts?
 
@@ -1180,15 +1180,15 @@ The main objective of Airbnb hosts is to maximize their income by achieving high
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/airbnb-host-objectives/)
 
-<sub>Asked at: Coinbase · Topic: execution</sub>
+<sub>Company: Coinbase · Topic: execution</sub>
 
 ### What is the objective of Microsoft Xbox?
 
-The objective of Microsoft Xbox is to provide a leading digital entertainment platform that offers immersive gaming and multimedia experiences. Xbox aims to build a unified ecosystem across consoles, PC, and cloud, fostering community and accessibility. By innovating in technology and services, it differentiates itself and drives long-term user engagement.
+Xbox is meant to win players for Microsoft on every screen, not to sell as many consoles as possible. The console is the foundation, but games, Game Pass and in-game purchases bring in most of the revenue. Microsoft counts over a billion players a year, and in April 2026 Xbox named daily active players as its main goal.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/microsoft-xbox-objective/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### What is the worth of a Google Photos user to Google?
 
@@ -1196,7 +1196,7 @@ A Google Photos user is valuable to Google because their data helps train AI and
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-photos-user-worth/)
 
-<sub>Asked at: Google · Topic: execution</sub>
+<sub>Company: Google · Topic: execution</sub>
 
 ### What methods do you use to gather user requirements?
 
@@ -1204,7 +1204,7 @@ I gather user requirements by conducting stakeholder interviews, surveys, and wo
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/user-requirements-gathering-methods/)
 
-<sub>Asked at: Capital One · Topic: execution</sub>
+<sub>Company: Capital One · Topic: execution</sub>
 
 ### What was the outcome of your most recent project?
 
@@ -1212,7 +1212,7 @@ In my last project as a team lead, we successfully launched a new internal tool 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/recent-project-outcome-interview/)
 
-<sub>Asked at: Google · Topic: execution</sub>
+<sub>Company: Google · Topic: execution</sub>
 
 ### When Do You Delegate Instead of Owning a Task?
 
@@ -1220,7 +1220,7 @@ I delegate tasks when team members have the skills or when the assignment provid
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/delegation-vs-ownership-execution/)
 
-<sub>Asked at: Nuro · Topic: execution</sub>
+<sub>Company: Nuro · Topic: execution</sub>
 
 ### Where will you launch the company next?
 
@@ -1234,7 +1234,7 @@ I tracked key product analytics such as user engagement, retention rates, and co
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-analytics-meta-interview/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### Which Funnel Stage Would You Fix First?
 
@@ -1248,7 +1248,7 @@ I would track Average Viewing Duration for Facebook Watch, as it directly measur
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-watch-metrics-tracking/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### Would You Build a Better Matching Algorithm for Facebook Dating?
 
@@ -1256,7 +1256,7 @@ Yes, I would develop an improved matching algorithm by first analyzing current u
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/improved-matching-algorithm-facebook-dating/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### Your Biggest Client Demands a Feature Not on the Roadmap
 
@@ -1264,7 +1264,7 @@ I would assess the feature's impact and urgency, then bring together sales, engi
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/client-request-feature-roadmap/)
 
-<sub>Asked at: Google · Topic: execution</sub>
+<sub>Company: Google · Topic: execution</sub>
 
 ### Your Favorite Fitness Product Loses Users After 3 Months
 
@@ -1272,7 +1272,7 @@ My favorite fitness product is Strava, as it motivates me through social feature
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/preferred-fitness-product-user-engagement/)
 
-<sub>Asked at: Uber · Topic: execution</sub>
+<sub>Company: Uber · Topic: execution</sub>
 
 ### YouTube Buffering Time Rose 10%: Diagnose and Fix
 
@@ -1280,7 +1280,7 @@ I would start by analyzing server logs, CDN performance, and user data to pinpoi
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/youtube-video-buffering-issues/)
 
-<sub>Asked at: Google · Topic: execution</sub>
+<sub>Company: Google · Topic: execution</sub>
 
 ### YouTube Comments Up, Watch Time Down: What Do You Do?
 
@@ -1288,7 +1288,7 @@ I would first analyze which videos have high comments but low watch time and rev
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/youtube-comments-view-time-strategy/)
 
-<sub>Asked at: Google, Youtube · Topic: execution</sub>
+<sub>Company: Google, Youtube · Topic: execution</sub>
 
 ### YouTube DAU Is Declining: How Do You Respond?
 
@@ -1296,4 +1296,4 @@ I would investigate analytics to pinpoint why YouTube's daily active users are d
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/youtube-daily-active-users-decline-response/)
 
-<sub>Asked at: Google · Topic: execution</sub>
+<sub>Company: Google · Topic: execution</sub>

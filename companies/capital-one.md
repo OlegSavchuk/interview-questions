@@ -1,8 +1,8 @@
 # Capital One Interview Questions
 
-Interview questions reported at Capital One, with short sample answers.
+Interview questions tagged Capital One in Prepin's question bank, with short sample answers.
 
-**59 questions.** Each has a short answer here; the full page on Prepin has two sample answers and what the interviewer is checking. Browse them all on [Capital One Interview Questions](https://prepin.ai/questions/company/capital-one/).
+**59 questions.** Each has a short answer here; the full page on Prepin has longer sample answers and what the interviewer is checking. Browse them all on [Capital One Interview Questions](https://prepin.ai/questions/company/capital-one/).
 
 Practice them out loud with a free AI interviewer: [prepin.ai/ai-mock-interview](https://prepin.ai/ai-mock-interview/)
 
@@ -14,7 +14,7 @@ When facing a major technical obstacle during product design, I gathered data, b
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-design-challenges-stakeholder-support/)
 
-<sub>Asked at: Capital One</sub>
+<sub>Company: Capital One</sub>
 
 ### A System Design Problem You Solved With Machine Learning
 
@@ -22,7 +22,7 @@ I addressed a system design challenge by implementing a machine learning-based r
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/system-design-machine-learning-challenge/)
 
-<sub>Asked at: Capital One · Topic: system design</sub>
+<sub>Company: Capital One · Topic: system design</sub>
 
 ### A Time You Managed a Difficult Stakeholder (Amazon)
 
@@ -30,7 +30,7 @@ I once managed a project where a stakeholder was resistant to a new process. I l
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-stakeholder-management-experience/)
 
-<sub>Asked at: Amazon, Capital One, Coursera, Google, JP Morgan Chase · Topic: behavioral</sub>
+<sub>Company: Amazon, Capital One, Coursera, Google, JP Morgan Chase · Topic: behavioral</sub>
 
 ### Build a Revenue Forecast for a New Capital One Product
 
@@ -38,7 +38,7 @@ To build a revenue forecast for a new Capital One product, first identify the pr
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/capital-one-revenue-projection-curve/)
 
-<sub>Asked at: Capital One · Topic: analytical</sub>
+<sub>Company: Capital One · Topic: analytical</sub>
 
 ### Can you describe your design process to me?
 
@@ -46,7 +46,7 @@ My design process is user-focused and iterative. I start with research to define
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/design-process-interview-capital-one/)
 
-<sub>Asked at: Capital One · Topic: product design</sub>
+<sub>Company: Capital One · Topic: product design</sub>
 
 ### Capital One PM: Evaluate First-Year Profit of a New Product
 
@@ -54,23 +54,23 @@ To evaluate first-year financial performance of a new Capital One product, I wou
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-financial-evaluation-capital-one/)
 
-<sub>Asked at: Capital One · Topic: analytical</sub>
+<sub>Company: Capital One · Topic: analytical</sub>
 
 ### Capital One Shopping: Product Strategy Case
 
-A strong growth strategy for Capital One Shopping would focus on expanding retailer partnerships and enhancing user engagement through personalized deal recommendations. Leveraging data analytics to target high-value users and implementing referral incentives can also drive adoption. Continuous improvement of the user experience will help differentiate from competitors like Honey.
+I would grow Capital One Shopping through people who already carry a Capital One card, because they trust the brand and cost little to reach. Then I would add stores they use every week and show the reward before checkout. With my assumptions, one active user brings about $1.40 of profit a month.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/capital-one-shopping-growth-strategy/)
 
-<sub>Asked at: Capital One · Topic: product strategy</sub>
+<sub>Company: Capital One · Topic: product strategy</sub>
 
 ### Check Balanced Parentheses in Python (Stack Method)
 
-I use the stack method to check for balanced parentheses in Python. I iterate through the string, pushing opening parentheses onto a stack and popping for each closing parenthesis. If the stack is empty at the end and no mismatches occurred, the parentheses are balanced. This approach is efficient and clear.
+Use a stack. Walk through the string once: push every opening bracket, and for every closing bracket check that the top of the stack is its partner, then pop it. The string is balanced if no check fails and the stack is empty at the end. This takes O(n) time and O(n) memory.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/balanced-parentheses-python-method/)
 
-<sub>Asked at: Capital One · Topic: technical</sub>
+<sub>Company: Capital One · Topic: technical</sub>
 
 ### Create a fitness application
 
@@ -78,7 +78,7 @@ Design a fitness app by first identifying your target users, such as busy profes
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/fitness-application-product-design/)
 
-<sub>Asked at: Capital One · Topic: product design</sub>
+<sub>Company: Capital One · Topic: product design</sub>
 
 ### Create a system for interacting with a bank
 
@@ -86,7 +86,7 @@ Design a secure, scalable system using microservices architecture with dedicated
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/bank-interaction-system-design/)
 
-<sub>Asked at: Capital One · Topic: system design</sub>
+<sub>Company: Capital One · Topic: system design</sub>
 
 ### Describe a feature that you have introduced
 
@@ -94,15 +94,15 @@ I led the rollout of a personalized recommendations engine for our mobile app, u
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/execution-feature-introduction-capital-one/)
 
-<sub>Asked at: Capital One · Topic: execution</sub>
+<sub>Company: Capital One · Topic: execution</sub>
 
 ### Design a Banking System: Accounts, Transfers, Top Accounts
 
-Use object-oriented design with Account and Transaction classes, storing accounts in a hash map and transactions in lists. Parse CSV or JSON commands to process deposits and transfers. Maintain a running total of transaction amounts per account and use a priority queue to identify and display the most active accounts efficiently.
+Keep three parts apart: a parser that turns CSV or JSON lines into commands, a Bank class with the rules, and a report. Store each account's balance and its total activity, in cents. Check a transfer completely before you change anything. Return the most active accounts sorted by activity, with the account ID as the tie-breaker.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/banking-system-account-management/)
 
-<sub>Asked at: Capital One</sub>
+<sub>Company: Capital One</sub>
 
 ### Design a Customer Identity Verification Tool
 
@@ -110,7 +110,7 @@ I would design a customer identity verification tool by combining biometric auth
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/customer-identity-verification-tool/)
 
-<sub>Asked at: Capital One · Topic: product design</sub>
+<sub>Company: Capital One · Topic: product design</sub>
 
 ### Design a Push Notification System: Key Components
 
@@ -118,7 +118,7 @@ A solid push notification system integrates with APNs for iOS and FCM for Androi
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/push-notification-system-components/)
 
-<sub>Asked at: Capital One, T-Mobile</sub>
+<sub>Company: Capital One, T-Mobile</sub>
 
 ### Design a Smart Electric Meter System for Apartments
 
@@ -126,7 +126,7 @@ I would design a microservices-based system with separate dashboards for tenants
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/smart-electric-meter-software-design/)
 
-<sub>Asked at: Capital One · Topic: system design</sub>
+<sub>Company: Capital One · Topic: system design</sub>
 
 ### E-Commerce: How Big a Discount at Onboarding?
 
@@ -134,7 +134,7 @@ I would segment customers based on behavior and value, offering 20-30% discounts
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/project-manager-ecommerce-discount-strategy/)
 
-<sub>Asked at: Capital One · Topic: analytical</sub>
+<sub>Company: Capital One · Topic: analytical</sub>
 
 ### Estimate Monthly Revenue per Customer for a Capital One Product
 
@@ -142,7 +142,7 @@ For the Capital One Quicksilver Credit Card, estimated monthly revenue per custo
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/capital-one-product-revenue-estimation/)
 
-<sub>Asked at: Capital One · Topic: estimation</sub>
+<sub>Company: Capital One · Topic: estimation</sub>
 
 ### Estimate the Market Size for a Better Debit Card
 
@@ -150,7 +150,7 @@ To estimate the market size for an improved debit card, first define the target 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/market-size-improved-debit-card/)
 
-<sub>Asked at: Capital One · Topic: analytical</sub>
+<sub>Company: Capital One · Topic: analytical</sub>
 
 ### Explain a particularly difficult project
 
@@ -158,15 +158,15 @@ I led a cross-functional team to deliver a new product under a tight deadline an
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/difficult-project-experience/)
 
-<sub>Asked at: Amazon, Apple, Capital One · Topic: behavioral</sub>
+<sub>Company: Amazon, Apple, Capital One · Topic: behavioral</sub>
 
 ### How Do Virtual Card Numbers Benefit Capital One?
 
-Virtual card numbers benefit Capital One by enhancing customer security and reducing fraud risk, which can lower costs and boost trust. They also increase convenience for customers, encouraging more online transactions and helping Capital One grow transaction volume and attract tech-savvy users.
+Virtual card numbers save Capital One money and keep its card in use. A number made for one store is useless anywhere else, so theft causes less fraud and fewer new cards. Many new customers can also shop before the plastic card arrives, and subscriptions keep working when a card is replaced.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/virtual-card-numbers-capital-one-benefits/)
 
-<sub>Asked at: Capital One · Topic: product strategy</sub>
+<sub>Company: Capital One · Topic: product strategy</sub>
 
 ### How Do You Build a Roadmap for a Product You Don't Know?
 
@@ -174,7 +174,7 @@ To build a roadmap for an unfamiliar product, I would start by researching the p
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-roadmap-development-steps-1/)
 
-<sub>Asked at: Capital One</sub>
+<sub>Company: Capital One</sub>
 
 ### How Do You Improve Your Product Management Skills?
 
@@ -182,7 +182,7 @@ I regularly attend industry webinars and read product management books to stay u
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhance-product-management-skills/)
 
-<sub>Asked at: Capital One · Topic: behavioral</sub>
+<sub>Company: Capital One · Topic: behavioral</sub>
 
 ### How Do You Keep Up With Machine Learning Research?
 
@@ -190,7 +190,7 @@ I regularly read leading machine learning journals and blogs, attend webinars, a
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/latest-machine-learning-developments/)
 
-<sub>Asked at: Capital One · Topic: machine learning</sub>
+<sub>Company: Capital One · Topic: machine learning</sub>
 
 ### How Do You Manage Projects Under Pressure?
 
@@ -198,7 +198,7 @@ When managing projects under pressure, I break down tasks, prioritize critical i
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-project-management-under-pressure/)
 
-<sub>Asked at: Capital One · Topic: behavioral</sub>
+<sub>Company: Capital One · Topic: behavioral</sub>
 
 ### How to A/B Test Product Announcement Emails
 
@@ -206,7 +206,7 @@ To A/B test product announcement emails, I create two versions that differ in a 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/ab-testing-product-emails/)
 
-<sub>Asked at: Capital One · Topic: analytical</sub>
+<sub>Company: Capital One · Topic: analytical</sub>
 
 ### How Would You Grow Virtual Card Number Usage?
 
@@ -214,7 +214,7 @@ I would grow virtual card number usage by targeting security-conscious online sh
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/expand-virtual-card-number-feature/)
 
-<sub>Asked at: Capital One</sub>
+<sub>Company: Capital One</sub>
 
 ### How Would You Improve the Capital One Mobile App?
 
@@ -222,7 +222,7 @@ I would suggest adding a customizable dashboard so users can prioritize the info
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/capital-one-mobile-app-enhancements/)
 
-<sub>Asked at: Capital One · Topic: product design</sub>
+<sub>Company: Capital One · Topic: product design</sub>
 
 ### How Would You Improve the Capital One Website?
 
@@ -230,7 +230,7 @@ I would streamline the account application process into a single-page flow to re
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-capital-one-website/)
 
-<sub>Asked at: Capital One · Topic: product design</sub>
+<sub>Company: Capital One · Topic: product design</sub>
 
 ### How Would You Improve the Search for Daycare?
 
@@ -238,7 +238,7 @@ I would build a centralized, user-friendly daycare search platform that aggregat
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-daycare-search-process/)
 
-<sub>Asked at: Capital One · Topic: product design</sub>
+<sub>Company: Capital One · Topic: product design</sub>
 
 ### Key Qualities of a Product Manager, With Examples
 
@@ -246,7 +246,7 @@ A Product Manager should possess strong strategic thinking and communication ski
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-key-qualities/)
 
-<sub>Asked at: Capital One</sub>
+<sub>Company: Capital One</sub>
 
 ### Launch Blocked: A Stakeholder Needs Six More Months
 
@@ -254,7 +254,7 @@ I would evaluate if the missing component is critical for launch. If not, I’d 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/project-manager-product-launch-strategies/)
 
-<sub>Asked at: Capital One</sub>
+<sub>Company: Capital One</sub>
 
 ### Launch Virtual Cards at Capital One Cross-Functionally
 
@@ -262,7 +262,7 @@ I would collaborate by aligning product goals with business, legal, tech, and UX
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/collaborate-product-design-virtual-cards/)
 
-<sub>Asked at: Capital One · Topic: product design</sub>
+<sub>Company: Capital One · Topic: product design</sub>
 
 ### Metrics for the Virtual Card Number Feature
 
@@ -270,7 +270,7 @@ To assess the effectiveness of the virtual card number feature, I would track us
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/virtual-card-number-effectiveness-metrics/)
 
-<sub>Asked at: Capital One</sub>
+<sub>Company: Capital One</sub>
 
 ### Per-Transaction Limits on Virtual Cards: Technical Needs
 
@@ -278,7 +278,7 @@ To set up a per-transaction limit for virtual cards, you need a secure backend d
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/virtual-card-transaction-limit-setup/)
 
-<sub>Asked at: Capital One</sub>
+<sub>Company: Capital One</sub>
 
 ### Pick an Object in Your Room and Redesign It
 
@@ -286,7 +286,7 @@ I would redesign a standard desk lamp to include adjustable brightness, color te
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/reimagining-product-design-ideas/)
 
-<sub>Asked at: Capital One · Topic: product design</sub>
+<sub>Company: Capital One · Topic: product design</sub>
 
 ### Please share some information about yourself
 
@@ -294,7 +294,7 @@ I am a software engineer with five years of experience building scalable web app
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-interview-self-introduction/)
 
-<sub>Asked at: Apple, Capital One, DoorDash, Meta (Facebook), Google, LinkedIn, Microsoft, Salesforce, Service Now, Uber, Visa · Topic: behavioral</sub>
+<sub>Company: Apple, Capital One, DoorDash, Meta (Facebook), Google, LinkedIn, Microsoft, Salesforce, Service Now, Uber, Visa · Topic: behavioral</sub>
 
 ### Predict Delivery Times From Past Delivery Data
 
@@ -302,7 +302,7 @@ To estimate delivery times from past delivery data, I would clean and preprocess
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/estimate-delivery-times-dataset/)
 
-<sub>Asked at: Capital One · Topic: analytical</sub>
+<sub>Company: Capital One · Topic: analytical</sub>
 
 ### Product Manager vs Project Manager vs Scrum Master
 
@@ -310,7 +310,7 @@ I clarified that a product manager defines the product vision and strategy, a pr
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-project-manager-scrum-master-differences/)
 
-<sub>Asked at: Capital One · Topic: behavioral</sub>
+<sub>Company: Capital One · Topic: behavioral</sub>
 
 ### Prototype a Payment Screen With Virtual Card Numbers
 
@@ -318,7 +318,7 @@ I would design a payment screen with clearly labeled fields for virtual card num
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/payment-interface-virtual-card-prototype/)
 
-<sub>Asked at: Capital One</sub>
+<sub>Company: Capital One</sub>
 
 ### Redesign a Backpack With 10 New Features
 
@@ -326,7 +326,7 @@ To redesign a backpack with 10 new features, I would integrate a self-cleaning s
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/redesign-backpack-innovative-features/)
 
-<sub>Asked at: Capital One · Topic: product design</sub>
+<sub>Company: Capital One · Topic: product design</sub>
 
 ### Redesign a Pillow With 10 New Features
 
@@ -334,7 +334,7 @@ To redesign a pillow with 10 new features, I would integrate memory foam, coolin
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/transforming-pillow-innovative-features/)
 
-<sub>Asked at: Capital One · Topic: product design</sub>
+<sub>Company: Capital One · Topic: product design</sub>
 
 ### Redesign a Trash Can With 10 New Features
 
@@ -342,7 +342,7 @@ To redesign a trash can with 10 innovative features, I would add motion-activate
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/redesign-trash-can-innovative-features/)
 
-<sub>Asked at: Capital One · Topic: product design</sub>
+<sub>Company: Capital One · Topic: product design</sub>
 
 ### Revamp a DMV
 
@@ -350,7 +350,7 @@ I would revamp the DMV by digitizing routine services, enabling online renewals 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/revamp-dmv-interview-question/)
 
-<sub>Asked at: Capital One</sub>
+<sub>Company: Capital One</sub>
 
 ### Share an experience when you made an error
 
@@ -358,7 +358,7 @@ I once made an error in a client report by overlooking a key data point, which i
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/error-handling-experience-interview/)
 
-<sub>Asked at: Amazon, Asana, Capital One, Meta (Facebook), Robinhood, Walmart Labs · Topic: behavioral</sub>
+<sub>Company: Amazon, Asana, Capital One, Meta (Facebook), Robinhood, Walmart Labs · Topic: behavioral</sub>
 
 ### Should Capital One Invest in a New Mobile App?
 
@@ -366,7 +366,7 @@ Capital One should consider investing in a new mobile app if their current app i
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/capital-one-mobile-app-development/)
 
-<sub>Asked at: Capital One</sub>
+<sub>Company: Capital One</sub>
 
 ### Should Capital One Keep Investing in Emerging Markets?
 
@@ -374,7 +374,7 @@ Capital One should continue investing in emerging markets if its strategy priori
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/capital-one-emerging-markets-investment/)
 
-<sub>Asked at: Capital One · Topic: product strategy</sub>
+<sub>Company: Capital One · Topic: product strategy</sub>
 
 ### Spending Limits for Virtual Debit Cards: Design and Metrics
 
@@ -382,7 +382,7 @@ Key technical elements include a robust transaction processing system, real-time
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/virtual-debit-cards-spending-limits/)
 
-<sub>Asked at: Capital One · Topic: product strategy</sub>
+<sub>Company: Capital One · Topic: product strategy</sub>
 
 ### Tell Me About a Machine Learning Project (Capital One)
 
@@ -390,7 +390,7 @@ I developed a machine learning model to predict customer churn, using Random For
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/machine-learning-project-experience/)
 
-<sub>Asked at: Capital One, Google, Netflix, Pinterest · Topic: machine learning</sub>
+<sub>Company: Capital One, Google, Netflix, Pinterest · Topic: machine learning</sub>
 
 ### Tell Me About a Product Launch That Failed
 
@@ -398,7 +398,7 @@ I once led a product launch that failed because we underestimated market demand 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-launch-failure-experience/)
 
-<sub>Asked at: Capital One · Topic: behavioral</sub>
+<sub>Company: Capital One · Topic: behavioral</sub>
 
 ### Tell Me About a Time You Launched a Product
 
@@ -406,7 +406,7 @@ I led the launch of a new SaaS tool by identifying our target users, collaborati
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/introducing-product-to-market-experience/)
 
-<sub>Asked at: Amazon, Capital One, DoorDash, Google, Shopify · Topic: behavioral</sub>
+<sub>Company: Amazon, Capital One, DoorDash, Google, Shopify · Topic: behavioral</sub>
 
 ### Time and Space Complexity of Sorting Algorithms
 
@@ -414,7 +414,7 @@ Sorting algorithms differ in time and space complexities. MergeSort has O(n log 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/sorting-algorithms-time-space-complexity/)
 
-<sub>Asked at: Capital One · Topic: technical</sub>
+<sub>Company: Capital One · Topic: technical</sub>
 
 ### What changes would you make to enhance the DMV?
 
@@ -422,7 +422,7 @@ I would implement a robust online appointment and self-service system to minimiz
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-dmv-product-design/)
 
-<sub>Asked at: Capital One · Topic: product design</sub>
+<sub>Company: Capital One · Topic: product design</sub>
 
 ### What draws you to the FinTech industry?
 
@@ -430,7 +430,7 @@ I am drawn to the FinTech industry because I love using technology to solve real
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/fintech-industry-motivation-interview/)
 
-<sub>Asked at: Capital One, Plaid, Robinhood · Topic: behavioral</sub>
+<sub>Company: Capital One, Plaid, Robinhood · Topic: behavioral</sub>
 
 ### What methods do you use to gather user requirements?
 
@@ -438,7 +438,7 @@ I gather user requirements by conducting stakeholder interviews, surveys, and wo
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/user-requirements-gathering-methods/)
 
-<sub>Asked at: Capital One · Topic: execution</sub>
+<sub>Company: Capital One · Topic: execution</sub>
 
 ### What motivates you to seek a position at Capital One?
 
@@ -446,7 +446,7 @@ I am motivated by Capital One's reputation for innovation and its focus on lever
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-interview-motivation-capital-one/)
 
-<sub>Asked at: Capital One · Topic: behavioral</sub>
+<sub>Company: Capital One · Topic: behavioral</sub>
 
 ### What prompted you to leave your previous position?
 
@@ -454,7 +454,7 @@ I left my previous position because, after several years of growth and learning,
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-interview-leaving-position/)
 
-<sub>Asked at: Capital One, Google, Grammarly, Stripe · Topic: behavioral</sub>
+<sub>Company: Capital One, Google, Grammarly, Stripe · Topic: behavioral</sub>
 
 ### Why Should a Bank Build a Mobile Banking App?
 
@@ -462,7 +462,7 @@ A bank benefits from a mobile app by enhancing customer convenience, reducing op
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/banking-app-advantages-strategic-motivations/)
 
-<sub>Asked at: Capital One</sub>
+<sub>Company: Capital One</sub>
 
 ### Working With a Difficult Teammate in a Research Setting
 
@@ -470,7 +470,7 @@ During a machine learning research project, I collaborated with a teammate who w
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/collaborating-with-challenging-team-member/)
 
-<sub>Asked at: Capital One · Topic: machine learning</sub>
+<sub>Company: Capital One · Topic: machine learning</sub>
 
 ### Your CTO Asks to Add Alexa to a Bank's Product Line
 
@@ -478,4 +478,4 @@ I would start by meeting with our technical team to understand the feasibility a
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-project-manager-alexa-integration/)
 
-<sub>Asked at: Capital One · Topic: behavioral</sub>
+<sub>Company: Capital One · Topic: behavioral</sub>

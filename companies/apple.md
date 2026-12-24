@@ -1,8 +1,8 @@
 # Apple Interview Questions
 
-Interview questions reported at Apple, with short sample answers.
+Interview questions tagged Apple in Prepin's question bank, with short sample answers.
 
-**72 questions.** Each has a short answer here; the full page on Prepin has two sample answers and what the interviewer is checking. Browse them all on [Apple Interview Questions](https://prepin.ai/questions/company/apple/).
+**72 questions.** Each has a short answer here; the full page on Prepin has longer sample answers and what the interviewer is checking. Browse them all on [Apple Interview Questions](https://prepin.ai/questions/company/apple/).
 
 Practice them out loud with a free AI interviewer: [prepin.ai/ai-mock-interview](https://prepin.ai/ai-mock-interview/)
 
@@ -14,7 +14,7 @@ I would determine the optimal iPhone cable length by analyzing user charging hab
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/iphone-charging-cable-length-assessment/)
 
-<sub>Asked at: Apple</sub>
+<sub>Company: Apple</sub>
 
 ### Are you able to code batch normalization using NumPy?
 
@@ -22,7 +22,7 @@ Yes, I can implement batch normalization using NumPy by calculating the mean and
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/batch-normalization-numpy-interview/)
 
-<sub>Asked at: Apple · Topic: technical</sub>
+<sub>Company: Apple · Topic: technical</sub>
 
 ### Assess the effectiveness of the iPad Pro
 
@@ -30,15 +30,15 @@ The iPad Pro is highly effective due to its strong sales, powerful hardware, and
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/ipad-pro-effectiveness-assessment/)
 
-<sub>Asked at: Apple</sub>
+<sub>Company: Apple</sub>
 
-### Best Time to Buy and Sell Stock: Maximize Profit
+### Best Time to Buy and Sell Stock II: Many Trades
 
-Sum all positive differences between consecutive days' prices to maximize profit. This greedy approach runs in O(n) time and ensures you capture every upward price movement. You don't need to track buy or sell days explicitly, just accumulate profits whenever today's price exceeds yesterday's.
+If you may trade at most one share per day but hold several, use a min-heap with regret. Push every price. If today's price is higher than the cheapest one in the heap, sell that share, add the difference, and push today's price again, so that the sale can be undone later. This takes O(n log n).
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/maximize-stock-profit-n-days/)
 
-<sub>Asked at: Apple, Dropbox · Topic: algorithms</sub>
+<sub>Company: Apple, Dropbox · Topic: algorithms</sub>
 
 ### Can you share details about your most recent job?
 
@@ -46,15 +46,15 @@ I was a Marketing Manager at XYZ Company, where I led digital campaigns and impl
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-job-experience-apple/)
 
-<sub>Asked at: Apple · Topic: behavioral</sub>
+<sub>Company: Apple · Topic: behavioral</sub>
 
 ### CNN vs RNN: What Is the Difference?
 
-CNNs are best for spatial data like images, using convolutional layers to detect local patterns. RNNs excel at sequential data such as text or time series, using recurrent connections to remember previous inputs. Use CNNs for image tasks and RNNs for language or sequence modeling.
+A CNN slides small filters over its input and looks for local patterns wherever they appear, so it fits images. An RNN reads a sequence step by step and carries a hidden state, so its output depends on order. CNNs process all positions in parallel; RNNs cannot. For text, transformers have largely replaced RNNs.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/cnn-vs-rnn-differences/)
 
-<sub>Asked at: Apple, Google · Topic: concept</sub>
+<sub>Company: Apple, Google · Topic: concept</sub>
 
 ### Count Spaces in a String Too Large for Memory
 
@@ -62,7 +62,7 @@ To count spaces in a string too large for memory, read the string in manageable 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/string-space-counting-algorithm/)
 
-<sub>Asked at: Apple · Topic: algorithms</sub>
+<sub>Company: Apple · Topic: algorithms</sub>
 
 ### Create a bookshelf design
 
@@ -70,7 +70,7 @@ I would design a modular bookshelf with adjustable shelves and integrated storag
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/bookshelf-design-ideas/)
 
-<sub>Asked at: Apple</sub>
+<sub>Company: Apple</sub>
 
 ### Create a classical music offering for Apple Music
 
@@ -78,7 +78,7 @@ I would design a dedicated classical music section within Apple Music, featuring
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/classical-music-offering-apple-music/)
 
-<sub>Asked at: Apple · Topic: product design</sub>
+<sub>Company: Apple · Topic: product design</sub>
 
 ### Create a doubly linked list
 
@@ -86,7 +86,7 @@ To create a doubly linked list, define a node class with data, next, and prev po
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/create-doubly-linked-list/)
 
-<sub>Asked at: Apple · Topic: algorithms</sub>
+<sub>Company: Apple · Topic: algorithms</sub>
 
 ### Create a red-black tree
 
@@ -94,7 +94,7 @@ To create a red-black tree, implement a binary search tree where each node is co
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/create-red-black-tree/)
 
-<sub>Asked at: Apple · Topic: algorithms</sub>
+<sub>Company: Apple · Topic: algorithms</sub>
 
 ### Create an Applicant Tracking System (ATS)
 
@@ -102,7 +102,7 @@ I would design an ATS using a microservices architecture, with dedicated service
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/applicant-tracking-system-design/)
 
-<sub>Asked at: Apple · Topic: system design</sub>
+<sub>Company: Apple · Topic: system design</sub>
 
 ### Create an improved dog collar
 
@@ -110,7 +110,7 @@ I would design a dog collar using soft, durable, and hypoallergenic materials fo
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/improved-dog-collar-design/)
 
-<sub>Asked at: Apple</sub>
+<sub>Company: Apple</sub>
 
 ### Describe a software application you developed
 
@@ -118,7 +118,7 @@ I developed a mobile scheduling app to help teams coordinate meetings more effic
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/software-application-development-interview/)
 
-<sub>Asked at: Apple · Topic: behavioral</sub>
+<sub>Company: Apple · Topic: behavioral</sub>
 
 ### Describe auto-regression
 
@@ -126,7 +126,7 @@ Auto-regression is a statistical method where future values of a time series are
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/auto-regression-concept-explained/)
 
-<sub>Asked at: Apple · Topic: concept</sub>
+<sub>Company: Apple · Topic: concept</sub>
 
 ### Describe the function of the filter
 
@@ -134,7 +134,7 @@ The filter function processes an iterable, returning only those elements for whi
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/filter-function-algorithms-apple/)
 
-<sub>Asked at: Apple · Topic: algorithms</sub>
+<sub>Company: Apple · Topic: algorithms</sub>
 
 ### Describe the map function
 
@@ -142,7 +142,7 @@ The map function applies a given function to each element of an iterable, return
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/map-function-explained/)
 
-<sub>Asked at: Apple · Topic: algorithms</sub>
+<sub>Company: Apple · Topic: algorithms</sub>
 
 ### Describe the MVC framework
 
@@ -150,7 +150,7 @@ MVC, or Model-View-Controller, is a design pattern that divides an application i
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/mvc-framework-explained/)
 
-<sub>Asked at: Apple</sub>
+<sub>Company: Apple</sub>
 
 ### Describe the sorting function
 
@@ -158,7 +158,7 @@ The sorting function organizes elements in a collection into a specified order, 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/sorting-function-algorithms-interview/)
 
-<sub>Asked at: Apple · Topic: algorithms</sub>
+<sub>Company: Apple · Topic: algorithms</sub>
 
 ### Design Social Features for Lyft to Boost Engagement
 
@@ -166,23 +166,23 @@ I would implement features like community forums for riders and drivers to share
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/social-features-user-engagement-lyft/)
 
-<sub>Asked at: Apple, Lyft · Topic: product design</sub>
+<sub>Company: Apple, Lyft · Topic: product design</sub>
 
 ### Determine the minimum distance between two points
 
-The minimum distance between two points in a 2D plane is calculated using the Euclidean distance formula: sqrt((x2-x1)^2 + (y2-y1)^2). This approach is O(1) in time complexity. In code, you simply compute the difference in coordinates, square them, sum them, and take the square root.
+For two points, the shortest distance is a straight line: √((x₂ − x₁)² + (y₂ − y₁)²). From (1, 2) to (4, 6) that is 5. If you get many points and need the closest pair, comparing all pairs takes O(n²). Sorting the points and searching with divide and conquer or a sweep line takes O(n log n).
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/minimum-distance-two-points/)
 
-<sub>Asked at: Apple · Topic: algorithms</sub>
+<sub>Company: Apple · Topic: algorithms</sub>
 
 ### Distance Between Two Points in 3D Space
 
-To find the distance between two points in 3D space, use the Euclidean distance formula: d equals the square root of the sum of the squared differences of their x, y, and z coordinates. This approach is efficient, with constant time complexity, and can be implemented in any programming language using basic arithmetic operations.
+Subtract the coordinates, square the differences, add them and take the square root: d = √((x₂ − x₁)² + (y₂ − y₁)² + (z₂ − z₁)²). For the points (1, 2, 3) and (4, 6, 15) the differences are 3, 4 and 12, so the distance is √169 = 13.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/distance-between-points-3d/)
 
-<sub>Asked at: Apple · Topic: algorithms</sub>
+<sub>Company: Apple · Topic: algorithms</sub>
 
 ### Enhance the Apple Watch
 
@@ -190,7 +190,7 @@ I would enhance the Apple Watch by significantly improving its battery life, ena
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhance-apple-watch-features/)
 
-<sub>Asked at: Apple</sub>
+<sub>Company: Apple</sub>
 
 ### Estimate the Cost of Building New Apple Maps Features
 
@@ -198,7 +198,7 @@ To estimate expenses for new Apple Maps features, I would first define the featu
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/estimate-expenses-apple-maps-features/)
 
-<sub>Asked at: Apple · Topic: estimation</sub>
+<sub>Company: Apple · Topic: estimation</sub>
 
 ### Evaluate the Tesla Cybertruck Announcement
 
@@ -206,7 +206,7 @@ The Cybertruck announcement was highly effective, generating massive media cover
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/cybertruck-announcement-effectiveness/)
 
-<sub>Asked at: Apple</sub>
+<sub>Company: Apple</sub>
 
 ### Explain a particularly difficult project
 
@@ -214,7 +214,7 @@ I led a cross-functional team to deliver a new product under a tight deadline an
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/difficult-project-experience/)
 
-<sub>Asked at: Amazon, Apple, Capital One · Topic: behavioral</sub>
+<sub>Company: Amazon, Apple, Capital One · Topic: behavioral</sub>
 
 ### Explain Machine Learning to Your Grandmother
 
@@ -222,7 +222,7 @@ Machine learning is like teaching a computer to recognize patterns and make deci
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/explain-machine-learning-simply/)
 
-<sub>Asked at: Apple, Google · Topic: concept</sub>
+<sub>Company: Apple, Google · Topic: concept</sub>
 
 ### How Did You Convince Your Team on a Price Point?
 
@@ -230,7 +230,7 @@ I led my team through a data-driven discussion, presenting market research and c
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-team-price-point-convincing/)
 
-<sub>Asked at: Apple · Topic: behavioral</sub>
+<sub>Company: Apple · Topic: behavioral</sub>
 
 ### How Did You Handle a Disagreement With Someone? (Amazon)
 
@@ -238,7 +238,7 @@ I once disagreed with a teammate about the best way to approach a client project
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-disagreement-resolution-strategy/)
 
-<sub>Asked at: Amazon, Apple, Uber Eats · Topic: behavioral</sub>
+<sub>Company: Amazon, Apple, Uber Eats · Topic: behavioral</sub>
 
 ### How Do You Ensure the Quality of Your Code?
 
@@ -246,7 +246,7 @@ I ensure code quality by following style guides, writing unit tests, and using t
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/code-quality-assurance-measures/)
 
-<sub>Asked at: Apple · Topic: behavioral</sub>
+<sub>Company: Apple · Topic: behavioral</sub>
 
 ### How Do You Find and Fix Bugs in Your Code?
 
@@ -254,7 +254,7 @@ When I encounter a bug, I start by reproducing the issue and reviewing error log
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/bug-identification-fixing-methods/)
 
-<sub>Asked at: Apple · Topic: behavioral</sub>
+<sub>Company: Apple · Topic: behavioral</sub>
 
 ### How do you handle situations that are unclear?
 
@@ -262,7 +262,7 @@ When faced with unclear situations, I first identify what information is missing
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-handling-unclear-situations/)
 
-<sub>Asked at: Apple · Topic: behavioral</sub>
+<sub>Company: Apple · Topic: behavioral</sub>
 
 ### How Does Logistic Regression Fit Data?
 
@@ -270,7 +270,7 @@ To fit data using logistic regression, first preprocess the data by encoding cat
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/logistic-regression-data-fitting-process/)
 
-<sub>Asked at: Apple · Topic: concept</sub>
+<sub>Company: Apple · Topic: concept</sub>
 
 ### How Would You Design a Port in San Francisco?
 
@@ -278,7 +278,7 @@ I would take a user-centered, sustainable design approach, focusing on accessibi
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/designing-port-san-francisco/)
 
-<sub>Asked at: Apple · Topic: product design</sub>
+<sub>Company: Apple · Topic: product design</sub>
 
 ### How Would You Measure Success for FaceTime?
 
@@ -286,7 +286,7 @@ I would measure FaceTime's success by tracking user engagement metrics such as d
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facetime-success-evaluation-criteria/)
 
-<sub>Asked at: Apple</sub>
+<sub>Company: Apple</sub>
 
 ### How Would You Price a Mid-Range Phone With Better Cameras?
 
@@ -294,7 +294,7 @@ I would use a value-based pricing strategy, emphasizing the enhanced camera as a
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/mid-range-phone-pricing-strategy/)
 
-<sub>Asked at: Apple · Topic: product strategy</sub>
+<sub>Company: Apple · Topic: product strategy</sub>
 
 ### Identify a loop or cycle within a linked list
 
@@ -302,7 +302,7 @@ Use Floyd's Cycle-Finding Algorithm, also called the Tortoise and Hare method, t
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/linked-list-loop-identification/)
 
-<sub>Asked at: Apple · Topic: algorithms</sub>
+<sub>Company: Apple · Topic: algorithms</sub>
 
 ### Identify the palindromes
 
@@ -310,7 +310,7 @@ To identify palindromes, compare the string to its reverse or use a two-pointer 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/identify-palindromes-algorithms/)
 
-<sub>Asked at: Apple · Topic: algorithms</sub>
+<sub>Company: Apple · Topic: algorithms</sub>
 
 ### In what ways does the US-China trade war impact Apple?
 
@@ -318,7 +318,7 @@ The US-China trade war impacts Apple by increasing tariffs on Chinese-made compo
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/us-china-trade-war-apple-impact/)
 
-<sub>Asked at: Apple</sub>
+<sub>Company: Apple</sub>
 
 ### Invert a string
 
@@ -326,7 +326,7 @@ Reverse a string by iterating from the end to the start and building a new strin
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/invert-a-string-algorithm/)
 
-<sub>Asked at: Apple, Google · Topic: algorithms</sub>
+<sub>Company: Apple, Google · Topic: algorithms</sub>
 
 ### Maximum Product Subarray
 
@@ -334,7 +334,7 @@ Use dynamic programming to track both the maximum and minimum product ending at 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/highest-product-subarray/)
 
-<sub>Asked at: Apple</sub>
+<sub>Company: Apple</sub>
 
 ### Organize a binary array in linear time
 
@@ -342,7 +342,7 @@ To sort a binary array in linear time, use the counting method or the two-pointe
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/organize-binary-array-linear-time/)
 
-<sub>Asked at: Apple, Google · Topic: algorithms</sub>
+<sub>Company: Apple, Google · Topic: algorithms</sub>
 
 ### Please share some information about yourself
 
@@ -350,7 +350,7 @@ I am a software engineer with five years of experience building scalable web app
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-interview-self-introduction/)
 
-<sub>Asked at: Apple, Capital One, DoorDash, Meta (Facebook), Google, LinkedIn, Microsoft, Salesforce, Service Now, Uber, Visa · Topic: behavioral</sub>
+<sub>Company: Apple, Capital One, DoorDash, Meta (Facebook), Google, LinkedIn, Microsoft, Salesforce, Service Now, Uber, Visa · Topic: behavioral</sub>
 
 ### Share details about a fascinating product you created
 
@@ -358,7 +358,7 @@ I created a smart water bottle that tracks hydration and syncs with a mobile app
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/fascinating-product-design-apple/)
 
-<sub>Asked at: Apple · Topic: product design</sub>
+<sub>Company: Apple · Topic: product design</sub>
 
 ### Share with me your biggest achievement
 
@@ -366,7 +366,7 @@ I led a project to streamline our onboarding process, reducing setup time by 30%
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/biggest-achievement-interview-question/)
 
-<sub>Asked at: Amazon, Apple, Microsoft, Plaid · Topic: behavioral</sub>
+<sub>Company: Amazon, Apple, Microsoft, Plaid · Topic: behavioral</sub>
 
 ### Shorten a collection of strings
 
@@ -374,23 +374,23 @@ To shorten a collection of strings, clarify the abbreviation method first, such 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/shorten-collection-of-strings/)
 
-<sub>Asked at: Apple · Topic: algorithms</sub>
+<sub>Company: Apple · Topic: algorithms</sub>
 
 ### Split an Array Into Two Equal-Sum Subarrays (Apple)
 
-Use a linear scan to maintain a running sum while iterating through the array. If the total sum is even, split at the point where the running sum equals half the total. This approach is O(n) time and O(1) space, making it efficient for large arrays.
+Calculate the total, then go through the array with a running sum. Split at the first position where the running sum is half of the total. If there is no such position, the array cannot be split. This takes O(n) time and O(1) space. If the total of an integer array is odd, stop at once.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/divide-array-equal-sums-1/)
 
-<sub>Asked at: Apple, Meta (Facebook) · Topic: algorithms</sub>
+<sub>Company: Apple, Meta (Facebook) · Topic: algorithms</sub>
 
 ### Stack vs Heap Memory Allocation
 
-Stack memory is managed automatically and is used for static memory allocation, offering fast access but limited size. Heap memory is manually managed, supports dynamic allocation, and can handle larger, long-lived data, but is slower and prone to memory leaks if not handled properly.
+The stack holds the local variables of running functions. Its memory is reserved when a function is called and released when it returns: fast, but limited in size. The heap holds data that outlives a function or whose size is known only at run time. In C you free it yourself; in Java, Python or Go a garbage collector does.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/stack-vs-heap-memory-allocation/)
 
-<sub>Asked at: Apple, Microsoft · Topic: data structures</sub>
+<sub>Company: Apple, Microsoft · Topic: data structures</sub>
 
 ### Sudoku Solution Finder
 
@@ -398,7 +398,7 @@ A backtracking algorithm is the most effective way to solve a Sudoku puzzle. It 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/sudoku-solution-finder-algorithms/)
 
-<sub>Asked at: Apple · Topic: algorithms</sub>
+<sub>Company: Apple · Topic: algorithms</sub>
 
 ### System architecture: communication platform
 
@@ -406,7 +406,7 @@ I would design a scalable messaging platform using a client-server model, WebSoc
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/system-architecture-communication-platform/)
 
-<sub>Asked at: Apple, Workday · Topic: system design</sub>
+<sub>Company: Apple, Workday · Topic: system design</sub>
 
 ### Tell Me About a Conflict Within Your Team (Amazon)
 
@@ -414,7 +414,7 @@ I once managed a team where two members disagreed on project priorities, causing
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-team-conflict-experience/)
 
-<sub>Asked at: Amazon, Apple · Topic: behavioral</sub>
+<sub>Company: Amazon, Apple · Topic: behavioral</sub>
 
 ### Tell Me About a Difficult Problem You Solved (Amazon)
 
@@ -422,7 +422,7 @@ When a key team member unexpectedly left during a critical project, I quickly re
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-challenging-issue-resolution/)
 
-<sub>Asked at: Amazon, Apple, Meta (Facebook), Rakuten, Snap · Topic: behavioral</sub>
+<sub>Company: Amazon, Apple, Meta (Facebook), Rakuten, Snap · Topic: behavioral</sub>
 
 ### Tell Me About a Time You Had to Think Creatively (Apple)
 
@@ -430,7 +430,7 @@ When our team faced declining engagement with a product launch, I proposed an in
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/creative-thinking-approach-experience/)
 
-<sub>Asked at: Apple · Topic: behavioral</sub>
+<sub>Company: Apple · Topic: behavioral</sub>
 
 ### Tell Me About a Time You Showed Leadership on a Team
 
@@ -438,7 +438,7 @@ I led a team of five to deliver a marketing project under a tight deadline. By a
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/team-collaboration-leadership-skills/)
 
-<sub>Asked at: Accenture, Apple · Topic: behavioral</sub>
+<sub>Company: Accenture, Apple · Topic: behavioral</sub>
 
 ### Tell Me About a Time You Worked Well With a Team
 
@@ -446,7 +446,7 @@ In a previous product design role, I led daily stand-ups to improve team communi
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/effective-team-collaboration-experience/)
 
-<sub>Asked at: Apple · Topic: product design</sub>
+<sub>Company: Apple · Topic: product design</sub>
 
 ### Tell Me About Working on a Cross-Functional Team
 
@@ -454,7 +454,7 @@ I collaborated with designers, engineers, and marketers to launch a new product 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/collaborating-cross-functional-team/)
 
-<sub>Asked at: Apple, Unity · Topic: behavioral</sub>
+<sub>Company: Apple, Unity · Topic: behavioral</sub>
 
 ### tic tac toe final matches
 
@@ -462,15 +462,15 @@ To determine Tic Tac Toe end games, check each row, column, and diagonal for thr
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/tic-tac-toe-final-matches/)
 
-<sub>Asked at: Apple · Topic: algorithms</sub>
+<sub>Company: Apple · Topic: algorithms</sub>
 
 ### What are the benefits of using a message queue?
 
-Message queues enable asynchronous communication between system components, improving scalability and reliability. They decouple services, buffer requests during high load, and provide fault tolerance by ensuring messages are not lost if a service is unavailable. This makes them ideal for distributed systems with variable workloads.
+A message queue lets one service hand work to another without waiting for it. That brings three benefits. Users get a quick answer while slow work runs later. A burst of requests waits in the queue instead of overloading a service. And if the receiver is down, messages are kept until it returns. The price is delay and duplicates.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/benefits-of-message-queue/)
 
-<sub>Asked at: Apple · Topic: system design</sub>
+<sub>Company: Apple · Topic: system design</sub>
 
 ### What changes would you make to enhance Apple Maps?
 
@@ -478,7 +478,7 @@ I would enhance Apple Maps by improving real-time public transit data and expand
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-apple-maps-design/)
 
-<sub>Asked at: Apple · Topic: product design</sub>
+<sub>Company: Apple · Topic: product design</sub>
 
 ### What changes would you suggest to enhance Apple Music?
 
@@ -486,7 +486,7 @@ To enhance Apple Music, I would improve the recommendation algorithm by incorpor
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/apple-music-product-strategy-improvements/)
 
-<sub>Asked at: Apple · Topic: product strategy</sub>
+<sub>Company: Apple · Topic: product strategy</sub>
 
 ### What Do You Enjoy Most About Being a TPM?
 
@@ -494,7 +494,7 @@ I love being a Technical Program Manager because I get to unite cross-functional
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/technical-program-manager-enjoyment/)
 
-<sub>Asked at: Apple · Topic: behavioral</sub>
+<sub>Company: Apple · Topic: behavioral</sub>
 
 ### What does it mean to be a full-stack developer?
 
@@ -502,7 +502,7 @@ A full-stack developer is proficient in both frontend and backend development, h
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/full-stack-developer-meaning/)
 
-<sub>Asked at: Apple, Uber</sub>
+<sub>Company: Apple, Uber</sub>
 
 ### What is an API, and how does it function?
 
@@ -510,7 +510,7 @@ An API, or Application Programming Interface, is a set of rules that allows diff
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/what-is-an-api-function/)
 
-<sub>Asked at: Apple, Spotify, Stripe · Topic: technical</sub>
+<sub>Company: Apple, Spotify, Stripe · Topic: technical</sub>
 
 ### What Is an MVP and How Do You Build One?
 
@@ -518,7 +518,7 @@ A minimum viable product (MVP) is the simplest version of a product that solves 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/minimum-viable-product-guide/)
 
-<sub>Asked at: Apple, Dell · Topic: product design</sub>
+<sub>Company: Apple, Dell · Topic: product design</sub>
 
 ### What is the difference between NoSQL and SQL?
 
@@ -526,7 +526,7 @@ SQL databases are relational and use structured schemas with tables and columns,
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/nosql-vs-sql-differences/)
 
-<sub>Asked at: Amazon, Apple, Walmart Labs · Topic: technical</sub>
+<sub>Company: Amazon, Apple, Walmart Labs · Topic: technical</sub>
 
 ### What motivates you to seek employment at Apple?
 
@@ -534,7 +534,7 @@ I have always admired Apple's impact on technology and design, so I pursued a pr
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/motivations-for-working-at-apple/)
 
-<sub>Asked at: Apple · Topic: behavioral</sub>
+<sub>Company: Apple · Topic: behavioral</sub>
 
 ### Where Do You See Yourself in Five Years?
 
@@ -542,7 +542,7 @@ In five years, I see myself leading innovative projects that drive real impact f
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-interview-five-year-vision/)
 
-<sub>Asked at: Amazon, Apple, Meta (Facebook), Google, Yelp · Topic: behavioral</sub>
+<sub>Company: Amazon, Apple, Meta (Facebook), Google, Yelp · Topic: behavioral</sub>
 
 ### Which Feature on Your Phone Would You Improve?
 
@@ -550,7 +550,7 @@ I would enhance my phone's notification system by introducing intelligent catego
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/phone-feature-enhancement-ideas/)
 
-<sub>Asked at: Apple · Topic: product design</sub>
+<sub>Company: Apple · Topic: product design</sub>
 
 ### Write a Test Plan for Apple AirPods
 
@@ -558,7 +558,7 @@ To test Apple AirPods, I would design a plan covering Bluetooth connectivity, au
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/test-plan-apple-airpods/)
 
-<sub>Asked at: Apple · Topic: technical</sub>
+<sub>Company: Apple · Topic: technical</sub>
 
 ### Your Favorite Apple Product and How You'd Improve It
 
@@ -566,7 +566,7 @@ My favorite Apple product is the iPhone for its seamless integration of hardware
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/apple-product-preferences-modifications/)
 
-<sub>Asked at: Apple · Topic: product design</sub>
+<sub>Company: Apple · Topic: product design</sub>
 
 ### Your Favorite Non-Tech Product You Use Regularly
 
@@ -574,7 +574,7 @@ My favorite non-tech product is my reusable water bottle. I use it throughout th
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/preferred-non-tech-item-interview/)
 
-<sub>Asked at: Apple</sub>
+<sub>Company: Apple</sub>
 
 ### Your First Experience With Apple Products
 
@@ -582,4 +582,4 @@ I first encountered Apple products when I bought a Macbook Pro in college for my
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/apple-products-first-impressions/)
 
-<sub>Asked at: Apple · Topic: product design</sub>
+<sub>Company: Apple · Topic: product design</sub>

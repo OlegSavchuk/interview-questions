@@ -1,8 +1,8 @@
 # Shopify Interview Questions
 
-Interview questions reported at Shopify, with short sample answers.
+Interview questions tagged Shopify in Prepin's question bank, with short sample answers.
 
-**20 questions.** Each has a short answer here; the full page on Prepin has two sample answers and what the interviewer is checking. Browse them all on [Shopify Interview Questions](https://prepin.ai/questions/company/shopify/).
+**20 questions.** Each has a short answer here; the full page on Prepin has longer sample answers and what the interviewer is checking. Browse them all on [Shopify Interview Questions](https://prepin.ai/questions/company/shopify/).
 
 Practice them out loud with a free AI interviewer: [prepin.ai/ai-mock-interview](https://prepin.ai/ai-mock-interview/)
 
@@ -14,7 +14,7 @@ I would introduce tools that help merchants clearly display and simplify their r
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/shopify-product-strategy-return-policy/)
 
-<sub>Asked at: Shopify · Topic: product strategy</sub>
+<sub>Company: Shopify · Topic: product strategy</sub>
 
 ### As Shopify's CEO, What Should We Focus On Next?
 
@@ -22,7 +22,7 @@ Shopify should prioritize expanding into emerging international markets, enhanci
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/shopify-product-strategy-focus/)
 
-<sub>Asked at: Shopify · Topic: product strategy</sub>
+<sub>Company: Shopify · Topic: product strategy</sub>
 
 ### Help New Shopify Merchants Find Products to Sell
 
@@ -30,7 +30,7 @@ I would implement a product discovery tool that recommends trending items based 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/shopify-strategies-new-merchants/)
 
-<sub>Asked at: Shopify · Topic: product design</sub>
+<sub>Company: Shopify · Topic: product design</sub>
 
 ### How Did You Know Your Positioning Worked?
 
@@ -38,7 +38,7 @@ I measured the success of my positioning by tracking key metrics like market sha
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/successful-positioning-insights/)
 
-<sub>Asked at: Shopify · Topic: behavioral</sub>
+<sub>Company: Shopify · Topic: behavioral</sub>
 
 ### How Do You Know a Product Is Successful?
 
@@ -46,7 +46,7 @@ A product is successful if it meets or exceeds key performance indicators such a
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-success-indicators-analysis/)
 
-<sub>Asked at: Shopify · Topic: analytical</sub>
+<sub>Company: Shopify · Topic: analytical</sub>
 
 ### How Do You Work With Developers and Designers?
 
@@ -54,7 +54,7 @@ I work closely with developers and designers by fostering open communication and
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-collaboration-developers-designers/)
 
-<sub>Asked at: Shopify · Topic: behavioral</sub>
+<sub>Company: Shopify · Topic: behavioral</sub>
 
 ### How Would You Improve Merchant Onboarding at Shopify?
 
@@ -62,7 +62,7 @@ I would streamline the merchant registration process by minimizing required step
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-registration-process-merchants/)
 
-<sub>Asked at: Shopify · Topic: product design</sub>
+<sub>Company: Shopify · Topic: product design</sub>
 
 ### Is a high churn rate acceptable on Shopify?
 
@@ -70,7 +70,7 @@ A high churn rate is generally not acceptable on Shopify, as it signals customer
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/high-churn-rate-acceptable-shopify/)
 
-<sub>Asked at: Shopify</sub>
+<sub>Company: Shopify</sub>
 
 ### New Merchants on Facebook vs Instagram: Which Is Better?
 
@@ -78,7 +78,7 @@ To show which platform is more effective for attracting new merchants, run compa
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/attracting-merchants-facebook-vs-instagram/)
 
-<sub>Asked at: Shopify · Topic: analytical</sub>
+<sub>Company: Shopify · Topic: analytical</sub>
 
 ### Shopify: Make Returns Easier So Merchants Succeed
 
@@ -86,7 +86,7 @@ I would streamline the return process by simplifying the user interface and prov
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/user-friendly-return-processes-strategies/)
 
-<sub>Asked at: Shopify · Topic: product design</sub>
+<sub>Company: Shopify · Topic: product design</sub>
 
 ### Tell Me About a Time You Launched a Product
 
@@ -94,7 +94,7 @@ I led the launch of a new SaaS tool by identifying our target users, collaborati
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/introducing-product-to-market-experience/)
 
-<sub>Asked at: Amazon, Capital One, DoorDash, Google, Shopify · Topic: behavioral</sub>
+<sub>Company: Amazon, Capital One, DoorDash, Google, Shopify · Topic: behavioral</sub>
 
 ### Walk Me Through a Product or Feature You Launched
 
@@ -102,7 +102,7 @@ I led the launch of a new customer onboarding feature that streamlined sign-ups 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-launch-experience-interview-1/)
 
-<sub>Asked at: JP Morgan Chase, Shopify, Sony · Topic: behavioral</sub>
+<sub>Company: JP Morgan Chase, Shopify, Sony · Topic: behavioral</sub>
 
 ### What Can Go Wrong When Consuming Third-Party Data?
 
@@ -110,7 +110,7 @@ Consuming third-party data can lead to issues such as poor data quality, securit
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/third-party-data-issues/)
 
-<sub>Asked at: Shopify · Topic: technical</sub>
+<sub>Company: Shopify · Topic: technical</sub>
 
 ### What does product marketing entail?
 
@@ -118,7 +118,7 @@ Product marketing focuses on understanding customer needs, defining product posi
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-marketing-essentials/)
 
-<sub>Asked at: Shopify</sub>
+<sub>Company: Shopify</sub>
 
 ### What is a specific aspect you are working on enhancing?
 
@@ -126,7 +126,7 @@ I'm currently working on enhancing my time management skills. I've started using
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-specific-aspects-work/)
 
-<sub>Asked at: Shopify</sub>
+<sub>Company: Shopify</sub>
 
 ### What is the reason for product marketing?
 
@@ -134,7 +134,7 @@ I am passionate about product marketing because it allows me to combine my creat
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-marketing-importance/)
 
-<sub>Asked at: Shopify · Topic: behavioral</sub>
+<sub>Company: Shopify · Topic: behavioral</sub>
 
 ### What Tool Would You Build to Help Shopify Merchants?
 
@@ -142,7 +142,7 @@ I would build an AI-powered business insights tool that analyzes each merchant�
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/merchant-success-assistant-tool/)
 
-<sub>Asked at: Shopify · Topic: product design</sub>
+<sub>Company: Shopify · Topic: product design</sub>
 
 ### Which Data Describes a Product Recommendation Engine?
 
@@ -150,7 +150,7 @@ Key data points for a product recommendation engine include user behavior data l
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-recommendation-engine-data-points/)
 
-<sub>Asked at: Shopify · Topic: technical</sub>
+<sub>Company: Shopify · Topic: technical</sub>
 
 ### Which e-commerce store do you like the most?
 
@@ -158,7 +158,7 @@ My favorite e-commerce store is Amazon because of its vast product selection, fa
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/favorite-ecommerce-store-shopify/)
 
-<sub>Asked at: Shopify</sub>
+<sub>Company: Shopify</sub>
 
 ### You and Another PM Strongly Disagree: What Do You Do?
 
@@ -166,4 +166,4 @@ When I disagreed with another project manager, I invited them to discuss our vie
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-project-manager-differing-viewpoints/)
 
-<sub>Asked at: Shopify · Topic: behavioral</sub>
+<sub>Company: Shopify · Topic: behavioral</sub>

@@ -2,7 +2,7 @@
 
 Machine learning questions on models, evaluation and putting models into production, asked in ML engineering and data science interviews.
 
-**33 questions.** Each has a short answer here; the full page on Prepin has two sample answers and what the interviewer is checking. Browse them all on [Machine Learning Interview Questions](https://prepin.ai/questions/topic/machine-learning/).
+**33 questions.** Each has a short answer here; the full page on Prepin has longer sample answers and what the interviewer is checking. Browse them all on [Machine Learning Interview Questions](https://prepin.ai/questions/topic/machine-learning/).
 
 Practice them out loud with a free AI interviewer: [prepin.ai/ai-mock-interview](https://prepin.ai/ai-mock-interview/)
 
@@ -20,7 +20,7 @@ I worked on a machine learning project to improve product recommendations using 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/machine-learning-project-results/)
 
-<sub>Asked at: Amazon · Topic: machine learning</sub>
+<sub>Company: Amazon · Topic: machine learning</sub>
 
 ### A Machine Learning Research Topic You Find Interesting
 
@@ -28,7 +28,7 @@ I find generative adversarial networks, or GANs, particularly intriguing. GANs u
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/machine-learning-research-topics/)
 
-<sub>Asked at: Microsoft · Topic: machine learning</sub>
+<sub>Company: Microsoft · Topic: machine learning</sub>
 
 ### A Time You Deployed an ML Model to Production
 
@@ -50,7 +50,7 @@ Batch processing is ideal for generating monthly sales reports, where data is co
 
 ### Batch vs Real-Time Predictions: What's the Difference?
 
-Batch predictions process large datasets at once, typically offline, and are suited for non-urgent tasks. Real-time predictions generate immediate results for incoming data, enabling instant decision-making. The main difference is that batch predictions focus on throughput and scale, while real-time predictions prioritize low latency and responsiveness.
+Batch prediction scores many records on a schedule and stores the results, so the app only looks them up. Real-time prediction scores one record when the request arrives and answers in milliseconds. Use batch when an answer may be hours old. Use real time when it depends on what the user did a moment ago.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/batch-vs-real-time-predictions/)
 
@@ -62,11 +62,11 @@ Boosting methods create trees sequentially, where each tree learns from the erro
 
 ### Create a framework for assessing ad ranking
 
-To assess ad ranking, define KPIs like click-through rate, conversion rate, and relevance. Use machine learning metrics such as precision, recall, and F1-score to evaluate performance. Incorporate A/B testing to compare algorithm versions and monitor bias-variance trade-off to ensure model generalization.
+Judge an ad ranking system on three levels. Offline, check that predicted click rates are well ordered (AUC, NDCG) and honest (calibration), because the auction multiplies them by bids. Online, run an A/B test on revenue per search and advertiser value. As guardrails, watch what users do: hidden ads, fewer searches, slower pages.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/ad-ranking-assessment-framework/)
 
-<sub>Asked at: Meta (Facebook) · Topic: machine learning</sub>
+<sub>Company: Meta (Facebook) · Topic: machine learning</sub>
 
 ### Create a surveillance system for TikTok
 
@@ -74,7 +74,7 @@ I would design a scalable monitoring system for TikTok using Prometheus and Open
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/surveillance-system-tiktok-machine-learning/)
 
-<sub>Asked at: TikTok · Topic: machine learning</sub>
+<sub>Company: TikTok · Topic: machine learning</sub>
 
 ### Create a system for recommending products
 
@@ -82,7 +82,7 @@ To build a product recommendation system, I would use a hybrid approach combinin
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-recommendation-system-machine-learning/)
 
-<sub>Asked at: Meta (Facebook), Pinterest · Topic: machine learning</sub>
+<sub>Company: Meta (Facebook), Pinterest · Topic: machine learning</sub>
 
 ### Create a tailored news ranking system
 
@@ -90,7 +90,7 @@ I would build a news ranking system using a hybrid approach of collaborative and
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/tailored-news-ranking-system/)
 
-<sub>Asked at: Meta (Facebook) · Topic: machine learning</sub>
+<sub>Company: Meta (Facebook) · Topic: machine learning</sub>
 
 ### Describe linear regression to a technical stakeholder
 
@@ -116,7 +116,7 @@ I would design a system using a convolutional neural network to classify waste i
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/paper-waste-sorting-system/)
 
-<sub>Asked at: Samsung · Topic: machine learning</sub>
+<sub>Company: Samsung · Topic: machine learning</sub>
 
 ### Design ML Monitoring for a Fantasy Sports App
 
@@ -154,17 +154,17 @@ I regularly read leading machine learning journals and blogs, attend webinars, a
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/latest-machine-learning-developments/)
 
-<sub>Asked at: Capital One · Topic: machine learning</sub>
+<sub>Company: Capital One · Topic: machine learning</sub>
 
 ### Is MSE a Good Cost Function for Logistic Regression?
 
-No, Mean Squared Error is not appropriate for logistic regression because it is designed for continuous outputs, not probabilities. Logistic regression predicts probabilities for binary outcomes, so binary cross-entropy is preferred as it provides a convex loss surface and better optimization for classification tasks.
+No, not for training. With a sigmoid output, squared error is not convex in the weights, and its gradient almost disappears when the model is confident and wrong. Log loss is convex and keeps a strong gradient in that case. Squared error is still useful afterwards, as the Brier score, to judge predicted probabilities.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/mean-squared-error-logistic-regression/)
 
 ### KNN With k=1: High Variance or High Bias?
 
-Choosing k=1 in K-Nearest Neighbors results in increased variance and decreased bias. The model becomes highly sensitive to noise and outliers, causing it to overfit the training data. This means its predictions can change significantly with small changes in the data, reflecting high variance and low bias.
+Choosing k = 1 increases variance and lowers bias. The prediction copies a single training point, so it follows every bit of noise and changes when the training set changes. A larger k averages more neighbors: variance falls, roughly as the noise divided by k, while bias grows because distant neighbors are less similar.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/knn-k-value-bias-variance/)
 
@@ -180,7 +180,7 @@ I would use a dual-encoder model with a transformer for user descriptions and a 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/image-suggestion-model-user-descriptions/)
 
-<sub>Asked at: SAP · Topic: machine learning</sub>
+<sub>Company: SAP · Topic: machine learning</sub>
 
 ### Tell Me About a Machine Learning Project (Capital One)
 
@@ -188,7 +188,7 @@ I developed a machine learning model to predict customer churn, using Random For
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/machine-learning-project-experience/)
 
-<sub>Asked at: Capital One, Google, Netflix, Pinterest · Topic: machine learning</sub>
+<sub>Company: Capital One, Google, Netflix, Pinterest · Topic: machine learning</sub>
 
 ### Ten Uniform Points on [0,1]: Distribution of the 5th–6th Gap
 
@@ -196,11 +196,11 @@ With ten points uniformly distributed on [0,1], the gap between the 5th and 6th 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/uniform-distribution-interval-points/)
 
-<sub>Asked at: Scale AI · Topic: machine learning</sub>
+<sub>Company: Scale AI · Topic: machine learning</sub>
 
 ### What Does an AUC of 0.5 Mean?
 
-An AUC of 0.5 means the model cannot distinguish between the classes and performs no better than random guessing. This indicates the classifier has no discriminative power, and its predictions are essentially equivalent to flipping a coin. Such a result suggests the model or features need significant improvement.
+An AUC of 0.5 means the model ranks a random positive example above a random negative one only half of the time, which is no better than a coin flip. A perfect model has an AUC of 1.0. A value below 0.5 means that the ranking is reversed.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/auc-equal-to-0-5-meaning/)
 
@@ -228,4 +228,4 @@ During a machine learning research project, I collaborated with a teammate who w
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/collaborating-with-challenging-team-member/)
 
-<sub>Asked at: Capital One · Topic: machine learning</sub>
+<sub>Company: Capital One · Topic: machine learning</sub>

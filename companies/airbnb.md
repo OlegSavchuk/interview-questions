@@ -1,8 +1,8 @@
 # Airbnb Interview Questions
 
-Interview questions reported at Airbnb, with short sample answers.
+Interview questions tagged Airbnb in Prepin's question bank, with short sample answers.
 
-**23 questions.** Each has a short answer here; the full page on Prepin has two sample answers and what the interviewer is checking. Browse them all on [Airbnb Interview Questions](https://prepin.ai/questions/company/airbnb/).
+**23 questions.** Each has a short answer here; the full page on Prepin has longer sample answers and what the interviewer is checking. Browse them all on [Airbnb Interview Questions](https://prepin.ai/questions/company/airbnb/).
 
 Practice them out loud with a free AI interviewer: [prepin.ai/ai-mock-interview](https://prepin.ai/ai-mock-interview/)
 
@@ -14,7 +14,7 @@ I once disagreed with my design partner at Airbnb about prioritizing aesthetics 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-design-partner-challenges/)
 
-<sub>Asked at: Airbnb · Topic: behavioral</sub>
+<sub>Company: Airbnb · Topic: behavioral</sub>
 
 ### A Time a Direct Report Gave You Negative Feedback
 
@@ -22,7 +22,7 @@ A direct report once told me my feedback in meetings was too vague, which left t
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/unfavorable-feedback-handling-experience/)
 
-<sub>Asked at: Airbnb, Amazon, Meta (Facebook) · Topic: behavioral</sub>
+<sub>Company: Airbnb, Amazon, Meta (Facebook) · Topic: behavioral</sub>
 
 ### A Time You Went Beyond Your Job Role (Airbnb)
 
@@ -30,7 +30,7 @@ When a key client faced a website outage after hours, I took the initiative to t
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/exceeding-job-expectations-experience/)
 
-<sub>Asked at: Airbnb, Better.com, Hubspot, Rakuten · Topic: behavioral</sub>
+<sub>Company: Airbnb, Better.com, Hubspot, Rakuten · Topic: behavioral</sub>
 
 ### Airbnb Business Travel Feature: How to Measure Success
 
@@ -38,7 +38,7 @@ To assess the effectiveness of Airbnb's business travel feature, I would track k
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/airbnb-business-travel-effectiveness/)
 
-<sub>Asked at: Airbnb</sub>
+<sub>Company: Airbnb</sub>
 
 ### Airbnb PM: How Would You Increase Bookings?
 
@@ -46,15 +46,15 @@ To boost bookings at Airbnb, I would enhance the personalization of recommendati
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/airbnb-product-manager-booking-strategies/)
 
-<sub>Asked at: Airbnb · Topic: product strategy</sub>
+<sub>Company: Airbnb · Topic: product strategy</sub>
 
 ### Create a search feature for Airbnb
 
-Design a scalable search system using a microservices architecture, with a user-friendly interface and robust filtering by location, price, and amenities. Use a combination of SQL and NoSQL databases, implement indexing for fast queries, and leverage a load balancer for high traffic.
+Build the search in three steps. Find homes in the map area that are free on all nights and fit the guests. Rank them by the chance that this guest books and is happy. Check price and availability again in the main database before booking, because a search index is always slightly behind.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/airbnb-search-feature-design/)
 
-<sub>Asked at: Airbnb · Topic: system design</sub>
+<sub>Company: Airbnb · Topic: system design</sub>
 
 ### Design a Crime Reporting Dashboard for Police Officers
 
@@ -62,7 +62,7 @@ Design a dashboard with fast incident entry, searchable crime records, real-time
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/dashboard-police-criminal-activities/)
 
-<sub>Asked at: Airbnb · Topic: product design</sub>
+<sub>Company: Airbnb · Topic: product design</sub>
 
 ### Design Payment Collection That Keeps Trust on Airbnb
 
@@ -70,7 +70,7 @@ Implement a payment system that is secure, transparent, and easy to use, with cl
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/payment-collection-trust-airbnb/)
 
-<sub>Asked at: Airbnb</sub>
+<sub>Company: Airbnb</sub>
 
 ### Enhance the recommendation algorithm for Airbnb guests
 
@@ -78,7 +78,7 @@ To enhance Airbnb's recommendation algorithm, I would integrate more contextual 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-airbnb-recommendation-algorithm/)
 
-<sub>Asked at: Airbnb, DoorDash · Topic: analytical</sub>
+<sub>Company: Airbnb, DoorDash · Topic: analytical</sub>
 
 ### How Would You Change How Hotels Are Perceived on Airbnb?
 
@@ -86,7 +86,7 @@ I would enhance hotel perception on Airbnb by improving listing quality with pro
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-strategy-airbnb-hotels/)
 
-<sub>Asked at: Airbnb · Topic: product strategy</sub>
+<sub>Company: Airbnb · Topic: product strategy</sub>
 
 ### How Would You Improve Airbnb Open Homes?
 
@@ -94,7 +94,7 @@ To enhance Airbnb Open Homes, I would improve host and refugee matching through 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/airbnb-open-homes-refugee-strategies/)
 
-<sub>Asked at: Airbnb · Topic: product design</sub>
+<sub>Company: Airbnb · Topic: product design</sub>
 
 ### Measure the Effectiveness of edX's Search Bar
 
@@ -102,7 +102,7 @@ I would evaluate EdX's search bar by measuring metrics such as search usage rate
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/edx-search-bar-effectiveness-evaluation/)
 
-<sub>Asked at: Airbnb</sub>
+<sub>Company: Airbnb</sub>
 
 ### Product Strategy for Building From Scratch
 
@@ -110,15 +110,15 @@ A strong product strategy for building from scratch starts with deep customer an
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-strategy-ground-up-development/)
 
-<sub>Asked at: Airbnb, Square · Topic: product strategy</sub>
+<sub>Company: Airbnb, Square · Topic: product strategy</sub>
 
-### Tell Me About a Disagreement With Engineering (Airbnb)
+### Tell Me About a Disagreement With Engineers
 
 I once disagreed with Engineering over adopting a new technology for a time-sensitive project. I explained the risks of a steep learning curve and proposed using our existing stack. After a collaborative discussion, we agreed on the proven technology and delivered on time. This reinforced the value of open, respectful dialogue.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/engineering-team-disagreement-example/)
 
-<sub>Asked at: Airbnb, MasterClass, Yelp · Topic: technical</sub>
+<sub>Company: Airbnb, MasterClass, Yelp · Topic: technical</sub>
 
 ### What Are the Biggest Risks for Airbnb?
 
@@ -126,7 +126,7 @@ The primary risks for Airbnb include navigating complex and evolving regulations
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/airbnb-primary-risks-interview/)
 
-<sub>Asked at: Airbnb</sub>
+<sub>Company: Airbnb</sub>
 
 ### What caused WeWork's failure?
 
@@ -134,7 +134,7 @@ WeWork failed because of aggressive expansion without sustainable revenue, poor 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/wework-failure-causes/)
 
-<sub>Asked at: Airbnb</sub>
+<sub>Company: Airbnb</sub>
 
 ### What do you appreciate about Airbnb?
 
@@ -142,7 +142,7 @@ I appreciate Airbnb's innovative platform that connects travelers with unique lo
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/appreciate-airbnb-culture-values/)
 
-<sub>Asked at: Airbnb</sub>
+<sub>Company: Airbnb</sub>
 
 ### What is your approach to negotiating with vendors?
 
@@ -150,7 +150,7 @@ I approach vendor negotiations by thoroughly researching market rates and unders
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/negotiating-with-vendors-strategies/)
 
-<sub>Asked at: Airbnb, Square · Topic: behavioral</sub>
+<sub>Company: Airbnb, Square · Topic: behavioral</sub>
 
 ### What Is Your Management Style? Give Examples
 
@@ -158,7 +158,7 @@ I focus on empowering my team through clear communication and trust. At my last 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/management-approach-examples/)
 
-<sub>Asked at: Airbnb, Spotify · Topic: behavioral</sub>
+<sub>Company: Airbnb, Spotify · Topic: behavioral</sub>
 
 ### What is your process for hiring your team?
 
@@ -166,7 +166,7 @@ I start by defining the key skills and values needed for the role, then use stru
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/hiring-process-interview-questions/)
 
-<sub>Asked at: Airbnb, Robinhood, Square · Topic: behavioral</sub>
+<sub>Company: Airbnb, Robinhood, Square · Topic: behavioral</sub>
 
 ### What motivates you to seek employment at Airbnb?
 
@@ -174,7 +174,7 @@ I am inspired by Airbnb's mission to create a sense of belonging and its innovat
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-interview-motivation-airbnb/)
 
-<sub>Asked at: Airbnb · Topic: behavioral</sub>
+<sub>Company: Airbnb · Topic: behavioral</sub>
 
 ### What should be the primary guiding metrics for Airbnb?
 
@@ -182,7 +182,7 @@ The main guiding metric for Airbnb should be the number of successful stays, as 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/primary-metrics-for-airbnb/)
 
-<sub>Asked at: Airbnb, Google · Topic: analytical</sub>
+<sub>Company: Airbnb, Google · Topic: analytical</sub>
 
 ### Word Ladder: Minimum Steps to Transform One Word to Another
 
@@ -190,4 +190,4 @@ Use a breadth-first search algorithm to find the shortest path from Word 1 to Wo
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/string-transformation-minimum-operations/)
 
-<sub>Asked at: Airbnb · Topic: algorithms</sub>
+<sub>Company: Airbnb · Topic: algorithms</sub>

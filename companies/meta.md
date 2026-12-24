@@ -1,8 +1,8 @@
 # Meta Interview Questions
 
-Interview questions reported at Meta, with short sample answers.
+Interview questions tagged Meta in Prepin's question bank, with short sample answers.
 
-**482 questions.** Each has a short answer here; the full page on Prepin has two sample answers and what the interviewer is checking. Browse them all on [Meta Interview Questions](https://prepin.ai/questions/company/meta/).
+**482 questions.** Each has a short answer here; the full page on Prepin has longer sample answers and what the interviewer is checking. Browse them all on [Meta Interview Questions](https://prepin.ai/questions/company/meta/).
 
 Practice them out loud with a free AI interviewer: [prepin.ai/ai-mock-interview](https://prepin.ai/ai-mock-interview/)
 
@@ -14,7 +14,7 @@ A customer was upset after receiving a damaged product and waiting a long time f
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-customer-interaction-challenge/)
 
-<sub>Asked at: Amazon, Meta (Facebook) · Topic: behavioral</sub>
+<sub>Company: Amazon, Meta (Facebook) · Topic: behavioral</sub>
 
 ### A Difficult Project and Why It Was Hard (Amazon)
 
@@ -22,7 +22,7 @@ I led a team to deliver a new product on a tight deadline, facing challenges lik
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/difficult-project-challenges-interview/)
 
-<sub>Asked at: Amazon, Meta (Facebook) · Topic: behavioral</sub>
+<sub>Company: Amazon, Meta (Facebook) · Topic: behavioral</sub>
 
 ### A Disagreement With Someone and What You Learned
 
@@ -30,7 +30,7 @@ I once disagreed with a teammate about the best way to approach a project deadli
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-disagreement-resolution-insights/)
 
-<sub>Asked at: Amazon, Asana, Better.com, Dropbox, Expedia, Meta (Facebook), Google, Microsoft, Rakuten, Slack · Topic: behavioral</sub>
+<sub>Company: Amazon, Asana, Better.com, Dropbox, Expedia, Meta (Facebook), Google, Microsoft, Rakuten, Slack · Topic: behavioral</sub>
 
 ### A Feature You Fought to Keep and Why
 
@@ -38,7 +38,7 @@ I advocated for keeping the in-app notification customization feature because it
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/feature-advocacy-reasoning-interview/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### A Framework for Go/No-Go Launch Decisions
 
@@ -46,7 +46,7 @@ I would apply a framework that starts with verifying technical readiness and qua
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/go-no-go-decision-evaluation-framework/)
 
-<sub>Asked at: Meta (Facebook) · Topic: analytical</sub>
+<sub>Company: Meta (Facebook) · Topic: analytical</sub>
 
 ### A Project You Delivered With No Budget or Resources
 
@@ -54,7 +54,7 @@ I once led a product launch with no budget by leveraging free online tools, nego
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-project-completion-without-resources/)
 
-<sub>Asked at: Amazon, Meta (Facebook) · Topic: behavioral</sub>
+<sub>Company: Amazon, Meta (Facebook) · Topic: behavioral</sub>
 
 ### A Project You Felt Strongly About (Meta)
 
@@ -62,7 +62,7 @@ I led a cross-team initiative to automate our reporting system, which I was pass
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-project-engagement-experience/)
 
-<sub>Asked at: Meta (Facebook) · Topic: behavioral</sub>
+<sub>Company: Meta (Facebook) · Topic: behavioral</sub>
 
 ### A Project You Managed From Start to Finish (Amazon)
 
@@ -70,7 +70,7 @@ I led a cross-functional team to launch a new internal tool, starting from requi
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/project-management-inception-completion/)
 
-<sub>Asked at: Amazon, Meta (Facebook) · Topic: behavioral</sub>
+<sub>Company: Amazon, Meta (Facebook) · Topic: behavioral</sub>
 
 ### A Recent Time Technology Frustrated You
 
@@ -78,7 +78,7 @@ I recently found it frustrating when a mobile banking app repeatedly crashed dur
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/frustrating-technology-experience-product-design/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### A Supermarket Chain's Same-Store Sales Are Falling
 
@@ -86,7 +86,7 @@ I would start by analyzing customer feedback and sales data to identify reasons 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-supermarket-sales-strategy/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### A Technical Challenge You Overcame (Dropbox)
 
@@ -94,7 +94,7 @@ I once led a migration of our legacy data system to a new cloud platform, facing
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/technical-difficulty-successful-navigation/)
 
-<sub>Asked at: Dropbox, Meta (Facebook), Plaid, Slack · Topic: technical</sub>
+<sub>Company: Dropbox, Meta (Facebook), Plaid, Slack · Topic: technical</sub>
 
 ### A Time a Direct Report Gave You Negative Feedback
 
@@ -102,7 +102,7 @@ A direct report once told me my feedback in meetings was too vague, which left t
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/unfavorable-feedback-handling-experience/)
 
-<sub>Asked at: Airbnb, Amazon, Meta (Facebook) · Topic: behavioral</sub>
+<sub>Company: Airbnb, Amazon, Meta (Facebook) · Topic: behavioral</sub>
 
 ### A Time You Aligned Stakeholders With Conflicting Priorities
 
@@ -110,7 +110,7 @@ When faced with conflicting stakeholder priorities, I first gathered input from 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/managing-conflicting-priorities-stakeholders/)
 
-<sub>Asked at: Meta (Facebook), Google, Microsoft, TikTok · Topic: program sense</sub>
+<sub>Company: Meta (Facebook), Google, Microsoft, TikTok · Topic: program sense</sub>
 
 ### A Time You Changed Your Team's Roadmap (Meta)
 
@@ -118,7 +118,7 @@ In a previous role, I noticed our team's roadmap was missing a key user segment.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/impact-team-roadmap-change-perspective/)
 
-<sub>Asked at: Meta (Facebook) · Topic: program sense</sub>
+<sub>Company: Meta (Facebook) · Topic: program sense</sub>
 
 ### A Time You Dealt With a Difficult Person at Work
 
@@ -126,7 +126,7 @@ I once worked with a colleague who often interrupted team meetings and dismissed
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/handling-challenging-workplace-individuals/)
 
-<sub>Asked at: Amazon, Dropbox, Meta (Facebook) · Topic: behavioral</sub>
+<sub>Company: Amazon, Dropbox, Meta (Facebook) · Topic: behavioral</sub>
 
 ### A Time You Gave a Colleague Tough Feedback (Meta)
 
@@ -134,7 +134,7 @@ I once noticed a teammate missing key project deadlines, impacting our group. I 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/tough-feedback-colleague-experience/)
 
-<sub>Asked at: Meta (Facebook) · Topic: behavioral</sub>
+<sub>Company: Meta (Facebook) · Topic: behavioral</sub>
 
 ### A Time You Improved a Process's Efficiency (Meta)
 
@@ -142,7 +142,7 @@ I identified a bottleneck in our team's code review process that delayed release
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/process-improvement-efficiency-productivity/)
 
-<sub>Asked at: Meta (Facebook), Uber · Topic: program sense</sub>
+<sub>Company: Meta (Facebook), Uber · Topic: program sense</sub>
 
 ### A Time You Received Critical Feedback (Amazon)
 
@@ -150,7 +150,7 @@ When I was told my presentations were too detailed for non-technical colleagues,
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-critical-feedback-handling/)
 
-<sub>Asked at: Amazon, Meta (Facebook), Qualtrics, TikTok · Topic: behavioral</sub>
+<sub>Company: Amazon, Meta (Facebook), Qualtrics, TikTok · Topic: behavioral</sub>
 
 ### A Time You Stepped Up as a Leader in a Tough Situation
 
@@ -158,7 +158,7 @@ When our team leader left unexpectedly during a critical project, I stepped up t
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-leadership-challenging-situation/)
 
-<sub>Asked at: Amazon, Meta (Facebook) · Topic: behavioral</sub>
+<sub>Company: Amazon, Meta (Facebook) · Topic: behavioral</sub>
 
 ### A Time Your Manager Gave You Negative Feedback (Meta)
 
@@ -166,7 +166,7 @@ When my manager noted my project updates lacked clarity, I asked for specific ex
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/unfavorable-feedback-handling-strategies/)
 
-<sub>Asked at: Meta (Facebook) · Topic: behavioral</sub>
+<sub>Company: Meta (Facebook) · Topic: behavioral</sub>
 
 ### A Tough Negotiation With Senior Leaders and What You Learned
 
@@ -174,7 +174,7 @@ I once had to negotiate project priorities with senior leaders who wanted to shi
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/difficult-negotiation-senior-leaders/)
 
-<sub>Asked at: Meta (Facebook) · Topic: program sense</sub>
+<sub>Company: Meta (Facebook) · Topic: program sense</sub>
 
 ### Alexa PM: Which Metrics Would You Focus On?
 
@@ -182,7 +182,7 @@ I would focus on user activation rate to ensure new users successfully set up an
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-alexa-metrics/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### Amazon HR Interview Experience
 
@@ -190,7 +190,7 @@ The HR interviewer led about 75% of the conversation, making the experience feel
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/hr-interview-experience-formal/)
 
-<sub>Asked at: Amazon, Meta (Facebook)</sub>
+<sub>Company: Amazon, Meta (Facebook)</sub>
 
 ### An Idea You Championed and How It Turned Out (Amazon)
 
@@ -198,7 +198,7 @@ I noticed our team struggled with inefficient manual reporting, so I proposed au
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-supporting-ideas-outcomes/)
 
-<sub>Asked at: Amazon, Asana, Meta (Facebook), Google, Polarr · Topic: behavioral</sub>
+<sub>Company: Amazon, Asana, Meta (Facebook), Google, Polarr · Topic: behavioral</sub>
 
 ### As CEO of a Healthtech Startup, What Would You Build?
 
@@ -206,7 +206,7 @@ I would create an AI-powered platform for personalized chronic disease managemen
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/healthtech-startup-product-creation/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Buildings With an Ocean View (Array Problem)
 
@@ -214,7 +214,7 @@ Traverse the array from right to left, keeping track of the maximum height seen 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/building-heights-beach-view/)
 
-<sub>Asked at: Meta (Facebook) · Topic: algorithms</sub>
+<sub>Company: Meta (Facebook) · Topic: algorithms</sub>
 
 ### Calculate the binary form of an integer
 
@@ -222,7 +222,7 @@ To convert an integer to binary, repeatedly divide the number by 2, recording ea
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/calculate-binary-form-integer/)
 
-<sub>Asked at: Meta (Facebook) · Topic: analytical</sub>
+<sub>Company: Meta (Facebook) · Topic: analytical</sub>
 
 ### Calculate the dot product of two sparse vectors
 
@@ -230,7 +230,7 @@ To efficiently calculate the dot product of two sparse vectors, represent each a
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/dot-product-sparse-vectors/)
 
-<sub>Asked at: Meta (Facebook) · Topic: algorithms</sub>
+<sub>Company: Meta (Facebook) · Topic: algorithms</sub>
 
 ### Can you describe your approach to executing programs?
 
@@ -238,7 +238,7 @@ My approach to executing programs involves thorough planning, clear delegation, 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/execution-approach-programs/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### Can you describe your present position?
 
@@ -246,7 +246,7 @@ I currently lead a team of five software engineers at Tech Innovations, managing
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-interview-present-position/)
 
-<sub>Asked at: Meta (Facebook), Microsoft · Topic: behavioral</sub>
+<sub>Company: Meta (Facebook), Microsoft · Topic: behavioral</sub>
 
 ### Can you share your experiences with JavaScript?
 
@@ -254,7 +254,7 @@ I have several years of hands-on experience with JavaScript, using it for both f
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/javascript-experience-interview-question/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### Capacity to Ship Packages Within D Days
 
@@ -262,7 +262,7 @@ Use binary search to find the minimum ship capacity between the heaviest package
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/vessel-transport-packages-d-days/)
 
-<sub>Asked at: Meta (Facebook) · Topic: algorithms</sub>
+<sub>Company: Meta (Facebook) · Topic: algorithms</sub>
 
 ### Check If a Binary Tree Is a BST
 
@@ -270,7 +270,7 @@ To check if a binary tree is a BST, recursively validate that each node's value 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/binary-tree-bst-assessment/)
 
-<sub>Asked at: Meta (Facebook) · Topic: data structures</sub>
+<sub>Company: Meta (Facebook) · Topic: data structures</sub>
 
 ### Check If Parentheses Are Balanced in a String
 
@@ -278,15 +278,15 @@ Use a stack to check if parentheses are balanced by pushing for each opening par
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/balanced-parentheses-check-algorithm/)
 
-<sub>Asked at: Meta (Facebook) · Topic: algorithms</sub>
+<sub>Company: Meta (Facebook) · Topic: algorithms</sub>
 
 ### Check If Words Are in Lexicographic Order
 
-To determine if two words are in lexicographic order, convert both to lowercase and compare them directly. This approach handles case sensitivity and runs in O(n) time, where n is the length of the shorter word. Also, account for cases where one word is a prefix of the other.
+Compare the words letter by letter. The first position where they differ decides. If one word ends first and everything matched so far, the shorter one comes first, as in a dictionary. In Python, word1 <= word2 does exactly this, but decide first how to treat capital letters: by default, "Zebra" sorts before "apple".
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/lexicographic-order-check/)
 
-<sub>Asked at: Meta (Facebook) · Topic: algorithms</sub>
+<sub>Company: Meta (Facebook) · Topic: algorithms</sub>
 
 ### Children's Museum Engagement Is Falling: What Do You Do?
 
@@ -294,7 +294,7 @@ I would analyze visitor data and feedback to identify why engagement is falling,
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/visitor-engagement-strategies-childrens-museum/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### Choose a North Star Metric for Facebook Stories
 
@@ -302,7 +302,7 @@ For Facebook Stories, I would choose Daily Active Users and Story Completion Rat
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-story-metrics-guiding-principles/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### Combine Intervals
 
@@ -310,7 +310,7 @@ To merge overlapping intervals, first sort the intervals by start time. Iterate 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/combine-intervals-algorithms-meta/)
 
-<sub>Asked at: Meta (Facebook) · Topic: algorithms</sub>
+<sub>Company: Meta (Facebook) · Topic: algorithms</sub>
 
 ### Combine K sorted linked lists
 
@@ -318,7 +318,7 @@ Use a min-heap (priority queue) to efficiently merge K sorted linked lists in O(
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/combine-k-sorted-linked-lists/)
 
-<sub>Asked at: Meta (Facebook), Google</sub>
+<sub>Company: Meta (Facebook), Google</sub>
 
 ### Combine two sorted arrays
 
@@ -326,7 +326,7 @@ Use the two-pointer technique to merge two sorted arrays in linear time. Initial
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/combine-two-sorted-arrays/)
 
-<sub>Asked at: Meta (Facebook), LinkedIn · Topic: algorithms</sub>
+<sub>Company: Meta (Facebook), LinkedIn · Topic: algorithms</sub>
 
 ### Could you share your experience with React?
 
@@ -334,7 +334,7 @@ I have three years of experience building scalable web apps with React, includin
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/react-experience-interview-question/)
 
-<sub>Asked at: Meta (Facebook) · Topic: behavioral</sub>
+<sub>Company: Meta (Facebook) · Topic: behavioral</sub>
 
 ### Could you transfer Facebook Rooms to Instagram?
 
@@ -342,7 +342,7 @@ Transferring Facebook Rooms to Instagram could be beneficial if it enhances grou
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/transfer-facebook-rooms-instagram/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product strategy</sub>
+<sub>Company: Meta (Facebook) · Topic: product strategy</sub>
 
 ### Count Users Who Video-Called Three or More People
 
@@ -350,7 +350,7 @@ To count users who have video-called three or more people, group the call record
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/video-calls-user-count-analysis/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### Create a "Facebook email."
 
@@ -358,7 +358,7 @@ Design Facebook email as an integrated service within the Facebook platform, lev
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-email-product-design/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Create a birthday application for Facebook
 
@@ -366,7 +366,7 @@ I would design a Facebook birthday app that sends personalized notifications, en
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/birthday-application-facebook/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### Create a borrowing and lending solution for Facebook
 
@@ -374,7 +374,7 @@ Design a Facebook feature called Lend & Borrow that connects users for item or m
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/borrowing-lending-solution-facebook/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Create a design for Dropbox
 
@@ -382,15 +382,15 @@ To design Dropbox, I would use a client-server architecture with distributed blo
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/dropbox-system-design-interview/)
 
-<sub>Asked at: Dropbox, Meta (Facebook) · Topic: system design</sub>
+<sub>Company: Dropbox, Meta (Facebook) · Topic: system design</sub>
 
 ### Create a design for Google Drive
 
-I would design Google Drive using a distributed file system for scalable storage, a metadata database for file and user management, and robust access control for security. Key features include file versioning, efficient search with indexing, in-browser file processing, caching for performance, and end-to-end encryption.
+Keep the files apart from the information about them. Cut each file into blocks, name every block by its hash and put it into cheap object storage. A database holds folders, versions and sharing rights as lists of blocks. Devices ask what changed since their last visit and transfer only missing blocks.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-drive-system-design/)
 
-<sub>Asked at: Meta (Facebook) · Topic: system design</sub>
+<sub>Company: Meta (Facebook) · Topic: system design</sub>
 
 ### Create a design for TikTok
 
@@ -398,7 +398,7 @@ To design TikTok, use a microservices architecture with React Native for the fro
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/design-for-tiktok-system-design/)
 
-<sub>Asked at: Meta (Facebook) · Topic: system design</sub>
+<sub>Company: Meta (Facebook) · Topic: system design</sub>
 
 ### Create a DNS cache
 
@@ -406,7 +406,7 @@ A DNS cache can be designed using an LRU cache implemented with a hashmap and a 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/create-dns-cache-system-design/)
 
-<sub>Asked at: Meta (Facebook) · Topic: system design</sub>
+<sub>Company: Meta (Facebook) · Topic: system design</sub>
 
 ### Create a Facebook News Feed layout
 
@@ -414,7 +414,7 @@ Design the Facebook News Feed using a microservices architecture with distribute
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-news-feed-layout-design/)
 
-<sub>Asked at: Meta (Facebook) · Topic: system design</sub>
+<sub>Company: Meta (Facebook) · Topic: system design</sub>
 
 ### Create a fashion product for Facebook
 
@@ -422,7 +422,7 @@ I would design a Facebook Fashion Hub where users can discover, try on virtually
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/fashion-product-design-facebook/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Create a feature for live commenting on Facebook
 
@@ -430,7 +430,7 @@ I would implement live commenting using a Pub/Sub model with WebSockets for real
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/live-commenting-feature-facebook/)
 
-<sub>Asked at: Meta (Facebook) · Topic: system design</sub>
+<sub>Company: Meta (Facebook) · Topic: system design</sub>
 
 ### Create a financial planning tool on Facebook
 
@@ -438,7 +438,7 @@ Design a Facebook-integrated financial planning tool that educates users or help
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/financial-planning-tool-facebook/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Create a fitness application for Facebook
 
@@ -446,15 +446,15 @@ I would design a fitness app that leverages Facebook's social features, such as 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/fitness-application-facebook-design/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Create a framework for assessing ad ranking
 
-To assess ad ranking, define KPIs like click-through rate, conversion rate, and relevance. Use machine learning metrics such as precision, recall, and F1-score to evaluate performance. Incorporate A/B testing to compare algorithm versions and monitor bias-variance trade-off to ensure model generalization.
+Judge an ad ranking system on three levels. Offline, check that predicted click rates are well ordered (AUC, NDCG) and honest (calibration), because the auction multiplies them by bids. Online, run an A/B test on revenue per search and advertiser value. As guardrails, watch what users do: hidden ads, fewer searches, slower pages.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/ad-ranking-assessment-framework/)
 
-<sub>Asked at: Meta (Facebook) · Topic: machine learning</sub>
+<sub>Company: Meta (Facebook) · Topic: machine learning</sub>
 
 ### Create a functionality for autonomous vehicles
 
@@ -462,7 +462,7 @@ I would design a Dynamic Passenger Personalization System that adjusts in-car se
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/autonomous-vehicle-functionality-design/)
 
-<sub>Asked at: Meta (Facebook), Google, Waymo · Topic: product design</sub>
+<sub>Company: Meta (Facebook), Google, Waymo · Topic: product design</sub>
 
 ### Create a gardening product for Meta
 
@@ -470,7 +470,7 @@ I would design Meta GardenConnect, a mobile and AR app that uses Meta's social a
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/gardening-product-design-meta/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Create a grocery delivery system in response to COVID
 
@@ -478,7 +478,7 @@ To design a grocery delivery system during COVID, I would build a user-friendly 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/grocery-delivery-system-covid/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Create a job search tool for Facebook
 
@@ -486,7 +486,7 @@ I would design a job search tool for Facebook called JobHub that leverages user 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-job-search-tool/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Create a language learning application for Meta
 
@@ -494,7 +494,7 @@ I would design a language learning app for Meta that personalizes content using 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/language-learning-app-meta/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### Create a lending library for local communities
 
@@ -502,7 +502,7 @@ I would design a community lending library with a digital management system for 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/lending-library-local-communities/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Create a Meta Product for traveling in space
 
@@ -510,7 +510,7 @@ I would design MetaSpace Navigator, an AI-powered platform that personalizes spa
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/meta-space-travel-product-design/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Create a mobile application for grocery delivery
 
@@ -518,7 +518,7 @@ Design a grocery delivery app by identifying key user personas, mapping intuitiv
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/grocery-delivery-mobile-app-design/)
 
-<sub>Asked at: Meta (Facebook), Yahoo · Topic: product design</sub>
+<sub>Company: Meta (Facebook), Yahoo · Topic: product design</sub>
 
 ### Create a mortgage application
 
@@ -526,7 +526,7 @@ I would design a mobile mortgage app with a simple onboarding process, secure do
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/create-mortgage-application/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### Create a music streaming platform for Facebook
 
@@ -534,7 +534,7 @@ I would design a scalable music streaming service for Facebook by integrating so
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/music-streaming-platform-design/)
 
-<sub>Asked at: Meta (Facebook) · Topic: system design</sub>
+<sub>Company: Meta (Facebook) · Topic: system design</sub>
 
 ### Create a platform for engaging with celebrities
 
@@ -542,7 +542,7 @@ I would design a user-friendly marketplace platform where fans can purchase pers
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/celebrity-engagement-platform-design/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Create a platform to link college students
 
@@ -550,7 +550,7 @@ I would design a mobile-first platform that connects college students through ev
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/college-student-linking-platform/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Create a product aimed at collectors on Facebook
 
@@ -558,7 +558,7 @@ I would design a Facebook-integrated product called Collector's Hub, offering vi
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-collectors-product-design/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Create a product aimed at wine enthusiasts
 
@@ -566,7 +566,7 @@ I would design a smart wine decanter that uses sensors to analyze the wine and a
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/wine-enthusiast-product-design/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Create a product designed for museums
 
@@ -574,7 +574,7 @@ I would design an interactive mobile app for museum visitors featuring AR guides
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/museum-product-design-meta/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Create a product intended for child care
 
@@ -582,7 +582,7 @@ I would design a smart baby monitor that uses AI to analyze a child's sleep and 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/child-care-product-design/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Create a product intended for group travel
 
@@ -590,7 +590,7 @@ I designed a mobile app called TripSync that lets group members collaboratively 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/group-travel-product-creation/)
 
-<sub>Asked at: Meta (Facebook) · Topic: behavioral</sub>
+<sub>Company: Meta (Facebook) · Topic: behavioral</sub>
 
 ### Create a product intended for theme parks
 
@@ -598,7 +598,7 @@ I would design a smart wristband system for theme parks that integrates ticketin
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/theme-park-product-ideas/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### Create a product tailored for a handyman
 
@@ -606,7 +606,7 @@ I would design a modular, smart tool belt system that tracks tool usage and inve
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/handyman-product-design-ideas/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Create a product tailored for art enthusiasts
 
@@ -614,7 +614,7 @@ I would design a virtual reality art gallery platform that lets users explore, i
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/art-enthusiast-product-design/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Create a product tailored for the skiing sector
 
@@ -622,7 +622,7 @@ I would design a Smart Ski Helmet with integrated heads-up display and real-time
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/skiing-product-design-meta/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Create a product that assists me in acquiring a pet
 
@@ -630,7 +630,7 @@ I would design a mobile app that guides users through pet selection, matching th
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/pet-acquisition-assistant-product/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Create a question-and-answer platform similar to Quora
 
@@ -638,7 +638,7 @@ To design a Quora-like platform, focus on a clean, intuitive interface, robust u
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/question-answer-platform-product-design/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Create a real estate offering
 
@@ -646,7 +646,7 @@ I would design a mobile app for residential real estate that connects buyers, se
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/real-estate-offering-design/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Create a refrigerator for Meta
 
@@ -654,7 +654,7 @@ Design a smart refrigerator that integrates with Meta's ecosystem, featuring AI-
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-design-refrigerator-meta/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Create a smart locking system
 
@@ -662,7 +662,7 @@ I would design a smart lock system with biometric authentication, mobile app con
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/smart-locking-system-design/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Create a solution tailored for the sports sector
 
@@ -670,7 +670,7 @@ Develop a smart wearable device for athletes that tracks real-time performance m
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/sports-sector-product-design/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Create a spreadsheet for mobile devices
 
@@ -678,7 +678,7 @@ Design a mobile spreadsheet app with a simplified, touch-friendly interface, pri
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/create-spreadsheet-mobile-devices/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Create a stock trading application for Facebook
 
@@ -686,7 +686,7 @@ Design a stock trading feature for Facebook by integrating a trading tab into gr
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/stock-trading-app-design-meta/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Create a system for automating comment moderation
 
@@ -694,7 +694,7 @@ I would design a scalable, real-time comment moderation system using NLP and mac
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/automating-comment-moderation-system/)
 
-<sub>Asked at: Meta (Facebook) · Topic: system design</sub>
+<sub>Company: Meta (Facebook) · Topic: system design</sub>
 
 ### Create a system for recommending products
 
@@ -702,7 +702,7 @@ To build a product recommendation system, I would use a hybrid approach combinin
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-recommendation-system-machine-learning/)
 
-<sub>Asked at: Meta (Facebook), Pinterest · Topic: machine learning</sub>
+<sub>Company: Meta (Facebook), Pinterest · Topic: machine learning</sub>
 
 ### Create a tailored news ranking system
 
@@ -710,7 +710,7 @@ I would build a news ranking system using a hybrid approach of collaborative and
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/tailored-news-ranking-system/)
 
-<sub>Asked at: Meta (Facebook) · Topic: machine learning</sub>
+<sub>Company: Meta (Facebook) · Topic: machine learning</sub>
 
 ### Create a travel solution for Facebook employees
 
@@ -718,7 +718,7 @@ I would design a centralized travel management platform for Facebook employees, 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/travel-solution-facebook-employees/)
 
-<sub>Asked at: Meta (Facebook) · Topic: program sense</sub>
+<sub>Company: Meta (Facebook) · Topic: program sense</sub>
 
 ### Create a typeahead suggestion box for a search engine
 
@@ -726,7 +726,7 @@ Design the typeahead suggestion box with a responsive frontend input that sends 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/typeahead-suggestion-box-design/)
 
-<sub>Asked at: Meta (Facebook) · Topic: system design</sub>
+<sub>Company: Meta (Facebook) · Topic: system design</sub>
 
 ### Create a vending machine
 
@@ -734,7 +734,7 @@ To design a vending machine, use object-oriented principles by defining classes 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/vending-machine-system-design/)
 
-<sub>Asked at: Meta (Facebook) · Topic: system design</sub>
+<sub>Company: Meta (Facebook) · Topic: system design</sub>
 
 ### Create a web application to locate a cleaner
 
@@ -742,7 +742,7 @@ I would design a scalable web application using React for the frontend, Node.js 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/web-application-locate-cleaner/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### Create a web scraper
 
@@ -750,7 +750,7 @@ To create a web scraper, design components for URL management, HTTP fetching, HT
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/create-web-scraper-system-design/)
 
-<sub>Asked at: Meta (Facebook), Google · Topic: system design</sub>
+<sub>Company: Meta (Facebook), Google · Topic: system design</sub>
 
 ### Create an advanced elevator for the future
 
@@ -758,7 +758,7 @@ Design a future elevator using AI for predictive scheduling, IoT sensors for mai
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/advanced-elevator-design-future/)
 
-<sub>Asked at: Meta (Facebook), Google</sub>
+<sub>Company: Meta (Facebook), Google</sub>
 
 ### Create an API to search within a folder
 
@@ -766,7 +766,7 @@ Design a RESTful API with a GET endpoint that accepts folder path and search key
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/api-search-folder-system-design/)
 
-<sub>Asked at: Meta (Facebook) · Topic: system design</sub>
+<sub>Company: Meta (Facebook) · Topic: system design</sub>
 
 ### Create an application for food delivery
 
@@ -774,7 +774,7 @@ To design a food delivery app, identify user needs for customers, restaurants, a
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/food-delivery-application-design/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Create an application for organizing road trips
 
@@ -782,7 +782,7 @@ To design a road trip planning app, start by identifying user needs like route m
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/road-trip-organization-app-design/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Create an application for organizing vacations
 
@@ -790,7 +790,7 @@ I would design a vacation planning app that integrates booking, itinerary creati
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/vacation-organizer-app-design/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Create an application for voting
 
@@ -798,7 +798,7 @@ I would design a secure, user-friendly voting app with clear registration, candi
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/voting-application-product-design/)
 
-<sub>Asked at: Meta (Facebook), Google · Topic: product design</sub>
+<sub>Company: Meta (Facebook), Google · Topic: product design</sub>
 
 ### Create an application to find therapists
 
@@ -806,7 +806,7 @@ I would design a user-friendly app that allows users to search for therapists by
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/find-therapists-application-design/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Create an auto-complete feature
 
@@ -814,7 +814,7 @@ I would use a Trie data structure to store the dictionary, enabling fast prefix 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/auto-complete-feature-system-design/)
 
-<sub>Asked at: Meta (Facebook) · Topic: system design</sub>
+<sub>Company: Meta (Facebook) · Topic: system design</sub>
 
 ### Create an educational tool for Facebook
 
@@ -822,7 +822,7 @@ I would propose an Educational Groups feature on Facebook, enhancing current gro
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/educational-tool-facebook/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Create an Instagram design
 
@@ -830,7 +830,7 @@ To design Instagram, I would use a microservices architecture with dedicated ser
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/instagram-design-system-interview/)
 
-<sub>Asked at: Meta (Facebook), Instagram · Topic: system design</sub>
+<sub>Company: Meta (Facebook), Instagram · Topic: system design</sub>
 
 ### Create an investment application
 
@@ -838,15 +838,15 @@ I would design an investment app focused on millennials and Gen Z, featuring per
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/investment-application-product-design/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Create APIs for commenting on Facebook Live
 
-Design RESTful APIs for Facebook Live comments, including endpoints to create, fetch (with pagination), update, and delete comments. Ensure only comment owners can edit or delete their comments. Handle real-time updates using WebSockets and address scalability for high comment volume during live streams.
+You need three things: an endpoint to post a comment, one to load earlier comments page by page, and an open connection that pushes new ones to viewers. Page with a cursor, because new comments keep arriving. Give each post a unique key against duplicates, and send only a sample when many people watch.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-live-commenting-api/)
 
-<sub>Asked at: Meta (Facebook) · Topic: system design</sub>
+<sub>Company: Meta (Facebook) · Topic: system design</sub>
 
 ### Create Facebook Messenger
 
@@ -854,7 +854,7 @@ To design Facebook Messenger, I would define the core features like real-time me
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/system-design-create-facebook-messenger/)
 
-<sub>Asked at: Meta (Facebook), Microsoft · Topic: system design</sub>
+<sub>Company: Meta (Facebook), Microsoft · Topic: system design</sub>
 
 ### Create the layout for Instagram's Explore section
 
@@ -862,15 +862,15 @@ Design Instagram's Explore section using a scalable microservices architecture w
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/instagram-explore-section-layout/)
 
-<sub>Asked at: Meta (Facebook) · Topic: system design</sub>
+<sub>Company: Meta (Facebook) · Topic: system design</sub>
 
 ### Create Uber Eats
 
-To design Uber Eats, I would use a microservices architecture with services for users, orders, restaurants, and delivery. Data would be stored in both SQL and NoSQL databases for transactions and real-time tracking. I would implement REST APIs, load balancing, and push notifications for scalability and responsiveness.
+Treat each order as a state machine shared by three parties: customer, restaurant and courier. The main parts are menus, ordering with payment, dispatch and live tracking. Dispatch is the core. Assign couriers to a group of orders together, not one by one, and let them arrive when the food is ready.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/system-design-uber-eats/)
 
-<sub>Asked at: Meta (Facebook), Microsoft · Topic: system design</sub>
+<sub>Company: Meta (Facebook), Microsoft · Topic: system design</sub>
 
 ### Customers Ask for Feature X: Structure the Opportunity
 
@@ -878,7 +878,7 @@ I would first validate the need for feature X by gathering customer insights and
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-feature-x-go-to-market-strategy/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product strategy</sub>
+<sub>Company: Meta (Facebook) · Topic: product strategy</sub>
 
 ### Define a Metric for Meaningful Social Interactions
 
@@ -886,7 +886,7 @@ A strong metric for meaningful social interactions on Facebook is the number of 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-social-interaction-metrics/)
 
-<sub>Asked at: Meta (Facebook) · Topic: analytical</sub>
+<sub>Company: Meta (Facebook) · Topic: analytical</sub>
 
 ### Define Metrics for Meaningful Social Interactions
 
@@ -894,7 +894,7 @@ To establish metrics for meaningful social interactions, I would combine quantit
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/establish-metrics-social-interactions/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### Define Success for Instagram Reels: Reels Up, Feed Down
 
@@ -902,7 +902,7 @@ Success for Instagram Reels is defined by high user engagement, content creation
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/instagram-reels-success-metrics/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### Define Success for Meta's Local Awareness Ads
 
@@ -910,7 +910,7 @@ Success for Meta's local awareness ads should be measured by local reach among t
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/meta-local-awareness-advertisements-success-criteria/)
 
-<sub>Asked at: Meta (Facebook) · Topic: analytical</sub>
+<sub>Company: Meta (Facebook) · Topic: analytical</sub>
 
 ### Describe digital advertising to your grandmother
 
@@ -918,7 +918,7 @@ Digital advertising is like the commercials and ads you see on TV or in newspape
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/explaining-digital-advertising-simply/)
 
-<sub>Asked at: Meta (Facebook) · Topic: technical</sub>
+<sub>Company: Meta (Facebook) · Topic: technical</sub>
 
 ### Describe Your Work Over the Past Year
 
@@ -926,7 +926,7 @@ Over the past year, I worked as a Product Manager at Acme Corp, leading a team t
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/work-experience-past-year/)
 
-<sub>Asked at: Meta (Facebook) · Topic: behavioral</sub>
+<sub>Company: Meta (Facebook) · Topic: behavioral</sub>
 
 ### Design a Babysitting Service for Facebook
 
@@ -934,7 +934,7 @@ To design a babysitting service for Facebook, I would define the target audience
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/babysitting-service-facebook-steps/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Design a Better Email Experience and Prioritize Ideas
 
@@ -942,7 +942,7 @@ To improve the email experience, I would brainstorm user pain points, propose so
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/email-experience-prioritization-approach/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### Design a Better House-Hunting Experience
 
@@ -950,7 +950,7 @@ I would create a user-centric house-hunting platform with smart filters, virtual
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/improving-house-search-experience/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Design a Better Way to Find Doctors and Book Visits
 
@@ -958,7 +958,7 @@ Design a unified doctor search and booking platform that uses real-time availabi
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/improving-doctor-search-appointment-experience/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Design a Charitable Giving Product for Facebook
 
@@ -966,7 +966,7 @@ I would design a dedicated Charitable Giving Hub on Facebook that lets users dis
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/charitable-giving-product-design-facebook/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Design a Competitor to a Popular Product You Use
 
@@ -974,7 +974,7 @@ I use WhatsApp daily for messaging due to its simplicity and wide adoption. If I
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-design-competitor-analysis-1/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Design a Data Structure With O(1) Insert, Delete, Search
 
@@ -982,7 +982,7 @@ Use a combination of a hash table and a dynamic array to achieve O(1) insert, de
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/constant-time-data-structure/)
 
-<sub>Asked at: Meta (Facebook) · Topic: algorithms</sub>
+<sub>Company: Meta (Facebook) · Topic: algorithms</sub>
 
 ### Design a Digital Well-Being Product
 
@@ -990,7 +990,7 @@ I would design a cross-platform app that helps users track and manage screen tim
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/digital-well-being-product-design/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Design a Facebook App for the Olympics
 
@@ -998,7 +998,7 @@ I would design a Facebook Olympics Hub, integrating live event streams, athlete 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-application-olympics/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Design a Facebook App to Find a Handyman
 
@@ -1006,7 +1006,7 @@ Design a Facebook app that connects users needing handyperson services with veri
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-handyman-location-app/)
 
-<sub>Asked at: Meta (Facebook), Pinterest · Topic: product design</sub>
+<sub>Company: Meta (Facebook), Pinterest · Topic: product design</sub>
 
 ### Design a Facebook Feature for New and Expecting Parents
 
@@ -1014,7 +1014,7 @@ I would design a Facebook Parenting Hub that offers expert advice, milestone tra
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-product-feature-parents/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Design a Facebook Product for Blood Donations
 
@@ -1022,7 +1022,7 @@ I would design a Facebook Blood Donor Hub that connects donors and recipients ba
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-product-blood-donations/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Design a Facebook Product to Fight COVID-19
 
@@ -1030,7 +1030,7 @@ I would design a Facebook COVID-19 Information and Support Hub that provides ver
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-product-design-covid-19/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Design a Facebook Product to Improve Layovers
 
@@ -1038,7 +1038,7 @@ I would design a Facebook feature called Layover Connect to help travelers find 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-layover-experience-meta/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Design a Feature for Users Who Spend Too Much Time on Instagram
 
@@ -1046,7 +1046,7 @@ I would design a Manage Your Time feature that tracks daily and weekly usage, le
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/instagram-time-management-feature/)
 
-<sub>Asked at: Meta (Facebook), Instagram · Topic: product design</sub>
+<sub>Company: Meta (Facebook), Instagram · Topic: product design</sub>
 
 ### Design a Learning Product for Facebook Employees
 
@@ -1054,7 +1054,7 @@ I would design an AI-powered personalized learning platform that tailors content
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-employee-learning-product/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Design a Movie Product for Facebook
 
@@ -1062,7 +1062,7 @@ I would design a Facebook Movie Hub that leverages Facebook's social features to
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/movie-product-design-facebook/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Design a Netflix Dashboard With Only Three Metrics
 
@@ -1070,7 +1070,7 @@ I would choose Monthly Active Users to track user base growth, Average Viewing T
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/netflix-dashboard-metrics-design/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### Design a New Way for Tourists to Communicate
 
@@ -1078,7 +1078,7 @@ I would design a smartphone app that combines real-time voice translation with a
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/innovative-tourist-communication-method/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### Design a Parking Product
 
@@ -1086,7 +1086,7 @@ I would design a mobile app called ParkFinder that uses real-time data to show a
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/parking-product-design-ideas/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Design a Podcast App for Facebook
 
@@ -1094,7 +1094,7 @@ I would design a podcast feature that leverages Facebook's social graph, allowin
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/podcast-app-design-facebook/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Design a Podcast Recommendation Product
 
@@ -1102,7 +1102,7 @@ I would create a podcast recommendation product that uses machine learning to an
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/podcast-suggestion-product-design/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Design a Product Apple Could Launch in 5–6 Years
 
@@ -1110,7 +1110,7 @@ Apple could launch a wearable health monitoring device, Apple HealthBand, featur
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/apple-future-product-concept/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### Design a Product for Athletes (Meta)
 
@@ -1118,7 +1118,7 @@ I would design an AI-powered wearable and app that provides athletes with real-t
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-design-athlete-innovation/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Design a Product for Gardening Enthusiasts
 
@@ -1126,7 +1126,7 @@ I would design a smart gardening assistant that combines sensor-equipped planter
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/gardening-product-design-enthusiasts/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Design a Product for People Moving to a New City
 
@@ -1134,7 +1134,7 @@ I would design a mobile app called CityConnect that helps newcomers find essenti
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/relocation-product-design-meta/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Design a Product for People Who Need Blood Donations
 
@@ -1142,15 +1142,15 @@ I would design a mobile platform that connects blood donors with recipients and 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/blood-donation-assistance-product/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Design a Product for the Olympics (Meta)
 
-I would design a Virtual Reality Olympic Experience using Meta's VR and social technologies, allowing fans worldwide to attend events virtually, interact with friends, and access exclusive content. This leverages Meta's strengths in immersive media and global connectivity while opening new revenue opportunities through virtual ticketing and partnerships.
+I would build "Follow your athletes". Fans choose countries, sports and athletes once, and get start times, results and the athletes' own stories on Instagram and WhatsApp. Broadcasters hold the rights to the live pictures, so Meta should not compete with them. It should solve another problem: with 51 sports at once, fans miss the people they care about.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-design-olympics-meta/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Design a Product for Young Athletes to Meet Role Models
 
@@ -1158,7 +1158,7 @@ I would design a mobile platform that enables young athletes to interact with th
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/young-athletes-role-models-product/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Design a Product That Gets People Exercising Again
 
@@ -1166,7 +1166,7 @@ I would design a personalized fitness app that uses habit-forming techniques, so
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-development-exercise-motivation/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### Design a Product That Helps Patients Find the Right Care
 
@@ -1174,7 +1174,7 @@ I would design a mobile and web platform that uses smart symptom checkers and pr
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/patient-care-location-product/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Design a Product That Helps People Declutter
 
@@ -1182,7 +1182,7 @@ I would design a mobile app that uses AI to help users quickly categorize, price
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/decluttering-personal-belongings-product/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Design a Product That Teaches a Musical Instrument
 
@@ -1190,7 +1190,7 @@ I would design an interactive app that uses augmented reality to teach users how
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/musical-instrument-learning-product/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Design a Product to Connect People With Doctors
 
@@ -1198,7 +1198,7 @@ I would design a user-friendly platform that allows patients to easily search fo
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-design-improving-doctor-connections/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Design a Product to Increase Facebook Groups Engagement
 
@@ -1206,7 +1206,7 @@ I would introduce personalized content digests and interactive features like liv
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-design-facebook-groups-engagement/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Design a Product to Teach a Musical Instrument (Meta)
 
@@ -1214,7 +1214,7 @@ I would design an interactive app that uses AI and AR to teach musical instrumen
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/teach-musical-instrument-product/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### Design a Restaurant Discovery App for Facebook
 
@@ -1222,7 +1222,7 @@ I would design a scalable restaurant discovery app leveraging Facebook's social 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/restaurant-discovery-app-facebook-integration/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Design a Rideshare Feature for Older Adults
 
@@ -1230,7 +1230,7 @@ Design a rideshare feature for older adults by simplifying the app interface, ad
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/rideshare-feature-older-adults/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### Design a Solution to Fake News on Facebook
 
@@ -1238,7 +1238,7 @@ Implement a hybrid solution combining AI-driven content analysis with community 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/fake-news-solution-facebook/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Design a Sports Feature for the Facebook App
 
@@ -1246,7 +1246,7 @@ I would design a Facebook Sports Hub that aggregates live scores, highlights, an
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-app-sports-functionality/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Design a Travel Product for the Revenge-Travel Era
 
@@ -1254,7 +1254,7 @@ I would design a travel platform that curates trending destinations and experien
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/innovative-travel-product-revenge-travel/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### Design a Volunteering Feature for Facebook
 
@@ -1262,7 +1262,7 @@ I would design a Volunteer Matchmaker feature that recommends local and virtual 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-app-volunteering-feature/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Design a Volunteering Product at a Startup
 
@@ -1270,7 +1270,7 @@ Design a two-sided volunteering platform that matches users with opportunities b
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/startup-product-design-volunteerism/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Design a Voting System for the University of Washington
 
@@ -1278,7 +1278,7 @@ Implement a web-based voting system with secure authentication using university 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/university-electoral-system-design/)
 
-<sub>Asked at: Meta (Facebook) · Topic: system design</sub>
+<sub>Company: Meta (Facebook) · Topic: system design</sub>
 
 ### Design an Amazon Price Tracker Like CamelCamelCamel
 
@@ -1286,7 +1286,7 @@ I would design a scalable system with a price data collection service, a databas
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/amazon-price-tracking-tool-design/)
 
-<sub>Asked at: Meta (Facebook) · Topic: system design</sub>
+<sub>Company: Meta (Facebook) · Topic: system design</sub>
 
 ### Design an App for People to Help Each Other
 
@@ -1294,7 +1294,7 @@ I would design a platform that matches people needing help with those offering a
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/app-assistance-product-design/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Design an App to Find Doctors After Moving to a New City
 
@@ -1302,7 +1302,7 @@ Start by identifying user needs, then design an intuitive interface for searchin
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/app-design-relocation-doctor-finder/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Design an App to Improve In-Store Grocery Shopping
 
@@ -1310,7 +1310,7 @@ I would design a mobile app with features like an interactive store map, real-ti
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/grocery-shopping-app-design/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Design an Audio Product for Facebook
 
@@ -1318,7 +1318,7 @@ I would start by identifying user needs and defining the core value of the audio
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/audio-product-design-facebook/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Design an Education Product for Meta
 
@@ -1326,7 +1326,7 @@ I would start by identifying the target audience and their educational needs, th
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/educational-product-development-meta/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Design an Educational App for Kids
 
@@ -1334,7 +1334,7 @@ To design an educational app for kids, I would start by defining the target age 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/educational-app-design-steps/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Design AR/VR Products for People Over 50
 
@@ -1342,7 +1342,7 @@ Develop an AR/VR product for people over 50 that combines health monitoring, med
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/ar-vr-products-for-seniors/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Design Event Features for Messenger Kids
 
@@ -1350,7 +1350,7 @@ I would design an Events feature with a playful, easy-to-use interface where kid
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/kids-messenger-app-event-design/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Design Facebook for Medical Professionals
 
@@ -1358,7 +1358,7 @@ Adapt Facebook for medical professionals by creating a secure, verified network 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/medical-professionals-social-network/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Design Facebook Lending and Borrowing Between Neighbors
 
@@ -1366,7 +1366,7 @@ I would design a Facebook feature called Neighborhood Lending, allowing users to
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/neighbor-item-borrow-lend-system/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Design Food Delivery for Businesses (Startup PM)
 
@@ -1374,7 +1374,7 @@ I would focus on designing a food delivery platform tailored for businesses, pri
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-design-food-delivery-startup/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Design of a system for detecting fake news
 
@@ -1382,15 +1382,15 @@ I would design a scalable system using NLP for text preprocessing and feature ex
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/fake-news-detection-system-design/)
 
-<sub>Asked at: Meta (Facebook) · Topic: system design</sub>
+<sub>Company: Meta (Facebook) · Topic: system design</sub>
 
-### Design Online Chess for 100 Million Monthly Users
+### Online Chess System Design (Chess.com)
 
-To design an online chess game for 100 million monthly users, use a microservices architecture with scalable backend services, real-time WebSocket communication, and a reliable NoSQL or relational database for game state. Employ load balancing, caching, and auto-scaling to ensure performance and dependability at scale.
+100 million players with one game a week make 50 million games, because each game has two players. That is about 6,600 moves per second, which is a small load. The hard part is trust: one server must own each game, check every move, keep both clocks and let players reconnect.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/system-design-online-chess-game/)
 
-<sub>Asked at: Meta (Facebook) · Topic: system design</sub>
+<sub>Company: Meta (Facebook) · Topic: system design</sub>
 
 ### Design Parking Features for Google Maps
 
@@ -1398,7 +1398,7 @@ I would design a parking feature that displays real-time availability, pricing, 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-design-parking-features-google-maps/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Design Parking for All Types of Vehicles
 
@@ -1406,7 +1406,7 @@ I would design a modular parking system with adjustable spaces for cars, motorcy
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/parking-solution-all-vehicles/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Design the Backend for Facebook's Download Your Data
 
@@ -1414,7 +1414,7 @@ Implement Facebook's Download Your Data backend using background jobs that authe
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/backend-facebook-data-download/)
 
-<sub>Asked at: Meta (Facebook) · Topic: system design</sub>
+<sub>Company: Meta (Facebook) · Topic: system design</sub>
 
 ### Design VR Skills Training for Meta Reality Labs
 
@@ -1422,7 +1422,7 @@ I would design an immersive VR training platform that simulates realistic enviro
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/virtual-learning-environment-meta/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### Designing the system: WhatsApp
 
@@ -1430,7 +1430,7 @@ To design WhatsApp, use a microservices architecture with services for user mana
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/system-design-whatsapp-meta/)
 
-<sub>Asked at: Meta (Facebook), WhatsApp · Topic: system design</sub>
+<sub>Company: Meta (Facebook), WhatsApp · Topic: system design</sub>
 
 ### Desired Total
 
@@ -1438,7 +1438,7 @@ Use a hash table to store numbers as you iterate through the array, checking if 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/desired-total-algorithms-interview/)
 
-<sub>Asked at: Meta (Facebook), Google · Topic: algorithms</sub>
+<sub>Company: Meta (Facebook), Google · Topic: algorithms</sub>
 
 ### Develop a new functionality for natural disasters
 
@@ -1446,7 +1446,7 @@ I would create a Community Resource Map feature that lets users report and find 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/natural-disaster-functionality-design/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Develop a solution for the realm of online education
 
@@ -1454,7 +1454,7 @@ Design a scalable online education platform using a microservices architecture, 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/online-education-system-design/)
 
-<sub>Asked at: Meta (Facebook) · Topic: system design</sub>
+<sub>Company: Meta (Facebook) · Topic: system design</sub>
 
 ### Diagnose a 20% Drop in Facebook Groups Usage
 
@@ -1462,7 +1462,7 @@ To diagnose a 20% drop in Facebook Groups usage, analyze user engagement metrics
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-groups-usage-decrease/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### Display the left view of a binary tree
 
@@ -1470,7 +1470,7 @@ To display the left view of a binary tree, use either breadth-first search (leve
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/left-view-binary-tree/)
 
-<sub>Asked at: Amazon, Meta (Facebook), Oracle</sub>
+<sub>Company: Amazon, Meta (Facebook), Oracle</sub>
 
 ### DoorDash PM: Define Goals and KPIs
 
@@ -1478,7 +1478,7 @@ As a DoorDash Product Manager, key objectives would be to grow order volume, enh
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-objectives-kpis-doordash/)
 
-<sub>Asked at: Meta (Facebook) · Topic: analytical</sub>
+<sub>Company: Meta (Facebook) · Topic: analytical</sub>
 
 ### Enhance Facebook Buy and Sell Groups
 
@@ -1486,7 +1486,7 @@ To enhance Facebook Buy and Sell Groups, I would implement advanced filtering an
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhance-facebook-buy-sell-groups/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### Enhance the Crisis Alert function on Facebook
 
@@ -1494,7 +1494,7 @@ To enhance Facebook's Crisis Alert function, I would improve location accuracy u
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhance-crisis-alert-facebook/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### Enhance the timeline feature on Facebook
 
@@ -1502,7 +1502,7 @@ I would enhance Facebook's timeline by introducing customizable content filters,
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhance-facebook-timeline-feature/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Establish success criteria for Zoom for Business
 
@@ -1510,7 +1510,7 @@ Success criteria for Zoom for Business include high user engagement (active user
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/success-criteria-zoom-business/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### Establish the performance indicators for Google Maps
 
@@ -1518,7 +1518,7 @@ Key performance indicators for Google Maps include user engagement metrics like 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-maps-performance-indicators/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### Estimate Annual Mattress Sales in the US
 
@@ -1526,7 +1526,7 @@ Annual mattress sales in the US are estimated at 30 to 35 million units, based o
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/annual-sales-figures-mattresses-us/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### Estimate Facebook's Annual Advertising Revenue
 
@@ -1534,7 +1534,7 @@ Facebook's annual advertising revenue can be estimated by multiplying its 2.6 bi
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-annual-advertising-revenue-estimate/)
 
-<sub>Asked at: Meta (Facebook) · Topic: estimation</sub>
+<sub>Company: Meta (Facebook) · Topic: estimation</sub>
 
 ### Evaluate a Math Expression Given as a String
 
@@ -1542,7 +1542,7 @@ A stack-based approach efficiently evaluates a math expression given as a string
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/evaluate-mathematical-expression-string/)
 
-<sub>Asked at: Meta (Facebook) · Topic: algorithms</sub>
+<sub>Company: Meta (Facebook) · Topic: algorithms</sub>
 
 ### Evaluate Facebook's Notification Bell and Drop-Down
 
@@ -1550,7 +1550,7 @@ To evaluate the effectiveness of Facebook's notification bell and drop-down menu
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-facebook-notification-evaluation/)
 
-<sub>Asked at: Meta (Facebook) · Topic: analytical</sub>
+<sub>Company: Meta (Facebook) · Topic: analytical</sub>
 
 ### Events Product PM: Define Success and Set Goals
 
@@ -1558,7 +1558,7 @@ Success for an events product means driving user growth, engagement, and satisfa
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-success-objectives/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### Execute k-means clustering
 
@@ -1566,7 +1566,7 @@ To execute k-means clustering, start by initializing k random centroids. Assign 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/k-means-clustering-execution/)
 
-<sub>Asked at: Amazon, Meta (Facebook), LinkedIn · Topic: analytical</sub>
+<sub>Company: Amazon, Meta (Facebook), LinkedIn · Topic: analytical</sub>
 
 ### Explain a project you were involved in
 
@@ -1574,7 +1574,7 @@ I led a team to develop an internal dashboard that consolidated data from multip
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-project-involvement-example/)
 
-<sub>Asked at: Meta (Facebook), Google · Topic: behavioral</sub>
+<sub>Company: Meta (Facebook), Google · Topic: behavioral</sub>
 
 ### Explain Technical Requirements to Non-Technical Teams
 
@@ -1582,7 +1582,7 @@ I explain technical requirements to non-technical teams by using simple language
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/communicating-technical-requirements-non-technical-teams/)
 
-<sub>Asked at: Meta (Facebook) · Topic: behavioral</sub>
+<sub>Company: Meta (Facebook) · Topic: behavioral</sub>
 
 ### Facebook Ads Manager Publish Rate Dropped: What Now?
 
@@ -1590,7 +1590,7 @@ I would start by analyzing data to pinpoint the cause of the drop, checking for 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-ad-manager-rate-decrease/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### Facebook Audio Rooms PM: Which Metrics Would You Track?
 
@@ -1598,7 +1598,7 @@ I would track metrics such as daily and monthly active users, session duration, 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-audio-room-metrics/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### Facebook DAU Spiked in Indonesia: Investigate
 
@@ -1606,7 +1606,7 @@ I would analyze user data before and after the spike to identify patterns, segme
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/investigating-increase-daily-active-users/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### Facebook Event Creation Dropped to Zero: Why?
 
@@ -1614,7 +1614,7 @@ A 100% drop in Facebook event creation could be due to a major technical outage,
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-events-decrease-reasons/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### Facebook Events Metrics Fell for Two Weeks: What Now?
 
@@ -1622,7 +1622,7 @@ I would start by analyzing data to identify the root causes of the decline, such
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-events-performance-improvement/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### Facebook Events Startup Time Increased: How to Respond
 
@@ -1630,7 +1630,7 @@ First, I would verify the increased startup time for Facebook Events using monit
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-events-startup-time-issue/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### Facebook Friend Requests Dropped 10%: What Do You Do?
 
@@ -1638,7 +1638,7 @@ I would analyze data to pinpoint which user groups or regions are most impacted,
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-friend-request-decline/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### Facebook Fundraisers PM: What Goals Would You Set?
 
@@ -1646,7 +1646,7 @@ I would set objectives to increase the number of successful fundraising campaign
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-fundraising-objectives/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### Facebook Group Travel on Mobile: What Would You Build?
 
@@ -1654,7 +1654,7 @@ I would develop collaborative itinerary planning, integrated group polls for dec
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-facebook-group-travel-features/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Facebook Groups Engagement Dropped 25%: Investigate
 
@@ -1662,7 +1662,7 @@ I would first analyze engagement metrics to identify when and where the drop occ
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-groups-engagement-decline/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### Facebook Groups PM: Plan the Launch Strategy
 
@@ -1670,7 +1670,7 @@ To launch Facebook Groups, I would define the target audience, analyze competito
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-launch-strategy-facebook-groups/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product strategy</sub>
+<sub>Company: Meta (Facebook) · Topic: product strategy</sub>
 
 ### Facebook Groups Usage on Android Fell 1%: What Now?
 
@@ -1678,7 +1678,7 @@ I would first analyze data to pinpoint the cause of the 1% drop in Facebook Grou
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-groups-android-decline-response/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### Facebook Lite Opens Dropped 10% Overnight: Investigate
 
@@ -1686,7 +1686,7 @@ I would start by checking for recent app updates or deployments that could have 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-lite-android-drop-openings/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### Facebook logins are decreasing. How would you respond?
 
@@ -1694,7 +1694,7 @@ I would start by analyzing login data to identify affected demographics, regions
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-login-decline-response/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### Facebook Marketplace PM: What Goals Would You Set?
 
@@ -1702,7 +1702,7 @@ I would set goals to boost user engagement by making it easier to list and find 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-facebook-marketplace-objectives/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### Facebook Marketplace Traffic Fell 10%: Investigate
 
@@ -1710,7 +1710,7 @@ I would quickly review analytics to pinpoint when and where the 10% drop occurre
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-marketplace-traffic-decline/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### Facebook PM: Design a Product for Hobbies
 
@@ -1718,7 +1718,7 @@ I would design an integrated Facebook Hobbies platform that personalizes hobby d
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-hobbies-approach/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Facebook Reactions Up 20%, Comments Down 10%: What Now?
 
@@ -1726,7 +1726,7 @@ I would analyze user behavior to understand why reactions are up but comments ar
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-facebook-reactions-strategy/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### Facebook Rooms PM: Goals for the Next Six Months
 
@@ -1734,7 +1734,7 @@ My key objectives for Facebook Rooms over the next six months would be to increa
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-facebook-rooms-objectives/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### Facebook Signup: Test Removing the Profile Photo Step
 
@@ -1742,7 +1742,7 @@ Making the profile photo optional could increase signups by lowering friction, e
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-profile-picture-requirement-1/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### Facebook Splits News Feed in Two: Which Metrics Matter?
 
@@ -1750,7 +1750,7 @@ To assess splitting Facebook's News Feed, I would track user engagement metrics 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-news-feed-metrics-assessment/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### Facebook Sports PM: What Would You Build?
 
@@ -1758,7 +1758,7 @@ I would develop an interactive live sports hub on Facebook, featuring real-time 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-sports-features/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Facebook Travel PM: What Would You Build?
 
@@ -1766,7 +1766,7 @@ I would develop a Facebook Trip Planner that lets users organize trips, book acc
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-facebook-travel-development/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Facebook Wants to Enter Food: What Would You Build?
 
@@ -1774,7 +1774,7 @@ I would build a social food discovery and ordering platform integrated into Face
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-food-industry-product-design/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Facebook Wants to Enter Podcasts: What Would You Build?
 
@@ -1782,7 +1782,7 @@ I would build a social podcasting platform within Facebook, allowing users to di
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-podcasting-product-ideas/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Find a Pair in an Array With a Given Sum
 
@@ -1790,7 +1790,7 @@ Use a hash table to track seen numbers while iterating through the array. For ea
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/array-pair-sum-problem/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### Find Alibaba in Adjacent Rooms (Coding Problem)
 
@@ -1798,15 +1798,15 @@ To locate Alibada, use either breadth-first search or depth-first search to trav
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/finding-alibada-coding-challenge/)
 
-<sub>Asked at: Meta (Facebook) · Topic: algorithms</sub>
+<sub>Company: Meta (Facebook) · Topic: algorithms</sub>
 
 ### Find the Single Number in an Array of Pairs
 
-To find the unique number in O(log n) time, use a binary search on the sorted array. At each step, check if the middle index and its neighbor form a pair. If not, the single number is on the left; otherwise, it's on the right. This approach efficiently narrows down the search space.
+O(log n) is possible only if equal numbers sit next to each other, as in a sorted array. Then use binary search on the pairs: before the single number, each pair starts at an even index; after it, at an odd index. In an unsorted array you must read every element, and XOR finds the number in O(n).
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/coding-unique-number-appears-once/)
 
-<sub>Asked at: Meta (Facebook) · Topic: coding</sub>
+<sub>Company: Meta (Facebook) · Topic: coding</sub>
 
 ### Find the Smallest Missing Element in a Sorted Array
 
@@ -1814,7 +1814,7 @@ Use binary search to efficiently identify the smallest missing element in a sort
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/smallest-absent-element-sorted-array/)
 
-<sub>Asked at: Meta (Facebook) · Topic: algorithms</sub>
+<sub>Company: Meta (Facebook) · Topic: algorithms</sub>
 
 ### Gmail Traffic Dropped 10% on Monday: What Do You Do?
 
@@ -1822,7 +1822,7 @@ First, I would analyze analytics to identify where the 10% Gmail traffic drop oc
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/gmail-product-manager-traffic-decrease/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### Google Maps PM: Improve the Parking Experience
 
@@ -1830,7 +1830,7 @@ I would introduce real-time parking availability by partnering with parking prov
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-maps-parking-experience-strategies/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Have You Ever Fired Someone for Poor Performance?
 
@@ -1838,7 +1838,7 @@ I once had to terminate an employee for consistently poor performance despite mu
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-termination-poor-performance/)
 
-<sub>Asked at: Meta (Facebook) · Topic: behavioral</sub>
+<sub>Company: Meta (Facebook) · Topic: behavioral</sub>
 
 ### Head of Product at a Travel Incubator: What Would You Build?
 
@@ -1846,7 +1846,7 @@ I would build a platform that connects travelers with local experiences, remote 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/travel-product-innovation-meta/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Horizon Worlds PM: Which Metrics Come First?
 
@@ -1854,7 +1854,7 @@ I would prioritize metrics that measure user engagement and retention, such as D
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/pm-horizon-worlds-metrics-prioritization/)
 
-<sub>Asked at: Meta (Facebook) · Topic: analytical</sub>
+<sub>Company: Meta (Facebook) · Topic: analytical</sub>
 
 ### How Did You Ship Products With Limited Resources?
 
@@ -1862,7 +1862,7 @@ In a previous role, I led a product launch with a small team and tight budget. I
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-resource-management-strategies/)
 
-<sub>Asked at: Meta (Facebook) · Topic: behavioral</sub>
+<sub>Company: Meta (Facebook) · Topic: behavioral</sub>
 
 ### How Do You Choose a Model or Algorithm for a Problem?
 
@@ -1870,7 +1870,7 @@ I start by analyzing the problem type and data characteristics, then shortlist m
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/model-selection-algorithm-process/)
 
-<sub>Asked at: Meta (Facebook) · Topic: concept</sub>
+<sub>Company: Meta (Facebook) · Topic: concept</sub>
 
 ### How Do You Decide to Promote Someone to Manager?
 
@@ -1878,7 +1878,7 @@ I promote someone to manager after carefully evaluating their leadership potenti
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/promoting-managerial-position-approach/)
 
-<sub>Asked at: Meta (Facebook) · Topic: behavioral</sub>
+<sub>Company: Meta (Facebook) · Topic: behavioral</sub>
 
 ### How Do You Earn Your Team's Trust? (Amazon)
 
@@ -1886,7 +1886,7 @@ I gained my team's trust at my last job by being transparent about decisions, fo
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/gain-team-trust-steps/)
 
-<sub>Asked at: Amazon, Meta (Facebook) · Topic: behavioral</sub>
+<sub>Company: Amazon, Meta (Facebook) · Topic: behavioral</sub>
 
 ### How Do You Evaluate ML Models for Production?
 
@@ -1894,7 +1894,7 @@ I evaluate machine learning models for production by splitting data into trainin
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/evaluate-machine-learning-models/)
 
-<sub>Asked at: Meta (Facebook) · Topic: concept</sub>
+<sub>Company: Meta (Facebook) · Topic: concept</sub>
 
 ### How Do You Get Your Team to Buy In to an Idea?
 
@@ -1902,7 +1902,7 @@ I unite my team by clearly communicating the vision, actively listening to their
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-team-unity-support/)
 
-<sub>Asked at: Meta (Facebook) · Topic: behavioral</sub>
+<sub>Company: Meta (Facebook) · Topic: behavioral</sub>
 
 ### How do you handle challenging conversations?
 
@@ -1910,7 +1910,7 @@ When I need to have a challenging conversation, I prepare by gathering facts and
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/challenging-conversations-handling-strategies/)
 
-<sub>Asked at: Amazon, Meta (Facebook) · Topic: behavioral</sub>
+<sub>Company: Amazon, Meta (Facebook) · Topic: behavioral</sub>
 
 ### How Do You Handle Conflict? (Meta)
 
@@ -1918,7 +1918,7 @@ I once resolved a conflict between two teammates with opposing ideas by meeting 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-conflict-resolution-example/)
 
-<sub>Asked at: Meta (Facebook) · Topic: behavioral</sub>
+<sub>Company: Meta (Facebook) · Topic: behavioral</sub>
 
 ### How Do You Handle Limited Data Availability?
 
@@ -1926,7 +1926,7 @@ When facing limited data availability, I first assess if alternative data source
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/data-availability-handling-strategies/)
 
-<sub>Asked at: Meta (Facebook) · Topic: concept</sub>
+<sub>Company: Meta (Facebook) · Topic: concept</sub>
 
 ### How do you manage expectations for a project?
 
@@ -1934,7 +1934,7 @@ I manage project expectations by clearly defining scope, breaking down tasks, an
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/manage-project-expectations/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### How Do You Manage Your Team's Performance?
 
@@ -1942,7 +1942,7 @@ I set clear, measurable goals for my team and hold regular check-ins to track pr
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/team-performance-overseeing-strategies/)
 
-<sub>Asked at: Meta (Facebook) · Topic: behavioral</sub>
+<sub>Company: Meta (Facebook) · Topic: behavioral</sub>
 
 ### How Do You Prevent a Model From Overfitting?
 
@@ -1950,7 +1950,7 @@ To prevent a model from overfitting, I use techniques like regularization (L1, L
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/preventing-model-overfitting-strategies/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### How Does Your Experience Make You a Strong PM?
 
@@ -1958,7 +1958,7 @@ In my previous role as a product owner, I led a cross-functional team to deliver
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-project-manager-experience/)
 
-<sub>Asked at: Meta (Facebook) · Topic: behavioral</sub>
+<sub>Company: Meta (Facebook) · Topic: behavioral</sub>
 
 ### How Have You Managed Risk on a Project?
 
@@ -1966,7 +1966,7 @@ To manage risk in a project, I start by identifying potential issues early throu
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/project-risk-management-strategies/)
 
-<sub>Asked at: Amazon, Meta (Facebook), Google · Topic: program sense</sub>
+<sub>Company: Amazon, Meta (Facebook), Google · Topic: program sense</sub>
 
 ### How Many Ads Should the Facebook News Feed Show?
 
@@ -1974,7 +1974,7 @@ The ideal number of ads in the Facebook Newsfeed is typically one ad for every 5
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/ideal-number-of-ads-facebook-newsfeed/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### How Many Photos Should Facebook's News Feed Show?
 
@@ -1982,7 +1982,7 @@ The number of photos shown in Facebook's Newsfeed depends on factors like friend
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-newsfeed-photo-quantity/)
 
-<sub>Asked at: Meta (Facebook) · Topic: estimation</sub>
+<sub>Company: Meta (Facebook) · Topic: estimation</sub>
 
 ### How to Evaluate a Personalized News Feed
 
@@ -1990,7 +1990,7 @@ To evaluate a Personalized News Feed, I would track user engagement metrics like
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/evaluate-personalized-news-feed-effectiveness/)
 
-<sub>Asked at: Meta (Facebook) · Topic: analytical</sub>
+<sub>Company: Meta (Facebook) · Topic: analytical</sub>
 
 ### How will you establish objectives for your teams?
 
@@ -1998,7 +1998,7 @@ I establish team objectives by aligning them with company goals, involving team 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/establishing-team-objectives/)
 
-<sub>Asked at: Meta (Facebook), Nike, Plaid · Topic: behavioral</sub>
+<sub>Company: Meta (Facebook), Nike, Plaid · Topic: behavioral</sub>
 
 ### How Would Notion Expand in Europe?
 
@@ -2006,7 +2006,7 @@ Notion should grow in Europe by conducting in-depth market research, localizing 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/notion-growth-strategies-europe/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### How Would You Build Facebook Birthdays From Scratch?
 
@@ -2014,7 +2014,7 @@ I would start by collecting users' birth dates during onboarding, securely stori
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-design-facebook-birthday-feature/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### How Would You Choose Which Facebook Reactions to Add?
 
@@ -2022,7 +2022,7 @@ I would analyze user engagement data to identify common emotional responses, stu
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-reactions-decision-making/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### How Would You Debug an Instagram Connection Problem?
 
@@ -2030,7 +2030,7 @@ I would start by checking if the device has a stable internet connection and whe
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/identify-instagram-connection-issues/)
 
-<sub>Asked at: Meta (Facebook) · Topic: technical</sub>
+<sub>Company: Meta (Facebook) · Topic: technical</sub>
 
 ### How Would You Define Success for Facebook Sprouts?
 
@@ -2038,7 +2038,7 @@ Success for Facebook Sprouts means achieving high engagement and completion rate
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/definition-of-success-facebook-sprouts/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### How would you define success for Instagram Reels?
 
@@ -2046,7 +2046,7 @@ Success for Instagram Reels can be defined by high user engagement, increased co
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/success-definition-instagram-reels/)
 
-<sub>Asked at: Meta (Facebook), Instagram · Topic: execution</sub>
+<sub>Company: Meta (Facebook), Instagram · Topic: execution</sub>
 
 ### How would you describe success for Facebook Pages?
 
@@ -2054,7 +2054,7 @@ Success for Facebook Pages is defined by meaningful audience growth, high engage
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/success-definition-facebook-pages/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### How would you describe your approach to leadership?
 
@@ -2062,15 +2062,15 @@ My leadership style is collaborative and empowering. I encourage open communicat
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/leadership-approach-interview-question/)
 
-<sub>Asked at: Meta (Facebook), Google, LexisNexis, TikTok, Uber, Taxflix</sub>
+<sub>Company: Meta (Facebook), Google, LexisNexis, TikTok, Uber, Taxflix</sub>
 
 ### How Would You Design a Volunteering Product for Meta?
 
-I would design a volunteering platform within Meta that matches users to local opportunities based on interests and skills, integrates with existing social features, and allows organizations to manage volunteer postings. Success would be measured by engagement, matches, and hours volunteered. Key challenges include vetting organizations and ensuring user safety.
+I would add "Help out" to Facebook Groups and Events. An organizer posts a task with a date and the number of people needed, and members take a place with one tap. It starts with people who already know each other. Success is hours of help that the organizer confirms, not clicks on "Interested".
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/volunteer-product-design-meta/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### How Would You Design the Apple Watch?
 
@@ -2078,7 +2078,7 @@ I would start by deeply understanding our target users and their needs, then pri
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/apple-watch-product-design-approach/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### How Would You Improve Amazon Fire TV in India?
 
@@ -2086,15 +2086,15 @@ I would enhance Amazon Fire TV in India by adding support for more regional lang
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/amazon-fire-tv-enhancements-india/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### How Would You Improve Facebook Birthdays?
 
-To improve Facebook Birthdays, I would add customizable birthday reminders, letting users choose advance notice for planning. I’d also introduce interactive group cards, where friends can collaborate on messages, photos, or videos. These features would make birthday wishes more meaningful and enhance user engagement.
+I would turn many short wishes into one shared gift. Two days before the birthday, close friends are invited to add a photo or a voice message to a group card, and it opens on the birthday morning. Contributing takes one minute, and the person receives something worth keeping instead of fifty "Happy birthday" messages.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-birthday-enhancements/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### How Would You Improve Facebook Comments?
 
@@ -2102,7 +2102,7 @@ To enhance Facebook comments, I would add a robust search and filter feature to 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-facebook-comments-design/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### How Would You Improve Facebook Login?
 
@@ -2110,7 +2110,7 @@ I would enhance Facebook login by adding seamless cross-device authentication, a
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-login-feature-enhancements/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### How Would You Improve Facebook Marketplace?
 
@@ -2118,7 +2118,7 @@ I would enhance Facebook Marketplace by introducing a robust buyer and seller ra
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-facebook-marketplace-design/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### How Would You Improve Grocery Shopping?
 
@@ -2126,7 +2126,7 @@ I would enhance grocery shopping by developing a mobile app with in-store naviga
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-grocery-shopping-experience/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### How Would You Improve Instagram Stories?
 
@@ -2134,7 +2134,7 @@ I would enhance Instagram Stories by adding more interactive elements, such as p
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-instagram-stories-design/)
 
-<sub>Asked at: Meta (Facebook), Instagram · Topic: product design</sub>
+<sub>Company: Meta (Facebook), Instagram · Topic: product design</sub>
 
 ### How Would You Improve iOS Over the Next 3–5 Years?
 
@@ -2142,7 +2142,7 @@ To improve iOS in the next 3-5 years, I would prioritize deeper AI integration f
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-ios-product-design-strategies/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### How Would You Improve Meta Horizon Worlds?
 
@@ -2150,7 +2150,7 @@ I would enhance Meta Horizon Worlds by improving avatar realism and personalizat
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-meta-horizon-world/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### How Would You Improve the Airport Layover Experience?
 
@@ -2158,7 +2158,7 @@ To enhance the airport layover experience, I would introduce modular rest pods f
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-airport-layover-experience/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### How Would You Improve the Oculus Home Page?
 
@@ -2166,7 +2166,7 @@ I would streamline the navigation to make it more intuitive for new users and hi
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/oculus-home-page-enhancements/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### How Would You Increase Engagement on Instagram?
 
@@ -2174,7 +2174,7 @@ To boost engagement on Instagram, I would introduce more personalized content re
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/boost-instagram-engagement-strategies/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### How Would You Launch Reactions on Facebook?
 
@@ -2182,7 +2182,7 @@ I would start by identifying user needs for more expressive reactions, then desi
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/introducing-reactions-facebook/)
 
-<sub>Asked at: Meta (Facebook) · Topic: technical</sub>
+<sub>Company: Meta (Facebook) · Topic: technical</sub>
 
 ### How Would You Make Money From WhatsApp? (Meta)
 
@@ -2190,7 +2190,7 @@ I would focus on monetizing WhatsApp through business solutions like the WhatsAp
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/whatsapp-revenue-generation-strategies-1/)
 
-<sub>Asked at: Meta (Facebook), Google, WhatsApp · Topic: product design</sub>
+<sub>Company: Meta (Facebook), Google, WhatsApp · Topic: product design</sub>
 
 ### How Would You Make the iPhone the Most Secure Phone?
 
@@ -2198,7 +2198,7 @@ To make the iPhone the most secure phone, I would implement a dedicated security
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/iphone-security-recommendations/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### How Would You Measure Facebook Messenger Improvements?
 
@@ -2206,7 +2206,7 @@ To assess Facebook Messenger improvements, I would track key metrics like user e
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/assessing-facebook-messenger-enhancements/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### How Would You Measure Success for Facebook Dating?
 
@@ -2214,7 +2214,7 @@ I would assess Facebook Dating's success by tracking user adoption and engagemen
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-dating-success-criteria/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### How Would You Measure Success for Facebook Events?
 
@@ -2222,7 +2222,7 @@ I would measure Facebook Events' success by tracking user engagement metrics lik
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/evaluate-success-facebook-events/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### How Would You Measure Success for Facebook Fundraisers?
 
@@ -2230,7 +2230,7 @@ I would measure Facebook Fundraisers' success by tracking total funds raised, do
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/evaluate-success-facebook-fundraisers/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### How Would You Measure Success for Facebook Groups?
 
@@ -2238,7 +2238,7 @@ To evaluate the success of Facebook Groups, I would track metrics like active me
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/evaluate-success-facebook-groups/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### How Would You Measure Success for Facebook Portal?
 
@@ -2246,7 +2246,7 @@ I would assess Facebook Portal's success using metrics like sales growth, active
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-portal-success-criteria/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### How Would You Measure Success for Facebook Reels?
 
@@ -2254,7 +2254,7 @@ I would measure the success of Facebook Reels using user engagement metrics like
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-reels-success-criteria/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### How Would You Measure Success for Facebook Rooms?
 
@@ -2262,7 +2262,7 @@ I would evaluate Facebook Rooms' success by tracking engagement metrics such as 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/evaluate-success-facebook-rooms/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### How Would You Measure Success for Facebook Videos?
 
@@ -2270,7 +2270,7 @@ I would assess Facebook Videos' success using metrics like total views, watch ti
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/assessing-success-facebook-videos/)
 
-<sub>Asked at: Meta (Facebook) · Topic: analytical</sub>
+<sub>Company: Meta (Facebook) · Topic: analytical</sub>
 
 ### How Would You Measure Success for Medium?
 
@@ -2278,7 +2278,7 @@ To evaluate success for Medium, I would focus on metrics such as user engagement
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/evaluating-success-medium-criteria/)
 
-<sub>Asked at: Meta (Facebook) · Topic: analytical</sub>
+<sub>Company: Meta (Facebook) · Topic: analytical</sub>
 
 ### How Would You Measure Success of a National Park System?
 
@@ -2286,7 +2286,7 @@ I would measure the success of a national park system by its effectiveness in co
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/national-park-success-criteria/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### How Would You Measure the Success of Facebook Live?
 
@@ -2294,7 +2294,7 @@ To assess Facebook Live's effectiveness, I would track user engagement metrics l
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/assessing-facebook-live-effectiveness/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### How Would You Monetize Facebook Dating?
 
@@ -2302,7 +2302,7 @@ I would monetize Facebook Dating by introducing premium features such as enhance
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-dating-revenue-strategies/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product strategy</sub>
+<sub>Company: Meta (Facebook) · Topic: product strategy</sub>
 
 ### How Would You Monetize Messenger?
 
@@ -2310,7 +2310,7 @@ I would monetize Messenger by introducing targeted, non-intrusive ads and offeri
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/revenue-strategies-messenger-meta/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### How Would You Set a Goal for Facebook Marketplace?
 
@@ -2318,7 +2318,7 @@ I would start by defining the primary business objectives for Facebook Marketpla
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/goal-setting-facebook-marketplace/)
 
-<sub>Asked at: Meta (Facebook), Age of Learning · Topic: execution</sub>
+<sub>Company: Meta (Facebook), Age of Learning · Topic: execution</sub>
 
 ### How Would You Set Goals for Instagram Shop?
 
@@ -2326,7 +2326,7 @@ To set goals for an Instagram shop, I would establish specific, measurable targe
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/instagram-shop-goal-setting/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### How Would You Verify Reviews for Facebook Local?
 
@@ -2334,7 +2334,7 @@ To verify reviews for Facebook Locals, I would combine automated fraud detection
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/verify-reviews-facebook-locals/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Identify the language of a given text input
 
@@ -2342,7 +2342,7 @@ To build a language detection system, preprocess the text by normalizing and tok
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/language-identification-text-input/)
 
-<sub>Asked at: Meta (Facebook) · Topic: system design</sub>
+<sub>Company: Meta (Facebook) · Topic: system design</sub>
 
 ### Identify the shared ancestors within a tree
 
@@ -2350,7 +2350,7 @@ To find shared ancestors in a tree, use a recursive approach to locate the lowes
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/shared-ancestors-tree-algorithms/)
 
-<sub>Asked at: Meta (Facebook) · Topic: algorithms</sub>
+<sub>Company: Meta (Facebook) · Topic: algorithms</sub>
 
 ### If Facebook Built a Home Robot, How Would It Decide?
 
@@ -2358,7 +2358,7 @@ Facebook would likely focus on metrics such as user engagement, task completion 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-robot-creation-criteria/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### Improve Facebook Groups to Build a Sense of Community
 
@@ -2366,7 +2366,7 @@ To enhance Facebook Groups and foster a stronger sense of community, I would int
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-groups-community-strategies/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Improve Travel for Facebook Employees
 
@@ -2374,7 +2374,7 @@ I would create a dedicated travel management app for Facebook employees that str
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-travel-experience-facebook-employees/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### In what ways would you shake up the travel industry?
 
@@ -2382,7 +2382,7 @@ I would shake up the travel industry by building a highly personalized AI-driven
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/shake-up-travel-industry-product-design/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Increase Commented Posts in Facebook Groups: Metrics
 
@@ -2390,7 +2390,7 @@ Key metrics include comments per post, unique commenters, and engagement rate. T
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/boosting-comments-group-posts-strategies/)
 
-<sub>Asked at: Meta (Facebook) · Topic: analytical</sub>
+<sub>Company: Meta (Facebook) · Topic: analytical</sub>
 
 ### Inquiries from Exponent Bank
 
@@ -2398,7 +2398,7 @@ Designing a banking system for Exponent Bank involves modeling users, accounts, 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/inquiries-exponent-bank-system-design/)
 
-<sub>Asked at: Meta (Facebook) · Topic: system design</sub>
+<sub>Company: Meta (Facebook) · Topic: system design</sub>
 
 ### Instagram Reels PM: Metrics for New Ad Formats
 
@@ -2406,7 +2406,7 @@ To evaluate new ad formats on Instagram Reels, I would monitor metrics like reac
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/instagram-reels-advertising-metrics/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### Instagram Reels: Set Goals for Monetization
 
@@ -2414,7 +2414,7 @@ To set goals for Instagram Reels monetization, I would first identify potential 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/instagram-reels-monetization-goals/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Instagram Reels: Why Does Meta Invest, and Should It More?
 
@@ -2422,7 +2422,7 @@ Meta invests in Instagram Reels to capture the fast-growing short-form video mar
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-instagram-reels-strategy/)
 
-<sub>Asked at: Meta (Facebook) · Topic: analytical</sub>
+<sub>Company: Meta (Facebook) · Topic: analytical</sub>
 
 ### Instagram Store: Purchases Up, Engagement Down
 
@@ -2430,7 +2430,7 @@ Objectives for the Instagram Store should include sales growth, conversion rate,
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/instagram-store-objectives-metrics/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### Instagram Stories Creation Dropped 5%: Find the Cause
 
@@ -2438,7 +2438,7 @@ I would first clarify what the 5% decline represents and segment the data by use
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-instagram-stories-decline/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### Instagram Stories PM: What Goals Would You Set?
 
@@ -2446,7 +2446,7 @@ I would set goals focused on increasing daily active users of Stories, boosting 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-instagram-stories-goals/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### Instagram Stories PM: What Is Your Primary Success Metric?
 
@@ -2454,7 +2454,7 @@ The primary success metric for Instagram Stories should be Daily Active Users vi
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/instagram-stories-success-metrics/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### It is the year 2050. Create a teleportation device
 
@@ -2462,7 +2462,7 @@ I would design a teleportation device as a secure booth network, using biometric
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/teleportation-device-product-design/)
 
-<sub>Asked at: Meta (Facebook), Google · Topic: product design</sub>
+<sub>Company: Meta (Facebook), Google · Topic: product design</sub>
 
 ### Key Metrics for Photo Sharing on Facebook
 
@@ -2470,7 +2470,7 @@ Key metrics for Facebook photo sharing include number of photos uploaded, shares
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/key-metrics-photo-sharing-facebook/)
 
-<sub>Asked at: Meta (Facebook) · Topic: analytical</sub>
+<sub>Company: Meta (Facebook) · Topic: analytical</sub>
 
 ### Let Advertisers Measure a Social Video Ad's Performance
 
@@ -2478,15 +2478,15 @@ I would use social media platform APIs to collect key video ad metrics like view
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/video-performance-assessment-methods/)
 
-<sub>Asked at: Meta (Facebook) · Topic: system design</sub>
+<sub>Company: Meta (Facebook) · Topic: system design</sub>
 
 ### Live Streaming Falls in the US but Grows in Spain
 
-I would conduct detailed market research in both regions to understand the causes behind the trends. In the US, I'd identify and address reasons for declining engagement, such as content fatigue or competition. In Spain, I'd scale successful strategies and invest in local partnerships to fuel further growth. Continuous monitoring and adaptation are key.
+First make sure the drop is real: check what counts as participation, the tracking and the calendar. Then split participation into steps, from opening a stream to commenting, and compare the two countries step by step. Repair the step that fell in the US with small tests, and find out why Spain grows before copying it.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/live-streaming-participation-strategies/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### Longest Path in a Directed Acyclic Graph
 
@@ -2494,7 +2494,7 @@ To find the longest path in a DAG, use depth-first search with memoization or dy
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/longest-path-directed-acyclic-graph/)
 
-<sub>Asked at: Meta (Facebook) · Topic: algorithms</sub>
+<sub>Company: Meta (Facebook) · Topic: algorithms</sub>
 
 ### Make Facebook More Secure, Private and Personal
 
@@ -2502,7 +2502,7 @@ To make Facebook more secure, private, and personal, I would implement end-to-en
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-security-privacy-design/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Maps PM: Design a Feature for Farmers
 
@@ -2510,7 +2510,7 @@ I would design a Smart Field Insights feature that overlays real-time weather, s
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/maps-feature-tool-for-farmers/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### Maximum Island Perimeter in a 2D Grid
 
@@ -2518,7 +2518,7 @@ Use depth-first or breadth-first search to traverse each island in the grid, cal
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/maximum-perimeter-island-array/)
 
-<sub>Asked at: Meta (Facebook) · Topic: algorithms</sub>
+<sub>Company: Meta (Facebook) · Topic: algorithms</sub>
 
 ### Measure Facebook's Efforts Against Misinformation
 
@@ -2526,7 +2526,7 @@ To assess Facebook's efforts against misinformation, I would track metrics like 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/assessing-misinformation-effectiveness-facebook/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### Measure Instagram Shops Success Beyond Ad Revenue
 
@@ -2534,7 +2534,7 @@ I would measure Instagram Shops success by tracking the number of completed purc
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/evaluate-instagram-shops-success/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### Measure Success of Instagram Discovery Features
 
@@ -2542,7 +2542,7 @@ I would assess Instagram discovery features by tracking engagement metrics such 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/assessing-instagram-discovery-features/)
 
-<sub>Asked at: Meta (Facebook), Instagram · Topic: execution</sub>
+<sub>Company: Meta (Facebook), Instagram · Topic: execution</sub>
 
 ### Measure Success of Instagram Verified Badges
 
@@ -2550,7 +2550,7 @@ I would define success as increased user trust and reduced impersonation. Key me
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/assessing-instagram-verified-users/)
 
-<sub>Asked at: Meta (Facebook), Instagram · Topic: analytical</sub>
+<sub>Company: Meta (Facebook), Instagram · Topic: analytical</sub>
 
 ### Messenger DAU Dropped Sharply: Find the Root Cause
 
@@ -2558,7 +2558,7 @@ I would analyze usage metrics to identify which user segments or features are mo
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/pm-messenger-user-decline-strategies/)
 
-<sub>Asked at: Meta (Facebook), TikTok · Topic: execution</sub>
+<sub>Company: Meta (Facebook), TikTok · Topic: execution</sub>
 
 ### Meta Campus: Cut the Bus Route or the Rideshare?
 
@@ -2566,7 +2566,7 @@ I would evaluate cost per user, usage frequency, employee satisfaction, and envi
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/meta-transportation-options-analysis/)
 
-<sub>Asked at: Meta (Facebook) · Topic: analytical</sub>
+<sub>Company: Meta (Facebook) · Topic: analytical</sub>
 
 ### Meta Health PM: Design a Product for Tissue Donation
 
@@ -2574,7 +2574,7 @@ I would design a secure, user-friendly platform that connects tissue donors and 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/tissue-donation-product-design-meta/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Meta Pay: Strategic Rationale, Goals and Metrics
 
@@ -2582,7 +2582,7 @@ Meta developed Meta Pay to diversify revenue and deepen user engagement by offer
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/meta-pay-strategic-motivations-goals/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### Meta PM: Build a Feature for Small and Local Businesses
 
@@ -2590,7 +2590,7 @@ I would develop a Local Spotlight feature on Facebook that highlights small and 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-local-business-support/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### Meta PM: Design a Hyperlocal Product
 
@@ -2598,7 +2598,7 @@ I would start by deeply understanding the unique needs of a specific local commu
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/hyperlocal-product-design-meta/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Meta PM: Design a Product for Group Travel
 
@@ -2606,7 +2606,7 @@ I would design a collaborative group travel platform integrated with Meta's ecos
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/group-travel-product-design-meta/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Meta PM: Design a Product for Musicians
 
@@ -2614,7 +2614,7 @@ I would design Meta Jam, a platform for musicians to host interactive live-strea
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-musician-tool/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Meta PM: Design a Product for Volunteers
 
@@ -2622,7 +2622,7 @@ I would design MetaVolunteer, a centralized platform for volunteers to discover 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-volunteer-product-design/)
 
-<sub>Asked at: Atlassian, Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Atlassian, Meta (Facebook) · Topic: product design</sub>
 
 ### Meta PM: Design a Product to Address Climate Change
 
@@ -2630,7 +2630,7 @@ I would develop a social platform feature that empowers users to track, reduce, 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-climate-change-innovation/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Meta PM: Design a Product to Find a Handyman
 
@@ -2638,7 +2638,7 @@ I would design a Facebook-integrated Handyman Finder that connects users with lo
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-handyman-locator/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Meta PM: Design a Restaurant Reservation Product
 
@@ -2646,7 +2646,7 @@ I would design a social-integrated restaurant reservation feature within Meta, a
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/restaurant-reservation-product-meta/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Meta PM: Evaluate the "Report Ad" Feature
 
@@ -2654,7 +2654,7 @@ I would evaluate the 'Report Ad' feature by tracking metrics like report rate, a
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/evaluate-report-ad-effectiveness/)
 
-<sub>Asked at: Meta (Facebook) · Topic: analytical</sub>
+<sub>Company: Meta (Facebook) · Topic: analytical</sub>
 
 ### Meta PM: Goals and KPIs for Horizon Worlds
 
@@ -2662,7 +2662,7 @@ I would set objectives to increase user engagement and drive product growth for 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-horizon-worlds-metrics/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### Meta PM: Goals for Blocking Inappropriate Ads
 
@@ -2670,7 +2670,7 @@ I would set objectives to reduce the number of inappropriate ads shown by improv
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-advertisement-objectives/)
 
-<sub>Asked at: Meta (Facebook) · Topic: analytical</sub>
+<sub>Company: Meta (Facebook) · Topic: analytical</sub>
 
 ### Meta PM: How Would You Measure Instagram Live?
 
@@ -2678,7 +2678,7 @@ I would evaluate Instagram Live by tracking key metrics like daily active broadc
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/evaluate-instagram-live-effectiveness/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### Meta PM: Key Metrics for Workplace Chat
 
@@ -2686,7 +2686,7 @@ I would monitor metrics such as Daily and Monthly Active Users, retention rate, 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-meta-workplace-chat-metrics/)
 
-<sub>Asked at: Meta (Facebook) · Topic: analytical</sub>
+<sub>Company: Meta (Facebook) · Topic: analytical</sub>
 
 ### Meta PM: Measure Success of a New Jobs Feature
 
@@ -2694,7 +2694,7 @@ For short-term success, I would monitor metrics like user adoption, number of jo
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-jobs-feature-evaluation/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### Meta PM: Set Goals for Facebook Pay for the Next Year
 
@@ -2702,7 +2702,7 @@ I would set goals to increase Facebook Pay's user base by 25% and expand merchan
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-pay-objectives-execution/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### Meta PM: Success Metrics for a New Video Conferencing Tool
 
@@ -2710,7 +2710,7 @@ Success for a new Meta video conferencing tool should be measured by user acquis
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-video-conferencing-success/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### Meta PM: What Volunteering Product Would You Build?
 
@@ -2718,7 +2718,7 @@ I would build a volunteering platform integrated with Facebook that matches user
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/volunteering-product-design-meta/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Meta PM: Why Tackle Ads That Violate Policy? Which Metrics?
 
@@ -2726,7 +2726,7 @@ Addressing ads that violate community guidelines at Meta is crucial to protect u
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-advertisement-guidelines/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### Meta Social Good: Design a Product to Boost Volunteering
 
@@ -2734,7 +2734,7 @@ I would design a Volunteering Marketplace within Meta's platform that matches us
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-design-volunteer-participation/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Meta Verified Badge: Why Build It and How to Measure It
 
@@ -2742,7 +2742,7 @@ Meta would build the Verified Badge to increase user trust, reduce impersonation
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/meta-verified-badge-objectives-success/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### Meta Workplace Chat: Goals and Success Metrics
 
@@ -2750,7 +2750,7 @@ Meta invested in Workplace Chat to expand into enterprise collaboration and leve
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/meta-workplace-chat-investment-analysis/)
 
-<sub>Asked at: Meta (Facebook) · Topic: analytical</sub>
+<sub>Company: Meta (Facebook) · Topic: analytical</sub>
 
 ### Meta: Design a Product for Tradespeople
 
@@ -2758,7 +2758,7 @@ I would begin by researching tradespeople's workflow to identify pain points, th
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-development-tradespeople-meta/)
 
-<sub>Asked at: Meta (Facebook) · Topic: program sense</sub>
+<sub>Company: Meta (Facebook) · Topic: program sense</sub>
 
 ### Metrics for contextual searches on Instagram
 
@@ -2766,7 +2766,7 @@ Key metrics for contextual searches on Instagram include click-through rate, whi
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/metrics-contextual-searches-instagram/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### Minimum Parentheses to Add to Balance a String
 
@@ -2774,7 +2774,7 @@ To find the minimum parentheses to add to balance a string, scan left to right, 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/least-parentheses-balance-string/)
 
-<sub>Asked at: Meta (Facebook) · Topic: algorithms</sub>
+<sub>Company: Meta (Facebook) · Topic: algorithms</sub>
 
 ### Move the Photo Like Button Into a Menu: How to Roll Out
 
@@ -2782,7 +2782,7 @@ I would start by understanding the user and business goals behind moving the lik
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/relocate-like-button-implementation/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### Netflix Home Page PM: How Would You Measure Success?
 
@@ -2790,7 +2790,7 @@ To evaluate the success of the Netflix home page, I would track key metrics such
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-home-page-success/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### Netflix PM: Design the Experience for Kids
 
@@ -2798,7 +2798,7 @@ I would design a dedicated Netflix Kids mode featuring a colorful, intuitive int
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-design-for-children/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### Netflix Podcasts Launched Six Months Ago: Measure Success
 
@@ -2806,7 +2806,7 @@ I would measure the success of Netflix Podcasts by tracking user engagement metr
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/evaluating-netflix-podcasts-success/)
 
-<sub>Asked at: Meta (Facebook) · Topic: analytical</sub>
+<sub>Company: Meta (Facebook) · Topic: analytical</sub>
 
 ### News Feed PM: Show More Videos or More Events?
 
@@ -2814,7 +2814,7 @@ I would analyze user engagement data for videos and events, align with business 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-newsfeed-prioritization/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### Please share some information about yourself
 
@@ -2822,7 +2822,7 @@ I am a software engineer with five years of experience building scalable web app
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-interview-self-introduction/)
 
-<sub>Asked at: Apple, Capital One, DoorDash, Meta (Facebook), Google, LinkedIn, Microsoft, Salesforce, Service Now, Uber, Visa · Topic: behavioral</sub>
+<sub>Company: Apple, Capital One, DoorDash, Meta (Facebook), Google, LinkedIn, Microsoft, Salesforce, Service Now, Uber, Visa · Topic: behavioral</sub>
 
 ### Print All Subarrays With Sum 0
 
@@ -2830,7 +2830,7 @@ Use prefix sums and a hashmap to track sums and their indices. If a prefix sum r
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/subarrays-with-sum-zero/)
 
-<sub>Asked at: Meta (Facebook) · Topic: algorithms</sub>
+<sub>Company: Meta (Facebook) · Topic: algorithms</sub>
 
 ### Product Insight - Create a product for Sports
 
@@ -2838,7 +2838,7 @@ I would design a connected smart basketball that tracks shot accuracy, dribbling
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-design-sports-product/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Propose a strategy for Spotify
 
@@ -2846,7 +2846,7 @@ I would propose a dual strategy for Spotify: first, deepen user engagement throu
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/spotify-product-strategy-proposal/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product strategy</sub>
+<sub>Company: Meta (Facebook) · Topic: product strategy</sub>
 
 ### Quickly identify the next largest element in an array
 
@@ -2854,7 +2854,7 @@ Use a stack to efficiently find the next greater element for each item in the ar
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/next-largest-element-array/)
 
-<sub>Asked at: Meta (Facebook) · Topic: algorithms</sub>
+<sub>Company: Meta (Facebook) · Topic: algorithms</sub>
 
 ### Reels Watch Time Up 20%, Instagram Posts Down 20%
 
@@ -2862,7 +2862,7 @@ I would analyze user data to determine if Reels' growth is cannibalizing Instagr
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-reels-strategy/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### Reinvent a television remote control
 
@@ -2870,7 +2870,7 @@ I would redesign the TV remote by simplifying the button layout to only essentia
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/reinvent-television-remote-control/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Revamp the birthday experience on Facebook
 
@@ -2878,15 +2878,15 @@ I would revamp Facebook's birthday experience by introducing personalized birthd
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/revamp-birthday-experience-facebook/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Reverse a linked list
 
-Reverse a singly linked list by iteratively updating each node's next pointer to point to its previous node. Use three pointers: previous, current, and next, and traverse the list in O(n) time and O(1) space. Alternatively, use recursion to reverse the pointers as you unwind the call stack.
+Walk through the list once with two pointers. For every node, remember its next node, point the node back to the previous one, and move both pointers forward. When the current pointer reaches the end, the previous pointer is the new head. This takes O(n) time and O(1) extra memory.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/reverse-linked-list-algorithm/)
 
-<sub>Asked at: Meta (Facebook), Google · Topic: algorithms</sub>
+<sub>Company: Meta (Facebook), Google · Topic: algorithms</sub>
 
 ### Safeway PM: What Product Would You Build for Customers?
 
@@ -2894,7 +2894,7 @@ I would develop a personalized meal kit and delivery service that leverages Safe
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-customer-needs-safeway/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### Set a Goal for Facebook Reactions and Measure It
 
@@ -2902,7 +2902,7 @@ To set a goal for Facebook reactions, I’d analyze historical data to establish
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/goal-setting-fb-reactions-assessment/)
 
-<sub>Asked at: Coinbase, Meta (Facebook) · Topic: analytical</sub>
+<sub>Company: Coinbase, Meta (Facebook) · Topic: analytical</sub>
 
 ### Set Goals and a North Star Metric for DoorDash
 
@@ -2910,7 +2910,7 @@ I would set a North Star metric around increasing completed orders per active us
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/door-dash-objectives-prioritization/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### Set Goals and Metrics for Facebook Work Chat
 
@@ -2918,7 +2918,7 @@ I would start by defining clear, business-aligned goals for Facebook Work Chat, 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/establish-goals-metrics-facebook-work-chat/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### Share an experience when you made a strategic gamble
 
@@ -2926,7 +2926,7 @@ At my previous job, I advocated for reallocating 30% of our engineering resource
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/strategic-gamble-experience-interview/)
 
-<sub>Asked at: Meta (Facebook) · Topic: program sense</sub>
+<sub>Company: Meta (Facebook) · Topic: program sense</sub>
 
 ### Share an experience when you made an error
 
@@ -2934,7 +2934,7 @@ I once made an error in a client report by overlooking a key data point, which i
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/error-handling-experience-interview/)
 
-<sub>Asked at: Amazon, Asana, Capital One, Meta (Facebook), Robinhood, Walmart Labs · Topic: behavioral</sub>
+<sub>Company: Amazon, Asana, Capital One, Meta (Facebook), Robinhood, Walmart Labs · Topic: behavioral</sub>
 
 ### Share an experience when your project did not succeed
 
@@ -2942,7 +2942,7 @@ I once led a project that missed its deadline due to underestimated complexity a
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-project-failure-experience/)
 
-<sub>Asked at: Meta (Facebook), Microsoft · Topic: behavioral</sub>
+<sub>Company: Meta (Facebook), Microsoft · Topic: behavioral</sub>
 
 ### Share with us what your favorite product is
 
@@ -2950,7 +2950,7 @@ My favorite product is Spotify because it seamlessly integrates music discovery 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/favorite-product-interview-question/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### Share your experience with machine learning
 
@@ -2958,7 +2958,7 @@ I developed a recommendation system using collaborative filtering and neural net
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/machine-learning-experience-interview/)
 
-<sub>Asked at: Amazon, Meta (Facebook), LinkedIn, Uber · Topic: behavioral</sub>
+<sub>Company: Amazon, Meta (Facebook), LinkedIn, Uber · Topic: behavioral</sub>
 
 ### Share your experience with TypeScript
 
@@ -2966,7 +2966,7 @@ I used TypeScript extensively to develop and maintain a large-scale web app, lev
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/typescript-experience-interview-question/)
 
-<sub>Asked at: Meta (Facebook) · Topic: behavioral</sub>
+<sub>Company: Meta (Facebook) · Topic: behavioral</sub>
 
 ### Shift all zeros in an array to the end
 
@@ -2974,7 +2974,7 @@ Use a two-pointer approach to move all non-zero elements to the front of the arr
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/shift-zeros-to-end-array/)
 
-<sub>Asked at: Meta (Facebook) · Topic: algorithms</sub>
+<sub>Company: Meta (Facebook) · Topic: algorithms</sub>
 
 ### Should Facebook Build Money Borrowing and Lending?
 
@@ -2982,7 +2982,7 @@ Adding a borrowing and lending money feature to Facebook could unlock new value 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/borrowing-lending-feature-facebook/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Should Facebook create a tablet?
 
@@ -2990,15 +2990,15 @@ Facebook should only create a tablet if it can offer unique social features and 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-tablet-product-design/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Should Facebook Drop the Profile Photo Requirement?
 
-Making the profile photo optional during Facebook sign-up improves user experience and respects privacy, while encouraging uploads later. This balances user comfort with the platform’s goals of community, authenticity, and engagement, but requires additional measures to prevent fake or spam accounts.
+Facebook does not require a photo at sign-up today: it asks for a name, contact, password, birthday and gender. If the requirement existed, I would remove it from sign-up and ask for the photo later, when it helps the user, for example before the first friend request. Then I would test the effect on activation and fake accounts.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-profile-picture-requirement/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### Should Facebook introduce a 2D gaming product?
 
@@ -3006,7 +3006,7 @@ Facebook should introduce a 2D gaming product if it can leverage its large user 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-2d-gaming-product-introduction/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### Should Facebook Launch Group Video Calling?
 
@@ -3014,7 +3014,7 @@ Yes, Facebook should consider launching group video calling. I would analyze cal
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-group-video-calling-analysis/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### Should Facebook merge its messaging applications?
 
@@ -3022,7 +3022,7 @@ Merging Facebook's messaging applications could streamline user experience and r
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-messaging-apps-merge/)
 
-<sub>Asked at: Meta (Facebook), Google · Topic: product strategy</sub>
+<sub>Company: Meta (Facebook), Google · Topic: product strategy</sub>
 
 ### Should Facebook Messenger Add Group Calling?
 
@@ -3030,7 +3030,7 @@ I would assess user demand through surveys, analyze engagement data in group cha
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-messenger-group-calling-criteria/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### Should Facebook News Feed Videos Auto-Play?
 
@@ -3038,7 +3038,7 @@ I would use criteria such as user experience impact, data consumption, privacy c
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-video-autoplay-criteria/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### Should Instagram Add More Reactions?
 
@@ -3046,7 +3046,7 @@ I would analyze current reaction usage data, conduct user research to identify g
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/instagram-reaction-options-strategy/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product strategy</sub>
+<sub>Company: Meta (Facebook) · Topic: product strategy</sub>
 
 ### Should Instagram Invest in a Verification Badge?
 
@@ -3054,7 +3054,7 @@ I would analyze the core purpose of verification badges, assess their value for 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-strategy-instagram-verification-badge/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product strategy</sub>
+<sub>Company: Meta (Facebook) · Topic: product strategy</sub>
 
 ### Should Instagram Store Allow Purchases Without Login?
 
@@ -3062,7 +3062,7 @@ Allowing purchases without login could improve conversion rates by reducing fric
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/instagram-store-purchase-without-login/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### Should Instagram Stories Last Longer? Which Metrics?
 
@@ -3070,7 +3070,7 @@ I would analyze metrics like average Story views, completion rates, and user eng
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/instagram-stories-duration-metrics/)
 
-<sub>Asked at: Meta (Facebook), Instagram · Topic: execution</sub>
+<sub>Company: Meta (Facebook), Instagram · Topic: execution</sub>
 
 ### Should Meta Build Payments In-House or Partner?
 
@@ -3078,7 +3078,7 @@ I recommend Meta build its own payment system in-house to maintain control over 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/meta-payment-system-collaboration-suggestion/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### Should Netflix Launch a Podcast App?
 
@@ -3086,7 +3086,7 @@ Netflix should only consider launching a podcast app if there is clear user dema
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/netflix-podcasting-application-strategy/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product strategy</sub>
+<sub>Company: Meta (Facebook) · Topic: product strategy</sub>
 
 ### Should Ride-Hailing Uber Have Expanded Into Uber Eats?
 
@@ -3094,31 +3094,31 @@ Yes, I would consider expanding into Uber Eats, leveraging Uber's existing logis
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-uber-eats-trade-offs/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### Should Uber Eats Be a Separate App From Uber Rides?
 
-Uber Eats should remain integrated with Uber Rides to maximize cross-selling opportunities and simplify the user experience. However, if user feedback or operational data shows that app complexity is hurting engagement, a separate app could allow for more focused features and branding. The decision should be data-driven and aligned with business goals.
+Do both, as Uber does: keep a separate Uber Eats app for people who order food often, and offer Eats inside the main Uber app for riders who have not tried it. Uber began embedding Eats in its main app in 2019. The choice depends on how often people order and how much the two audiences overlap.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/uber-eats-separate-app-debate/)
 
-<sub>Asked at: Meta (Facebook), Uber · Topic: execution</sub>
+<sub>Company: Meta (Facebook), Uber · Topic: execution</sub>
 
 ### Sort a Doubly Linked List with Merge Sort
 
-To sort a doubly linked list, use merge sort by recursively splitting the list into halves, sorting each half, and merging them. Merge sort is efficient for linked lists with O(n log n) time complexity and does not require extra space for array copying. Carefully update both next and prev pointers during merging.
+Split the list in the middle with a slow and a fast pointer, sort both halves the same way, and merge them by relinking nodes. Set the previous pointers during the merge. Merge sort suits linked lists: it needs no random access, runs in O(n log n) in every case, and keeps equal elements in order.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/sort-doubly-linked-list-merge-sort/)
 
-<sub>Asked at: Meta (Facebook) · Topic: data structures</sub>
+<sub>Company: Meta (Facebook) · Topic: data structures</sub>
 
 ### Split an Array Into Two Equal-Sum Subarrays (Apple)
 
-Use a linear scan to maintain a running sum while iterating through the array. If the total sum is even, split at the point where the running sum equals half the total. This approach is O(n) time and O(1) space, making it efficient for large arrays.
+Calculate the total, then go through the array with a running sum. Split at the first position where the running sum is half of the total. If there is no such position, the array cannot be split. This takes O(n) time and O(1) space. If the total of an integer array is odd, stop at once.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/divide-array-equal-sums-1/)
 
-<sub>Asked at: Apple, Meta (Facebook) · Topic: algorithms</sub>
+<sub>Company: Apple, Meta (Facebook) · Topic: algorithms</sub>
 
 ### Spotify Podcasts: Success Metrics When Music Declines
 
@@ -3126,7 +3126,7 @@ For Spotify Podcasts, I would track metrics like total listening hours, retentio
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/spotify-podcasts-success-metrics/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### Spotify Podcasts: Why Podcasts Before Audiobooks?
 
@@ -3134,7 +3134,7 @@ We introduced podcasts on Spotify to tap into the fast-growing spoken audio mark
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-spotify-podcasts-strategy/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### Square of an arranged array
 
@@ -3142,7 +3142,7 @@ To return a sorted array of squares from a sorted input array, use the two-point
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/square-of-arranged-array/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### Success Metrics for Ads in Facebook Reels
 
@@ -3150,7 +3150,7 @@ I would track key metrics such as impressions, click-through rate, conversion ra
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-reels-ads-success-metrics/)
 
-<sub>Asked at: Meta (Facebook) · Topic: analytical</sub>
+<sub>Company: Meta (Facebook) · Topic: analytical</sub>
 
 ### System Design: Electoral System
 
@@ -3158,7 +3158,7 @@ Design a scalable, fault-tolerant voting system using a distributed database lik
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/electoral-system-design-interview/)
 
-<sub>Asked at: Meta (Facebook) · Topic: technical</sub>
+<sub>Company: Meta (Facebook) · Topic: technical</sub>
 
 ### Teleconferencing PM: Design a Product for Remote Work
 
@@ -3166,7 +3166,7 @@ I would design an all-in-one teleconferencing platform for remote work that inte
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/remote-work-product-design-meta/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Tell Me About a Difficult Problem You Solved (Amazon)
 
@@ -3174,7 +3174,7 @@ When a key team member unexpectedly left during a critical project, I quickly re
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-challenging-issue-resolution/)
 
-<sub>Asked at: Amazon, Apple, Meta (Facebook), Rakuten, Snap · Topic: behavioral</sub>
+<sub>Company: Amazon, Apple, Meta (Facebook), Rakuten, Snap · Topic: behavioral</sub>
 
 ### Tell Me About a Disagreement With Engineers (Meta)
 
@@ -3182,7 +3182,7 @@ I once disagreed with engineers on whether to build a feature from scratch or us
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-engineer-disagreement-resolution/)
 
-<sub>Asked at: Meta (Facebook) · Topic: behavioral</sub>
+<sub>Company: Meta (Facebook) · Topic: behavioral</sub>
 
 ### Tell Me About a Mistake You Made and What You Learned
 
@@ -3190,7 +3190,7 @@ I once underestimated the time needed for a project task, which caused a deliver
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/mistake-lessons-learned-interview/)
 
-<sub>Asked at: Meta (Facebook) · Topic: behavioral</sub>
+<sub>Company: Meta (Facebook) · Topic: behavioral</sub>
 
 ### Tell Me About a Product You Launched Successfully
 
@@ -3198,7 +3198,7 @@ At my previous company, I led the launch of a mobile budgeting app tailored for 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/successful-product-launch-strategy/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product strategy</sub>
+<sub>Company: Meta (Facebook) · Topic: product strategy</sub>
 
 ### Tell Me About a Project That Failed
 
@@ -3206,7 +3206,7 @@ I led a cross-team project to automate reporting, but we underestimated integrat
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-project-failure-experience-1/)
 
-<sub>Asked at: Expedia, Meta (Facebook) · Topic: behavioral</sub>
+<sub>Company: Expedia, Meta (Facebook) · Topic: behavioral</sub>
 
 ### Tell Me About a Recent Project You Worked On
 
@@ -3214,7 +3214,7 @@ I recently led a team to build an automated reporting tool using Python and SQL,
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-recent-project-experience/)
 
-<sub>Asked at: DoorDash, Meta (Facebook), Snowflake · Topic: behavioral</sub>
+<sub>Company: DoorDash, Meta (Facebook), Snowflake · Topic: behavioral</sub>
 
 ### Tell Me About a Successful Marketing Campaign You Built
 
@@ -3222,7 +3222,7 @@ I led a multi-channel campaign for a new product launch, focusing on social medi
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/successful-marketing-campaign-example/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### Tell Me About a Time You Changed Someone's Mind
 
@@ -3230,7 +3230,7 @@ During a team project, a colleague preferred a complex solution that risked dela
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-persuasion-experience/)
 
-<sub>Asked at: Asana, Meta (Facebook), Microsoft, Rakuten, Gladly · Topic: behavioral</sub>
+<sub>Company: Asana, Meta (Facebook), Microsoft, Rakuten, Gladly · Topic: behavioral</sub>
 
 ### Tell Me About a Time You Failed as a People Manager
 
@@ -3238,7 +3238,7 @@ I once failed to address a growing conflict between two team members, hoping it 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-failure-people-manager/)
 
-<sub>Asked at: Coinbase, Meta (Facebook) · Topic: behavioral</sub>
+<sub>Company: Coinbase, Meta (Facebook) · Topic: behavioral</sub>
 
 ### Tell Me About a Time You Failed at Work (Meta)
 
@@ -3246,7 +3246,7 @@ I once led a project that missed a key deadline due to my underestimating the co
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/failure-at-work-experience/)
 
-<sub>Asked at: Meta (Facebook) · Topic: behavioral</sub>
+<sub>Company: Meta (Facebook) · Topic: behavioral</sub>
 
 ### Tell Me About a Time You Gave Negative Feedback
 
@@ -3254,7 +3254,7 @@ I once had to give negative feedback to a teammate whose code quality was causin
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-negative-feedback-experience/)
 
-<sub>Asked at: Meta (Facebook), GitHub · Topic: behavioral</sub>
+<sub>Company: Meta (Facebook), GitHub · Topic: behavioral</sub>
 
 ### Tell Me About a Time You Mediated Between Two Teams
 
@@ -3262,7 +3262,7 @@ I once mediated between our marketing and engineering teams when they disagreed 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-team-mediation-example/)
 
-<sub>Asked at: Meta (Facebook) · Topic: behavioral</sub>
+<sub>Company: Meta (Facebook) · Topic: behavioral</sub>
 
 ### Tell Me About a Time You Resolved a Disagreement
 
@@ -3270,7 +3270,7 @@ I once mediated a conflict between two teammates over task ownership by meeting 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-disagreement-resolution-experience/)
 
-<sub>Asked at: Amazon, Meta (Facebook) · Topic: behavioral</sub>
+<sub>Company: Amazon, Meta (Facebook) · Topic: behavioral</sub>
 
 ### Tell Me About a Time Your Idea Was Rejected (Amazon)
 
@@ -3278,7 +3278,7 @@ I once suggested automating a manual reporting process to save time, but my team
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-idea-suggestion-rejection/)
 
-<sub>Asked at: Amazon, Meta (Facebook) · Topic: behavioral</sub>
+<sub>Company: Amazon, Meta (Facebook) · Topic: behavioral</sub>
 
 ### The Hardest Employee Situation You've Managed
 
@@ -3286,7 +3286,7 @@ I managed a conflict between two key team members by mediating a discussion and 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-challenging-employee-situations/)
 
-<sub>Asked at: Meta (Facebook) · Topic: behavioral</sub>
+<sub>Company: Meta (Facebook) · Topic: behavioral</sub>
 
 ### The Hardest Technical Bug You've Ever Debugged
 
@@ -3294,7 +3294,7 @@ While debugging a production outage, I traced a cascading failure to a subtle ra
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/analytical-technical-issue-troubleshooting/)
 
-<sub>Asked at: Meta (Facebook) · Topic: analytical</sub>
+<sub>Company: Meta (Facebook) · Topic: analytical</sub>
 
 ### The Most Complex Product You've Built
 
@@ -3302,7 +3302,7 @@ I developed a scalable recommendation engine for an e-commerce platform, leading
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/intricate-product-creation-experience/)
 
-<sub>Asked at: Meta (Facebook), Google · Topic: behavioral</sub>
+<sub>Company: Meta (Facebook), Google · Topic: behavioral</sub>
 
 ### The Most Technically Complex Project You've Worked On
 
@@ -3310,7 +3310,7 @@ I led the development of a real-time analytics platform that processed millions 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-technical-complex-projects/)
 
-<sub>Asked at: Meta (Facebook), Google · Topic: behavioral</sub>
+<sub>Company: Meta (Facebook), Google · Topic: behavioral</sub>
 
 ### Trader Joe's Sales Drop Where Instacart Operates
 
@@ -3318,7 +3318,7 @@ To address sales drops where Instacart and Blue Apron operate, I would analyze c
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/project-manager-sales-strategy/)
 
-<sub>Asked at: Meta (Facebook) · Topic: analytical</sub>
+<sub>Company: Meta (Facebook) · Topic: analytical</sub>
 
 ### Transform the airport experience
 
@@ -3326,7 +3326,7 @@ To transform the airport experience, I would focus on streamlining check-in and 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/transforming-airport-experience/)
 
-<sub>Asked at: Meta (Facebook), Google, Uber · Topic: product design</sub>
+<sub>Company: Meta (Facebook), Google, Uber · Topic: product design</sub>
 
 ### Trapping Rain Water (Elevation Map)
 
@@ -3334,7 +3334,7 @@ The optimal approach is a two-pointer technique that tracks the maximum heights 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/elevation-map-water-retention/)
 
-<sub>Asked at: Meta (Facebook) · Topic: algorithms</sub>
+<sub>Company: Meta (Facebook) · Topic: algorithms</sub>
 
 ### Uber Eats PM: What Goals Would You Set?
 
@@ -3342,7 +3342,7 @@ I would set objectives such as increasing active user growth by 20% in a year, r
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-objectives-uber-eats/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### Video Conferencing App: Define Success Metrics
 
@@ -3350,7 +3350,7 @@ To measure the success of a video conferencing app, I would track metrics like d
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/video-conferencing-app-success-metrics/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### Walk Me Through Your Product's Technical Architecture
 
@@ -3358,7 +3358,7 @@ Our product uses a microservices architecture with each service developed in Jav
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/technical-product-structure-explanation/)
 
-<sub>Asked at: Amazon, Dell, Meta (Facebook) · Topic: technical</sub>
+<sub>Company: Amazon, Dell, Meta (Facebook) · Topic: technical</sub>
 
 ### Well-Funded Startup: Design a Solution for Parking
 
@@ -3366,7 +3366,7 @@ I would design a mobile app that uses real-time data from IoT sensors in parking
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/startup-parking-solution-design/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### What approach would you take to design chess.com?
 
@@ -3374,7 +3374,7 @@ I would design chess.com using a scalable microservices architecture with real-t
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/system-design-chess-website/)
 
-<sub>Asked at: Meta (Facebook), Panorama Education · Topic: system design</sub>
+<sub>Company: Meta (Facebook), Panorama Education · Topic: system design</sub>
 
 ### What approach would you take to design Facebook Jobs?
 
@@ -3382,7 +3382,7 @@ I would design Facebook Jobs by integrating it as a dedicated section within Fac
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-jobs-product-design-approach/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### What Are the Biggest Challenges for Marketers Today?
 
@@ -3390,7 +3390,7 @@ The biggest challenges for marketers today include adapting to rapid technologic
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/marketing-challenges-today/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### What are the KPIs for push notifications?
 
@@ -3398,7 +3398,7 @@ Key KPIs for push notifications include delivery rate, open rate, click-through 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/kpis-for-push-notifications/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### What are the pros and cons of GraphQL?
 
@@ -3406,7 +3406,7 @@ GraphQL allows clients to request exactly the data they need, reducing over-fetc
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/graphql-pros-and-cons/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### What are your key strengths as a designer?
 
@@ -3414,7 +3414,7 @@ My key strengths as a designer are my strong user-centered approach and my abili
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/key-strengths-product-designer/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### What are your strengths and weaknesses?
 
@@ -3422,7 +3422,7 @@ One of my strengths is problem-solving; I quickly analyze issues and find effect
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/strengths-weaknesses-interview-questions/)
 
-<sub>Asked at: Meta (Facebook), Google, Mixpanel, Match Group · Topic: behavioral</sub>
+<sub>Company: Meta (Facebook), Google, Mixpanel, Match Group · Topic: behavioral</sub>
 
 ### What changes would you make to enhance Facebook Events?
 
@@ -3430,7 +3430,7 @@ I would enhance Facebook Events by introducing smarter event discovery through p
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-facebook-events-design/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### What changes would you make to enhance Facebook Search?
 
@@ -3438,7 +3438,7 @@ I would enhance Facebook Search by adding advanced filters for posts, people, an
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-facebook-search-product-design/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### What changes would you make to enhance Houseparty?
 
@@ -3446,7 +3446,7 @@ I would enhance Houseparty by introducing more interactive games and activities 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-houseparty-experience/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### What changes would you make to enhance Zoom?
 
@@ -3454,7 +3454,7 @@ I would enhance Zoom by integrating advanced AI noise cancellation to minimize b
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-zoom-experience/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### What distinguishes TCP from UDP?
 
@@ -3462,7 +3462,7 @@ TCP is a connection-oriented protocol that ensures reliable, ordered delivery of
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/tcp-vs-udp-differences/)
 
-<sub>Asked at: Meta (Facebook) · Topic: technical</sub>
+<sub>Company: Meta (Facebook) · Topic: technical</sub>
 
 ### What Do You Look For When Hiring a Team Manager?
 
@@ -3470,7 +3470,7 @@ I look for managers who communicate clearly and motivate their teams to achieve 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/qualities-recruiting-team-manager/)
 
-<sub>Asked at: Amazon, Meta (Facebook) · Topic: behavioral</sub>
+<sub>Company: Amazon, Meta (Facebook) · Topic: behavioral</sub>
 
 ### What Does Facebook's Signup Endpoint Do?
 
@@ -3478,7 +3478,7 @@ The Signup endpoint on Facebook is an API endpoint that handles new user registr
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/signup-endpoint-function-facebook/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### What Feature Would You Add to Yelp?
 
@@ -3486,7 +3486,7 @@ A valuable feature to add to Yelp would be a real-time waitlist and reservation 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/yelp-enhancements-product-features/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### What goals would you establish for Facebook hashtags?
 
@@ -3494,7 +3494,7 @@ My main goals for Facebook hashtags would be to increase user engagement and con
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-hashtag-goals-execution/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### What Goals Would You Set for Facebook Marketplace?
 
@@ -3502,7 +3502,7 @@ My top objectives for Facebook Marketplace would be to increase user engagement 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-marketplace-objectives-execution/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### What Goals Would You Set for Reels Recommendations?
 
@@ -3510,7 +3510,7 @@ I would focus on maximizing user engagement and retention by improving the relev
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/reels-recommendation-engine-objectives/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### What improvements could Facebook make?
 
@@ -3518,7 +3518,7 @@ Facebook could improve by simplifying and making privacy settings more transpare
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-improvements-suggestions/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### What industry should Facebook explore next?
 
@@ -3526,7 +3526,7 @@ Facebook should explore the health-tech industry, leveraging its AI capabilities
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-next-industry-exploration/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### What is the key metric for Instagram's verified badges?
 
@@ -3534,7 +3534,7 @@ The key metric for Instagram's verified badges is 'Notability.' An account must 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/instagram-verified-badge-metrics/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### What Is the Most Original Idea You've Ever Had?
 
@@ -3542,15 +3542,15 @@ I developed a peer-to-peer mentorship program at my previous company, connecting
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/original-ideas-interview-question/)
 
-<sub>Asked at: Amazon, Meta (Facebook)</sub>
+<sub>Company: Amazon, Meta (Facebook)</sub>
 
 ### What is the objective of Microsoft Xbox?
 
-The objective of Microsoft Xbox is to provide a leading digital entertainment platform that offers immersive gaming and multimedia experiences. Xbox aims to build a unified ecosystem across consoles, PC, and cloud, fostering community and accessibility. By innovating in technology and services, it differentiates itself and drives long-term user engagement.
+Xbox is meant to win players for Microsoft on every screen, not to sell as many consoles as possible. The console is the foundation, but games, Game Pass and in-game purchases bring in most of the revenue. Microsoft counts over a billion players a year, and in April 2026 Xbox named daily active players as its main goal.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/microsoft-xbox-objective/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### What Is Your Favorite Facebook Product and Why?
 
@@ -3558,15 +3558,15 @@ My favorite Facebook product is Instagram because of its intuitive design and st
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-product-preference-reasons/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
-### What Is Your Favorite Product and Why? (Amazon)
+### What Is Your Favorite Product and Why?
 
 My favorite product is the Kindle because it offers a distraction-free reading experience, excellent battery life, and portability. Its e-ink display reduces eye strain and mimics real paper. I appreciate how it syncs across devices and makes accessing books easy. I would improve it by integrating more robust audiobook features.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/favorite-product-choice-reasons/)
 
-<sub>Asked at: Amazon, Atlassian, Blend, Chime, Cruise, DoorDash, Meta (Facebook), Google, Google Cloud (GCP), Grubhub, Instacart, LinkedIn, MasterClass, Microsoft, Peloton, SAP, Spotify, Tesla, Unity, Walmart Labs, Mobile.de, Palo Alto Networks · Topic: product design</sub>
+<sub>Company: Amazon, Atlassian, Blend, Chime, Cruise, DoorDash, Meta (Facebook), Google, Google Cloud (GCP), Grubhub, Instacart, LinkedIn, MasterClass, Microsoft, Peloton, SAP, Spotify, Tesla, Unity, Walmart Labs, Mobile.de, Palo Alto Networks · Topic: product design</sub>
 
 ### What is your greatest accomplishment as a PM?
 
@@ -3574,7 +3574,7 @@ I led my team through a critical product launch with a tight deadline, overcomin
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/greatest-accomplishment-product-manager/)
 
-<sub>Asked at: Meta (Facebook) · Topic: behavioral</sub>
+<sub>Company: Meta (Facebook) · Topic: behavioral</sub>
 
 ### What motivates you to seek a position at Meta?
 
@@ -3582,7 +3582,7 @@ I am inspired by Meta's mission to connect people globally and its innovative wo
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/motivation-seeking-position-meta/)
 
-<sub>Asked at: Meta (Facebook) · Topic: behavioral</sub>
+<sub>Company: Meta (Facebook) · Topic: behavioral</sub>
 
 ### What motivates you to seek employment at Facebook?
 
@@ -3590,7 +3590,7 @@ I'm motivated to join Facebook because of its global impact and commitment to co
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/interview-question-motivation-facebook/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### What recent campaign did you find to be effective?
 
@@ -3598,7 +3598,7 @@ Nike's "You Can't Stop Us" campaign was highly effective due to its creative vis
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/effective-marketing-campaigns/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### What Share of Daily Messenger Users Made a Video Call?
 
@@ -3606,7 +3606,7 @@ To find the share of daily Messenger users who made a video call, divide the num
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/messenger-users-video-call-fraction/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### What Should Apple Announce at Its Next Keynote?
 
@@ -3614,7 +3614,7 @@ Apple should unveil a health-focused wearable, such as a non-invasive glucose mo
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/apple-keynote-product-unveil/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### What steps would you take to design a toaster?
 
@@ -3622,7 +3622,7 @@ I would start by identifying user needs and pain points, then define key feature
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/toaster-product-design-steps/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### What strategy would you use to launch Messenger Rooms?
 
@@ -3630,7 +3630,7 @@ I would target existing Facebook and Instagram users, leveraging in-app promotio
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/messenger-rooms-launch-strategy/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### What Was Facebook's Best Acquisition?
 
@@ -3638,7 +3638,7 @@ Instagram was Facebook's most successful acquisition. It rapidly grew its user b
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-most-successful-acquisition/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### What Would You Build for the Android Keynote in 3 Years?
 
@@ -3646,7 +3646,7 @@ I would design an AI-powered Android platform feature that proactively manages d
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/android-keynote-product-announcement/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### What Would You Change About a Past Project and Why?
 
@@ -3654,7 +3654,7 @@ In a previous software project, I would have implemented more frequent user feed
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-project-alterations-reasons/)
 
-<sub>Asked at: Meta (Facebook) · Topic: behavioral</sub>
+<sub>Company: Meta (Facebook) · Topic: behavioral</sub>
 
 ### What Would You Do Differently on Your Last Project?
 
@@ -3662,7 +3662,7 @@ In my last project, I would have scheduled more frequent check-ins with stakehol
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-project-reflection-improvements/)
 
-<sub>Asked at: Meta (Facebook) · Topic: behavioral</sub>
+<sub>Company: Meta (Facebook) · Topic: behavioral</sub>
 
 ### What Would Your Direct Reports Say You Should Improve?
 
@@ -3670,7 +3670,7 @@ My team once pointed out that I could improve by delegating more and trusting ot
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-reports-insights-improvement/)
 
-<sub>Asked at: Meta (Facebook) · Topic: behavioral</sub>
+<sub>Company: Meta (Facebook) · Topic: behavioral</sub>
 
 ### What would your team say about you?
 
@@ -3678,7 +3678,7 @@ I consistently step up to help my teammates, especially during tight deadlines. 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-team-feedback-interview/)
 
-<sub>Asked at: Better.com, Meta (Facebook) · Topic: behavioral</sub>
+<sub>Company: Better.com, Meta (Facebook) · Topic: behavioral</sub>
 
 ### WhatsApp PM: What Would You Focus On Next Quarter?
 
@@ -3686,7 +3686,7 @@ I would focus on enhancing user privacy controls and improving business messagin
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/whatsapp-product-manager-quarter-focus/)
 
-<sub>Asked at: Meta (Facebook), Google, WhatsApp · Topic: product strategy</sub>
+<sub>Company: Meta (Facebook), Google, WhatsApp · Topic: product strategy</sub>
 
 ### Where Do You See Yourself in Five Years?
 
@@ -3694,7 +3694,7 @@ In five years, I see myself leading innovative projects that drive real impact f
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-interview-five-year-vision/)
 
-<sub>Asked at: Amazon, Apple, Meta (Facebook), Google, Yelp · Topic: behavioral</sub>
+<sub>Company: Amazon, Apple, Meta (Facebook), Google, Yelp · Topic: behavioral</sub>
 
 ### Which Analytics Did You Gather for Your Product?
 
@@ -3702,15 +3702,15 @@ I tracked key product analytics such as user engagement, retention rates, and co
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-analytics-meta-interview/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### Which KPIs Would You Set for WhatsApp?
 
-I would set KPIs such as daily and monthly active users, user retention rates, message delivery speed, and Net Promoter Score. These metrics capture user engagement, product reliability, and customer satisfaction, which are crucial for evaluating WhatsApp’s performance and guiding improvements.
+I would put daily senders first: people whose message was delivered today. WhatsApp is a habit, so add messages per sender, retention after 30 days and the share of messages delivered within seconds. Conversations with businesses show the revenue. Spam reports, crashes and battery use are limits that must not get worse.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/whatsapp-kpis-evaluation-analytics/)
 
-<sub>Asked at: Meta (Facebook) · Topic: analytical</sub>
+<sub>Company: Meta (Facebook) · Topic: analytical</sub>
 
 ### Which Metric Would You Track for Facebook Watch?
 
@@ -3718,7 +3718,7 @@ I would track Average Viewing Duration for Facebook Watch, as it directly measur
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-watch-metrics-tracking/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### Which Metrics Measure Facebook News Feed Usage?
 
@@ -3726,7 +3726,7 @@ Key metrics to measure Facebook Newsfeed usage include daily active users, avera
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-newsfeed-usage-metrics/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### Which Product You Led Are You Most Proud Of?
 
@@ -3734,7 +3734,7 @@ I am most proud of leading the launch of our new ride-sharing feature, which inc
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-director-proud-achievements/)
 
-<sub>Asked at: Amazon, Cruise, Meta (Facebook), MasterClass, Uber · Topic: behavioral</sub>
+<sub>Company: Amazon, Cruise, Meta (Facebook), MasterClass, Uber · Topic: behavioral</sub>
 
 ### Why Are One-on-Ones With Your Team Important?
 
@@ -3742,7 +3742,7 @@ I prioritize one-on-one meetings to build trust and understand each team member�
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/one-on-one-meetings-significance/)
 
-<sub>Asked at: Meta (Facebook) · Topic: behavioral</sub>
+<sub>Company: Meta (Facebook) · Topic: behavioral</sub>
 
 ### Why Did Facebook Build Portal?
 
@@ -3750,7 +3750,7 @@ Facebook created the Portal to enter the smart home device market and enhance vi
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-portal-creation-reason/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>
 
 ### Why Did Meta Build Meta Pay? Goals and Success Metrics
 
@@ -3758,7 +3758,7 @@ Meta Pay was built to streamline transactions within Meta's ecosystem, boosting 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/meta-pay-product-strategy/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product strategy</sub>
+<sub>Company: Meta (Facebook) · Topic: product strategy</sub>
 
 ### Why Did Meta Build Rooms? Goals and Success Metrics
 
@@ -3766,7 +3766,7 @@ Meta developed Rooms to strengthen user engagement and meet the demand for seaml
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-video-conferencing-rooms/)
 
-<sub>Asked at: Meta (Facebook) · Topic: analytical</sub>
+<sub>Company: Meta (Facebook) · Topic: analytical</sub>
 
 ### Why Do You Want a Project Management Role at Facebook?
 
@@ -3774,7 +3774,7 @@ I am excited about a Project Management role at Facebook because I thrive in fas
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/project-management-facebook-interview/)
 
-<sub>Asked at: Meta (Facebook) · Topic: behavioral</sub>
+<sub>Company: Meta (Facebook) · Topic: behavioral</sub>
 
 ### Why Prime Minister?
 
@@ -3782,7 +3782,7 @@ I want to be a product manager because I love connecting user needs with busines
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-interview-why-prime-minister/)
 
-<sub>Asked at: Asana, Duolingo, Meta (Facebook), Google, Klarna, LinkedIn, Microsoft, TikTok, Uber, Gladly · Topic: behavioral</sub>
+<sub>Company: Asana, Duolingo, Meta (Facebook), Google, Klarna, LinkedIn, Microsoft, TikTok, Uber, Gladly · Topic: behavioral</sub>
 
 ### Wikipedia PM: What Would You Build Next?
 
@@ -3790,7 +3790,7 @@ I would develop an AI-powered fact-checking assistant that highlights potentiall
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/project-manager-product-development-wikipedia/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Word Ladder: Length of the Shortest Chain
 
@@ -3798,7 +3798,7 @@ The shortest word ladder length can be found using breadth-first search, which e
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/word-ladder-concise-chain-length/)
 
-<sub>Asked at: Meta (Facebook) · Topic: algorithms</sub>
+<sub>Company: Meta (Facebook) · Topic: algorithms</sub>
 
 ### Would You Build a Better Matching Algorithm for Facebook Dating?
 
@@ -3806,7 +3806,7 @@ Yes, I would develop an improved matching algorithm by first analyzing current u
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/improved-matching-algorithm-facebook-dating/)
 
-<sub>Asked at: Meta (Facebook) · Topic: execution</sub>
+<sub>Company: Meta (Facebook) · Topic: execution</sub>
 
 ### You're CEO of Blue Origin: How Do You Break Even?
 
@@ -3814,7 +3814,7 @@ To ensure Blue Origin reaches break-even, I would optimize cost structures, prio
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/blue-origin-ceo-break-even-strategy/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Your Favorite App and How You'd Bring It to Facebook
 
@@ -3822,7 +3822,7 @@ My favorite app is Duolingo because it makes language learning fun and accessibl
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/favorite-application-facebook-integration/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Your Favorite Product and How You'd Build a Competitor
 
@@ -3830,7 +3830,7 @@ My favorite product is the Kindle for its seamless reading experience, portabili
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/favorite-product-competitor-strategy/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Your Least Favorite Product and How You'd Improve It
 
@@ -3838,7 +3838,7 @@ My least favorite product is the default phone alarm app because it's too basic 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/least-liked-product-enhancement/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Your Manager Didn't Support Your Project: What Did You Do?
 
@@ -3846,7 +3846,7 @@ My manager was initially unsupportive of a new automation tool I proposed due to
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-manager-support-challenges/)
 
-<sub>Asked at: Meta (Facebook) · Topic: behavioral</sub>
+<sub>Company: Meta (Facebook) · Topic: behavioral</sub>
 
 ### Your Manager Says "Fix Travel": How Do You Approach It?
 
@@ -3854,7 +3854,7 @@ I would start by clarifying the specific travel-related issue and goals with the
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-design-travel-issue-resolution/)
 
-<sub>Asked at: Meta (Facebook) · Topic: product design</sub>
+<sub>Company: Meta (Facebook) · Topic: product design</sub>
 
 ### Zoom PM: Which Goals and KPIs Would You Track?
 
@@ -3862,4 +3862,4 @@ As Zoom's Product Manager, I would focus on user growth, meeting reliability, an
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-zoom-kpis-objectives/)
 
-<sub>Asked at: Meta (Facebook)</sub>
+<sub>Company: Meta (Facebook)</sub>

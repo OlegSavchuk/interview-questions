@@ -1,8 +1,8 @@
 # Lyft Interview Questions
 
-Interview questions reported at Lyft, with short sample answers.
+Interview questions tagged Lyft in Prepin's question bank, with short sample answers.
 
-**38 questions.** Each has a short answer here; the full page on Prepin has two sample answers and what the interviewer is checking. Browse them all on [Lyft Interview Questions](https://prepin.ai/questions/company/lyft/).
+**38 questions.** Each has a short answer here; the full page on Prepin has longer sample answers and what the interviewer is checking. Browse them all on [Lyft Interview Questions](https://prepin.ai/questions/company/lyft/).
 
 Practice them out loud with a free AI interviewer: [prepin.ai/ai-mock-interview](https://prepin.ai/ai-mock-interview/)
 
@@ -14,7 +14,7 @@ I would start by analyzing customer purchase patterns to identify potential comp
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-complementary-products/)
 
-<sub>Asked at: Lyft · Topic: product strategy</sub>
+<sub>Company: Lyft · Topic: product strategy</sub>
 
 ### Assess Lyft's earnings
 
@@ -22,7 +22,7 @@ To estimate Lyft's earnings, I would assume the average number of daily rides, a
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/lyft-earnings-assessment/)
 
-<sub>Asked at: Lyft · Topic: estimation</sub>
+<sub>Company: Lyft · Topic: estimation</sub>
 
 ### Brainstorm Ways to Cut Wait Times at an Amusement Park
 
@@ -30,7 +30,7 @@ Implement a virtual queue system via a mobile app, allowing guests to reserve ri
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/reduce-wait-times-amusement-park/)
 
-<sub>Asked at: Lyft, Yelp · Topic: product design</sub>
+<sub>Company: Lyft, Yelp · Topic: product design</sub>
 
 ### Could you provide more information about Redis?
 
@@ -38,7 +38,7 @@ Redis is an open-source, in-memory key-value data store used for caching, databa
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/redis-database-information-interview/)
 
-<sub>Asked at: Lyft · Topic: coding</sub>
+<sub>Company: Lyft · Topic: coding</sub>
 
 ### Create a flexible pricing model for Lyft
 
@@ -46,7 +46,7 @@ I would design a dynamic pricing model for Lyft that adjusts fares in real-time 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/flexible-pricing-model-lyft/)
 
-<sub>Asked at: Lyft · Topic: analytical</sub>
+<sub>Company: Lyft · Topic: analytical</sub>
 
 ### Create a Lyft service specifically for children
 
@@ -54,7 +54,7 @@ Design a Lyft Kids service by focusing on rigorous driver vetting, live ride tra
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/lyft-service-for-children/)
 
-<sub>Asked at: Lyft · Topic: product design</sub>
+<sub>Company: Lyft · Topic: product design</sub>
 
 ### Create a new food business
 
@@ -62,15 +62,15 @@ I would create a tech-enabled food business called HomeFeast, connecting vetted 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/create-new-food-business/)
 
-<sub>Asked at: Lyft · Topic: product design</sub>
+<sub>Company: Lyft · Topic: product design</sub>
 
 ### Create an advertising product for Lyft
 
-I would design a contextual in-app advertising platform for Lyft, allowing local businesses to target riders with relevant offers during their trips. This creates a new revenue stream for Lyft, supports local commerce, and enhances the rider experience with personalized, non-intrusive promotions.
+I would design offers for the place a rider is heading to: one ad per ride, shown after a driver is matched, from a business near the destination. Lyft already sells in-app ads and says riders check their phones nearly nine times per ride, so the attention exists. The limit is that ads must never slow down booking.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/lyft-advertising-product-design/)
 
-<sub>Asked at: Lyft · Topic: product design</sub>
+<sub>Company: Lyft · Topic: product design</sub>
 
 ### Create an identity platform for Lyft
 
@@ -78,7 +78,7 @@ I would design a centralized, scalable identity platform using a cloud-based IAM
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/identity-platform-design-lyft/)
 
-<sub>Asked at: Lyft · Topic: product design</sub>
+<sub>Company: Lyft · Topic: product design</sub>
 
 ### Create Lyft specifically for commuters
 
@@ -86,7 +86,7 @@ Design a commuter-focused Lyft by introducing subscription plans for daily rides
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/lyft-commuter-product-design/)
 
-<sub>Asked at: Lyft · Topic: product design</sub>
+<sub>Company: Lyft · Topic: product design</sub>
 
 ### Design a Lyft Service for Patient Transportation
 
@@ -94,7 +94,7 @@ I would design a Lyft Health service offering safe, reliable rides for patients 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/lyft-transportation-options-patients/)
 
-<sub>Asked at: Lyft · Topic: product design</sub>
+<sub>Company: Lyft · Topic: product design</sub>
 
 ### Design a Recommendation System for an Online Store
 
@@ -102,7 +102,7 @@ I would design a hybrid recommendation system combining collaborative filtering 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/recommendation-system-online-retail/)
 
-<sub>Asked at: Amazon, Lyft · Topic: analytical</sub>
+<sub>Company: Amazon, Lyft · Topic: analytical</sub>
 
 ### Design an App for an iPhone With a Smell Sensor
 
@@ -110,7 +110,7 @@ I would design an app called AromaScan that uses the iPhone's smell sensor to id
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/apple-smell-detection-app-design/)
 
-<sub>Asked at: Lyft · Topic: product design</sub>
+<sub>Company: Lyft · Topic: product design</sub>
 
 ### Design Lyft for Deaf Drivers
 
@@ -118,7 +118,7 @@ To design Lyft for deaf drivers, I would implement visual navigation aids, hapti
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/lyft-for-deaf-drivers/)
 
-<sub>Asked at: Lyft · Topic: product design</sub>
+<sub>Company: Lyft · Topic: product design</sub>
 
 ### Design Social Features for Lyft to Boost Engagement
 
@@ -126,7 +126,7 @@ I would implement features like community forums for riders and drivers to share
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/social-features-user-engagement-lyft/)
 
-<sub>Asked at: Apple, Lyft · Topic: product design</sub>
+<sub>Company: Apple, Lyft · Topic: product design</sub>
 
 ### Diagnose a 45% Drop in Lyft Ride Requests
 
@@ -134,7 +134,7 @@ To diagnose a 45 percent drop in Lyft ride requests, analyze both internal and e
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/lyft-ride-requests-decrease-cause/)
 
-<sub>Asked at: Lyft</sub>
+<sub>Company: Lyft</sub>
 
 ### Estimate the Number of Lyft Rides on Halloween
 
@@ -142,7 +142,7 @@ To estimate the number of Lyft rides on Halloween, start by choosing a city and 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/lyft-rides-halloween-estimation/)
 
-<sub>Asked at: Lyft · Topic: estimation</sub>
+<sub>Company: Lyft · Topic: estimation</sub>
 
 ### Expected Cost of $5 Coupons With Redemption Probability P
 
@@ -150,7 +150,7 @@ The expected cost is N times P times 5 dollars, or Expected cost equals N multip
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/lyft-discount-coupon-cost-analysis/)
 
-<sub>Asked at: Lyft</sub>
+<sub>Company: Lyft</sub>
 
 ### Goals and Metrics for Lyft's Default Pickup Pin
 
@@ -158,7 +158,7 @@ The main objectives are to improve user convenience by accurately predicting the
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/lyft-pickup-location-objectives-indicators/)
 
-<sub>Asked at: Lyft</sub>
+<sub>Company: Lyft</sub>
 
 ### How would you create a web interface for Lyft?
 
@@ -166,7 +166,7 @@ I would design a responsive web interface tailored for riders, drivers, and admi
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/web-interface-design-lyft/)
 
-<sub>Asked at: Lyft · Topic: product design</sub>
+<sub>Company: Lyft · Topic: product design</sub>
 
 ### How Would You Implement and A/B Test Dynamic Pricing?
 
@@ -174,7 +174,7 @@ I would analyze historical and real-time data to identify demand factors and bui
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/dynamic-pricing-ab-testing-approach/)
 
-<sub>Asked at: Lyft · Topic: analytical</sub>
+<sub>Company: Lyft · Topic: analytical</sub>
 
 ### How Would You Improve Driver Retention at Lyft?
 
@@ -182,7 +182,7 @@ To improve driver retention at Lyft, I would implement a tiered rewards program 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/driver-retention-strategies-lyft/)
 
-<sub>Asked at: Lyft · Topic: product design</sub>
+<sub>Company: Lyft · Topic: product design</sub>
 
 ### How Would You Launch Surge Pricing for Lyft?
 
@@ -190,15 +190,15 @@ I would design a dynamic pricing algorithm that monitors real-time demand and dr
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/surge-pricing-strategy-lyft/)
 
-<sub>Asked at: Lyft · Topic: analytical</sub>
+<sub>Company: Lyft · Topic: analytical</sub>
 
 ### Introduce a new transportation option for Lyft
 
-I would introduce Lyft Shuttle, a shared electric minibus service for high-traffic urban routes. This option bridges the gap between individual rides and mass transit, offering affordable, eco-friendly group transportation. Key challenges include route optimization and city partnerships, but it can reduce congestion and expand Lyft’s reach.
+I would launch an event shuttle: seats in a van that riders book before a concert or a game, with a fixed price and one pickup point. Thousands of people leave a stadium in the same half hour, when single cars are expensive and stuck in traffic. One van replaces several cars, and Lyft already runs shuttles to airports.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/new-transportation-option-lyft/)
 
-<sub>Asked at: Lyft · Topic: product design</sub>
+<sub>Company: Lyft · Topic: product design</sub>
 
 ### Key Metrics for a Food Delivery App
 
@@ -206,7 +206,7 @@ Key metrics for a food delivery app include order volume, average delivery time,
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/food-delivery-app-key-metrics/)
 
-<sub>Asked at: Lyft · Topic: execution</sub>
+<sub>Company: Lyft · Topic: execution</sub>
 
 ### Let Lyft Drivers Choose Upcoming Rides
 
@@ -214,7 +214,7 @@ I would design a feature that shows drivers a list of upcoming scheduled rides i
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/lyft-driver-ride-selection/)
 
-<sub>Asked at: Lyft · Topic: product design</sub>
+<sub>Company: Lyft · Topic: product design</sub>
 
 ### Lyft and Air Taxis: Market Entry Strategy
 
@@ -222,7 +222,7 @@ Lyft should enter the VTOL market with a phased rollout in congested urban areas
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/lyft-vertical-takeoff-vehicle-strategy/)
 
-<sub>Asked at: Lyft</sub>
+<sub>Company: Lyft</sub>
 
 ### Lyft PM: Design a Dashboard to Monitor the App
 
@@ -230,7 +230,7 @@ I would design a dashboard that tracks key metrics like daily active users, trip
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/lyft-product-manager-performance-dashboard/)
 
-<sub>Asked at: Google, Lyft · Topic: analytical</sub>
+<sub>Company: Google, Lyft · Topic: analytical</sub>
 
 ### Lyft PM: Improve the Default Pickup Location
 
@@ -238,7 +238,7 @@ To improve Lyft's default pick-up location, I would analyze user trip data and f
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/lyft-product-manager-pickup-location/)
 
-<sub>Asked at: Lyft · Topic: execution</sub>
+<sub>Company: Lyft · Topic: execution</sub>
 
 ### Lyft Rider Cancellations Spiked: Analyze and Fix
 
@@ -246,7 +246,7 @@ I would start by analyzing cancellation data to identify patterns by time, locat
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/lyft-ride-cancellation-analysis/)
 
-<sub>Asked at: Lyft, Stripe · Topic: execution</sub>
+<sub>Company: Lyft, Stripe · Topic: execution</sub>
 
 ### Lyft Self-Driving Launch: Choose 10 Pickup Spots
 
@@ -254,7 +254,7 @@ I would analyze historical ride data to identify the most popular locations for 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/analytical-pickup-dropoff-points/)
 
-<sub>Asked at: Lyft · Topic: analytical</sub>
+<sub>Company: Lyft · Topic: analytical</sub>
 
 ### Lyft: Test a Longer-Wait, Lower-Fare Option
 
@@ -262,7 +262,7 @@ I would evaluate the longer-wait, lower-fare option using A/B testing to measure
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/lyft-opt-in-wait-times-lower-fares/)
 
-<sub>Asked at: Lyft · Topic: analytical</sub>
+<sub>Company: Lyft · Topic: analytical</sub>
 
 ### Only 20% of Lyft Riders Tip: How Would You Raise It?
 
@@ -270,7 +270,7 @@ To increase the percentage of Lyft riders who tip, I would redesign the post-rid
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/increase-tips-for-drivers/)
 
-<sub>Asked at: Lyft · Topic: product design</sub>
+<sub>Company: Lyft · Topic: product design</sub>
 
 ### Probability That at Least One of N Coupons Is Used
 
@@ -278,7 +278,7 @@ The probability that at least one of N coupons is used is 1 minus the probabilit
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/probability-coupon-utilization-riders/)
 
-<sub>Asked at: Lyft</sub>
+<sub>Company: Lyft</sub>
 
 ### Rider Cancellations Rose 5%: Investigate
 
@@ -286,7 +286,7 @@ To investigate the 5% rise in rider cancellations, I would analyze recent produc
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/rider-cancellations-increase-analysis/)
 
-<sub>Asked at: Lyft · Topic: execution</sub>
+<sub>Company: Lyft · Topic: execution</sub>
 
 ### Should Airbnb Require Professional Listing Photos?
 
@@ -294,7 +294,7 @@ Airbnb should not mandate professional photos for all listings, as it could crea
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/airbnb-professional-photographs-hosts/)
 
-<sub>Asked at: Lyft · Topic: analytical</sub>
+<sub>Company: Lyft · Topic: analytical</sub>
 
 ### What is an excellent product that is poorly marketed?
 
@@ -302,7 +302,7 @@ Google Glass was an innovative product with real-time information display and au
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/poorly-marketed-excellent-products/)
 
-<sub>Asked at: Google, Lyft</sub>
+<sub>Company: Google, Lyft</sub>
 
 ### Which loyalty program do you prefer the most?
 
@@ -310,4 +310,4 @@ I prefer the Starbucks Rewards program because it offers an easy way to earn poi
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/loyalty-program-preference-lyft/)
 
-<sub>Asked at: Lyft</sub>
+<sub>Company: Lyft</sub>

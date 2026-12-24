@@ -1,8 +1,8 @@
 # Walmart Labs Interview Questions
 
-Interview questions reported at Walmart Labs, with short sample answers.
+Interview questions tagged Walmart Labs in Prepin's question bank, with short sample answers.
 
-**26 questions.** Each has a short answer here; the full page on Prepin has two sample answers and what the interviewer is checking. Browse them all on [Walmart Labs Interview Questions](https://prepin.ai/questions/company/walmart-labs/).
+**26 questions.** Each has a short answer here; the full page on Prepin has longer sample answers and what the interviewer is checking. Browse them all on [Walmart Labs Interview Questions](https://prepin.ai/questions/company/walmart-labs/).
 
 Practice them out loud with a free AI interviewer: [prepin.ai/ai-mock-interview](https://prepin.ai/ai-mock-interview/)
 
@@ -14,7 +14,7 @@ When I had limited customer data, I relied on competitor analysis, small-scale t
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/decision-making-limited-customer-data/)
 
-<sub>Asked at: Amazon, Walmart Labs</sub>
+<sub>Company: Amazon, Walmart Labs</sub>
 
 ### Allocate 5,000 Vaccines Across 100,000 People
 
@@ -22,7 +22,7 @@ I would allocate the 5,000 vaccines by prioritizing frontline healthcare workers
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/analytical-vaccine-allocation-strategy/)
 
-<sub>Asked at: Walmart Labs · Topic: analytical</sub>
+<sub>Company: Walmart Labs · Topic: analytical</sub>
 
 ### Create the finest slippers
 
@@ -30,7 +30,7 @@ I would design slippers using eco-friendly, breathable materials for comfort and
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/best-slippers-design-walmart/)
 
-<sub>Asked at: Walmart Labs</sub>
+<sub>Company: Walmart Labs</sub>
 
 ### Design an App for Your Local Members of Congress
 
@@ -38,15 +38,15 @@ I would design an app called CongressConnect to help local representatives manag
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/create-congress-representative-app/)
 
-<sub>Asked at: Walmart Labs · Topic: product design</sub>
+<sub>Company: Walmart Labs · Topic: product design</sub>
 
 ### Design Guest Checkout for Walmart.com
 
-Design a guest checkout by allowing users to purchase without creating an account, collecting only essential info like shipping and payment details. Ensure a simple, secure, and mobile-friendly interface. Clearly communicate that registration is optional, and offer an easy way to create an account after checkout for future convenience.
+Let shoppers buy without an account and offer one only after the order is placed. Guests give a contact, a delivery or pickup choice and a payment method, then review the order. Judge the design by completed orders per started checkout: 18 percent of US shoppers who abandoned an order blamed a required account.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/guest-checkout-walmart-online/)
 
-<sub>Asked at: Walmart Labs · Topic: product design</sub>
+<sub>Company: Walmart Labs · Topic: product design</sub>
 
 ### Explain a Technical Project to a Product Marketing Manager
 
@@ -54,7 +54,7 @@ I led the integration of a recommendation engine into our e-commerce platform, u
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/technical-project-description-interview/)
 
-<sub>Asked at: Walmart Labs · Topic: behavioral</sub>
+<sub>Company: Walmart Labs · Topic: behavioral</sub>
 
 ### How do you approach team management?
 
@@ -62,7 +62,7 @@ I emphasize clear communication and trust, setting goals together with my team a
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/team-management-approach-interview/)
 
-<sub>Asked at: Walmart Labs · Topic: behavioral</sub>
+<sub>Company: Walmart Labs · Topic: behavioral</sub>
 
 ### How Do You Handle a New Requirement From a Stakeholder?
 
@@ -70,7 +70,7 @@ I start by meeting with the stakeholder to clarify the requirement and ensure I 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/stakeholder-requirement-approach/)
 
-<sub>Asked at: Walmart Labs · Topic: behavioral</sub>
+<sub>Company: Walmart Labs · Topic: behavioral</sub>
 
 ### How Do You Plan Your Team's Composition?
 
@@ -78,7 +78,7 @@ I assess each team member’s strengths and skills, then assign roles that align
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-team-composition-planning/)
 
-<sub>Asked at: Walmart Labs · Topic: behavioral</sub>
+<sub>Company: Walmart Labs · Topic: behavioral</sub>
 
 ### How Do You Secure Resources or Funding for Your Product?
 
@@ -86,7 +86,7 @@ I analyze the resource requirements and build a compelling business case to pres
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/funding-strategies-product-development/)
 
-<sub>Asked at: Dell, Walmart Labs · Topic: behavioral</sub>
+<sub>Company: Dell, Walmart Labs · Topic: behavioral</sub>
 
 ### How Do You Work With Product Marketing Across the Lifecycle?
 
@@ -94,23 +94,23 @@ I worked closely with product marketing from concept to end-of-life, sharing mar
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-marketing-lifecycle-engagement/)
 
-<sub>Asked at: Walmart Labs · Topic: behavioral</sub>
+<sub>Company: Walmart Labs · Topic: behavioral</sub>
 
 ### How Long to Fill an Olympic Pool With a Garden Hose?
 
-It would take approximately 1,700 to 3,200 hours, or 70 to 134 days, to fill an Olympic swimming pool with a garden hose, depending on the hose's flow rate. The calculation involves dividing the pool's volume, about 2.5 million liters, by the hose's hourly flow rate.
+About 52 days of nonstop flow. An Olympic pool of 50 by 25 meters at the required depth of 2.5 meters holds 3,125 cubic meters, or about 826,000 gallons. A typical 5/8-inch garden hose delivers about 11 gallons a minute. A pool only 2 meters deep takes about 42 days.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/estimation-olympic-pool-garden-hose/)
 
-<sub>Asked at: Walmart Labs · Topic: estimation</sub>
+<sub>Company: Walmart Labs · Topic: estimation</sub>
 
 ### How Many Cash Registers Does a New Walmart Need?
 
-A new Walmart typically needs between 20 and 30 cash registers, depending on store size, location, and expected customer volume. Urban locations may require more registers to handle higher traffic, while suburban or rural stores may need fewer. It's important to allow extra capacity for peak times and future growth.
+Plan for about 30 checkouts, most of them self-checkout. An average Supercenter sells about $98 million a year in the store, which means about 4,500 purchases a day and about 450 in the busiest hour. At 20 customers per register per hour, 22 registers must be open, and about 30 leave room for peaks.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/walmart-store-cash-register-estimation/)
 
-<sub>Asked at: Walmart Labs · Topic: estimation</sub>
+<sub>Company: Walmart Labs · Topic: estimation</sub>
 
 ### How Would You Improve Retention on LinkedIn?
 
@@ -118,7 +118,7 @@ To enhance retention on LinkedIn, I would implement advanced personalization for
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-linkedin-retention-strategies/)
 
-<sub>Asked at: Walmart Labs · Topic: product design</sub>
+<sub>Company: Walmart Labs · Topic: product design</sub>
 
 ### Key Features of an Adtech Platform
 
@@ -126,7 +126,7 @@ An adtech platform typically offers data collection and analysis, advanced audie
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/adtech-platform-characteristics/)
 
-<sub>Asked at: Walmart Labs · Topic: product design</sub>
+<sub>Company: Walmart Labs · Topic: product design</sub>
 
 ### Most Important KPIs for an Adtech Platform
 
@@ -134,7 +134,7 @@ The most important KPIs for an adtech platform are click-through rate, conversio
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/adtech-platform-key-performance-indicators/)
 
-<sub>Asked at: Walmart Labs · Topic: analytical</sub>
+<sub>Company: Walmart Labs · Topic: analytical</sub>
 
 ### New Walmart Fulfillment Center: Which Products to Stock?
 
@@ -142,7 +142,7 @@ I would focus on stocking high-demand staples like groceries, household essentia
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/walmart-fulfillment-center-product-selection/)
 
-<sub>Asked at: Walmart Labs · Topic: product strategy</sub>
+<sub>Company: Walmart Labs · Topic: product strategy</sub>
 
 ### Share an experience when you made an error
 
@@ -150,7 +150,7 @@ I once made an error in a client report by overlooking a key data point, which i
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/error-handling-experience-interview/)
 
-<sub>Asked at: Amazon, Asana, Capital One, Meta (Facebook), Robinhood, Walmart Labs · Topic: behavioral</sub>
+<sub>Company: Amazon, Asana, Capital One, Meta (Facebook), Robinhood, Walmart Labs · Topic: behavioral</sub>
 
 ### Share your experience with e-commerce
 
@@ -158,7 +158,7 @@ I managed end-to-end e-commerce operations for a retail brand, optimizing produc
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/ecommerce-experience-interview-question/)
 
-<sub>Asked at: Walmart Labs · Topic: behavioral</sub>
+<sub>Company: Walmart Labs · Topic: behavioral</sub>
 
 ### System Design: Build the Google Play Store
 
@@ -166,7 +166,7 @@ To build a Google Play Store, I’d use a relational database like PostgreSQL fo
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/system-design-google-play-store/)
 
-<sub>Asked at: Walmart Labs · Topic: system design</sub>
+<sub>Company: Walmart Labs · Topic: system design</sub>
 
 ### Tell Me About a Time You Missed a Deadline (Google)
 
@@ -174,7 +174,7 @@ In a previous role, I missed a project deadline due to unforeseen data delays fr
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-deadline-miss-experience/)
 
-<sub>Asked at: Google, MasterClass, Walmart Labs · Topic: behavioral</sub>
+<sub>Company: Google, MasterClass, Walmart Labs · Topic: behavioral</sub>
 
 ### The Most Complex Project You've Managed (Amazon)
 
@@ -182,7 +182,7 @@ The most complex project I managed was leading a cross-functional team to delive
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/project-management-intricate-details/)
 
-<sub>Asked at: Amazon, GoDaddy, Google, Twitter, Walmart Labs</sub>
+<sub>Company: Amazon, GoDaddy, Google, Twitter, Walmart Labs</sub>
 
 ### Use Retail Data to Grow Telemedicine Engagement
 
@@ -190,7 +190,7 @@ I would leverage retail purchase data to segment users by health interests and p
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/telemedicine-user-engagement-strategy/)
 
-<sub>Asked at: Walmart Labs · Topic: product strategy</sub>
+<sub>Company: Walmart Labs · Topic: product strategy</sub>
 
 ### What changes would you make to enhance walmart.com?
 
@@ -198,7 +198,7 @@ I would enhance walmart.com by improving the product search algorithm using mach
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-walmart-product-design/)
 
-<sub>Asked at: Walmart Labs · Topic: product design</sub>
+<sub>Company: Walmart Labs · Topic: product design</sub>
 
 ### What is the difference between NoSQL and SQL?
 
@@ -206,12 +206,12 @@ SQL databases are relational and use structured schemas with tables and columns,
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/nosql-vs-sql-differences/)
 
-<sub>Asked at: Amazon, Apple, Walmart Labs · Topic: technical</sub>
+<sub>Company: Amazon, Apple, Walmart Labs · Topic: technical</sub>
 
-### What Is Your Favorite Product and Why? (Amazon)
+### What Is Your Favorite Product and Why?
 
 My favorite product is the Kindle because it offers a distraction-free reading experience, excellent battery life, and portability. Its e-ink display reduces eye strain and mimics real paper. I appreciate how it syncs across devices and makes accessing books easy. I would improve it by integrating more robust audiobook features.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/favorite-product-choice-reasons/)
 
-<sub>Asked at: Amazon, Atlassian, Blend, Chime, Cruise, DoorDash, Meta (Facebook), Google, Google Cloud (GCP), Grubhub, Instacart, LinkedIn, MasterClass, Microsoft, Peloton, SAP, Spotify, Tesla, Unity, Walmart Labs, Mobile.de, Palo Alto Networks · Topic: product design</sub>
+<sub>Company: Amazon, Atlassian, Blend, Chime, Cruise, DoorDash, Meta (Facebook), Google, Google Cloud (GCP), Grubhub, Instacart, LinkedIn, MasterClass, Microsoft, Peloton, SAP, Spotify, Tesla, Unity, Walmart Labs, Mobile.de, Palo Alto Networks · Topic: product design</sub>

@@ -1,8 +1,8 @@
 # Microsoft Interview Questions
 
-Interview questions reported at Microsoft, with short sample answers.
+Interview questions tagged Microsoft in Prepin's question bank, with short sample answers.
 
-**147 questions.** Each has a short answer here; the full page on Prepin has two sample answers and what the interviewer is checking. Browse them all on [Microsoft Interview Questions](https://prepin.ai/questions/company/microsoft/).
+**147 questions.** Each has a short answer here; the full page on Prepin has longer sample answers and what the interviewer is checking. Browse them all on [Microsoft Interview Questions](https://prepin.ai/questions/company/microsoft/).
 
 Practice them out loud with a free AI interviewer: [prepin.ai/ai-mock-interview](https://prepin.ai/ai-mock-interview/)
 
@@ -14,7 +14,7 @@ I am enthusiastic about Microsoft for its leadership in technology and cloud ser
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/microsoft-ceo-product-strategy-changes/)
 
-<sub>Asked at: Microsoft · Topic: product strategy</sub>
+<sub>Company: Microsoft · Topic: product strategy</sub>
 
 ### A Disagreement With Someone and What You Learned
 
@@ -22,7 +22,7 @@ I once disagreed with a teammate about the best way to approach a project deadli
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-disagreement-resolution-insights/)
 
-<sub>Asked at: Amazon, Asana, Better.com, Dropbox, Expedia, Meta (Facebook), Google, Microsoft, Rakuten, Slack · Topic: behavioral</sub>
+<sub>Company: Amazon, Asana, Better.com, Dropbox, Expedia, Meta (Facebook), Google, Microsoft, Rakuten, Slack · Topic: behavioral</sub>
 
 ### A Machine Learning Research Topic You Find Interesting
 
@@ -30,7 +30,7 @@ I find generative adversarial networks, or GANs, particularly intriguing. GANs u
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/machine-learning-research-topics/)
 
-<sub>Asked at: Microsoft · Topic: machine learning</sub>
+<sub>Company: Microsoft · Topic: machine learning</sub>
 
 ### A Teammate's Actions Had Unexpected Results: Your Response
 
@@ -38,7 +38,7 @@ A teammate once implemented a major change without team input, causing unexpecte
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-teamwork-unforeseen-outcomes/)
 
-<sub>Asked at: Microsoft · Topic: behavioral</sub>
+<sub>Company: Microsoft · Topic: behavioral</sub>
 
 ### A Time You Aligned Stakeholders With Conflicting Priorities
 
@@ -46,7 +46,7 @@ When faced with conflicting stakeholder priorities, I first gathered input from 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/managing-conflicting-priorities-stakeholders/)
 
-<sub>Asked at: Meta (Facebook), Google, Microsoft, TikTok · Topic: program sense</sub>
+<sub>Company: Meta (Facebook), Google, Microsoft, TikTok · Topic: program sense</sub>
 
 ### A Time You Helped Someone Succeed
 
@@ -54,7 +54,7 @@ I once mentored a new teammate struggling with our analytics tools, guiding them
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-support-achieving-goals/)
 
-<sub>Asked at: Microsoft · Topic: behavioral</sub>
+<sub>Company: Microsoft · Topic: behavioral</sub>
 
 ### A Time You Struggled to Understand a Customer's Needs
 
@@ -62,7 +62,7 @@ When I struggled to understand a customer's needs, I asked targeted questions an
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/customer-needs-identification-struggles/)
 
-<sub>Asked at: Microsoft</sub>
+<sub>Company: Microsoft</sub>
 
 ### A Time You Taught Yourself Something to Solve a Problem
 
@@ -70,7 +70,7 @@ I once needed to automate a manual reporting process, so I taught myself Python 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/independent-learning-challenge-experience/)
 
-<sub>Asked at: Microsoft</sub>
+<sub>Company: Microsoft</sub>
 
 ### A Time You Used Analytical Skills to Solve a Hard Problem
 
@@ -78,7 +78,7 @@ I once tackled a spike in customer complaints by analyzing support ticket data a
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-analytical-problem-solving/)
 
-<sub>Asked at: Microsoft · Topic: behavioral</sub>
+<sub>Company: Microsoft · Topic: behavioral</sub>
 
 ### A/B Testing on Bing: User-Tied vs Un-Tied Flights
 
@@ -86,7 +86,7 @@ I would use a user-tied flight when the test feature impacts users over multiple
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/ab-test-user-tied-vs-untied/)
 
-<sub>Asked at: Microsoft, State Bank Of India · Topic: analytical</sub>
+<sub>Company: Microsoft, State Bank Of India · Topic: analytical</sub>
 
 ### An Engineer Is Underperforming: How Do You Handle It?
 
@@ -94,7 +94,7 @@ I would approach the engineer privately to understand any challenges they’re f
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-project-manager-team-contribution/)
 
-<sub>Asked at: Microsoft · Topic: behavioral</sub>
+<sub>Company: Microsoft · Topic: behavioral</sub>
 
 ### As Microsoft's CEO, How Would You Grow Internet Explorer?
 
@@ -102,7 +102,7 @@ To grow Internet Explorer as Microsoft's CEO, I would focus on dramatically impr
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/microsoft-ceo-strategies-internet-explorer/)
 
-<sub>Asked at: Google, Microsoft · Topic: product strategy</sub>
+<sub>Company: Google, Microsoft · Topic: product strategy</sub>
 
 ### Azure HPC: Drive Adoption in the Energy Sector
 
@@ -110,7 +110,7 @@ To drive Azure HPC adoption in the energy sector, I would tailor industry-specif
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/azure-hpc-strategy-energy-sector/)
 
-<sub>Asked at: Microsoft · Topic: product strategy</sub>
+<sub>Company: Microsoft · Topic: product strategy</sub>
 
 ### Bing PM: Capture 5% of Google's Search Share
 
@@ -118,7 +118,7 @@ To capture 5% of Google's search market share, I would focus on integrating Bing
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-bing-market-strategy/)
 
-<sub>Asked at: Microsoft · Topic: product strategy</sub>
+<sub>Company: Microsoft · Topic: product strategy</sub>
 
 ### Can you describe your present position?
 
@@ -126,7 +126,7 @@ I currently lead a team of five software engineers at Tech Innovations, managing
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-interview-present-position/)
 
-<sub>Asked at: Meta (Facebook), Microsoft · Topic: behavioral</sub>
+<sub>Company: Meta (Facebook), Microsoft · Topic: behavioral</sub>
 
 ### Create a cookbook application
 
@@ -134,7 +134,7 @@ To design a cookbook app, start by identifying the target users and their main p
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/cookbook-application-product-design/)
 
-<sub>Asked at: Microsoft · Topic: product design</sub>
+<sub>Company: Microsoft · Topic: product design</sub>
 
 ### Create a financial product aimed at children
 
@@ -142,7 +142,7 @@ Design a digital financial app for children that combines interactive savings, s
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/financial-product-design-for-children/)
 
-<sub>Asked at: Microsoft, Affable · Topic: product design</sub>
+<sub>Company: Microsoft, Affable · Topic: product design</sub>
 
 ### Create a kitchen design
 
@@ -150,7 +150,7 @@ Start by identifying the kitchen users and their specific needs, then define req
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/kitchen-design-ideas/)
 
-<sub>Asked at: Microsoft · Topic: product design</sub>
+<sub>Company: Microsoft · Topic: product design</sub>
 
 ### Create a Least Recently Used (LRU) cache
 
@@ -158,7 +158,7 @@ To implement an LRU cache, I would use a hashmap for O(1) access and a doubly li
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/lru-cache-system-design/)
 
-<sub>Asked at: Microsoft, Peloton, Robinhood, WhatsApp · Topic: system design</sub>
+<sub>Company: Microsoft, Peloton, Robinhood, WhatsApp · Topic: system design</sub>
 
 ### Create a mobile phone specifically designed for tweens
 
@@ -166,7 +166,7 @@ I would design a durable, customizable smartphone for tweens with robust parenta
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/mobile-phone-design-for-tweens/)
 
-<sub>Asked at: Microsoft · Topic: product design</sub>
+<sub>Company: Microsoft · Topic: product design</sub>
 
 ### Create a parking area
 
@@ -174,7 +174,7 @@ I would design a parking lot system using object-oriented principles, defining e
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/create-parking-area-design/)
 
-<sub>Asked at: Microsoft · Topic: product design</sub>
+<sub>Company: Microsoft · Topic: product design</sub>
 
 ### Create a platform for home cooks?
 
@@ -182,7 +182,7 @@ I would design a marketplace platform connecting home cooks with local customers
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/home-cook-platform-design/)
 
-<sub>Asked at: Microsoft · Topic: product design</sub>
+<sub>Company: Microsoft · Topic: product design</sub>
 
 ### Create a refrigerator specifically for children
 
@@ -190,15 +190,15 @@ Design a refrigerator for children aged 4 to 8, with a lower height, rounded edg
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/children-refrigerator-product-design/)
 
-<sub>Asked at: Microsoft · Topic: product design</sub>
+<sub>Company: Microsoft · Topic: product design</sub>
 
 ### Create a risk management strategy for a data center
 
-A risk management strategy for a data center starts with identifying risks like natural disasters, power loss, cyber threats, and human error. Implement redundancy, strong security protocols, and staff training to mitigate these. Develop disaster recovery and business continuity plans, and regularly review and update the strategy as threats evolve.
+List what can stop the data center, estimate how often each event happens and what it costs, and spend first where chance times cost is highest. Power usually leads the list. For each risk, decide to avoid, reduce, insure or accept it, name one owner, and test the plan with real drills.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/risk-management-data-center-strategy/)
 
-<sub>Asked at: Microsoft · Topic: technical</sub>
+<sub>Company: Microsoft · Topic: technical</sub>
 
 ### Create a search engine tailored for children
 
@@ -206,7 +206,7 @@ To create a search engine for children, I would implement strict content filteri
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/search-engine-for-children/)
 
-<sub>Asked at: Microsoft</sub>
+<sub>Company: Microsoft</sub>
 
 ### Create a security system for a hotel
 
@@ -214,7 +214,7 @@ I would design a layered hotel security system with smart keycards for access co
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/hotel-security-system-design/)
 
-<sub>Asked at: Microsoft · Topic: product design</sub>
+<sub>Company: Microsoft · Topic: product design</sub>
 
 ### Create a video game suitable for a 5-year-old child
 
@@ -222,7 +222,7 @@ I would design a colorful, interactive game called Animal Friends Adventure, whe
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/video-game-design-for-children/)
 
-<sub>Asked at: Microsoft · Topic: product design</sub>
+<sub>Company: Microsoft · Topic: product design</sub>
 
 ### Create an application for bicycle rentals
 
@@ -230,7 +230,7 @@ I would design a user-centered bicycle rental app featuring real-time bike avail
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/bicycle-rental-application-design/)
 
-<sub>Asked at: Microsoft · Topic: product design</sub>
+<sub>Company: Microsoft · Topic: product design</sub>
 
 ### Create an ATM specifically for visually impaired users
 
@@ -238,7 +238,7 @@ Design an ATM for visually impaired users by integrating voice guidance, tactile
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/atm-design-visually-impaired-users/)
 
-<sub>Asked at: Google, Microsoft</sub>
+<sub>Company: Google, Microsoft</sub>
 
 ### Create an intelligent whiteboard for a workplace
 
@@ -246,7 +246,7 @@ Design an intelligent whiteboard with features like automatic digitization of no
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/intelligent-whiteboard-workplace-design/)
 
-<sub>Asked at: Microsoft · Topic: product design</sub>
+<sub>Company: Microsoft · Topic: product design</sub>
 
 ### Create Facebook Messenger
 
@@ -254,31 +254,31 @@ To design Facebook Messenger, I would define the core features like real-time me
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/system-design-create-facebook-messenger/)
 
-<sub>Asked at: Meta (Facebook), Microsoft · Topic: system design</sub>
+<sub>Company: Meta (Facebook), Microsoft · Topic: system design</sub>
 
 ### Create SQL code to generate the Fibonacci series
 
-To generate the Fibonacci series in SQL, use a recursive common table expression (CTE). The CTE starts with two seed values and recursively adds the previous two numbers to produce the next term. This approach demonstrates understanding of recursion in SQL and avoids procedural loops, which SQL does not support.
+Use a recursive common table expression. Start with one row that holds the first two Fibonacci numbers, 0 and 1. Each new row takes the second number as its value and the sum of both as the next. Stop at a row number. This works in PostgreSQL, MySQL 8, SQLite and, without the word RECURSIVE, SQL Server.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/sql-fibonacci-series-code/)
 
-<sub>Asked at: Google, Microsoft · Topic: sql</sub>
+<sub>Company: Google, Microsoft · Topic: sql</sub>
 
 ### Create the backend architecture for Spotify
 
-I would design Spotify's backend using a microservices architecture with separate services for user management, music streaming, playlists, and search. I would use a mix of SQL and NoSQL databases, implement caching with Redis, and deliver music via a CDN. Load balancers ensure scalability and high availability.
+Separate two jobs. Services for accounts, search, playlists and permission to play answer small, fast requests. The audio itself comes from a content delivery network near the listener, as encrypted files in several qualities. Every play is also logged as an event, because payments to artists and recommendations depend on it.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/backend-architecture-spotify/)
 
-<sub>Asked at: Microsoft, Spotify · Topic: technical</sub>
+<sub>Company: Microsoft, Spotify · Topic: technical</sub>
 
 ### Create Uber Eats
 
-To design Uber Eats, I would use a microservices architecture with services for users, orders, restaurants, and delivery. Data would be stored in both SQL and NoSQL databases for transactions and real-time tracking. I would implement REST APIs, load balancing, and push notifications for scalability and responsiveness.
+Treat each order as a state machine shared by three parties: customer, restaurant and courier. The main parts are menus, ordering with payment, dispatch and live tracking. Dispatch is the core. Assign couriers to a group of orders together, not one by one, and let them arrive when the food is ready.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/system-design-uber-eats/)
 
-<sub>Asked at: Meta (Facebook), Microsoft · Topic: system design</sub>
+<sub>Company: Meta (Facebook), Microsoft · Topic: system design</sub>
 
 ### Debug a Microsoft Dynamics Dashboard That Isn't Updating
 
@@ -286,7 +286,7 @@ To debug a Microsoft Dynamics dashboard that isn't updating, I first confirm the
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/microsoft-dynamics-data-update-issue/)
 
-<sub>Asked at: Microsoft · Topic: analytical</sub>
+<sub>Company: Microsoft · Topic: analytical</sub>
 
 ### Derived from trees
 
@@ -294,7 +294,7 @@ A tree is a hierarchical data structure with nodes and edges, starting from a ro
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/derived-from-trees-algorithms/)
 
-<sub>Asked at: Microsoft · Topic: algorithms</sub>
+<sub>Company: Microsoft · Topic: algorithms</sub>
 
 ### Describe BERT
 
@@ -302,7 +302,7 @@ BERT stands for Bidirectional Encoder Representations from Transformers and was 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/understanding-bert-concept/)
 
-<sub>Asked at: Microsoft · Topic: concept</sub>
+<sub>Company: Microsoft · Topic: concept</sub>
 
 ### Describe multithreading
 
@@ -310,7 +310,7 @@ Multithreading is a programming technique where a single process contains multip
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/multithreading-data-structures/)
 
-<sub>Asked at: Microsoft · Topic: data structures</sub>
+<sub>Company: Microsoft · Topic: data structures</sub>
 
 ### Describe the distinctions between L1 and L2 regression
 
@@ -318,7 +318,7 @@ L1 regression, or Lasso, minimizes the sum of absolute coefficient values, leadi
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/l1-l2-regression-differences/)
 
-<sub>Asked at: Microsoft · Topic: concept</sub>
+<sub>Company: Microsoft · Topic: concept</sub>
 
 ### Describe what a blockchain is to a five-year-old
 
@@ -326,7 +326,7 @@ I would say a blockchain is like a special notebook that everyone shares, where 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/blockchain-explained-for-kids/)
 
-<sub>Asked at: Microsoft · Topic: behavioral</sub>
+<sub>Company: Microsoft · Topic: behavioral</sub>
 
 ### Design a Community-Powered Knowledge Portal
 
@@ -334,7 +334,7 @@ Design a community-powered knowledge portal by identifying user personas, enabli
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/community-powered-knowledge-portal/)
 
-<sub>Asked at: Microsoft · Topic: product design</sub>
+<sub>Company: Microsoft · Topic: product design</sub>
 
 ### Design a Dashboard for an Electric Vehicle
 
@@ -342,7 +342,7 @@ I would design a digital dashboard that prioritizes EV-specific data like batter
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/electric-vehicle-dashboard-design/)
 
-<sub>Asked at: Microsoft · Topic: product design</sub>
+<sub>Company: Microsoft · Topic: product design</sub>
 
 ### Design a Health App for the Microsoft Ecosystem
 
@@ -350,7 +350,7 @@ Design a cross-platform health app for the Microsoft ecosystem that leverages Az
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/health-app-microsoft-ecosystem/)
 
-<sub>Asked at: Microsoft · Topic: product design</sub>
+<sub>Company: Microsoft · Topic: product design</sub>
 
 ### Design a Hoverboard for Kids
 
@@ -358,7 +358,7 @@ I would prioritize safety by adding features like speed limits and auto-balance,
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/hoverboard-design-for-children/)
 
-<sub>Asked at: Microsoft · Topic: product design</sub>
+<sub>Company: Microsoft · Topic: product design</sub>
 
 ### Design a LinkedIn for Freelancers
 
@@ -366,7 +366,7 @@ I would design a LinkedIn for freelancers by focusing on portfolio showcases, pr
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/freelancer-platform-product-design/)
 
-<sub>Asked at: Microsoft · Topic: product design</sub>
+<sub>Company: Microsoft · Topic: product design</sub>
 
 ### Design a New Line of Vending Machines for Hotels
 
@@ -374,7 +374,7 @@ I would begin by researching hotel guest needs and space constraints, then defin
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/vending-machine-design-hotels/)
 
-<sub>Asked at: Google, Microsoft · Topic: product design</sub>
+<sub>Company: Google, Microsoft · Topic: product design</sub>
 
 ### Design a Parental Control Product for Screen Time
 
@@ -382,7 +382,7 @@ I would design a cross-platform parental control app that lets parents set scree
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/parental-control-screen-time-management/)
 
-<sub>Asked at: Microsoft · Topic: product design</sub>
+<sub>Company: Microsoft · Topic: product design</sub>
 
 ### Design a Personal Task Management App
 
@@ -390,7 +390,7 @@ Design a personal task management app by first identifying user needs like organ
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/task-management-app-individual-use/)
 
-<sub>Asked at: Microsoft</sub>
+<sub>Company: Microsoft</sub>
 
 ### Design a Photography App for the Visually Impaired
 
@@ -398,7 +398,7 @@ Design the app with AI-powered audio descriptions of photos, full voice command 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/photography-app-visually-impaired/)
 
-<sub>Asked at: Microsoft · Topic: product design</sub>
+<sub>Company: Microsoft · Topic: product design</sub>
 
 ### Design a Product to Help Dorm Students Make Friends
 
@@ -406,7 +406,7 @@ I would design a mobile app with a three-tier architecture: a client app for stu
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/dormitory-friend-connection-product/)
 
-<sub>Asked at: Microsoft · Topic: product design</sub>
+<sub>Company: Microsoft · Topic: product design</sub>
 
 ### Design a Touchscreen Table for a Restaurant
 
@@ -414,7 +414,7 @@ Design a touchscreen table using durable, waterproof materials with an intuitive
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/touchscreen-table-restaurant-design/)
 
-<sub>Asked at: Microsoft, Uber · Topic: product design</sub>
+<sub>Company: Microsoft, Uber · Topic: product design</sub>
 
 ### Design a URL Shortener Like Bit.ly
 
@@ -422,7 +422,7 @@ To design a URL shortener like Bit.ly, I would use a REST API with endpoints to 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/url-shortening-service-design/)
 
-<sub>Asked at: Microsoft · Topic: technical</sub>
+<sub>Company: Microsoft · Topic: technical</sub>
 
 ### Design a Vending Machine for an Airport
 
@@ -430,7 +430,7 @@ I would design an airport vending machine with a multilingual touchscreen, multi
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/airport-vending-machine-design/)
 
-<sub>Asked at: Microsoft · Topic: product design</sub>
+<sub>Company: Microsoft · Topic: product design</sub>
 
 ### Design an Alarm Clock for the Visually Impaired
 
@@ -438,7 +438,7 @@ Design an alarm clock for the visually impaired using tactile controls with Brai
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/alarm-clock-visually-impaired-design/)
 
-<sub>Asked at: Google, Microsoft · Topic: product design</sub>
+<sub>Company: Google, Microsoft · Topic: product design</sub>
 
 ### Design an App Marketplace for Microsoft Office
 
@@ -446,7 +446,7 @@ Key factors to consider are user needs, developer incentives, security, seamless
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/app-marketplace-microsoft-office/)
 
-<sub>Asked at: Microsoft · Topic: product strategy</sub>
+<sub>Company: Microsoft · Topic: product strategy</sub>
 
 ### Design an AR App for Campus Tours
 
@@ -454,7 +454,7 @@ I would create an AR app that provides interactive campus navigation, overlays b
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/augmented-reality-campus-tours/)
 
-<sub>Asked at: Microsoft · Topic: product design</sub>
+<sub>Company: Microsoft · Topic: product design</sub>
 
 ### Design an Email App for Visually Impaired Users
 
@@ -462,7 +462,7 @@ I designed an email app for visually impaired users by focusing on voice control
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/email-application-visually-impaired/)
 
-<sub>Asked at: Microsoft · Topic: behavioral</sub>
+<sub>Company: Microsoft · Topic: behavioral</sub>
 
 ### Design an Iron for Visually Impaired People
 
@@ -470,7 +470,7 @@ Design the iron with tactile Braille indicators for temperature settings, distin
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/iron-design-visually-impaired/)
 
-<sub>Asked at: Microsoft</sub>
+<sub>Company: Microsoft</sub>
 
 ### Design an Online Library That Gets Kids Reading
 
@@ -478,7 +478,7 @@ Design an online library for kids with a vibrant, intuitive interface, age-appro
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/online-library-promoting-reading-children/)
 
-<sub>Asked at: Microsoft</sub>
+<sub>Company: Microsoft</sub>
 
 ### Design Front-End and Back-End Systems for a Food Truck
 
@@ -486,7 +486,7 @@ I would build a mobile-friendly front-end with React for browsing the menu, plac
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/food-truck-system-development/)
 
-<sub>Asked at: Microsoft · Topic: technical</sub>
+<sub>Company: Microsoft · Topic: technical</sub>
 
 ### Design Google Photos for Visually Impaired Users
 
@@ -494,7 +494,7 @@ To enhance Google Photos for visually impaired users, I would add AI-powered det
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/accessible-photo-app-design/)
 
-<sub>Asked at: Microsoft</sub>
+<sub>Company: Microsoft</sub>
 
 ### Design India's CoWIN Portal: Features and Metrics
 
@@ -502,7 +502,7 @@ For partner personas like healthcare providers and government officials, I would
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/cowin-portal-key-features-metrics/)
 
-<sub>Asked at: Microsoft · Topic: analytical</sub>
+<sub>Company: Microsoft · Topic: analytical</sub>
 
 ### Design LinkedIn for Blue-Collar Workers
 
@@ -510,7 +510,7 @@ Design a mobile-first, easy-to-use networking platform tailored for blue-collar 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/linkedin-blue-collar-platform-design/)
 
-<sub>Asked at: LinkedIn, Microsoft · Topic: product design</sub>
+<sub>Company: LinkedIn, Microsoft · Topic: product design</sub>
 
 ### Design Software for Parents to Monitor Kids' Screen Time
 
@@ -518,7 +518,7 @@ A robust parental control app should track screen time across devices, allow par
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/software-solution-child-screen-time/)
 
-<sub>Asked at: Microsoft · Topic: product design</sub>
+<sub>Company: Microsoft · Topic: product design</sub>
 
 ### Detect and Block Fraud on Dropbox's Free Tier
 
@@ -526,7 +526,7 @@ Implement a layered system using behavioral analytics, machine learning for anom
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/fraud-prevention-freemium-users/)
 
-<sub>Asked at: Microsoft · Topic: technical</sub>
+<sub>Company: Microsoft · Topic: technical</sub>
 
 ### Encode a List of Numbers as a Single Number
 
@@ -534,7 +534,7 @@ You can encode a list of numbers as a single number by concatenating their strin
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/data-structures-save-numbers/)
 
-<sub>Asked at: Atlassian, Microsoft · Topic: data structures</sub>
+<sub>Company: Atlassian, Microsoft · Topic: data structures</sub>
 
 ### Enhance the experience of relocating to a new city
 
@@ -542,7 +542,7 @@ Develop an all-in-one relocation assistant that guides users through every stage
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/relocating-to-new-city-experience/)
 
-<sub>Asked at: Microsoft · Topic: product design</sub>
+<sub>Company: Microsoft · Topic: product design</sub>
 
 ### Find a Gap in Music Apps and Design a Solution
 
@@ -550,7 +550,7 @@ I would design a platform that connects emerging musicians with industry profess
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/music-industry-product-design-solutions/)
 
-<sub>Asked at: Microsoft · Topic: product design</sub>
+<sub>Company: Microsoft · Topic: product design</sub>
 
 ### Find All Dictionary Words on a Boggle Board
 
@@ -558,7 +558,7 @@ Use depth-first search from each board cell, marking visited cells to prevent re
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/boggle-board-dictionary-words/)
 
-<sub>Asked at: Microsoft · Topic: algorithms</sub>
+<sub>Company: Microsoft · Topic: algorithms</sub>
 
 ### Find Duplicates in an Array of 1 to N in O(1) Space
 
@@ -566,7 +566,7 @@ The sum comparison method checks for duplicates by comparing the array's sum to 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/check-array-duplicates-constant-time/)
 
-<sub>Asked at: Microsoft · Topic: algorithms</sub>
+<sub>Company: Microsoft · Topic: algorithms</sub>
 
 ### Find Integers That Appear an Even Number of Times
 
@@ -574,7 +574,7 @@ Use a hash map or dictionary to count occurrences of each integer in the list, t
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/even-count-integers-list/)
 
-<sub>Asked at: Microsoft</sub>
+<sub>Company: Microsoft</sub>
 
 ### Find Product-Market Fit for Sticky Notes
 
@@ -582,7 +582,7 @@ Sticky Post-Its have strong product-market fit due to their unique ability to pr
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-market-fit-adhesive-notes/)
 
-<sub>Asked at: Microsoft · Topic: product strategy</sub>
+<sub>Company: Microsoft · Topic: product strategy</sub>
 
 ### Find the Rotation Count in a Rotated Sorted Array
 
@@ -590,7 +590,7 @@ Use binary search to find the index of the minimum element, which gives the rota
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/circularly-sorted-array-rotations/)
 
-<sub>Asked at: Microsoft · Topic: data structures</sub>
+<sub>Company: Microsoft · Topic: data structures</sub>
 
 ### How do you assess the effects of a shifting timeline?
 
@@ -598,7 +598,7 @@ To assess the effects of a shifting timeline, I first identify the cause and ana
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/assessing-shifting-timelines/)
 
-<sub>Asked at: Microsoft · Topic: program sense</sub>
+<sub>Company: Microsoft · Topic: program sense</sub>
 
 ### How Do You Choose K in K-Means?
 
@@ -606,7 +606,7 @@ To choose the value of k in k-means, common methods include the Elbow method, wh
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/k-means-algorithm-value-of-k/)
 
-<sub>Asked at: Microsoft · Topic: concept</sub>
+<sub>Company: Microsoft · Topic: concept</sub>
 
 ### How Do You Get to Know Your Customers Better?
 
@@ -614,7 +614,7 @@ I use a combination of direct customer engagement, such as interviews and survey
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/customer-understanding-strategies/)
 
-<sub>Asked at: Microsoft</sub>
+<sub>Company: Microsoft</sub>
 
 ### How Do You Handle Disagreeing With Your Manager?
 
@@ -622,7 +622,7 @@ When I disagreed with my manager on a project approach, I respectfully shared my
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-managing-differing-opinions/)
 
-<sub>Asked at: Microsoft · Topic: behavioral</sub>
+<sub>Company: Microsoft · Topic: behavioral</sub>
 
 ### How Do You Measure the Success of a Product Launch?
 
@@ -630,7 +630,7 @@ To assess the success of a product launch, I focus on key metrics such as sales 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-launch-success-indicators/)
 
-<sub>Asked at: Microsoft · Topic: analytical</sub>
+<sub>Company: Microsoft · Topic: analytical</sub>
 
 ### How Does an Email Travel From Outlook to Gmail?
 
@@ -638,7 +638,7 @@ When sending an email from Outlook to Gmail, the Outlook client submits the emai
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/outlook-to-gmail-email-process/)
 
-<sub>Asked at: Microsoft · Topic: technical</sub>
+<sub>Company: Microsoft · Topic: technical</sub>
 
 ### How Have You Used Data to Build Solutions?
 
@@ -646,7 +646,7 @@ I have used data to identify trends and inform decision-making, such as analyzin
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/data-driven-solution-development/)
 
-<sub>Asked at: Microsoft</sub>
+<sub>Company: Microsoft</sub>
 
 ### How Would You Design a Product for Cyclists?
 
@@ -654,7 +654,7 @@ I would start by researching cyclists’ needs through interviews and observatio
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-design-for-cyclists/)
 
-<sub>Asked at: Microsoft · Topic: product design</sub>
+<sub>Company: Microsoft · Topic: product design</sub>
 
 ### How Would You Design and Launch a TinyURL?
 
@@ -662,7 +662,7 @@ I would identify user needs for URL shortening, design a simple web interface, a
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-design-introducing-tinyurl/)
 
-<sub>Asked at: Microsoft · Topic: product design</sub>
+<sub>Company: Microsoft · Topic: product design</sub>
 
 ### How Would You Fix Long Lines at an Amusement Park Ride?
 
@@ -670,7 +670,7 @@ I would implement a virtual queuing system so guests can reserve a spot in line 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/analytical-approach-queue-management/)
 
-<sub>Asked at: Microsoft · Topic: analytical</sub>
+<sub>Company: Microsoft · Topic: analytical</sub>
 
 ### How Would You Grow Skype's Revenue and Market Share?
 
@@ -678,7 +678,7 @@ To grow Skype’s revenue and market share, I would introduce premium business f
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/boost-revenue-expand-market-share-skype/)
 
-<sub>Asked at: Microsoft</sub>
+<sub>Company: Microsoft</sub>
 
 ### How Would You Improve the Health of the Internet?
 
@@ -686,7 +686,7 @@ To enhance the well-being of the internet, I would prioritize improving data pri
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-internet-well-being/)
 
-<sub>Asked at: Microsoft</sub>
+<sub>Company: Microsoft</sub>
 
 ### How Would You Improve Your Favorite Product?
 
@@ -694,7 +694,7 @@ I would enhance my favorite product, the Kindle, by adding color e-ink technolog
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-favorite-product-design/)
 
-<sub>Asked at: eBay, Google, Microsoft · Topic: product design</sub>
+<sub>Company: eBay, Google, Microsoft · Topic: product design</sub>
 
 ### How Would You Increase Adoption of Office for the Web?
 
@@ -702,7 +702,7 @@ To boost adoption of Office for the web, I would implement full-featured offline
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/boost-office-web-adoption/)
 
-<sub>Asked at: Microsoft · Topic: product strategy</sub>
+<sub>Company: Microsoft · Topic: product strategy</sub>
 
 ### How Would You Move a Legacy-System Client to the Cloud?
 
@@ -710,7 +710,7 @@ I start by analyzing the client's legacy system and understanding their goals fo
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/cloud-solution-client-collaboration/)
 
-<sub>Asked at: Microsoft · Topic: behavioral</sub>
+<sub>Company: Microsoft · Topic: behavioral</sub>
 
 ### How Would You Prioritize Snapchat's Strategy?
 
@@ -718,7 +718,7 @@ I would prioritize Snapchat's strategy by focusing on deepening engagement with 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/snapchat-strategy-prioritization-approach/)
 
-<sub>Asked at: Microsoft · Topic: product strategy</sub>
+<sub>Company: Microsoft · Topic: product strategy</sub>
 
 ### How Would You Reimagine the Microsoft Developer Network?
 
@@ -726,7 +726,7 @@ I would reimagine the Microsoft Developer Network by prioritizing a modern, intu
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/reimagining-microsoft-developer-network/)
 
-<sub>Asked at: Microsoft · Topic: product design</sub>
+<sub>Company: Microsoft · Topic: product design</sub>
 
 ### How Would You Use Virtual Reality in Education?
 
@@ -734,7 +734,7 @@ I would leverage virtual reality to create immersive simulations, such as virtua
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/virtual-reality-education-enhancement/)
 
-<sub>Asked at: Microsoft · Topic: product design</sub>
+<sub>Company: Microsoft · Topic: product design</sub>
 
 ### How Would You Work With a Visually Impaired Teammate?
 
@@ -742,7 +742,7 @@ I collaborated with a visually impaired teammate by ensuring all project materia
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/collaborating-with-visually-impaired-teammate/)
 
-<sub>Asked at: Microsoft · Topic: behavioral</sub>
+<sub>Company: Microsoft · Topic: behavioral</sub>
 
 ### In what ways would you reimagine a car dashboard?
 
@@ -750,7 +750,7 @@ I would redesign the car dashboard to prioritize user safety and customization b
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/reimagining-car-dashboard-design/)
 
-<sub>Asked at: Microsoft · Topic: product design</sub>
+<sub>Company: Microsoft · Topic: product design</sub>
 
 ### Invert a Sentence
 
@@ -758,7 +758,7 @@ To invert a sentence, split the string into words using a language's split funct
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/invert-a-sentence-algorithm/)
 
-<sub>Asked at: Microsoft · Topic: algorithms</sub>
+<sub>Company: Microsoft · Topic: algorithms</sub>
 
 ### Koko is consuming bananas
 
@@ -766,7 +766,7 @@ Use binary search to determine the minimum eating speed at which Koko can finish
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/koko-banana-consumption-algorithms/)
 
-<sub>Asked at: Amazon, Microsoft · Topic: algorithms</sub>
+<sub>Company: Amazon, Microsoft · Topic: algorithms</sub>
 
 ### LeetCode 347: Top K Frequent Elements
 
@@ -774,7 +774,7 @@ To solve Top K Frequent Elements efficiently, use a hash map to count frequencie
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/top-k-frequent-elements-approach/)
 
-<sub>Asked at: Microsoft · Topic: algorithms</sub>
+<sub>Company: Microsoft · Topic: algorithms</sub>
 
 ### Longest Substring Without Repeating Characters
 
@@ -782,7 +782,7 @@ Use a sliding window with a hash set or map to track characters and their indice
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/longest-substring-non-repeating-characters/)
 
-<sub>Asked at: Microsoft · Topic: algorithms</sub>
+<sub>Company: Microsoft · Topic: algorithms</sub>
 
 ### Microsoft Project Management Discussion Forum
 
@@ -790,7 +790,7 @@ Managing discussion boards at Microsoft requires fostering inclusive, productive
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/microsoft-project-management-forum/)
 
-<sub>Asked at: Microsoft</sub>
+<sub>Company: Microsoft</sub>
 
 ### Please share some information about yourself
 
@@ -798,7 +798,7 @@ I am a software engineer with five years of experience building scalable web app
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-interview-self-introduction/)
 
-<sub>Asked at: Apple, Capital One, DoorDash, Meta (Facebook), Google, LinkedIn, Microsoft, Salesforce, Service Now, Uber, Visa · Topic: behavioral</sub>
+<sub>Company: Apple, Capital One, DoorDash, Meta (Facebook), Google, LinkedIn, Microsoft, Salesforce, Service Now, Uber, Visa · Topic: behavioral</sub>
 
 ### Product of Array Except Self
 
@@ -806,7 +806,7 @@ To solve the Product of Array Except Self problem efficiently, use two passes to
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/array-product-excluding-index/)
 
-<sub>Asked at: Microsoft · Topic: algorithms</sub>
+<sub>Company: Microsoft · Topic: algorithms</sub>
 
 ### Propose Features to Deepen Connections on Instagram
 
@@ -814,7 +814,7 @@ Introduce interest-based communities where users can join groups around shared p
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/instagram-connection-enhancement-features/)
 
-<sub>Asked at: Microsoft · Topic: product design</sub>
+<sub>Company: Microsoft · Topic: product design</sub>
 
 ### Reasons to Choose Microsoft
 
@@ -822,7 +822,7 @@ I chose Microsoft because I admire its commitment to innovation and empowering p
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/reasons-to-choose-microsoft/)
 
-<sub>Asked at: Microsoft · Topic: behavioral</sub>
+<sub>Company: Microsoft · Topic: behavioral</sub>
 
 ### Reduce Serving Time at an Ice Cream Shop
 
@@ -830,7 +830,7 @@ To reduce serving time at an ice cream shop, I would streamline the order-taking
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/improve-serving-time-ice-cream-shop/)
 
-<sub>Asked at: Microsoft · Topic: analytical</sub>
+<sub>Company: Microsoft · Topic: analytical</sub>
 
 ### Share an experience when you earned someone's trust
 
@@ -838,7 +838,7 @@ When I joined a new team, a colleague was hesitant to share project details due 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/earned-trust-experience-interview/)
 
-<sub>Asked at: Google, Microsoft · Topic: behavioral</sub>
+<sub>Company: Google, Microsoft · Topic: behavioral</sub>
 
 ### Share an experience when your project did not succeed
 
@@ -846,7 +846,7 @@ I once led a project that missed its deadline due to underestimated complexity a
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-project-failure-experience/)
 
-<sub>Asked at: Meta (Facebook), Microsoft · Topic: behavioral</sub>
+<sub>Company: Meta (Facebook), Microsoft · Topic: behavioral</sub>
 
 ### Share with me your biggest achievement
 
@@ -854,7 +854,7 @@ I led a project to streamline our onboarding process, reducing setup time by 30%
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/biggest-achievement-interview-question/)
 
-<sub>Asked at: Amazon, Apple, Microsoft, Plaid · Topic: behavioral</sub>
+<sub>Company: Amazon, Apple, Microsoft, Plaid · Topic: behavioral</sub>
 
 ### Share with me your most significant failure
 
@@ -862,7 +862,7 @@ In a previous role, I led a project that failed due to my assumption that everyo
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-significant-failure-examples/)
 
-<sub>Asked at: Amazon, DoorDash, Meesho, Microsoft, Qualtrics, Twitch · Topic: behavioral</sub>
+<sub>Company: Amazon, DoorDash, Meesho, Microsoft, Qualtrics, Twitch · Topic: behavioral</sub>
 
 ### Should Microsoft Azure Build a Data Center in Space?
 
@@ -870,7 +870,7 @@ Microsoft Azure should not immediately build a data center in space due to high 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/microsoft-azure-space-data-center/)
 
-<sub>Asked at: Microsoft · Topic: product strategy</sub>
+<sub>Company: Microsoft · Topic: product strategy</sub>
 
 ### Should Microsoft modify its pricing strategies?
 
@@ -878,7 +878,7 @@ Microsoft should regularly review and adapt its pricing strategies to remain com
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/microsoft-pricing-strategy-modification/)
 
-<sub>Asked at: Microsoft · Topic: product strategy</sub>
+<sub>Company: Microsoft · Topic: product strategy</sub>
 
 ### Someone Who Had a Major Influence on Your Career
 
@@ -886,15 +886,15 @@ During my first job, I connected with a senior engineer who became a mentor and 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/professional-influence-meaningful-connections/)
 
-<sub>Asked at: Microsoft</sub>
+<sub>Company: Microsoft</sub>
 
 ### Stack vs Heap Memory Allocation
 
-Stack memory is managed automatically and is used for static memory allocation, offering fast access but limited size. Heap memory is manually managed, supports dynamic allocation, and can handle larger, long-lived data, but is slower and prone to memory leaks if not handled properly.
+The stack holds the local variables of running functions. Its memory is reserved when a function is called and released when it returns: fast, but limited in size. The heap holds data that outlives a function or whose size is known only at run time. In C you free it yourself; in Java, Python or Go a garbage collector does.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/stack-vs-heap-memory-allocation/)
 
-<sub>Asked at: Apple, Microsoft · Topic: data structures</sub>
+<sub>Company: Apple, Microsoft · Topic: data structures</sub>
 
 ### Swiggy PM: Design and Launch a Product for Restaurants
 
@@ -902,7 +902,7 @@ I would start by identifying restaurant pain points through research, then defin
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-design-launch-restaurants/)
 
-<sub>Asked at: Microsoft · Topic: product design</sub>
+<sub>Company: Microsoft · Topic: product design</sub>
 
 ### Tell Me About a Time You Changed Someone's Mind
 
@@ -910,7 +910,7 @@ During a team project, a colleague preferred a complex solution that risked dela
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-persuasion-experience/)
 
-<sub>Asked at: Asana, Meta (Facebook), Microsoft, Rakuten, Gladly · Topic: behavioral</sub>
+<sub>Company: Asana, Meta (Facebook), Microsoft, Rakuten, Gladly · Topic: behavioral</sub>
 
 ### Tell Me About a Time You Failed (Microsoft)
 
@@ -918,7 +918,7 @@ At a previous job, I led a project that missed its deadline because I underestim
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-failure-experience-reflection/)
 
-<sub>Asked at: Microsoft · Topic: behavioral</sub>
+<sub>Company: Microsoft · Topic: behavioral</sub>
 
 ### Tell Me About a Time You Handled a Conflict (DoorDash)
 
@@ -926,7 +926,7 @@ I once disagreed with a teammate about how to prioritize tasks for a product lau
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-conflict-resolution-experience/)
 
-<sub>Asked at: DoorDash, Google, Microsoft, Stripe · Topic: behavioral</sub>
+<sub>Company: DoorDash, Google, Microsoft, Stripe · Topic: behavioral</sub>
 
 ### The Most Complex Project You've Worked On (Microsoft)
 
@@ -934,7 +934,7 @@ I led a cross-team initiative to migrate legacy data to a new cloud platform at 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-intricate-project-experience/)
 
-<sub>Asked at: Microsoft · Topic: behavioral</sub>
+<sub>Company: Microsoft · Topic: behavioral</sub>
 
 ### Top Skills a Project Manager Needs
 
@@ -942,7 +942,7 @@ I rely on strong leadership to motivate my team and keep projects on track, clea
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/project-manager-essential-skills/)
 
-<sub>Asked at: Microsoft · Topic: behavioral</sub>
+<sub>Company: Microsoft · Topic: behavioral</sub>
 
 ### Types of User Needs in Mobile Apps and How to Meet Them
 
@@ -950,7 +950,7 @@ I would categorize user needs in mobile apps as functional, usability, aesthetic
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/mobile-app-needs-categorization/)
 
-<sub>Asked at: Microsoft · Topic: product design</sub>
+<sub>Company: Microsoft · Topic: product design</sub>
 
 ### Uber PM: Design a Smartwatch App
 
@@ -958,15 +958,15 @@ Design a minimalist Uber smartwatch app focused on quick ride requests, preset d
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-smartwatch-app/)
 
-<sub>Asked at: Microsoft · Topic: product design</sub>
+<sub>Company: Microsoft · Topic: product design</sub>
 
 ### What approach would you take to design an elevator?
 
-I would start by clarifying user needs and building requirements, then define key specifications like capacity, speed, and safety features. I’d design for accessibility, energy efficiency, and intuitive controls. I’d iterate on the layout and user interface, ensuring compliance with safety and accessibility standards.
+I would start with the building and its busiest five minutes, not with the cabin. The number of people decides how many cars are needed and how big they are. Then I would design the ride for everyone, including people in wheelchairs, choose the rule for the next floor, and plan for a power outage and a fire.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/elevator-design-approach/)
 
-<sub>Asked at: Google, Microsoft · Topic: product design</sub>
+<sub>Company: Google, Microsoft · Topic: product design</sub>
 
 ### What Are Your Weaknesses as a Product Manager?
 
@@ -974,15 +974,15 @@ One area I continue to improve is balancing my attention to detail with the need
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-shortcomings-addressing/)
 
-<sub>Asked at: Microsoft · Topic: behavioral</sub>
+<sub>Company: Microsoft · Topic: behavioral</sub>
 
 ### What aspect of technology excites you the most?
 
-Artificial intelligence excites me the most because of its transformative potential across industries. I am inspired by how AI can solve complex problems, automate mundane tasks, and create new opportunities for innovation. This passion drives me to stay updated on advancements and integrate AI solutions into my work.
+Name one specific thing and not a trend. Say what it makes possible, where you have used it yourself and how it connects to this job. "AI" is too broad. "Captions that let my father follow a phone call" is something people can ask about. Add one doubt, because it makes your enthusiasm more credible.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/technology-aspect-excites-you/)
 
-<sub>Asked at: Microsoft · Topic: technical</sub>
+<sub>Company: Microsoft · Topic: technical</sub>
 
 ### What changes would you make to enhance Slack?
 
@@ -990,7 +990,7 @@ I would enhance Slack by introducing a built-in lightweight project management t
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-slack-product-design/)
 
-<sub>Asked at: Dropbox, Microsoft · Topic: product design</sub>
+<sub>Company: Dropbox, Microsoft · Topic: product design</sub>
 
 ### What Do You Do When Your Team Is Slowing You Down?
 
@@ -998,7 +998,7 @@ When my team was slowing me down on a project, I initiated an open discussion to
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/team-hindering-progress-steps/)
 
-<sub>Asked at: Microsoft · Topic: behavioral</sub>
+<sub>Company: Microsoft · Topic: behavioral</sub>
 
 ### What exactly is a perceptron?
 
@@ -1006,7 +1006,7 @@ A perceptron is a basic unit of a neural network used for binary classification.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/what-is-a-perceptron/)
 
-<sub>Asked at: Microsoft · Topic: concept</sub>
+<sub>Company: Microsoft · Topic: concept</sub>
 
 ### What Is the Biggest Risk You've Ever Taken?
 
@@ -1014,7 +1014,7 @@ I proposed overhauling our team's workflow by implementing a new project managem
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-significant-risks-taken/)
 
-<sub>Asked at: Microsoft · Topic: behavioral</sub>
+<sub>Company: Microsoft · Topic: behavioral</sub>
 
 ### What is the daily volume of Slack messages sent?
 
@@ -1022,7 +1022,7 @@ A reasonable estimate for the daily volume of Slack messages is between 4 and 5 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/slack-daily-message-volume/)
 
-<sub>Asked at: Microsoft</sub>
+<sub>Company: Microsoft</sub>
 
 ### What Is Your Favorite Product and How Would You Improve It?
 
@@ -1030,15 +1030,15 @@ My favorite product is the Kindle e-reader because it makes reading accessible a
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/favorite-product-choice-improvement/)
 
-<sub>Asked at: eBay, Microsoft, Remitly · Topic: product strategy</sub>
+<sub>Company: eBay, Microsoft, Remitly · Topic: product strategy</sub>
 
-### What Is Your Favorite Product and Why? (Amazon)
+### What Is Your Favorite Product and Why?
 
 My favorite product is the Kindle because it offers a distraction-free reading experience, excellent battery life, and portability. Its e-ink display reduces eye strain and mimics real paper. I appreciate how it syncs across devices and makes accessing books easy. I would improve it by integrating more robust audiobook features.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/favorite-product-choice-reasons/)
 
-<sub>Asked at: Amazon, Atlassian, Blend, Chime, Cruise, DoorDash, Meta (Facebook), Google, Google Cloud (GCP), Grubhub, Instacart, LinkedIn, MasterClass, Microsoft, Peloton, SAP, Spotify, Tesla, Unity, Walmart Labs, Mobile.de, Palo Alto Networks · Topic: product design</sub>
+<sub>Company: Amazon, Atlassian, Blend, Chime, Cruise, DoorDash, Meta (Facebook), Google, Google Cloud (GCP), Grubhub, Instacart, LinkedIn, MasterClass, Microsoft, Peloton, SAP, Spotify, Tesla, Unity, Walmart Labs, Mobile.de, Palo Alto Networks · Topic: product design</sub>
 
 ### What is your process for generating product ideas?
 
@@ -1046,7 +1046,7 @@ I start by identifying user pain points through data analysis and customer feedb
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-ideas-generation-process/)
 
-<sub>Asked at: Amazon, Microsoft · Topic: behavioral</sub>
+<sub>Company: Amazon, Microsoft · Topic: behavioral</sub>
 
 ### What Makes a Great Product Manager?
 
@@ -1054,7 +1054,7 @@ I focus on deeply understanding customer needs and collaborating closely with cr
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/outstanding-product-manager-excellence/)
 
-<sub>Asked at: Microsoft · Topic: behavioral</sub>
+<sub>Company: Microsoft · Topic: behavioral</sub>
 
 ### What makes you the ideal candidate for this position?
 
@@ -1062,7 +1062,7 @@ I am the ideal candidate because I have successfully led cross-functional teams 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/ideal-candidate-behavioral-interview/)
 
-<sub>Asked at: Google, HBO, Microsoft · Topic: behavioral</sub>
+<sub>Company: Google, HBO, Microsoft · Topic: behavioral</sub>
 
 ### What motivated Microsoft to acquire GitHub?
 
@@ -1070,7 +1070,7 @@ Microsoft acquired GitHub to deepen its engagement with the developer community,
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/microsoft-acquire-github-motivation/)
 
-<sub>Asked at: Microsoft</sub>
+<sub>Company: Microsoft</sub>
 
 ### What occurs when you visit a website?
 
@@ -1078,7 +1078,7 @@ When you visit a website, your browser performs a DNS lookup to find the server'
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/what-happens-when-visiting-website/)
 
-<sub>Asked at: Blend, Google, LinkedIn, Microsoft, Ramp · Topic: technical</sub>
+<sub>Company: Blend, Google, LinkedIn, Microsoft, Ramp · Topic: technical</sub>
 
 ### What subscription-based product do you like the most?
 
@@ -1086,7 +1086,7 @@ My favorite subscription-based product is Spotify. I appreciate its vast music l
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/favorite-subscription-product/)
 
-<sub>Asked at: Microsoft</sub>
+<sub>Company: Microsoft</sub>
 
 ### What Technical Obstacle Did You Face on Your Last Project?
 
@@ -1094,7 +1094,7 @@ During a recent project, I faced a technical obstacle when integrating with a th
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/technical-obstacles-last-project/)
 
-<sub>Asked at: Amazon, Microsoft, Stripe</sub>
+<sub>Company: Amazon, Microsoft, Stripe</sub>
 
 ### WhatsApp PM: Serve Kids During Lockdown
 
@@ -1102,7 +1102,7 @@ I would create a WhatsApp Kids version with strict parental controls, limited co
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-whatsapp-kids-lockdown/)
 
-<sub>Asked at: Microsoft · Topic: product design</sub>
+<sub>Company: Microsoft · Topic: product design</sub>
 
 ### Why Are You a Good Fit for Microsoft's Mission?
 
@@ -1110,7 +1110,7 @@ I align with Microsoft's mission by consistently seeking ways to empower others 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-microsoft-mission-alignment/)
 
-<sub>Asked at: Microsoft · Topic: behavioral</sub>
+<sub>Company: Microsoft · Topic: behavioral</sub>
 
 ### Why Did Microsoft Acquire LinkedIn?
 
@@ -1118,7 +1118,7 @@ Microsoft acquired LinkedIn to strengthen its position in the enterprise market 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/microsoft-acquisition-linkedin-reason/)
 
-<sub>Asked at: Microsoft</sub>
+<sub>Company: Microsoft</sub>
 
 ### Why Is Airbnb a Good Product?
 
@@ -1126,7 +1126,7 @@ Airbnb is a beneficial application because it provides travelers with a wide var
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/airbnb-benefits-for-users/)
 
-<sub>Asked at: Microsoft</sub>
+<sub>Company: Microsoft</sub>
 
 ### Why Prime Minister?
 
@@ -1134,7 +1134,7 @@ I want to be a product manager because I love connecting user needs with busines
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-interview-why-prime-minister/)
 
-<sub>Asked at: Asana, Duolingo, Meta (Facebook), Google, Klarna, LinkedIn, Microsoft, TikTok, Uber, Gladly · Topic: behavioral</sub>
+<sub>Company: Asana, Duolingo, Meta (Facebook), Google, Klarna, LinkedIn, Microsoft, TikTok, Uber, Gladly · Topic: behavioral</sub>
 
 ### Why Product Management? What Excites You Most?
 
@@ -1142,7 +1142,7 @@ I am motivated to be a Product Manager because I love turning customer insights 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-career-motivation/)
 
-<sub>Asked at: Microsoft · Topic: behavioral</sub>
+<sub>Company: Microsoft · Topic: behavioral</sub>
 
 ### Why Product Management? Why Is It the Right Fit for You?
 
@@ -1150,7 +1150,7 @@ I chose product management because I love working at the intersection of technol
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-interview-why-choose-pm/)
 
-<sub>Asked at: Microsoft · Topic: behavioral</sub>
+<sub>Company: Microsoft · Topic: behavioral</sub>
 
 ### Your Favorite IoT Product and the Future of IoT
 
@@ -1158,7 +1158,7 @@ My favorite IoT product is the Google Nest Thermostat for its intuitive design a
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/favorite-iot-product-future/)
 
-<sub>Asked at: Microsoft · Topic: product design</sub>
+<sub>Company: Microsoft · Topic: product design</sub>
 
 ### Your Favorite Microsoft Product and How You'd Improve It
 
@@ -1166,7 +1166,7 @@ My favorite Microsoft product is OneNote because of its flexibility for organizi
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/microsoft-product-preference-feedback/)
 
-<sub>Asked at: Microsoft · Topic: product design</sub>
+<sub>Company: Microsoft · Topic: product design</sub>
 
 ### Your Most Challenging Project and How You Improved It
 
@@ -1174,7 +1174,7 @@ I led a cross-functional team to deliver a complex product with a tight deadline
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-challenging-project-enhancements/)
 
-<sub>Asked at: Microsoft · Topic: behavioral</sub>
+<sub>Company: Microsoft · Topic: behavioral</sub>
 
 ### Your Strengths and Weaknesses as a Product Manager
 
@@ -1182,4 +1182,4 @@ One of my strengths as a product manager is building strong cross-functional rel
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/strengths-weaknesses-product-manager/)
 
-<sub>Asked at: Better.com, Microsoft, Peloton, Roblox · Topic: behavioral</sub>
+<sub>Company: Better.com, Microsoft, Peloton, Roblox · Topic: behavioral</sub>
