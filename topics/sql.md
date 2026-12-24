@@ -2,7 +2,7 @@
 
 SQL questions from data and analytics interviews: joins, aggregation, window functions and turning a business question into a query.
 
-**24 questions.** Each has a short answer here; the full page on Prepin has two sample answers and what the interviewer is checking. Browse them all on [SQL Interview Questions](https://prepin.ai/questions/topic/sql/).
+**24 questions.** Each has a short answer here; the full page on Prepin has longer sample answers and what the interviewer is checking. Browse them all on [SQL Interview Questions](https://prepin.ai/questions/topic/sql/).
 
 Practice them out loud with a free AI interviewer: [prepin.ai/ai-mock-interview](https://prepin.ai/ai-mock-interview/)
 
@@ -16,11 +16,11 @@ To compute examination results in SQL, use aggregate functions such as AVG for a
 
 ### Create SQL code to generate the Fibonacci series
 
-To generate the Fibonacci series in SQL, use a recursive common table expression (CTE). The CTE starts with two seed values and recursively adds the previous two numbers to produce the next term. This approach demonstrates understanding of recursion in SQL and avoids procedural loops, which SQL does not support.
+Use a recursive common table expression. Start with one row that holds the first two Fibonacci numbers, 0 and 1. Each new row takes the second number as its value and the sum of both as the next. Stop at a row number. This works in PostgreSQL, MySQL 8, SQLite and, without the word RECURSIVE, SQL Server.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/sql-fibonacci-series-code/)
 
-<sub>Asked at: Google, Microsoft · Topic: sql</sub>
+<sub>Company: Google, Microsoft · Topic: sql</sub>
 
 ### Deceptive Transactions
 
@@ -54,7 +54,7 @@ To solve Instagram engagement SQL questions, analyze the schema and use queries 
 
 ### Latest Transaction
 
-To fetch the latest transaction in SQL, use ORDER BY on the transaction date column in descending order and apply LIMIT 1 to return just the most recent entry. This approach ensures you retrieve only the newest transaction efficiently, regardless of the number of records in the table.
+For the single latest transaction, sort by time in descending order, add the ID as a tie-breaker and take one row. For the latest one per account or per day, number the rows with ROW_NUMBER inside each group and keep number 1. Do not use GROUP BY with MAX alone: it gives the time, not the rest of the row.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/latest-transaction-sql-interview-question/)
 

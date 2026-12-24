@@ -1,8 +1,8 @@
 # LinkedIn Interview Questions
 
-Interview questions reported at LinkedIn, with short sample answers.
+Interview questions tagged LinkedIn in Prepin's question bank, with short sample answers.
 
-**102 questions.** Each has a short answer here; the full page on Prepin has two sample answers and what the interviewer is checking. Browse them all on [LinkedIn Interview Questions](https://prepin.ai/questions/company/linkedin/).
+**102 questions.** Each has a short answer here; the full page on Prepin has longer sample answers and what the interviewer is checking. Browse them all on [LinkedIn Interview Questions](https://prepin.ai/questions/company/linkedin/).
 
 Practice them out loud with a free AI interviewer: [prepin.ai/ai-mock-interview](https://prepin.ai/ai-mock-interview/)
 
@@ -14,7 +14,7 @@ I'm passionate about Duolingo because it makes language learning accessible and 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-launch-strategy-passion/)
 
-<sub>Asked at: LinkedIn</sub>
+<sub>Company: LinkedIn</sub>
 
 ### A Project You Did That Wasn't on the Roadmap
 
@@ -22,7 +22,7 @@ I noticed recurring customer complaints about our onboarding process, even thoug
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-project-roadmap-shift/)
 
-<sub>Asked at: LinkedIn · Topic: behavioral</sub>
+<sub>Company: LinkedIn · Topic: behavioral</sub>
 
 ### A Technical Challenge and Your Role in Solving It
 
@@ -30,7 +30,7 @@ I once led the migration of a legacy reporting tool to a modern cloud-based solu
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/technical-challenge-contributions-example/)
 
-<sub>Asked at: LinkedIn · Topic: behavioral</sub>
+<sub>Company: LinkedIn · Topic: behavioral</sub>
 
 ### A Time You Got a Project Back on Track
 
@@ -38,7 +38,7 @@ I once managed a project that was falling behind due to unclear requirements and
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-project-steering-experience/)
 
-<sub>Asked at: LinkedIn · Topic: behavioral</sub>
+<sub>Company: LinkedIn · Topic: behavioral</sub>
 
 ### Airbnb CEO: Football Cities or Emerging-Market Capitals?
 
@@ -46,7 +46,7 @@ I would compare football cities and emerging-market capitals based on market pot
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/ceo-airbnb-expansion-criteria/)
 
-<sub>Asked at: LinkedIn · Topic: analytical</sub>
+<sub>Company: LinkedIn · Topic: analytical</sub>
 
 ### Airbnb PM: How Would You Design Furniture?
 
@@ -54,7 +54,7 @@ I would focus on designing furniture that enhances guest comfort, reflects local
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-furniture-design-airbnb/)
 
-<sub>Asked at: LinkedIn · Topic: product design</sub>
+<sub>Company: LinkedIn · Topic: product design</sub>
 
 ### Apply a Quadratic Function to a Sorted Array, Keep It Sorted
 
@@ -62,7 +62,7 @@ To apply a quadratic function to a sorted array and keep it sorted, use a two-po
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/quadratic-formula-sorted-array/)
 
-<sub>Asked at: LinkedIn · Topic: algorithms</sub>
+<sub>Company: LinkedIn · Topic: algorithms</sub>
 
 ### As a manager, how do you navigate trade-offs?
 
@@ -70,7 +70,7 @@ When faced with trade-offs, I gather input from my team, analyze the pros and co
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/manager-navigating-trade-offs/)
 
-<sub>Asked at: Amazon, Google, LinkedIn · Topic: behavioral</sub>
+<sub>Company: Amazon, Google, LinkedIn · Topic: behavioral</sub>
 
 ### Can you share your experience in product management?
 
@@ -78,7 +78,7 @@ I have over six years of product management experience leading cross-functional 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-management-experience-interview/)
 
-<sub>Asked at: DoorDash, LinkedIn, TikTok · Topic: behavioral</sub>
+<sub>Company: DoorDash, LinkedIn, TikTok · Topic: behavioral</sub>
 
 ### Combine two sorted arrays
 
@@ -86,7 +86,7 @@ Use the two-pointer technique to merge two sorted arrays in linear time. Initial
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/combine-two-sorted-arrays/)
 
-<sub>Asked at: Meta (Facebook), LinkedIn · Topic: algorithms</sub>
+<sub>Company: Meta (Facebook), LinkedIn · Topic: algorithms</sub>
 
 ### Create a messaging application tailored for kids
 
@@ -94,7 +94,7 @@ Design a messaging app for kids by focusing on age-appropriate features, a simpl
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/messaging-app-design-for-kids/)
 
-<sub>Asked at: LinkedIn, Roblox · Topic: product design</sub>
+<sub>Company: LinkedIn, Roblox · Topic: product design</sub>
 
 ### Create a product for parents
 
@@ -102,7 +102,7 @@ I would design a smart baby monitor with AI-powered insights that detects a baby
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-design-for-parents/)
 
-<sub>Asked at: LinkedIn · Topic: product design</sub>
+<sub>Company: LinkedIn · Topic: product design</sub>
 
 ### Create a product that promotes participation in voting
 
@@ -110,7 +110,7 @@ I would design an app called Civic Connect that provides personalized election r
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/voting-participation-product-design/)
 
-<sub>Asked at: LinkedIn · Topic: product design</sub>
+<sub>Company: LinkedIn · Topic: product design</sub>
 
 ### Create a travel application experience for Meta
 
@@ -118,7 +118,7 @@ Design a travel app for Meta by prioritizing seamless social integration, person
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/travel-app-experience-meta/)
 
-<sub>Asked at: LinkedIn · Topic: product design</sub>
+<sub>Company: LinkedIn · Topic: product design</sub>
 
 ### Create an experience for guests on YouTube
 
@@ -126,7 +126,7 @@ Design a guest experience on YouTube by surfacing trending and popular videos, e
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/youtube-guest-experience-design/)
 
-<sub>Asked at: LinkedIn · Topic: product design</sub>
+<sub>Company: LinkedIn · Topic: product design</sub>
 
 ### Cross-Validation and Testing in Logistic Regression
 
@@ -134,7 +134,7 @@ Cross-validation in logistic regression involves splitting the data into multipl
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/cross-validation-logistic-regression/)
 
-<sub>Asked at: LinkedIn · Topic: concept</sub>
+<sub>Company: LinkedIn · Topic: concept</sub>
 
 ### Describe MapReduce
 
@@ -142,7 +142,7 @@ MapReduce is a programming model for processing large data sets across distribut
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/mapreduce-overview-linkedin/)
 
-<sub>Asked at: LinkedIn</sub>
+<sub>Company: LinkedIn</sub>
 
 ### Design a Complete User Onboarding Experience for an App
 
@@ -150,7 +150,7 @@ I would create a user onboarding experience by first identifying user personas, 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/user-onboarding-experience-app/)
 
-<sub>Asked at: LinkedIn · Topic: system design</sub>
+<sub>Company: LinkedIn · Topic: system design</sub>
 
 ### Design a Piece of Furniture for Airbnb Properties
 
@@ -158,7 +158,7 @@ I would design a modular convertible sofa-bed with integrated storage, tailored 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/airbnb-furniture-design-ideas/)
 
-<sub>Asked at: LinkedIn · Topic: product design</sub>
+<sub>Company: LinkedIn · Topic: product design</sub>
 
 ### Design a Travel Product for Instagram
 
@@ -166,7 +166,7 @@ I would design an integrated travel feature like Travelogue, allowing users to d
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/instagram-travel-product-design/)
 
-<sub>Asked at: LinkedIn · Topic: product design</sub>
+<sub>Company: LinkedIn · Topic: product design</sub>
 
 ### Design LinkedIn for Blue-Collar Workers
 
@@ -174,7 +174,7 @@ Design a mobile-first, easy-to-use networking platform tailored for blue-collar 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/linkedin-blue-collar-platform-design/)
 
-<sub>Asked at: LinkedIn, Microsoft · Topic: product design</sub>
+<sub>Company: LinkedIn, Microsoft · Topic: product design</sub>
 
 ### Enhance the onboarding process for LinkedIn
 
@@ -182,7 +182,7 @@ To enhance LinkedIn's onboarding, I would introduce a personalized interactive w
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-linkedin-onboarding-process/)
 
-<sub>Asked at: LinkedIn · Topic: product design</sub>
+<sub>Company: LinkedIn · Topic: product design</sub>
 
 ### Execute k-means clustering
 
@@ -190,7 +190,7 @@ To execute k-means clustering, start by initializing k random centroids. Assign 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/k-means-clustering-execution/)
 
-<sub>Asked at: Amazon, Meta (Facebook), LinkedIn · Topic: analytical</sub>
+<sub>Company: Amazon, Meta (Facebook), LinkedIn · Topic: analytical</sub>
 
 ### Experiments You Ran on a Previous Product
 
@@ -198,23 +198,23 @@ I led an A/B test on a product's onboarding flow to reduce user drop-off. By sim
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-product-experiment-experiences/)
 
-<sub>Asked at: LinkedIn · Topic: behavioral</sub>
+<sub>Company: LinkedIn · Topic: behavioral</sub>
 
 ### Explain what an endpoint is and give two examples
 
-An endpoint is a specific URL or address where an API receives requests and sends responses, serving as a connection point for communication between systems. For example, https://api.example.com/users/123 retrieves information about user 123, while https://api.example.com/products/456 returns details about product 456.
+An endpoint is one operation of an API at a fixed address: an HTTP method plus a path. Example one: GET /users/123 returns the user with ID 123. Example two: POST /users creates a new user. The path /users can serve several endpoints, because the method belongs to the definition as much as the path does.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/what-is-an-endpoint-examples/)
 
-<sub>Asked at: LinkedIn</sub>
+<sub>Company: LinkedIn</sub>
 
 ### Find a Triplet That Forms a Triangle in an Array
 
-Sort the array and check each set of three consecutive numbers. If the sum of the two smaller numbers is greater than the largest, those three can form a triangle. This approach runs in O(n log n) time due to sorting, which is more efficient than checking all triplets with three nested loops.
+Three lengths form a triangle if the two shorter ones together are longer than the longest. Sort the array and check each group of three neighbors: if a + b > c holds for any triplet, it also holds for some neighbors. Sorting takes O(n log n), the check O(n).
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/triplet-integers-triangle-algorithm/)
 
-<sub>Asked at: LinkedIn · Topic: algorithms</sub>
+<sub>Company: LinkedIn · Topic: algorithms</sub>
 
 ### How Did You Measure Success for a Product You Built?
 
@@ -222,7 +222,7 @@ To evaluate product success, I first defined clear goals and KPIs, such as user 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/evaluating-product-success/)
 
-<sub>Asked at: Asana, LinkedIn · Topic: analytical</sub>
+<sub>Company: Asana, LinkedIn · Topic: analytical</sub>
 
 ### How Do You Know Your Mousetrap Is Better?
 
@@ -230,7 +230,7 @@ To evaluate if our mousetrap is better, I would compare measurable criteria such
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/mousetrap-effectiveness-evaluation/)
 
-<sub>Asked at: LinkedIn · Topic: analytical</sub>
+<sub>Company: LinkedIn · Topic: analytical</sub>
 
 ### How Do You Prioritize Features With Engineering?
 
@@ -238,7 +238,7 @@ I prioritize features by aligning them with business goals and user needs, using
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/feature-prioritization-criteria-engineering/)
 
-<sub>Asked at: LinkedIn · Topic: behavioral</sub>
+<sub>Company: LinkedIn · Topic: behavioral</sub>
 
 ### How Do You Prioritize Requests From Multiple Teams?
 
@@ -246,7 +246,7 @@ I prioritize requests by evaluating urgency, business impact, and alignment with
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/prioritization-multiple-requests-teams/)
 
-<sub>Asked at: LinkedIn · Topic: product strategy</sub>
+<sub>Company: LinkedIn · Topic: product strategy</sub>
 
 ### How Do You Work With Competing Stakeholders?
 
@@ -254,7 +254,7 @@ I collaborate with competing stakeholders by actively listening to their perspec
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/collaborate-competing-stakeholders-priorities/)
 
-<sub>Asked at: LinkedIn</sub>
+<sub>Company: LinkedIn</sub>
 
 ### How Does Airbnb's Pricing Model Work?
 
@@ -262,7 +262,7 @@ Airbnb uses a dynamic pricing model where hosts set base prices and can enable S
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/airbnb-pricing-model-analysis/)
 
-<sub>Asked at: LinkedIn · Topic: analytical</sub>
+<sub>Company: LinkedIn · Topic: analytical</sub>
 
 ### How Would You Design a YouTube Landing Page?
 
@@ -270,7 +270,7 @@ I would start by identifying key user groups—viewers, creators, and advertiser
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/youtube-landing-page-design/)
 
-<sub>Asked at: LinkedIn · Topic: product design</sub>
+<sub>Company: LinkedIn · Topic: product design</sub>
 
 ### How Would You Design an AI Data Product?
 
@@ -278,7 +278,7 @@ To design an AI data product, I would clarify objectives, source and preprocess 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/ai-data-product-design-approach/)
 
-<sub>Asked at: LinkedIn · Topic: system design</sub>
+<sub>Company: LinkedIn · Topic: system design</sub>
 
 ### How Would You Grow LinkedIn's Student User Base?
 
@@ -286,7 +286,7 @@ I would partner with universities to run LinkedIn onboarding workshops and creat
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/expand-linkedin-student-user-base/)
 
-<sub>Asked at: LinkedIn</sub>
+<sub>Company: LinkedIn</sub>
 
 ### How Would You Improve Spotify With Social Features?
 
@@ -294,7 +294,7 @@ I would enhance Spotify by adding collaborative playlists with real-time editing
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-spotify-social-features/)
 
-<sub>Asked at: LinkedIn · Topic: product design</sub>
+<sub>Company: LinkedIn · Topic: product design</sub>
 
 ### How Would You Increase Engagement on the LinkedIn Feed?
 
@@ -302,7 +302,7 @@ I would introduce interactive polls and Q&A sessions that allow users to engage 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-linkedin-newsfeed-engagement/)
 
-<sub>Asked at: LinkedIn · Topic: product design</sub>
+<sub>Company: LinkedIn · Topic: product design</sub>
 
 ### How Would You Launch a New Feature to Market?
 
@@ -310,7 +310,7 @@ I would begin by identifying user needs and validating the feature concept with 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-launch-feature-development/)
 
-<sub>Asked at: LinkedIn · Topic: product strategy</sub>
+<sub>Company: LinkedIn · Topic: product strategy</sub>
 
 ### How Would You Launch LinkedIn in Belarus?
 
@@ -318,7 +318,7 @@ I would start by conducting market research to understand Belarusian user needs 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/introducing-linkedin-belarus-strategy/)
 
-<sub>Asked at: LinkedIn · Topic: product strategy</sub>
+<sub>Company: LinkedIn · Topic: product strategy</sub>
 
 ### How Would You Launch LinkedIn Learning in a New Country?
 
@@ -326,7 +326,7 @@ To launch LinkedIn Learning in a new country, I would start with in-depth market
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/introducing-linkedin-learning-strategy/)
 
-<sub>Asked at: LinkedIn · Topic: product strategy</sub>
+<sub>Company: LinkedIn · Topic: product strategy</sub>
 
 ### How Would You Measure Success for LinkedIn Events?
 
@@ -334,7 +334,7 @@ To evaluate the success of LinkedIn events, I would focus on metrics like attend
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/evaluate-success-linkedin-events/)
 
-<sub>Asked at: LinkedIn · Topic: analytical</sub>
+<sub>Company: LinkedIn · Topic: analytical</sub>
 
 ### How Would You Measure Success for LinkedIn Jobs?
 
@@ -342,7 +342,7 @@ I would assess LinkedIn's Job feature effectiveness by tracking user engagement 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/assessing-linkedin-job-feature-effectiveness/)
 
-<sub>Asked at: LinkedIn</sub>
+<sub>Company: LinkedIn</sub>
 
 ### How Would You React to Competitors Shipping New Features?
 
@@ -350,15 +350,15 @@ When competitors launch new features, I analyze their impact and consult with cu
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-competitor-feature-reaction/)
 
-<sub>Asked at: LinkedIn · Topic: behavioral</sub>
+<sub>Company: LinkedIn · Topic: behavioral</sub>
 
 ### Kth Smallest and Kth Largest Element in a BST
 
-Use in-order traversal to find the k-th smallest element in a BST, as it visits nodes in ascending order. For the k-th largest, use reverse in-order traversal. Both methods have O(N) time complexity, but augmenting nodes with subtree sizes can optimize this to O(h), where h is the tree height.
+An inorder walk of a binary search tree visits the values in ascending order. Stop at the k-th one and you have the k-th smallest. For the k-th largest, walk in the opposite direction: right, node, left. Both take O(h + k) time for a tree of height h, because you do not visit the rest.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/kth-smallest-largest-bst/)
 
-<sub>Asked at: LinkedIn · Topic: data structures</sub>
+<sub>Company: LinkedIn · Topic: data structures</sub>
 
 ### LinkedIn iOS App Installs Declined: What Do You Do?
 
@@ -366,7 +366,7 @@ First, analyze install trends and segment by region, device, and time to identif
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/declining-installs-linkedin-ios-app/)
 
-<sub>Asked at: LinkedIn</sub>
+<sub>Company: LinkedIn</sub>
 
 ### LinkedIn Live Video: How Would You Measure Success?
 
@@ -374,7 +374,7 @@ To assess the success of LinkedIn Live Video, I would track user engagement metr
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-linkedin-live-video-success/)
 
-<sub>Asked at: LinkedIn · Topic: analytical</sub>
+<sub>Company: LinkedIn · Topic: analytical</sub>
 
 ### LinkedIn Messages Aren't Working: How Do You Debug It?
 
@@ -382,7 +382,7 @@ I would first check if the LinkedIn messaging issue is user-specific or widespre
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/linkedin-messages-troubleshooting-steps/)
 
-<sub>Asked at: LinkedIn · Topic: analytical</sub>
+<sub>Company: LinkedIn · Topic: analytical</sub>
 
 ### LinkedIn PM: How Would You Design Reactions?
 
@@ -390,7 +390,7 @@ I would start by identifying user needs for reactions on LinkedIn, then conduct 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-linkedin-reactions-approach/)
 
-<sub>Asked at: LinkedIn · Topic: product design</sub>
+<sub>Company: LinkedIn · Topic: product design</sub>
 
 ### LinkedIn Project Management Discussion Forum
 
@@ -398,7 +398,7 @@ I would prioritize creating a professional, inclusive environment by curating re
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/linkedin-project-management-forum/)
 
-<sub>Asked at: LinkedIn</sub>
+<sub>Company: LinkedIn</sub>
 
 ### LinkedIn Stories Failed: What Would You Have Done?
 
@@ -406,15 +406,15 @@ I would have focused on features that support professional growth, such as live 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/linkedin-stories-alternative-approach/)
 
-<sub>Asked at: LinkedIn · Topic: product design</sub>
+<sub>Company: LinkedIn · Topic: product design</sub>
 
 ### Log-Likelihood Loss and Maximum Likelihood Estimation
 
-The log-likelihood loss function in logistic regression quantifies how well the model predicts the observed data. Maximizing this log-likelihood is equivalent to using maximum likelihood estimation, which finds the model parameters that make the observed outcomes most probable. Thus, minimizing the negative log-likelihood loss directly implements MLE in logistic regression.
+They are the same thing with the sign flipped. Logistic regression gives each label a probability. Multiply these probabilities and you get the likelihood of the data; its logarithm is the log-likelihood. Log loss is the negative log-likelihood divided by the number of samples, so minimizing log loss is maximum likelihood estimation.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/log-likelihood-loss-logistic-regression/)
 
-<sub>Asked at: LinkedIn · Topic: concept</sub>
+<sub>Company: LinkedIn · Topic: concept</sub>
 
 ### Longest Subarray of Consecutive Integers
 
@@ -422,7 +422,7 @@ To find the longest subarray of consecutive integers, use a nested loop to check
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/longest-subarray-consecutive-integers/)
 
-<sub>Asked at: LinkedIn · Topic: algorithms</sub>
+<sub>Company: LinkedIn · Topic: algorithms</sub>
 
 ### Make a Fair Coin From a Biased Coin Function
 
@@ -430,7 +430,7 @@ To make a fair coin from a biased coin, use the Von Neumann method: flip the bia
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/biased-coin-equal-likelihood-function/)
 
-<sub>Asked at: LinkedIn · Topic: technical</sub>
+<sub>Company: LinkedIn · Topic: technical</sub>
 
 ### Persuade Stakeholders to Launch a LinkedIn Analytics Platform
 
@@ -438,7 +438,7 @@ I would start by identifying the key benefits a new analytics platform would bri
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-stakeholder-persuasion-analytics-launch/)
 
-<sub>Asked at: LinkedIn · Topic: behavioral</sub>
+<sub>Company: LinkedIn · Topic: behavioral</sub>
 
 ### Pick a LinkedIn Product and Improve It
 
@@ -446,7 +446,7 @@ I would focus on enhancing LinkedIn Events by introducing smarter event recommen
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/linkedin-product-enhancement-strategies/)
 
-<sub>Asked at: LinkedIn · Topic: product design</sub>
+<sub>Company: LinkedIn · Topic: product design</sub>
 
 ### Please share some information about yourself
 
@@ -454,7 +454,7 @@ I am a software engineer with five years of experience building scalable web app
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-interview-self-introduction/)
 
-<sub>Asked at: Apple, Capital One, DoorDash, Meta (Facebook), Google, LinkedIn, Microsoft, Salesforce, Service Now, Uber, Visa · Topic: behavioral</sub>
+<sub>Company: Apple, Capital One, DoorDash, Meta (Facebook), Google, LinkedIn, Microsoft, Salesforce, Service Now, Uber, Visa · Topic: behavioral</sub>
 
 ### Please share your educational background with me
 
@@ -462,7 +462,7 @@ I earned my Bachelor’s degree in Information Technology from State University,
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-educational-background/)
 
-<sub>Asked at: LinkedIn · Topic: behavioral</sub>
+<sub>Company: LinkedIn · Topic: behavioral</sub>
 
 ### Same Scope, Half the Timeline: How Do You Deliver?
 
@@ -470,7 +470,7 @@ I would immediately assess opportunities to parallelize workstreams, negotiate f
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/tpm-project-deliverables-timeline-reduction/)
 
-<sub>Asked at: LinkedIn · Topic: program sense</sub>
+<sub>Company: LinkedIn · Topic: program sense</sub>
 
 ### Select your preferred product and enhance it
 
@@ -478,7 +478,7 @@ I would enhance Google Calendar by adding an AI-powered scheduling assistant tha
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/preferred-product-enhancement-techniques/)
 
-<sub>Asked at: Google, LinkedIn, Stripe, TikTok · Topic: product design</sub>
+<sub>Company: Google, LinkedIn, Stripe, TikTok · Topic: product design</sub>
 
 ### Share your background in statistics
 
@@ -486,7 +486,7 @@ I have a strong background in statistics from both academic and professional exp
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/statistics-background-interview/)
 
-<sub>Asked at: LinkedIn · Topic: analytical</sub>
+<sub>Company: LinkedIn · Topic: analytical</sub>
 
 ### Share your experience with machine learning
 
@@ -494,7 +494,7 @@ I developed a recommendation system using collaborative filtering and neural net
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/machine-learning-experience-interview/)
 
-<sub>Asked at: Amazon, Meta (Facebook), LinkedIn, Uber · Topic: behavioral</sub>
+<sub>Company: Amazon, Meta (Facebook), LinkedIn, Uber · Topic: behavioral</sub>
 
 ### Should Airbnb Enter the Furniture Market?
 
@@ -502,7 +502,7 @@ Airbnb should proceed only if they identify a clear strategic advantage and syne
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/airbnb-furniture-market-strategy/)
 
-<sub>Asked at: LinkedIn · Topic: product strategy</sub>
+<sub>Company: LinkedIn · Topic: product strategy</sub>
 
 ### Should LinkedIn Build a Feature for Freelancers?
 
@@ -510,7 +510,7 @@ I would start by researching the needs of freelancers and contractors, then anal
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/linkedin-product-strategy-freelancers/)
 
-<sub>Asked at: LinkedIn · Topic: product strategy</sub>
+<sub>Company: LinkedIn · Topic: product strategy</sub>
 
 ### Should LinkedIn consider purchasing Discord?
 
@@ -518,7 +518,7 @@ LinkedIn should carefully consider acquiring Discord, as it could add real-time 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/linkedin-discord-acquisition-strategy/)
 
-<sub>Asked at: LinkedIn · Topic: product strategy</sub>
+<sub>Company: LinkedIn · Topic: product strategy</sub>
 
 ### Should LinkedIn create a live video feature?
 
@@ -526,7 +526,7 @@ LinkedIn should consider a live video feature, as it could boost engagement thro
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/linkedin-live-video-feature/)
 
-<sub>Asked at: LinkedIn · Topic: product strategy</sub>
+<sub>Company: LinkedIn · Topic: product strategy</sub>
 
 ### Should LinkedIn create a standalone messaging app?
 
@@ -534,7 +534,7 @@ LinkedIn should focus on improving its in-app messaging rather than launching a 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/should-linkedin-create-messaging-app/)
 
-<sub>Asked at: LinkedIn</sub>
+<sub>Company: LinkedIn</sub>
 
 ### Should LinkedIn Launch Video Conferencing?
 
@@ -542,7 +542,7 @@ LinkedIn should consider launching a video conferencing feature to enhance profe
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/linkedin-video-conferencing-strategy/)
 
-<sub>Asked at: LinkedIn · Topic: product strategy</sub>
+<sub>Company: LinkedIn · Topic: product strategy</sub>
 
 ### Should LinkedIn Localize the Developer Experience?
 
@@ -550,7 +550,7 @@ LinkedIn should consider localizing the developer experience to address the uniq
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/linkedin-developer-experience-locales/)
 
-<sub>Asked at: LinkedIn · Topic: product strategy</sub>
+<sub>Company: LinkedIn · Topic: product strategy</sub>
 
 ### Show Jobs in a User's City Based on Search History
 
@@ -558,7 +558,7 @@ To show job listings in a user's city based on their search history, store recen
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/job-listings-same-city-user-history/)
 
-<sub>Asked at: LinkedIn · Topic: system design</sub>
+<sub>Company: LinkedIn · Topic: system design</sub>
 
 ### Sort an Array of 0s, 1s and 2s
 
@@ -566,7 +566,7 @@ The most efficient way to sort an array of only 0s, 1s, and 2s is the Dutch Nati
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/arrange-array-0s-1s-2s/)
 
-<sub>Asked at: LinkedIn · Topic: algorithms</sub>
+<sub>Company: LinkedIn · Topic: algorithms</sub>
 
 ### Technical Challenges You Faced Running a Program (LinkedIn)
 
@@ -574,7 +574,7 @@ While leading a program to migrate legacy systems to the cloud, I faced issues w
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/technical-challenges-program-execution/)
 
-<sub>Asked at: LinkedIn · Topic: behavioral</sub>
+<sub>Company: LinkedIn · Topic: behavioral</sub>
 
 ### Tell Me About a Time You Challenged the Status Quo
 
@@ -582,7 +582,7 @@ In my last job, I noticed our team spent too much time on manual reporting, so I
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/challenging-existing-norms-experience/)
 
-<sub>Asked at: Amazon, LinkedIn · Topic: behavioral</sub>
+<sub>Company: Amazon, LinkedIn · Topic: behavioral</sub>
 
 ### The Best Product or Feature You've Built
 
@@ -590,7 +590,7 @@ The best feature I developed was an AI-powered recommendation engine for a shopp
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/best-product-feature-developed/)
 
-<sub>Asked at: LinkedIn · Topic: product design</sub>
+<sub>Company: LinkedIn · Topic: product design</sub>
 
 ### Walk Me Through a Program You Managed End to End
 
@@ -598,7 +598,7 @@ I managed an end-to-end rollout of a new CRM system, leading requirements gather
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/program-management-process-example/)
 
-<sub>Asked at: LinkedIn · Topic: program sense</sub>
+<sub>Company: LinkedIn · Topic: program sense</sub>
 
 ### What Affects LinkedIn's Performance Across Markets?
 
@@ -606,7 +606,7 @@ LinkedIn's performance varies by market due to factors like user behavior, local
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/linkedin-performance-market-factors/)
 
-<sub>Asked at: LinkedIn · Topic: technical</sub>
+<sub>Company: LinkedIn · Topic: technical</sub>
 
 ### What changes would you make to enhance Rover?
 
@@ -614,7 +614,7 @@ I would enhance Rover by expanding its service availability in underserved rural
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-rover-linkedin-interview/)
 
-<sub>Asked at: LinkedIn</sub>
+<sub>Company: LinkedIn</sub>
 
 ### What changes would you make to enhance Spotify?
 
@@ -622,7 +622,7 @@ I would enhance Spotify by introducing more robust social features, such as coll
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-spotify-product-design/)
 
-<sub>Asked at: DoorDash, LinkedIn, Spotify · Topic: product design</sub>
+<sub>Company: DoorDash, LinkedIn, Spotify · Topic: product design</sub>
 
 ### What distinguishes a join from a union?
 
@@ -630,7 +630,7 @@ A JOIN merges rows from two or more tables based on a related column, combining 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/join-vs-union-differences/)
 
-<sub>Asked at: LinkedIn</sub>
+<sub>Company: LinkedIn</sub>
 
 ### What Do You Think of LinkedIn's Acquisition of Glint?
 
@@ -638,7 +638,7 @@ LinkedIn's acquisition of Glint strengthens its HR solutions by integrating Glin
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/linkedin-glint-acquisition-strategy/)
 
-<sub>Asked at: LinkedIn · Topic: product strategy</sub>
+<sub>Company: LinkedIn · Topic: product strategy</sub>
 
 ### What does a web server request entail?
 
@@ -646,7 +646,7 @@ A web server request consists of a request line with the HTTP method, URL, and p
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/web-server-request-explained/)
 
-<sub>Asked at: LinkedIn · Topic: technical</sub>
+<sub>Company: LinkedIn · Topic: technical</sub>
 
 ### What enhancements would you make to LinkedIn Messaging?
 
@@ -654,15 +654,15 @@ I would enhance LinkedIn Messaging by adding message prioritization and filterin
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/linkedin-messaging-enhancements/)
 
-<sub>Asked at: LinkedIn</sub>
+<sub>Company: LinkedIn</sub>
 
 ### What Happens When You Open a Bitly URL?
 
-When you open a Bitly URL, your browser first resolves the Bitly domain through DNS, then sends an HTTP request to Bitly. Bitly's server looks up the short code in its database and responds with an HTTP 301 redirect to the original long URL. Your browser then loads the destination page.
+The browser looks up the address of bit.ly, opens an encrypted connection and asks for the short code. Bitly finds the long URL behind that code, records the click and answers with a 301 redirect. The browser then starts over with the long URL: new lookup, new connection, new request. You only see the last page.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/bitly-url-background-process/)
 
-<sub>Asked at: LinkedIn · Topic: system design</sub>
+<sub>Company: LinkedIn · Topic: system design</sub>
 
 ### What is the method for performing a lookup in SQL?
 
@@ -670,15 +670,15 @@ To perform a lookup in SQL, use a SELECT statement with a WHERE clause to filter
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/sql-lookup-methods/)
 
-<sub>Asked at: LinkedIn</sub>
+<sub>Company: LinkedIn</sub>
 
-### What Is Your Favorite Product and Why? (Amazon)
+### What Is Your Favorite Product and Why?
 
 My favorite product is the Kindle because it offers a distraction-free reading experience, excellent battery life, and portability. Its e-ink display reduces eye strain and mimics real paper. I appreciate how it syncs across devices and makes accessing books easy. I would improve it by integrating more robust audiobook features.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/favorite-product-choice-reasons/)
 
-<sub>Asked at: Amazon, Atlassian, Blend, Chime, Cruise, DoorDash, Meta (Facebook), Google, Google Cloud (GCP), Grubhub, Instacart, LinkedIn, MasterClass, Microsoft, Peloton, SAP, Spotify, Tesla, Unity, Walmart Labs, Mobile.de, Palo Alto Networks · Topic: product design</sub>
+<sub>Company: Amazon, Atlassian, Blend, Chime, Cruise, DoorDash, Meta (Facebook), Google, Google Cloud (GCP), Grubhub, Instacart, LinkedIn, MasterClass, Microsoft, Peloton, SAP, Spotify, Tesla, Unity, Walmart Labs, Mobile.de, Palo Alto Networks · Topic: product design</sub>
 
 ### What Is Your Ideal Project Management Role?
 
@@ -686,7 +686,7 @@ I thrive in project management roles where I lead cross-functional teams to deli
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/perfect-project-management-position/)
 
-<sub>Asked at: LinkedIn · Topic: behavioral</sub>
+<sub>Company: LinkedIn · Topic: behavioral</sub>
 
 ### What Kind of People Do You Like to Work With?
 
@@ -694,7 +694,7 @@ I work best with people who are proactive, communicative, and open to feedback. 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/collaboration-preferences-interview-question/)
 
-<sub>Asked at: LinkedIn · Topic: behavioral</sub>
+<sub>Company: LinkedIn · Topic: behavioral</sub>
 
 ### What Makes a Great Project Manager?
 
@@ -702,7 +702,7 @@ I noticed that the most effective project managers I worked with always communic
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/effective-strategies-project-managers/)
 
-<sub>Asked at: Asana, LinkedIn · Topic: behavioral</sub>
+<sub>Company: Asana, LinkedIn · Topic: behavioral</sub>
 
 ### What motivates you to seek a position at LinkedIn?
 
@@ -710,7 +710,7 @@ I am inspired by LinkedIn’s mission to connect professionals and create econom
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-motivation-seeking-linkedin/)
 
-<sub>Asked at: LinkedIn · Topic: behavioral</sub>
+<sub>Company: LinkedIn · Topic: behavioral</sub>
 
 ### What occurs when you visit a website?
 
@@ -718,7 +718,7 @@ When you visit a website, your browser performs a DNS lookup to find the server'
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/what-happens-when-visiting-website/)
 
-<sub>Asked at: Blend, Google, LinkedIn, Microsoft, Ramp · Topic: technical</sub>
+<sub>Company: Blend, Google, LinkedIn, Microsoft, Ramp · Topic: technical</sub>
 
 ### What qualities define an effective product manager?
 
@@ -726,7 +726,7 @@ I believe an effective product manager combines strong communication, strategic 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/effective-product-manager-qualities/)
 
-<sub>Asked at: Google, Google Cloud (GCP), JP Morgan Chase, LinkedIn · Topic: behavioral</sub>
+<sub>Company: Google, Google Cloud (GCP), JP Morgan Chase, LinkedIn · Topic: behavioral</sub>
 
 ### What should LinkedIn develop next?
 
@@ -734,7 +734,7 @@ LinkedIn should develop a mentorship marketplace that matches users with potenti
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/linkedin-product-strategy-ideas/)
 
-<sub>Asked at: LinkedIn · Topic: product strategy</sub>
+<sub>Company: LinkedIn · Topic: product strategy</sub>
 
 ### What suggestions do you have for enhancing Headspace?
 
@@ -742,7 +742,7 @@ I would enhance Headspace by introducing a personalized onboarding flow that rec
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-headspace-product-design/)
 
-<sub>Asked at: LinkedIn · Topic: product design</sub>
+<sub>Company: LinkedIn · Topic: product design</sub>
 
 ### Which Features Would Grow LinkedIn Premium Subscriptions?
 
@@ -750,7 +750,7 @@ To grow LinkedIn Premium subscriptions, I would develop advanced career analytic
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/increase-linkedin-premium-subscriptions/)
 
-<sub>Asked at: LinkedIn · Topic: product design</sub>
+<sub>Company: LinkedIn · Topic: product design</sub>
 
 ### Why Are Complete Profiles a Competitive Edge for LinkedIn?
 
@@ -758,7 +758,7 @@ LinkedIn's competitive edge comes from complete user profiles, which enable bett
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/linkedin-profile-completion-competitive-edge/)
 
-<sub>Asked at: LinkedIn · Topic: product strategy</sub>
+<sub>Company: LinkedIn · Topic: product strategy</sub>
 
 ### Why Did Facebook Buy Instagram?
 
@@ -766,7 +766,7 @@ Facebook acquired Instagram to eliminate a rising competitor, expand its reach a
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-acquisition-instagram-reason/)
 
-<sub>Asked at: LinkedIn · Topic: product strategy</sub>
+<sub>Company: LinkedIn · Topic: product strategy</sub>
 
 ### Why Do Complete LinkedIn Profiles Matter?
 
@@ -774,7 +774,7 @@ Fully completed LinkedIn profiles boost users' visibility, credibility, and job 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/importance-completing-linkedin-profiles/)
 
-<sub>Asked at: LinkedIn · Topic: product strategy</sub>
+<sub>Company: LinkedIn · Topic: product strategy</sub>
 
 ### Why Prime Minister?
 
@@ -782,7 +782,7 @@ I want to be a product manager because I love connecting user needs with busines
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-interview-why-prime-minister/)
 
-<sub>Asked at: Asana, Duolingo, Meta (Facebook), Google, Klarna, LinkedIn, Microsoft, TikTok, Uber, Gladly · Topic: behavioral</sub>
+<sub>Company: Asana, Duolingo, Meta (Facebook), Google, Klarna, LinkedIn, Microsoft, TikTok, Uber, Gladly · Topic: behavioral</sub>
 
 ### Yelp PM: How Would You Detect Fake Reviews?
 
@@ -790,7 +790,7 @@ I would use machine learning algorithms to flag suspicious reviews based on patt
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/identify-fraudulent-reviews-methods/)
 
-<sub>Asked at: LinkedIn · Topic: analytical</sub>
+<sub>Company: LinkedIn · Topic: analytical</sub>
 
 ### Your Favorite Digital or Hardware Product and Why
 
@@ -798,7 +798,7 @@ My favorite digital product is Notion because of its versatility and seamless in
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/preferred-digital-hardware-product/)
 
-<sub>Asked at: LinkedIn · Topic: product design</sub>
+<sub>Company: LinkedIn · Topic: product design</sub>
 
 ### Your Feature Hurts Another Team's Metrics: What Now?
 
@@ -806,7 +806,7 @@ When I realized my feature negatively affected another team's metrics, I met wit
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-impact-on-team-metrics/)
 
-<sub>Asked at: LinkedIn · Topic: behavioral</sub>
+<sub>Company: LinkedIn · Topic: behavioral</sub>
 
 ### Your Top Two Strengths and Biggest Weaknesses
 
@@ -814,7 +814,7 @@ My top strengths are analytical thinking and collaboration. For example, I impro
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/top-strengths-significant-weaknesses/)
 
-<sub>Asked at: 23andMe, LinkedIn · Topic: behavioral</sub>
+<sub>Company: 23andMe, LinkedIn · Topic: behavioral</sub>
 
 ### Your VP Suggests a Standalone LinkedIn Messenger App
 
@@ -822,4 +822,4 @@ I would first analyze user needs and data to assess whether a standalone LinkedI
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-strategy-linkedin-messenger/)
 
-<sub>Asked at: LinkedIn · Topic: product strategy</sub>
+<sub>Company: LinkedIn · Topic: product strategy</sub>

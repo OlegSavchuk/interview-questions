@@ -2,7 +2,7 @@
 
 Algorithm problems from coding interviews. Practice explaining your approach, its complexity and the edge cases before you write code.
 
-**108 questions.** Each has a short answer here; the full page on Prepin has two sample answers and what the interviewer is checking. Browse them all on [Algorithm Interview Questions](https://prepin.ai/questions/topic/algorithms/).
+**108 questions.** Each has a short answer here; the full page on Prepin has longer sample answers and what the interviewer is checking. Browse them all on [Algorithm Interview Questions](https://prepin.ai/questions/topic/algorithms/).
 
 Practice them out loud with a free AI interviewer: [prepin.ai/ai-mock-interview](https://prepin.ai/ai-mock-interview/)
 
@@ -14,7 +14,7 @@ To solve the 0/1 Knapsack Problem, use dynamic programming to build a table of o
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/knapsack-problem-maximize-value/)
 
-<sub>Asked at: Uber · Topic: algorithms</sub>
+<sub>Company: Uber · Topic: algorithms</sub>
 
 ### Add Two Large Numbers Stored as Strings
 
@@ -22,7 +22,7 @@ To add two large numbers stored as strings, iterate from right to left, adding d
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/add-two-strings-greater-than-32-bits/)
 
-<sub>Asked at: Waymo · Topic: algorithms</sub>
+<sub>Company: Waymo · Topic: algorithms</sub>
 
 ### Apply a Quadratic Function to a Sorted Array, Keep It Sorted
 
@@ -30,7 +30,7 @@ To apply a quadratic function to a sorted array and keep it sorted, use a two-po
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/quadratic-formula-sorted-array/)
 
-<sub>Asked at: LinkedIn · Topic: algorithms</sub>
+<sub>Company: LinkedIn · Topic: algorithms</sub>
 
 ### Array Differences
 
@@ -38,13 +38,13 @@ The difference of arrays problem asks for elements present in the first array bu
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/array-differences-algorithms/)
 
-### Best Time to Buy and Sell Stock: Maximize Profit
+### Best Time to Buy and Sell Stock II: Many Trades
 
-Sum all positive differences between consecutive days' prices to maximize profit. This greedy approach runs in O(n) time and ensures you capture every upward price movement. You don't need to track buy or sell days explicitly, just accumulate profits whenever today's price exceeds yesterday's.
+If you may trade at most one share per day but hold several, use a min-heap with regret. Push every price. If today's price is higher than the cheapest one in the heap, sell that share, add the difference, and push today's price again, so that the sale can be undone later. This takes O(n log n).
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/maximize-stock-profit-n-days/)
 
-<sub>Asked at: Apple, Dropbox · Topic: algorithms</sub>
+<sub>Company: Apple, Dropbox · Topic: algorithms</sub>
 
 ### Buildings With an Ocean View (Array Problem)
 
@@ -52,7 +52,7 @@ Traverse the array from right to left, keeping track of the maximum height seen 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/building-heights-beach-view/)
 
-<sub>Asked at: Meta (Facebook) · Topic: algorithms</sub>
+<sub>Company: Meta (Facebook) · Topic: algorithms</sub>
 
 ### Calculate the dot product of two sparse vectors
 
@@ -60,7 +60,7 @@ To efficiently calculate the dot product of two sparse vectors, represent each a
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/dot-product-sparse-vectors/)
 
-<sub>Asked at: Meta (Facebook) · Topic: algorithms</sub>
+<sub>Company: Meta (Facebook) · Topic: algorithms</sub>
 
 ### Can Two Strings Be Split to Form a Palindrome?
 
@@ -68,7 +68,7 @@ To determine if two equal-length strings can be split and combined to form a pal
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/palindrome-creation-string-split/)
 
-<sub>Asked at: Google · Topic: algorithms</sub>
+<sub>Company: Google · Topic: algorithms</sub>
 
 ### Capacity to Ship Packages Within D Days
 
@@ -76,7 +76,7 @@ Use binary search to find the minimum ship capacity between the heaviest package
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/vessel-transport-packages-d-days/)
 
-<sub>Asked at: Meta (Facebook) · Topic: algorithms</sub>
+<sub>Company: Meta (Facebook) · Topic: algorithms</sub>
 
 ### Check If a Number Is a Power of Two
 
@@ -84,7 +84,7 @@ To check if a number is a power of 2, use the bitwise operation n & (n-1) == 0 f
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/power-of-two-check-algorithm/)
 
-<sub>Asked at: Snap · Topic: algorithms</sub>
+<sub>Company: Snap · Topic: algorithms</sub>
 
 ### Check If Parentheses Are Balanced in a String
 
@@ -92,15 +92,15 @@ Use a stack to check if parentheses are balanced by pushing for each opening par
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/balanced-parentheses-check-algorithm/)
 
-<sub>Asked at: Meta (Facebook) · Topic: algorithms</sub>
+<sub>Company: Meta (Facebook) · Topic: algorithms</sub>
 
 ### Check If Words Are in Lexicographic Order
 
-To determine if two words are in lexicographic order, convert both to lowercase and compare them directly. This approach handles case sensitivity and runs in O(n) time, where n is the length of the shorter word. Also, account for cases where one word is a prefix of the other.
+Compare the words letter by letter. The first position where they differ decides. If one word ends first and everything matched so far, the shorter one comes first, as in a dictionary. In Python, word1 <= word2 does exactly this, but decide first how to treat capital letters: by default, "Zebra" sorts before "apple".
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/lexicographic-order-check/)
 
-<sub>Asked at: Meta (Facebook) · Topic: algorithms</sub>
+<sub>Company: Meta (Facebook) · Topic: algorithms</sub>
 
 ### Combine Intervals
 
@@ -108,7 +108,7 @@ To merge overlapping intervals, first sort the intervals by start time. Iterate 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/combine-intervals-algorithms-meta/)
 
-<sub>Asked at: Meta (Facebook) · Topic: algorithms</sub>
+<sub>Company: Meta (Facebook) · Topic: algorithms</sub>
 
 ### Combine two sorted arrays
 
@@ -116,7 +116,7 @@ Use the two-pointer technique to merge two sorted arrays in linear time. Initial
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/combine-two-sorted-arrays/)
 
-<sub>Asked at: Meta (Facebook), LinkedIn · Topic: algorithms</sub>
+<sub>Company: Meta (Facebook), LinkedIn · Topic: algorithms</sub>
 
 ### Compute Conversion Rates Between Symbol Pairs
 
@@ -124,7 +124,7 @@ Use a graph-based approach where each symbol is a node and each conversion rate 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/symbol-conversion-algorithm-ratios/)
 
-<sub>Asked at: Snap · Topic: algorithms</sub>
+<sub>Company: Snap · Topic: algorithms</sub>
 
 ### Count Occurrences of a Pattern in a String
 
@@ -138,7 +138,7 @@ To count spaces in a string too large for memory, read the string in manageable 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/string-space-counting-algorithm/)
 
-<sub>Asked at: Apple · Topic: algorithms</sub>
+<sub>Company: Apple · Topic: algorithms</sub>
 
 ### Create a Calculator
 
@@ -152,7 +152,7 @@ To create a doubly linked list, define a node class with data, next, and prev po
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/create-doubly-linked-list/)
 
-<sub>Asked at: Apple · Topic: algorithms</sub>
+<sub>Company: Apple · Topic: algorithms</sub>
 
 ### Create a JavaScript Promise.all() function
 
@@ -160,7 +160,7 @@ To implement Promise.all, create a function that takes an array of promises and 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/javascript-promise-all-function/)
 
-<sub>Asked at: Flatiron Health, Uber · Topic: algorithms</sub>
+<sub>Company: Flatiron Health, Uber · Topic: algorithms</sub>
 
 ### Create a red-black tree
 
@@ -168,7 +168,7 @@ To create a red-black tree, implement a binary search tree where each node is co
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/create-red-black-tree/)
 
-<sub>Asked at: Apple · Topic: algorithms</sub>
+<sub>Company: Apple · Topic: algorithms</sub>
 
 ### Create a Simple Regex Parser
 
@@ -182,7 +182,7 @@ To create a task scheduler in Python, use the time or threading modules for simp
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/python-task-scheduler-algorithm/)
 
-<sub>Asked at: Google · Topic: algorithms</sub>
+<sub>Company: Google · Topic: algorithms</sub>
 
 ### Create an LRU cache using JavaScript
 
@@ -196,11 +196,11 @@ The optimal approach is to use backtracking or depth-first search to generate al
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/create-parentheses-algorithms/)
 
-<sub>Asked at: Google · Topic: algorithms</sub>
+<sub>Company: Google · Topic: algorithms</sub>
 
 ### Decode Message
 
-To decode a message, determine the encryption method used, such as a Caesar cipher or character mapping. Implement the reverse algorithm using string manipulation and, if needed, ASCII values or a decryption key. Be sure to handle case sensitivity and special characters according to the problem's requirements.
+First ask how the message was encoded. In the common LeetCode version, a key gives the alphabet: the first new letter in the key stands for a, the second for b, and so on. Build that table once, then replace each letter. For a Caesar cipher, shift every letter back by the same number.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/decode-message-algorithms/)
 
@@ -210,7 +210,7 @@ A tree is a hierarchical data structure with nodes and edges, starting from a ro
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/derived-from-trees-algorithms/)
 
-<sub>Asked at: Microsoft · Topic: algorithms</sub>
+<sub>Company: Microsoft · Topic: algorithms</sub>
 
 ### Describe the function of the filter
 
@@ -218,7 +218,7 @@ The filter function processes an iterable, returning only those elements for whi
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/filter-function-algorithms-apple/)
 
-<sub>Asked at: Apple · Topic: algorithms</sub>
+<sub>Company: Apple · Topic: algorithms</sub>
 
 ### Describe the map function
 
@@ -226,7 +226,7 @@ The map function applies a given function to each element of an iterable, return
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/map-function-explained/)
 
-<sub>Asked at: Apple · Topic: algorithms</sub>
+<sub>Company: Apple · Topic: algorithms</sub>
 
 ### Describe the sorting function
 
@@ -234,7 +234,7 @@ The sorting function organizes elements in a collection into a specified order, 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/sorting-function-algorithms-interview/)
 
-<sub>Asked at: Apple · Topic: algorithms</sub>
+<sub>Company: Apple · Topic: algorithms</sub>
 
 ### Design a Data Structure With O(1) Insert, Delete, Search
 
@@ -242,7 +242,7 @@ Use a combination of a hash table and a dynamic array to achieve O(1) insert, de
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/constant-time-data-structure/)
 
-<sub>Asked at: Meta (Facebook) · Topic: algorithms</sub>
+<sub>Company: Meta (Facebook) · Topic: algorithms</sub>
 
 ### Design and Implement a Password Checker
 
@@ -250,7 +250,7 @@ I would design a password checker that validates passwords against specific requ
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/password-checker-algorithm-interview/)
 
-<sub>Asked at: Peloton · Topic: algorithms</sub>
+<sub>Company: Peloton · Topic: algorithms</sub>
 
 ### Desired Total
 
@@ -258,7 +258,7 @@ Use a hash table to store numbers as you iterate through the array, checking if 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/desired-total-algorithms-interview/)
 
-<sub>Asked at: Meta (Facebook), Google · Topic: algorithms</sub>
+<sub>Company: Meta (Facebook), Google · Topic: algorithms</sub>
 
 ### Determine how many methods exist to divide a string
 
@@ -266,15 +266,15 @@ To count the ways to divide a string into non-overlapping substrings, use combin
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/string-division-methods-algorithms/)
 
-<sub>Asked at: Google · Topic: algorithms</sub>
+<sub>Company: Google · Topic: algorithms</sub>
 
 ### Determine the minimum distance between two points
 
-The minimum distance between two points in a 2D plane is calculated using the Euclidean distance formula: sqrt((x2-x1)^2 + (y2-y1)^2). This approach is O(1) in time complexity. In code, you simply compute the difference in coordinates, square them, sum them, and take the square root.
+For two points, the shortest distance is a straight line: √((x₂ − x₁)² + (y₂ − y₁)²). From (1, 2) to (4, 6) that is 5. If you get many points and need the closest pair, comparing all pairs takes O(n²). Sorting the points and searching with divide and conquer or a sweep line takes O(n log n).
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/minimum-distance-two-points/)
 
-<sub>Asked at: Apple · Topic: algorithms</sub>
+<sub>Company: Apple · Topic: algorithms</sub>
 
 ### Determine the total ways to ascend a staircase
 
@@ -282,7 +282,7 @@ Use dynamic programming to solve this problem efficiently. The number of ways to
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/staircase-ascend-ways-algorithms/)
 
-<sub>Asked at: Google · Topic: algorithms</sub>
+<sub>Company: Google · Topic: algorithms</sub>
 
 ### Determine whether two lines are parallel
 
@@ -296,7 +296,7 @@ Use depth-first search to compute the height of each subtree and update the diam
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/binary-tree-diameter-length/)
 
-<sub>Asked at: Amazon, Google · Topic: algorithms</sub>
+<sub>Company: Amazon, Google · Topic: algorithms</sub>
 
 ### Discover all the permutations of a specified string
 
@@ -304,15 +304,15 @@ To generate all permutations of a specified string, use a recursive backtracking
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/string-permutations-algorithms/)
 
-<sub>Asked at: Amazon · Topic: algorithms</sub>
+<sub>Company: Amazon · Topic: algorithms</sub>
 
 ### Distance Between Two Points in 3D Space
 
-To find the distance between two points in 3D space, use the Euclidean distance formula: d equals the square root of the sum of the squared differences of their x, y, and z coordinates. This approach is efficient, with constant time complexity, and can be implemented in any programming language using basic arithmetic operations.
+Subtract the coordinates, square the differences, add them and take the square root: d = √((x₂ − x₁)² + (y₂ − y₁)² + (z₂ − z₁)²). For the points (1, 2, 3) and (4, 6, 15) the differences are 3, 4 and 12, so the distance is √169 = 13.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/distance-between-points-3d/)
 
-<sub>Asked at: Apple · Topic: algorithms</sub>
+<sub>Company: Apple · Topic: algorithms</sub>
 
 ### Distance of Edits
 
@@ -320,7 +320,7 @@ To solve the edit distance problem, use dynamic programming with a table to stor
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/distance-of-edits-algorithms-google/)
 
-<sub>Asked at: Google · Topic: algorithms</sub>
+<sub>Company: Google · Topic: algorithms</sub>
 
 ### Duplicate a Spiral Matrix
 
@@ -346,7 +346,7 @@ A stack-based approach efficiently evaluates a math expression given as a string
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/evaluate-mathematical-expression-string/)
 
-<sub>Asked at: Meta (Facebook) · Topic: algorithms</sub>
+<sub>Company: Meta (Facebook) · Topic: algorithms</sub>
 
 ### Fibonacci Sequence
 
@@ -356,11 +356,11 @@ The Fibonacci sequence can be generated efficiently using an iterative or dynami
 
 ### Find a Triplet That Forms a Triangle in an Array
 
-Sort the array and check each set of three consecutive numbers. If the sum of the two smaller numbers is greater than the largest, those three can form a triangle. This approach runs in O(n log n) time due to sorting, which is more efficient than checking all triplets with three nested loops.
+Three lengths form a triangle if the two shorter ones together are longer than the longest. Sort the array and check each group of three neighbors: if a + b > c holds for any triplet, it also holds for some neighbors. Sorting takes O(n log n), the check O(n).
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/triplet-integers-triangle-algorithm/)
 
-<sub>Asked at: LinkedIn · Topic: algorithms</sub>
+<sub>Company: LinkedIn · Topic: algorithms</sub>
 
 ### Find Alibaba in Adjacent Rooms (Coding Problem)
 
@@ -368,7 +368,7 @@ To locate Alibada, use either breadth-first search or depth-first search to trav
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/finding-alibada-coding-challenge/)
 
-<sub>Asked at: Meta (Facebook) · Topic: algorithms</sub>
+<sub>Company: Meta (Facebook) · Topic: algorithms</sub>
 
 ### Find All Dictionary Words on a Boggle Board
 
@@ -376,7 +376,7 @@ Use depth-first search from each board cell, marking visited cells to prevent re
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/boggle-board-dictionary-words/)
 
-<sub>Asked at: Microsoft · Topic: algorithms</sub>
+<sub>Company: Microsoft · Topic: algorithms</sub>
 
 ### Find All Distinct Substrings of a String
 
@@ -384,7 +384,7 @@ To find all distinct substrings of a string, use a nested loop to generate every
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/distinct-substrings-from-string/)
 
-<sub>Asked at: Google, Robinhood · Topic: algorithms</sub>
+<sub>Company: Google, Robinhood · Topic: algorithms</sub>
 
 ### Find Duplicates in an Array of 1 to N in O(1) Space
 
@@ -392,7 +392,7 @@ The sum comparison method checks for duplicates by comparing the array's sum to 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/check-array-duplicates-constant-time/)
 
-<sub>Asked at: Microsoft · Topic: algorithms</sub>
+<sub>Company: Microsoft · Topic: algorithms</sub>
 
 ### Find the Smallest Missing Element in a Sorted Array
 
@@ -400,7 +400,7 @@ Use binary search to efficiently identify the smallest missing element in a sort
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/smallest-absent-element-sorted-array/)
 
-<sub>Asked at: Meta (Facebook) · Topic: algorithms</sub>
+<sub>Company: Meta (Facebook) · Topic: algorithms</sub>
 
 ### Highest Profit
 
@@ -414,15 +414,15 @@ Use Floyd's Cycle-Finding Algorithm, also called the Tortoise and Hare method, t
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/linked-list-loop-identification/)
 
-<sub>Asked at: Apple · Topic: algorithms</sub>
+<sub>Company: Apple · Topic: algorithms</sub>
 
 ### Identify duplicate files within a file system
 
-To identify duplicate files by content, traverse the file system and compute a hash (such as SHA256) for each file. Store hashes in a hashmap with file paths. If a hash already exists, the file is a duplicate. This approach is efficient for large file systems and avoids unnecessary file comparisons.
+Group the files by size first, because files of different size cannot be equal. Inside each group, compare a hash of the first few kilobytes, and only then hash the whole files that still match. This reads almost nothing for most files. Read large files in chunks, and compare byte by byte if a mistake would be costly.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/identify-duplicate-files-algorithms/)
 
-<sub>Asked at: Dropbox · Topic: algorithms</sub>
+<sub>Company: Dropbox · Topic: algorithms</sub>
 
 ### Identify the Duplicates
 
@@ -442,7 +442,7 @@ To identify palindromes, compare the string to its reverse or use a two-pointer 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/identify-palindromes-algorithms/)
 
-<sub>Asked at: Apple · Topic: algorithms</sub>
+<sub>Company: Apple · Topic: algorithms</sub>
 
 ### Identify the shared ancestors within a tree
 
@@ -450,7 +450,7 @@ To find shared ancestors in a tree, use a recursive approach to locate the lowes
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/shared-ancestors-tree-algorithms/)
 
-<sub>Asked at: Meta (Facebook) · Topic: algorithms</sub>
+<sub>Company: Meta (Facebook) · Topic: algorithms</sub>
 
 ### Identify the Variations Between Two Strings
 
@@ -464,7 +464,7 @@ To invert a sentence, split the string into words using a language's split funct
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/invert-a-sentence-algorithm/)
 
-<sub>Asked at: Microsoft · Topic: algorithms</sub>
+<sub>Company: Microsoft · Topic: algorithms</sub>
 
 ### Invert a string
 
@@ -472,11 +472,11 @@ Reverse a string by iterating from the end to the start and building a new strin
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/invert-a-string-algorithm/)
 
-<sub>Asked at: Apple, Google · Topic: algorithms</sub>
+<sub>Company: Apple, Google · Topic: algorithms</sub>
 
 ### K-Messed Array Sorting
 
-The optimal way to sort a k-messed array is to use a min heap or priority queue of size k plus one, achieving O(n log k) time complexity. This leverages the fact that each element is at most k positions away from its correct place, making heap-based sorting efficient for this scenario.
+Use a min-heap of k + 1 elements. Each element is at most k places from its sorted position, so the smallest remaining one is always among the next k + 1. Take the smallest from the heap, add the next element, and repeat. This takes O(n log k) time and O(k) extra space.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/k-messed-array-sorting/)
 
@@ -486,21 +486,21 @@ Use binary search to determine the minimum eating speed at which Koko can finish
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/koko-banana-consumption-algorithms/)
 
-<sub>Asked at: Amazon, Microsoft · Topic: algorithms</sub>
+<sub>Company: Amazon, Microsoft · Topic: algorithms</sub>
 
 ### Least Recently Used (LRU) Cache
 
-An LRU Cache is implemented using a hash map and a doubly linked list to achieve O(1) get and put operations. When the cache is full, it evicts the least recently used item before adding a new one. Accessing or updating an item marks it as most recently used.
+An LRU cache has a fixed size and drops the entry that has gone unused the longest. To read and write in O(1), combine a hash map, which finds an entry by key, with a doubly linked list, which keeps the entries in order of use. In Python, OrderedDict offers both at once.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/lru-cache-algorithm-explained/)
 
 ### LeetCode 1010: Pairs of Songs Divisible by 60
 
-To solve this, use a hash map or an array of size 60 to count remainders when each song length is divided by 60. For each song, check if there are previous songs with a complementary remainder so their sum is divisible by 60. This approach runs in O(n) time and efficiently counts valid pairs.
+Only the remainder of each song after division by 60 matters. Two songs match if their remainders add up to 60, or if both are 0. Go through the songs once, count the remainders you have seen, and add the number of earlier songs that complete the current one. This takes O(n) time and O(1) space.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/leetcode-song-pairs-divisible-by-60/)
 
-<sub>Asked at: JP Morgan Chase · Topic: algorithms</sub>
+<sub>Company: JP Morgan Chase · Topic: algorithms</sub>
 
 ### LeetCode 347: Top K Frequent Elements
 
@@ -508,7 +508,7 @@ To solve Top K Frequent Elements efficiently, use a hash map to count frequencie
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/top-k-frequent-elements-approach/)
 
-<sub>Asked at: Microsoft · Topic: algorithms</sub>
+<sub>Company: Microsoft · Topic: algorithms</sub>
 
 ### Locate the largest key in the BST that is smaller
 
@@ -522,7 +522,7 @@ Use a binary search to efficiently find the closest value to the target in a sor
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/nearest-value-sorted-array/)
 
-<sub>Asked at: DoorDash · Topic: algorithms</sub>
+<sub>Company: DoorDash · Topic: algorithms</sub>
 
 ### Longest Consecutive Positive Sequence in an Array
 
@@ -530,7 +530,7 @@ To find the longest consecutive positive sequence in an array, iterate through t
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/longest-consecutive-positive-sequence/)
 
-<sub>Asked at: Amazon · Topic: algorithms</sub>
+<sub>Company: Amazon · Topic: algorithms</sub>
 
 ### Longest Path in a Directed Acyclic Graph
 
@@ -538,7 +538,7 @@ To find the longest path in a DAG, use depth-first search with memoization or dy
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/longest-path-directed-acyclic-graph/)
 
-<sub>Asked at: Meta (Facebook) · Topic: algorithms</sub>
+<sub>Company: Meta (Facebook) · Topic: algorithms</sub>
 
 ### Longest Subarray of Consecutive Integers
 
@@ -546,7 +546,7 @@ To find the longest subarray of consecutive integers, use a nested loop to check
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/longest-subarray-consecutive-integers/)
 
-<sub>Asked at: LinkedIn · Topic: algorithms</sub>
+<sub>Company: LinkedIn · Topic: algorithms</sub>
 
 ### Longest Substring Without Repeating Characters
 
@@ -554,7 +554,7 @@ Use a sliding window with a hash set or map to track characters and their indice
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/longest-substring-non-repeating-characters/)
 
-<sub>Asked at: Microsoft · Topic: algorithms</sub>
+<sub>Company: Microsoft · Topic: algorithms</sub>
 
 ### Match Buy and Sell Trades and Compute Total Profit
 
@@ -562,7 +562,7 @@ Use a greedy algorithm to identify all local minima as buy points and local maxi
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/trades-buy-sell-pairs-profit/)
 
-<sub>Asked at: Robinhood · Topic: algorithms</sub>
+<sub>Company: Robinhood · Topic: algorithms</sub>
 
 ### Maximum Island Perimeter in a 2D Grid
 
@@ -570,7 +570,7 @@ Use depth-first or breadth-first search to traverse each island in the grid, cal
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/maximum-perimeter-island-array/)
 
-<sub>Asked at: Meta (Facebook) · Topic: algorithms</sub>
+<sub>Company: Meta (Facebook) · Topic: algorithms</sub>
 
 ### Maximum Product of Two Integers in an Array
 
@@ -578,7 +578,7 @@ To find the maximum product of two integers in an array, compare the product of 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/highest-product-two-integers-array/)
 
-<sub>Asked at: Amazon · Topic: algorithms</sub>
+<sub>Company: Amazon · Topic: algorithms</sub>
 
 ### Merge Numbers and Their Squares in Sorted Order
 
@@ -586,7 +586,7 @@ Combine the list of natural numbers and their squares, then sort the merged list
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/efficiently-organize-natural-numbers-squares/)
 
-<sub>Asked at: Google · Topic: algorithms</sub>
+<sub>Company: Google · Topic: algorithms</sub>
 
 ### Minimum Parentheses to Add to Balance a String
 
@@ -594,11 +594,11 @@ To find the minimum parentheses to add to balance a string, scan left to right, 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/least-parentheses-balance-string/)
 
-<sub>Asked at: Meta (Facebook) · Topic: algorithms</sub>
+<sub>Company: Meta (Facebook) · Topic: algorithms</sub>
 
 ### Most Frequently Used Words
 
-To find the most frequently used words, normalize the text by converting to lowercase and removing punctuation, then use a dictionary or hash map to count word occurrences. Finally, sort the unique words by their frequency. This approach runs in O(n + k log k) time, where n is text length and k is unique words.
+Turn the text into lowercase words, count them in a hash map and take the k largest counts. In Python that is a regular expression plus Counter. Counting costs O(n), and a heap of size k finds the top words in O(m log k) for m different words. Sort ties alphabetically so the result is stable.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/most-frequently-used-words/)
 
@@ -608,7 +608,7 @@ Use a stack to efficiently find the Next Greater Element for each array item in 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/next-greater-element-array/)
 
-<sub>Asked at: Amazon · Topic: algorithms</sub>
+<sub>Company: Amazon · Topic: algorithms</sub>
 
 ### Number Locator
 
@@ -628,7 +628,7 @@ To sort a binary array in linear time, use the counting method or the two-pointe
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/organize-binary-array-linear-time/)
 
-<sub>Asked at: Apple, Google · Topic: algorithms</sub>
+<sub>Company: Apple, Google · Topic: algorithms</sub>
 
 ### Prime Numbers
 
@@ -642,7 +642,7 @@ Use prefix sums and a hashmap to track sums and their indices. If a prefix sum r
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/subarrays-with-sum-zero/)
 
-<sub>Asked at: Meta (Facebook) · Topic: algorithms</sub>
+<sub>Company: Meta (Facebook) · Topic: algorithms</sub>
 
 ### Product of Array Except Self
 
@@ -650,7 +650,7 @@ To solve the Product of Array Except Self problem efficiently, use two passes to
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/array-product-excluding-index/)
 
-<sub>Asked at: Microsoft · Topic: algorithms</sub>
+<sub>Company: Microsoft · Topic: algorithms</sub>
 
 ### Quickly identify the next largest element in an array
 
@@ -658,15 +658,15 @@ Use a stack to efficiently find the next greater element for each item in the ar
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/next-largest-element-array/)
 
-<sub>Asked at: Meta (Facebook) · Topic: algorithms</sub>
+<sub>Company: Meta (Facebook) · Topic: algorithms</sub>
 
 ### Reverse a linked list
 
-Reverse a singly linked list by iteratively updating each node's next pointer to point to its previous node. Use three pointers: previous, current, and next, and traverse the list in O(n) time and O(1) space. Alternatively, use recursion to reverse the pointers as you unwind the call stack.
+Walk through the list once with two pointers. For every node, remember its next node, point the node back to the previous one, and move both pointers forward. When the current pointer reaches the end, the previous pointer is the new head. This takes O(n) time and O(1) extra memory.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/reverse-linked-list-algorithm/)
 
-<sub>Asked at: Meta (Facebook), Google · Topic: algorithms</sub>
+<sub>Company: Meta (Facebook), Google · Topic: algorithms</sub>
 
 ### Sales Journey
 
@@ -686,7 +686,7 @@ Use a two-pointer approach to move all non-zero elements to the front of the arr
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/shift-zeros-to-end-array/)
 
-<sub>Asked at: Meta (Facebook) · Topic: algorithms</sub>
+<sub>Company: Meta (Facebook) · Topic: algorithms</sub>
 
 ### Shorten a collection of strings
 
@@ -694,7 +694,7 @@ To shorten a collection of strings, clarify the abbreviation method first, such 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/shorten-collection-of-strings/)
 
-<sub>Asked at: Apple · Topic: algorithms</sub>
+<sub>Company: Apple · Topic: algorithms</sub>
 
 ### Shortest Path in a Cell
 
@@ -704,17 +704,17 @@ To find the shortest path in a cell grid, use Breadth-First Search (BFS) since i
 
 ### Smallest Absent Integer
 
-The optimal solution uses in-place array manipulation to mark the presence of integers from 1 to n, achieving O(n) time and O(1) space. By swapping elements to their correct positions, we can efficiently find the smallest missing positive integer without extra memory or sorting.
+For an array of length n, the answer is between 1 and n + 1. Swap each value v in that range to index v − 1. The first index i that does not hold i + 1 gives the answer. This takes O(n) time and O(1) extra space. For [3, 4, −1, 1] the answer is 2.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/smallest-absent-integer-algorithm/)
 
 ### Smallest Substring Containing All Characters
 
-Apply the sliding window technique with two pointers and a hashtable to track required character frequencies. Expand the window to include all characters from the target string, then contract it to find the minimum valid substring. This solution runs in O(n) time, where n is the length of the main string.
+Use a sliding window. Move the right end until the window contains every required character, including repeats. Then move the left end as far as possible while it still does, and remember the shortest window. Each end only moves forward, so the search takes O(n + m) time instead of checking all O(n²) substrings.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/smallest-substring-containing-all-characters/)
 
-<sub>Asked at: Dropbox · Topic: algorithms</sub>
+<sub>Company: Dropbox · Topic: algorithms</sub>
 
 ### Sort an Array of 0s, 1s and 2s
 
@@ -722,7 +722,7 @@ The most efficient way to sort an array of only 0s, 1s, and 2s is the Dutch Nati
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/arrange-array-0s-1s-2s/)
 
-<sub>Asked at: LinkedIn · Topic: algorithms</sub>
+<sub>Company: LinkedIn · Topic: algorithms</sub>
 
 ### Sort Strings With Digits Treated as Numbers
 
@@ -730,15 +730,15 @@ Use a custom comparator that parses strings as integers when possible, sorting n
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/string-sorting-algorithm-digits/)
 
-<sub>Asked at: Bolt · Topic: algorithms</sub>
+<sub>Company: Bolt · Topic: algorithms</sub>
 
 ### Split an Array Into Two Equal-Sum Subarrays (Apple)
 
-Use a linear scan to maintain a running sum while iterating through the array. If the total sum is even, split at the point where the running sum equals half the total. This approach is O(n) time and O(1) space, making it efficient for large arrays.
+Calculate the total, then go through the array with a running sum. Split at the first position where the running sum is half of the total. If there is no such position, the array cannot be split. This takes O(n) time and O(1) space. If the total of an integer array is odd, stop at once.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/divide-array-equal-sums-1/)
 
-<sub>Asked at: Apple, Meta (Facebook) · Topic: algorithms</sub>
+<sub>Company: Apple, Meta (Facebook) · Topic: algorithms</sub>
 
 ### Spread Information Through a Large N-ary Tree
 
@@ -746,7 +746,7 @@ The minimum number of iterations required to spread information through a large 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/n-ary-tree-information-dissemination/)
 
-<sub>Asked at: Google · Topic: algorithms</sub>
+<sub>Company: Google · Topic: algorithms</sub>
 
 ### Sudoku Solution Finder
 
@@ -754,7 +754,7 @@ A backtracking algorithm is the most effective way to solve a Sudoku puzzle. It 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/sudoku-solution-finder-algorithms/)
 
-<sub>Asked at: Apple · Topic: algorithms</sub>
+<sub>Company: Apple · Topic: algorithms</sub>
 
 ### tic tac toe final matches
 
@@ -762,7 +762,7 @@ To determine Tic Tac Toe end games, check each row, column, and diagonal for thr
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/tic-tac-toe-final-matches/)
 
-<sub>Asked at: Apple · Topic: algorithms</sub>
+<sub>Company: Apple · Topic: algorithms</sub>
 
 ### Transform a matrix into a quad tree
 
@@ -770,7 +770,7 @@ To transform a matrix into a quad tree, use divide and conquer to recursively sp
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/transform-matrix-quad-tree/)
 
-<sub>Asked at: Uber · Topic: algorithms</sub>
+<sub>Company: Uber · Topic: algorithms</sub>
 
 ### Trapping Rain Water (Elevation Map)
 
@@ -778,7 +778,7 @@ The optimal approach is a two-pointer technique that tracks the maximum heights 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/elevation-map-water-retention/)
 
-<sub>Asked at: Meta (Facebook) · Topic: algorithms</sub>
+<sub>Company: Meta (Facebook) · Topic: algorithms</sub>
 
 ### Two Sum: Find a Pair With a Given Sum in an Unsorted Array
 
@@ -786,7 +786,7 @@ Use a hash set to track seen numbers while iterating through the array. For each
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/unsorted-array-pair-sum/)
 
-<sub>Asked at: Amazon · Topic: algorithms</sub>
+<sub>Company: Amazon · Topic: algorithms</sub>
 
 ### Valid Parentheses: Check Brackets in a String
 
@@ -794,7 +794,7 @@ Use a stack to check valid parentheses: push opening brackets, pop for closing o
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/verify-parentheses-arrangement-string/)
 
-<sub>Asked at: Google · Topic: algorithms</sub>
+<sub>Company: Google · Topic: algorithms</sub>
 
 ### Verify IP Address
 
@@ -808,7 +808,7 @@ The shortest word ladder length can be found using breadth-first search, which e
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/word-ladder-concise-chain-length/)
 
-<sub>Asked at: Meta (Facebook) · Topic: algorithms</sub>
+<sub>Company: Meta (Facebook) · Topic: algorithms</sub>
 
 ### Word Ladder: Minimum Steps to Transform One Word to Another
 
@@ -816,4 +816,4 @@ Use a breadth-first search algorithm to find the shortest path from Word 1 to Wo
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/string-transformation-minimum-operations/)
 
-<sub>Asked at: Airbnb · Topic: algorithms</sub>
+<sub>Company: Airbnb · Topic: algorithms</sub>

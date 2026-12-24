@@ -1,8 +1,8 @@
 # TikTok Interview Questions
 
-Interview questions reported at TikTok, with short sample answers.
+Interview questions tagged TikTok in Prepin's question bank, with short sample answers.
 
-**34 questions.** Each has a short answer here; the full page on Prepin has two sample answers and what the interviewer is checking. Browse them all on [TikTok Interview Questions](https://prepin.ai/questions/company/tiktok/).
+**34 questions.** Each has a short answer here; the full page on Prepin has longer sample answers and what the interviewer is checking. Browse them all on [TikTok Interview Questions](https://prepin.ai/questions/company/tiktok/).
 
 Practice them out loud with a free AI interviewer: [prepin.ai/ai-mock-interview](https://prepin.ai/ai-mock-interview/)
 
@@ -14,7 +14,7 @@ When faced with conflicting stakeholder priorities, I first gathered input from 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/managing-conflicting-priorities-stakeholders/)
 
-<sub>Asked at: Meta (Facebook), Google, Microsoft, TikTok · Topic: program sense</sub>
+<sub>Company: Meta (Facebook), Google, Microsoft, TikTok · Topic: program sense</sub>
 
 ### A Time You Convinced a Colleague to Do It Your Way
 
@@ -22,7 +22,7 @@ I convinced my colleague to try a phased rollout for a new software system by li
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-persuasion-colleague-approach/)
 
-<sub>Asked at: Amazon, TikTok · Topic: behavioral</sub>
+<sub>Company: Amazon, TikTok · Topic: behavioral</sub>
 
 ### A Time You Received Critical Feedback (Amazon)
 
@@ -30,7 +30,7 @@ When I was told my presentations were too detailed for non-technical colleagues,
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-critical-feedback-handling/)
 
-<sub>Asked at: Amazon, Meta (Facebook), Qualtrics, TikTok · Topic: behavioral</sub>
+<sub>Company: Amazon, Meta (Facebook), Qualtrics, TikTok · Topic: behavioral</sub>
 
 ### A/B Test: One Country of 20 Shows a Different Result
 
@@ -38,7 +38,7 @@ I would first verify the statistical significance of the revenue increase in tha
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/average-revenue-ab-test-analysis/)
 
-<sub>Asked at: TikTok, Valve · Topic: analytical</sub>
+<sub>Company: TikTok, Valve · Topic: analytical</sub>
 
 ### Can You Perform Well in a High-Energy Environment?
 
@@ -46,7 +46,7 @@ I thrive in high-energy environments. At my previous job, I managed multiple pro
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/high-energy-settings-interview-tiktok/)
 
-<sub>Asked at: TikTok · Topic: behavioral</sub>
+<sub>Company: TikTok · Topic: behavioral</sub>
 
 ### Can you share your experience in product management?
 
@@ -54,7 +54,7 @@ I have over six years of product management experience leading cross-functional 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-management-experience-interview/)
 
-<sub>Asked at: DoorDash, LinkedIn, TikTok · Topic: behavioral</sub>
+<sub>Company: DoorDash, LinkedIn, TikTok · Topic: behavioral</sub>
 
 ### Create a surveillance system for TikTok
 
@@ -62,15 +62,15 @@ I would design a scalable monitoring system for TikTok using Prometheus and Open
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/surveillance-system-tiktok-machine-learning/)
 
-<sub>Asked at: TikTok · Topic: machine learning</sub>
+<sub>Company: TikTok · Topic: machine learning</sub>
 
 ### Create a system for currency exchange
 
-I would design a scalable microservices architecture for currency exchange, with dedicated services for user management, real-time exchange rate retrieval, transaction processing, and notifications. Each service communicates via APIs, and the system uses secure authentication, encrypted data, and caching for performance and security.
+Split it into three parts. A rate service collects prices from several banks and blocks outdated ones. A quote service offers the customer a fixed rate for a short time, fee included. An exchange service books the deal in a ledger with four entries, two per currency. Use decimals, never floating-point numbers.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/currency-exchange-system-design/)
 
-<sub>Asked at: TikTok · Topic: system design</sub>
+<sub>Company: TikTok · Topic: system design</sub>
 
 ### Create a washing machine tailored for Generation Z
 
@@ -78,7 +78,7 @@ Design a washing machine for Generation Z with smart app connectivity, AI-driven
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/washing-machine-generation-z-design/)
 
-<sub>Asked at: TikTok · Topic: product design</sub>
+<sub>Company: TikTok · Topic: product design</sub>
 
 ### Create the "For You" page for TikTok
 
@@ -86,7 +86,7 @@ To design TikTok's For You page, I would build a scalable recommendation system 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/for-you-page-system-design-tiktok/)
 
-<sub>Asked at: TikTok · Topic: system design</sub>
+<sub>Company: TikTok · Topic: system design</sub>
 
 ### Create TikTok for Seniors
 
@@ -94,7 +94,7 @@ To create TikTok for seniors, I would design a simplified interface with larger 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/create-tiktok-for-seniors/)
 
-<sub>Asked at: TikTok · Topic: program sense</sub>
+<sub>Company: TikTok · Topic: program sense</sub>
 
 ### Describe the tradeoff between bias and variance
 
@@ -102,7 +102,7 @@ The bias-variance tradeoff is about balancing model complexity to avoid underfit
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/bias-variance-tradeoff-explained/)
 
-<sub>Asked at: Amazon, TikTok · Topic: concept</sub>
+<sub>Company: Amazon, TikTok · Topic: concept</sub>
 
 ### Describe transformers
 
@@ -110,7 +110,7 @@ Transformers are deep learning models that use self-attention to process sequent
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/transformers-concept-interview/)
 
-<sub>Asked at: TikTok · Topic: concept</sub>
+<sub>Company: TikTok · Topic: concept</sub>
 
 ### Estimate Average Mutual Follows for a TikTok User
 
@@ -118,7 +118,7 @@ A reasonable estimate for the average number of mutual follows for a typical Tik
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/average-mutual-follows-tiktok-user/)
 
-<sub>Asked at: TikTok · Topic: estimation</sub>
+<sub>Company: TikTok · Topic: estimation</sub>
 
 ### Five Metrics for TikTok's Customer Service Platform
 
@@ -126,7 +126,7 @@ I would select First Contact Resolution, Average Handle Time, Customer Satisfact
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/tiktok-customer-service-metrics/)
 
-<sub>Asked at: TikTok · Topic: execution</sub>
+<sub>Company: TikTok · Topic: execution</sub>
 
 ### How Can TikTok Double Its Revenue Next Year?
 
@@ -134,7 +134,7 @@ TikTok can double its revenue by optimizing current ad offerings, launching new 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/tiktok-revenue-strategies-2024/)
 
-<sub>Asked at: TikTok · Topic: product strategy</sub>
+<sub>Company: TikTok · Topic: product strategy</sub>
 
 ### How Do You Stop Under-18s Lying About Age at Signup?
 
@@ -142,7 +142,7 @@ To stop under-18s from lying about their age at signup, use a combination of gov
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/prevent-false-age-claims-signup/)
 
-<sub>Asked at: TikTok</sub>
+<sub>Company: TikTok</sub>
 
 ### How would you describe your approach to leadership?
 
@@ -150,7 +150,7 @@ My leadership style is collaborative and empowering. I encourage open communicat
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/leadership-approach-interview-question/)
 
-<sub>Asked at: Meta (Facebook), Google, LexisNexis, TikTok, Uber, Taxflix</sub>
+<sub>Company: Meta (Facebook), Google, LexisNexis, TikTok, Uber, Taxflix</sub>
 
 ### How Would You Improve Costco's CSAT Score?
 
@@ -158,7 +158,7 @@ To improve Costco's CSAT score, I would enhance digital integration with an impr
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/customer-satisfaction-strategy-costco/)
 
-<sub>Asked at: TikTok · Topic: product strategy</sub>
+<sub>Company: TikTok · Topic: product strategy</sub>
 
 ### How Would You Measure Success for Instagram Search?
 
@@ -166,7 +166,7 @@ I would evaluate Instagram search success by tracking quantitative metrics like 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/instagram-search-success-criteria/)
 
-<sub>Asked at: TikTok · Topic: analytical</sub>
+<sub>Company: TikTok · Topic: analytical</sub>
 
 ### Messenger DAU Dropped Sharply: Find the Root Cause
 
@@ -174,7 +174,7 @@ I would analyze usage metrics to identify which user segments or features are mo
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/pm-messenger-user-decline-strategies/)
 
-<sub>Asked at: Meta (Facebook), TikTok · Topic: execution</sub>
+<sub>Company: Meta (Facebook), TikTok · Topic: execution</sub>
 
 ### Prioritize Features for a Content Moderation Tool
 
@@ -182,7 +182,7 @@ I would prioritize features for a content moderation tool by evaluating their im
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/prioritizing-features-content-moderation/)
 
-<sub>Asked at: TikTok · Topic: execution</sub>
+<sub>Company: TikTok · Topic: execution</sub>
 
 ### Select your preferred product and enhance it
 
@@ -190,7 +190,7 @@ I would enhance Google Calendar by adding an AI-powered scheduling assistant tha
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/preferred-product-enhancement-techniques/)
 
-<sub>Asked at: Google, LinkedIn, Stripe, TikTok · Topic: product design</sub>
+<sub>Company: Google, LinkedIn, Stripe, TikTok · Topic: product design</sub>
 
 ### TikTok DAU Is Declining: How Would You Investigate?
 
@@ -198,7 +198,7 @@ I would first analyze DAU trends by segment (region, device, user type) and revi
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/tiktok-product-manager-daily-active-users/)
 
-<sub>Asked at: TikTok</sub>
+<sub>Company: TikTok</sub>
 
 ### TikTok PM: Address Concerns About Addictive Algorithms
 
@@ -206,7 +206,7 @@ I would address user worries by implementing enhanced digital wellbeing features
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/tiktok-product-manager-addictive-algorithms/)
 
-<sub>Asked at: TikTok</sub>
+<sub>Company: TikTok</sub>
 
 ### TikTok PM: Design the Journey for Third-Party Services
 
@@ -214,7 +214,7 @@ I would create a seamless user journey where viewers can tap a "Shop Now" or "Re
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/user-experience-pathway-tiktok/)
 
-<sub>Asked at: TikTok</sub>
+<sub>Company: TikTok</sub>
 
 ### Use Search and Discovery to Drive Users to TikTok Shop
 
@@ -222,7 +222,7 @@ I would leverage TikTok's search and discovery features by optimizing product li
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/tiktok-shop-user-discovery-strategies/)
 
-<sub>Asked at: TikTok</sub>
+<sub>Company: TikTok</sub>
 
 ### Walk Me Through Your Favorite E-Commerce Platform
 
@@ -230,7 +230,7 @@ My favorite e-commerce platform is Amazon because of its intuitive interface, br
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/ecommerce-platform-user-experience/)
 
-<sub>Asked at: TikTok</sub>
+<sub>Company: TikTok</sub>
 
 ### What Challenges Does Your Favorite Product's Company Face?
 
@@ -238,7 +238,7 @@ TikTok faces challenges related to data privacy concerns, regulatory scrutiny, a
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/tiktok-product-challenges-interview/)
 
-<sub>Asked at: TikTok · Topic: product strategy</sub>
+<sub>Company: TikTok · Topic: product strategy</sub>
 
 ### What methods do you use to generate insights?
 
@@ -246,7 +246,7 @@ I start by clearly defining the problem and gathering relevant, high-quality dat
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/generate-insights-analytical-methods/)
 
-<sub>Asked at: TikTok · Topic: analytical</sub>
+<sub>Company: TikTok · Topic: analytical</sub>
 
 ### Which Metrics Matter Most for an E-Commerce Store?
 
@@ -254,7 +254,7 @@ I would prioritize metrics such as conversion rate, average order value, and cus
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/ecommerce-product-manager-metrics/)
 
-<sub>Asked at: TikTok · Topic: analytical</sub>
+<sub>Company: TikTok · Topic: analytical</sub>
 
 ### Who are the competitors of TikTok?
 
@@ -262,7 +262,7 @@ TikTok's main competitors include Instagram Reels, YouTube Shorts, Snapchat, and
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/tiktok-competitors-analysis/)
 
-<sub>Asked at: TikTok · Topic: product strategy</sub>
+<sub>Company: TikTok · Topic: product strategy</sub>
 
 ### Why Prime Minister?
 
@@ -270,7 +270,7 @@ I want to be a product manager because I love connecting user needs with busines
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-interview-why-prime-minister/)
 
-<sub>Asked at: Asana, Duolingo, Meta (Facebook), Google, Klarna, LinkedIn, Microsoft, TikTok, Uber, Gladly · Topic: behavioral</sub>
+<sub>Company: Asana, Duolingo, Meta (Facebook), Google, Klarna, LinkedIn, Microsoft, TikTok, Uber, Gladly · Topic: behavioral</sub>
 
 ### Your Biggest Challenge as a PM and How You Overcame It
 
@@ -278,4 +278,4 @@ I faced a major challenge when a project was derailed by sudden resource shortag
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-challenges-overcoming/)
 
-<sub>Asked at: Better.com, Google, Peloton, TikTok, Concentrix · Topic: behavioral</sub>
+<sub>Company: Better.com, Google, Peloton, TikTok, Concentrix · Topic: behavioral</sub>

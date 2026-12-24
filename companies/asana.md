@@ -1,8 +1,8 @@
 # Asana Interview Questions
 
-Interview questions reported at Asana, with short sample answers.
+Interview questions tagged Asana in Prepin's question bank, with short sample answers.
 
-**28 questions.** Each has a short answer here; the full page on Prepin has two sample answers and what the interviewer is checking. Browse them all on [Asana Interview Questions](https://prepin.ai/questions/company/asana/).
+**28 questions.** Each has a short answer here; the full page on Prepin has longer sample answers and what the interviewer is checking. Browse them all on [Asana Interview Questions](https://prepin.ai/questions/company/asana/).
 
 Practice them out loud with a free AI interviewer: [prepin.ai/ai-mock-interview](https://prepin.ai/ai-mock-interview/)
 
@@ -14,7 +14,7 @@ I once disagreed with a teammate about the best way to approach a project deadli
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-disagreement-resolution-insights/)
 
-<sub>Asked at: Amazon, Asana, Better.com, Dropbox, Expedia, Meta (Facebook), Google, Microsoft, Rakuten, Slack · Topic: behavioral</sub>
+<sub>Company: Amazon, Asana, Better.com, Dropbox, Expedia, Meta (Facebook), Google, Microsoft, Rakuten, Slack · Topic: behavioral</sub>
 
 ### An Idea You Championed and How It Turned Out (Amazon)
 
@@ -22,7 +22,7 @@ I noticed our team struggled with inefficient manual reporting, so I proposed au
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-supporting-ideas-outcomes/)
 
-<sub>Asked at: Amazon, Asana, Meta (Facebook), Google, Polarr · Topic: behavioral</sub>
+<sub>Company: Amazon, Asana, Meta (Facebook), Google, Polarr · Topic: behavioral</sub>
 
 ### Asana Ticketing Feature: Which Success Metrics?
 
@@ -30,15 +30,15 @@ To assess the success of Asana's new ticketing feature, I would track metrics li
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/asanas-ticketing-system-success-metrics/)
 
-<sub>Asked at: Asana</sub>
+<sub>Company: Asana</sub>
 
 ### Create a ClassPass specifically for children
 
-Design a kid-focused ClassPass by offering age-appropriate classes like dance, sports, art, and STEM, with a playful interface and robust parental controls. Include flexible scheduling, family pricing, and strong safety features to address both children's interests and parents' concerns. Prioritize user experience for both kids and parents.
+I would sell it to parents and build it around their week: monthly credits for swimming, dance, art or coding, filtered by age, distance and free afternoons. Trust decides whether they come back, so every provider is checked and pickup rules are clear. Children vote on classes, but parents book. I would start with one district.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/classpass-for-children/)
 
-<sub>Asked at: Asana</sub>
+<sub>Company: Asana</sub>
 
 ### Create a refrigerator for office use
 
@@ -46,7 +46,7 @@ Design an office refrigerator with individual, lockable compartments for each em
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/office-refrigerator-product-design/)
 
-<sub>Asked at: Asana · Topic: product design</sub>
+<sub>Company: Asana · Topic: product design</sub>
 
 ### Create a video streaming service tailored for toddlers
 
@@ -54,7 +54,7 @@ Design a toddler-focused streaming service with a simple, icon-driven interface,
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/toddler-video-streaming-service/)
 
-<sub>Asked at: Asana · Topic: product design</sub>
+<sub>Company: Asana · Topic: product design</sub>
 
 ### Create an app similar to Uber for laundry services
 
@@ -62,7 +62,7 @@ I would design a scalable, user-friendly platform that connects customers with l
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/laundry-service-app-uber/)
 
-<sub>Asked at: Asana</sub>
+<sub>Company: Asana</sub>
 
 ### Design a Video App for Kids
 
@@ -70,7 +70,7 @@ Design a video app for kids with a colorful, intuitive interface, robust parenta
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/video-application-design-for-children/)
 
-<sub>Asked at: Asana · Topic: product design</sub>
+<sub>Company: Asana · Topic: product design</sub>
 
 ### Design a Video Streaming App for Older Adults
 
@@ -78,7 +78,7 @@ Design the app with large, high-contrast text, simple navigation, and minimal cl
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/video-streaming-application-elderly-users/)
 
-<sub>Asked at: Asana · Topic: product design</sub>
+<sub>Company: Asana · Topic: product design</sub>
 
 ### Design an App for Making Wishlists for Friends
 
@@ -86,7 +86,7 @@ I would design a wishlist app with a clean, intuitive UI featuring sections for 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/wishlist-app-design-interview/)
 
-<sub>Asked at: Asana, Redfin · Topic: product design</sub>
+<sub>Company: Asana, Redfin · Topic: product design</sub>
 
 ### Design Social Features for Stitcher
 
@@ -94,7 +94,7 @@ I would start by researching Stitcher users' social behaviors, then design featu
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/social-features-product-design-asana/)
 
-<sub>Asked at: Asana · Topic: product design</sub>
+<sub>Company: Asana · Topic: product design</sub>
 
 ### How Did You Measure Success for a Product You Built?
 
@@ -102,7 +102,7 @@ To evaluate product success, I first defined clear goals and KPIs, such as user 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/evaluating-product-success/)
 
-<sub>Asked at: Asana, LinkedIn · Topic: analytical</sub>
+<sub>Company: Asana, LinkedIn · Topic: analytical</sub>
 
 ### How Do You Inspire a Team With a Product Vision?
 
@@ -110,7 +110,7 @@ I inspired my team by clearly articulating the product vision and connecting it 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/inspire-team-product-vision/)
 
-<sub>Asked at: Asana, Gladly · Topic: behavioral</sub>
+<sub>Company: Asana, Gladly · Topic: behavioral</sub>
 
 ### How Do You Prioritize Performance Work Against Features?
 
@@ -118,7 +118,7 @@ I balance enhancing performance and adding features by evaluating user impact, b
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/project-manager-performance-prioritization/)
 
-<sub>Asked at: Asana · Topic: technical</sub>
+<sub>Company: Asana · Topic: technical</sub>
 
 ### How Would You Improve Amazon's Wishlist Design?
 
@@ -126,7 +126,7 @@ I would enhance Amazon's wishlist by enabling users to organize items into custo
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-amazon-wishlist-design/)
 
-<sub>Asked at: Asana · Topic: product design</sub>
+<sub>Company: Asana · Topic: product design</sub>
 
 ### How Would You Improve CDN Performance?
 
@@ -134,7 +134,7 @@ To enhance CDN performance, I would optimize caching strategies at edge servers,
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/cdn-performance-enhancement-strategies/)
 
-<sub>Asked at: Asana · Topic: technical</sub>
+<sub>Company: Asana · Topic: technical</sub>
 
 ### How Would You Measure Performance of CatGifs.com?
 
@@ -142,7 +142,7 @@ I would measure CatGifs.com’s performance by tracking metrics like page load t
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/assessing-website-performance-methods/)
 
-<sub>Asked at: Asana · Topic: technical</sub>
+<sub>Company: Asana · Topic: technical</sub>
 
 ### If You Wrote a Book on Product Management: The Chapters
 
@@ -150,7 +150,7 @@ I would structure my book around chapters like Discovering Customer Needs, Build
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-management-book-chapter-titles/)
 
-<sub>Asked at: Asana · Topic: behavioral</sub>
+<sub>Company: Asana · Topic: behavioral</sub>
 
 ### In what ways would you revamp an office refrigerator?
 
@@ -158,7 +158,7 @@ I would redesign the office refrigerator with individual, lockable compartments 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/revamp-office-refrigerator-design/)
 
-<sub>Asked at: Asana · Topic: product design</sub>
+<sub>Company: Asana · Topic: product design</sub>
 
 ### Redesign Amazon Wishlist to Test a Sharing Hypothesis
 
@@ -166,7 +166,7 @@ I would enhance the Amazon Wishlist UI by making the share button more prominent
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhanced-user-interface-amazon-wishlist/)
 
-<sub>Asked at: Asana · Topic: product design</sub>
+<sub>Company: Asana · Topic: product design</sub>
 
 ### Share an experience when you made an error
 
@@ -174,7 +174,7 @@ I once made an error in a client report by overlooking a key data point, which i
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/error-handling-experience-interview/)
 
-<sub>Asked at: Amazon, Asana, Capital One, Meta (Facebook), Robinhood, Walmart Labs · Topic: behavioral</sub>
+<sub>Company: Amazon, Asana, Capital One, Meta (Facebook), Robinhood, Walmart Labs · Topic: behavioral</sub>
 
 ### Should Asana Prioritize Enterprise Over Consumer Performance?
 
@@ -182,7 +182,7 @@ Asana should prioritize optimizing performance for enterprise users, since they 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/asana-enterprise-performance-optimization/)
 
-<sub>Asked at: Asana · Topic: technical</sub>
+<sub>Company: Asana · Topic: technical</sub>
 
 ### Tell Me About a Project With Technical Tradeoffs
 
@@ -190,7 +190,7 @@ In a recent project, I had to choose between building a custom authentication sy
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/technical-compromises-project-asana/)
 
-<sub>Asked at: Asana · Topic: technical</sub>
+<sub>Company: Asana · Topic: technical</sub>
 
 ### Tell Me About a Time You Changed Someone's Mind
 
@@ -198,7 +198,7 @@ During a team project, a colleague preferred a complex solution that risked dela
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-persuasion-experience/)
 
-<sub>Asked at: Asana, Meta (Facebook), Microsoft, Rakuten, Gladly · Topic: behavioral</sub>
+<sub>Company: Asana, Meta (Facebook), Microsoft, Rakuten, Gladly · Topic: behavioral</sub>
 
 ### What are your professional aspirations?
 
@@ -206,7 +206,7 @@ I aspire to grow into a leadership role where I can mentor others and drive impa
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/professional-aspirations-interview-question/)
 
-<sub>Asked at: Asana, Zendesk · Topic: behavioral</sub>
+<sub>Company: Asana, Zendesk · Topic: behavioral</sub>
 
 ### What Makes a Great Project Manager?
 
@@ -214,7 +214,7 @@ I noticed that the most effective project managers I worked with always communic
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/effective-strategies-project-managers/)
 
-<sub>Asked at: Asana, LinkedIn · Topic: behavioral</sub>
+<sub>Company: Asana, LinkedIn · Topic: behavioral</sub>
 
 ### What method do you use to prioritize?
 
@@ -222,7 +222,7 @@ I prioritize by assessing urgency and impact, often using the Eisenhower Matrix 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/prioritization-methods-interview-question/)
 
-<sub>Asked at: Amazon, Asana, Blend, Google, Google Cloud (GCP), JP Morgan Chase, Lightbox, Uber, Gladly · Topic: behavioral</sub>
+<sub>Company: Amazon, Asana, Blend, Google, Google Cloud (GCP), JP Morgan Chase, Lightbox, Uber, Gladly · Topic: behavioral</sub>
 
 ### Why Prime Minister?
 
@@ -230,4 +230,4 @@ I want to be a product manager because I love connecting user needs with busines
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-interview-why-prime-minister/)
 
-<sub>Asked at: Asana, Duolingo, Meta (Facebook), Google, Klarna, LinkedIn, Microsoft, TikTok, Uber, Gladly · Topic: behavioral</sub>
+<sub>Company: Asana, Duolingo, Meta (Facebook), Google, Klarna, LinkedIn, Microsoft, TikTok, Uber, Gladly · Topic: behavioral</sub>

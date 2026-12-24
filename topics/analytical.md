@@ -2,7 +2,7 @@
 
 Analytical questions that test structured thinking with metrics, data and trade-offs, asked in product and business interviews.
 
-**142 questions.** Each has a short answer here; the full page on Prepin has two sample answers and what the interviewer is checking. Browse them all on [Analytical Interview Questions](https://prepin.ai/questions/topic/analytical/).
+**142 questions.** Each has a short answer here; the full page on Prepin has longer sample answers and what the interviewer is checking. Browse them all on [Analytical Interview Questions](https://prepin.ai/questions/topic/analytical/).
 
 Practice them out loud with a free AI interviewer: [prepin.ai/ai-mock-interview](https://prepin.ai/ai-mock-interview/)
 
@@ -14,7 +14,7 @@ I would apply a framework that starts with verifying technical readiness and qua
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/go-no-go-decision-evaluation-framework/)
 
-<sub>Asked at: Meta (Facebook) · Topic: analytical</sub>
+<sub>Company: Meta (Facebook) · Topic: analytical</sub>
 
 ### A/B Test: One Country of 20 Shows a Different Result
 
@@ -22,7 +22,7 @@ I would first verify the statistical significance of the revenue increase in tha
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/average-revenue-ab-test-analysis/)
 
-<sub>Asked at: TikTok, Valve · Topic: analytical</sub>
+<sub>Company: TikTok, Valve · Topic: analytical</sub>
 
 ### A/B Testing on Bing: User-Tied vs Un-Tied Flights
 
@@ -30,7 +30,7 @@ I would use a user-tied flight when the test feature impacts users over multiple
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/ab-test-user-tied-vs-untied/)
 
-<sub>Asked at: Microsoft, State Bank Of India · Topic: analytical</sub>
+<sub>Company: Microsoft, State Bank Of India · Topic: analytical</sub>
 
 ### Airbnb CEO: Football Cities or Emerging-Market Capitals?
 
@@ -38,7 +38,7 @@ I would compare football cities and emerging-market capitals based on market pot
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/ceo-airbnb-expansion-criteria/)
 
-<sub>Asked at: LinkedIn · Topic: analytical</sub>
+<sub>Company: LinkedIn · Topic: analytical</sub>
 
 ### Allocate 5,000 Vaccines Across 100,000 People
 
@@ -46,7 +46,7 @@ I would allocate the 5,000 vaccines by prioritizing frontline healthcare workers
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/analytical-vaccine-allocation-strategy/)
 
-<sub>Asked at: Walmart Labs · Topic: analytical</sub>
+<sub>Company: Walmart Labs · Topic: analytical</sub>
 
 ### Booking.com App Shows a 404: How Do You Investigate?
 
@@ -54,7 +54,7 @@ I would gather detailed information about the 404 error from the sales manager, 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-404-error-analysis/)
 
-<sub>Asked at: Booking.com · Topic: analytical</sub>
+<sub>Company: Booking.com · Topic: analytical</sub>
 
 ### Build a Revenue Forecast for a New Capital One Product
 
@@ -62,7 +62,7 @@ To build a revenue forecast for a new Capital One product, first identify the pr
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/capital-one-revenue-projection-curve/)
 
-<sub>Asked at: Capital One · Topic: analytical</sub>
+<sub>Company: Capital One · Topic: analytical</sub>
 
 ### Calculate the binary form of an integer
 
@@ -70,7 +70,7 @@ To convert an integer to binary, repeatedly divide the number by 2, recording ea
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/calculate-binary-form-integer/)
 
-<sub>Asked at: Meta (Facebook) · Topic: analytical</sub>
+<sub>Company: Meta (Facebook) · Topic: analytical</sub>
 
 ### Capital One PM: Evaluate First-Year Profit of a New Product
 
@@ -78,7 +78,7 @@ To evaluate first-year financial performance of a new Capital One product, I wou
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-financial-evaluation-capital-one/)
 
-<sub>Asked at: Capital One · Topic: analytical</sub>
+<sub>Company: Capital One · Topic: analytical</sub>
 
 ### ClickUp Analytical Case Study
 
@@ -86,7 +86,7 @@ Prioritize user return rate, as it directly reflects customer value creation and
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/clickup-user-engagement-strategies/)
 
-<sub>Asked at: Atlassian · Topic: analytical</sub>
+<sub>Company: Atlassian · Topic: analytical</sub>
 
 ### Coinbase Net Income Fell 10%: How Would You Respond?
 
@@ -94,7 +94,7 @@ First, I would analyze the main drivers behind the 10% net income drop, such as 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/coinbase-net-income-decrease-response/)
 
-<sub>Asked at: Coinbase · Topic: analytical</sub>
+<sub>Company: Coinbase · Topic: analytical</sub>
 
 ### Create a competing product to Spotify
 
@@ -102,7 +102,7 @@ I would design a music platform called Pulse that focuses on live event streamin
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-spotify-competitor-analysis/)
 
-<sub>Asked at: Google · Topic: analytical</sub>
+<sub>Company: Google · Topic: analytical</sub>
 
 ### Create a flexible pricing model for Lyft
 
@@ -110,7 +110,7 @@ I would design a dynamic pricing model for Lyft that adjusts fares in real-time 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/flexible-pricing-model-lyft/)
 
-<sub>Asked at: Lyft · Topic: analytical</sub>
+<sub>Company: Lyft · Topic: analytical</sub>
 
 ### Debug a Microsoft Dynamics Dashboard That Isn't Updating
 
@@ -118,7 +118,7 @@ To debug a Microsoft Dynamics dashboard that isn't updating, I first confirm the
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/microsoft-dynamics-data-update-issue/)
 
-<sub>Asked at: Microsoft · Topic: analytical</sub>
+<sub>Company: Microsoft · Topic: analytical</sub>
 
 ### Define a Metric for Meaningful Social Interactions
 
@@ -126,7 +126,7 @@ A strong metric for meaningful social interactions on Facebook is the number of 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-social-interaction-metrics/)
 
-<sub>Asked at: Meta (Facebook) · Topic: analytical</sub>
+<sub>Company: Meta (Facebook) · Topic: analytical</sub>
 
 ### Define Success for Meta's Local Awareness Ads
 
@@ -134,7 +134,7 @@ Success for Meta's local awareness ads should be measured by local reach among t
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/meta-local-awareness-advertisements-success-criteria/)
 
-<sub>Asked at: Meta (Facebook) · Topic: analytical</sub>
+<sub>Company: Meta (Facebook) · Topic: analytical</sub>
 
 ### Design a Recommendation System for an Online Store
 
@@ -142,7 +142,7 @@ I would design a hybrid recommendation system combining collaborative filtering 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/recommendation-system-online-retail/)
 
-<sub>Asked at: Amazon, Lyft · Topic: analytical</sub>
+<sub>Company: Amazon, Lyft · Topic: analytical</sub>
 
 ### Design A/B Tests to Improve Google Maps Satisfaction
 
@@ -150,7 +150,7 @@ To enhance user satisfaction with Google Maps, I would identify a frustration li
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/ab-testing-user-satisfaction-google-maps/)
 
-<sub>Asked at: Google · Topic: analytical</sub>
+<sub>Company: Google · Topic: analytical</sub>
 
 ### Design an Elevator Scheduling Algorithm
 
@@ -158,7 +158,7 @@ A common approach is the SCAN or elevator algorithm, where the elevator serves a
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/elevator-algorithm-passenger-pickup/)
 
-<sub>Asked at: ADP, Google · Topic: analytical</sub>
+<sub>Company: ADP, Google · Topic: analytical</sub>
 
 ### Design India's CoWIN Portal: Features and Metrics
 
@@ -166,7 +166,7 @@ For partner personas like healthcare providers and government officials, I would
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/cowin-portal-key-features-metrics/)
 
-<sub>Asked at: Microsoft · Topic: analytical</sub>
+<sub>Company: Microsoft · Topic: analytical</sub>
 
 ### Did Remote Work During COVID Change Productivity?
 
@@ -174,7 +174,7 @@ The shift to remote work during COVID-19 had mixed effects on productivity. Indi
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/remote-work-productivity-impact/)
 
-<sub>Asked at: Google Cloud (GCP) · Topic: analytical</sub>
+<sub>Company: Google Cloud (GCP) · Topic: analytical</sub>
 
 ### Discover Weekly PM: Which Metrics Would You Track?
 
@@ -182,7 +182,7 @@ I would monitor metrics like the number of unique users engaging with Discover W
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/spotify-discover-weekly-metrics/)
 
-<sub>Asked at: Pinterest · Topic: analytical</sub>
+<sub>Company: Pinterest · Topic: analytical</sub>
 
 ### Do You Want to Use Design Thinking in Your Next Role?
 
@@ -190,7 +190,7 @@ Yes, I am eager to use design thinking in my next role. I believe it leads to in
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/design-thinking-job-interview/)
 
-<sub>Asked at: Mobile.de · Topic: analytical</sub>
+<sub>Company: Mobile.de · Topic: analytical</sub>
 
 ### DoorDash PM: Define Goals and KPIs
 
@@ -198,7 +198,7 @@ As a DoorDash Product Manager, key objectives would be to grow order volume, enh
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-objectives-kpis-doordash/)
 
-<sub>Asked at: Meta (Facebook) · Topic: analytical</sub>
+<sub>Company: Meta (Facebook) · Topic: analytical</sub>
 
 ### E-Commerce: How Big a Discount at Onboarding?
 
@@ -206,7 +206,7 @@ I would segment customers based on behavior and value, offering 20-30% discounts
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/project-manager-ecommerce-discount-strategy/)
 
-<sub>Asked at: Capital One · Topic: analytical</sub>
+<sub>Company: Capital One · Topic: analytical</sub>
 
 ### Enhance the recommendation algorithm for Airbnb guests
 
@@ -214,7 +214,7 @@ To enhance Airbnb's recommendation algorithm, I would integrate more contextual 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-airbnb-recommendation-algorithm/)
 
-<sub>Asked at: Airbnb, DoorDash · Topic: analytical</sub>
+<sub>Company: Airbnb, DoorDash · Topic: analytical</sub>
 
 ### Establish what success looks like for YouTube search
 
@@ -222,7 +222,7 @@ Success for YouTube search is defined by delivering fast, relevant, and safe res
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/youtube-search-success-criteria-1/)
 
-<sub>Asked at: Google · Topic: analytical</sub>
+<sub>Company: Google · Topic: analytical</sub>
 
 ### Estimate Booking.com's Global Cancellation Rate
 
@@ -230,7 +230,7 @@ Based on industry trends, I estimate Booking.com's global cancellation rate is a
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/global-cancellation-rate-booking-com/)
 
-<sub>Asked at: Booking.com · Topic: analytical</sub>
+<sub>Company: Booking.com · Topic: analytical</sub>
 
 ### Estimate the Market Size for a Better Debit Card
 
@@ -238,7 +238,7 @@ To estimate the market size for an improved debit card, first define the target 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/market-size-improved-debit-card/)
 
-<sub>Asked at: Capital One · Topic: analytical</sub>
+<sub>Company: Capital One · Topic: analytical</sub>
 
 ### Evaluate Facebook's Notification Bell and Drop-Down
 
@@ -246,7 +246,7 @@ To evaluate the effectiveness of Facebook's notification bell and drop-down menu
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-facebook-notification-evaluation/)
 
-<sub>Asked at: Meta (Facebook) · Topic: analytical</sub>
+<sub>Company: Meta (Facebook) · Topic: analytical</sub>
 
 ### Execute k-means clustering
 
@@ -254,15 +254,15 @@ To execute k-means clustering, start by initializing k random centroids. Assign 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/k-means-clustering-execution/)
 
-<sub>Asked at: Amazon, Meta (Facebook), LinkedIn · Topic: analytical</sub>
+<sub>Company: Amazon, Meta (Facebook), LinkedIn · Topic: analytical</sub>
 
 ### Explain a Complex Technical Problem in Simple Terms
 
-I once fixed a major website outage caused by too much unwanted traffic, similar to uninvited guests overwhelming a party. I identified and blocked the disruptive traffic, restoring normal access for real users. I explained the issue using everyday analogies so everyone could understand what happened and how I solved it.
+Use one picture from daily life and no technical words. Say what people noticed, what was wrong, what you changed and why it will not return. For example, a slow website can be like a library without a catalog: all the books are there, but somebody walks along every shelf. I wrote the catalog.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/technical-issue-resolution-explained/)
 
-<sub>Asked at: Google · Topic: analytical</sub>
+<sub>Company: Google · Topic: analytical</sub>
 
 ### Google Maps: Collect and Verify Restaurant Hours
 
@@ -270,7 +270,7 @@ I would gather restaurant hours by partnering with business owners, leveraging u
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/project-manager-restaurant-hours-verification/)
 
-<sub>Asked at: Google · Topic: analytical</sub>
+<sub>Company: Google · Topic: analytical</sub>
 
 ### Google Podcasts PM: Which Metrics Would You Prioritize?
 
@@ -284,7 +284,7 @@ To implement a carpool program replacing Google shuttles, I would need employee 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-carpool-program-data-requirements/)
 
-<sub>Asked at: Google · Topic: analytical</sub>
+<sub>Company: Google · Topic: analytical</sub>
 
 ### Handle Negative Feedback on Chrome Video Ad Auto-Play
 
@@ -292,7 +292,7 @@ I would analyze user feedback to identify specific pain points with auto-play, p
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/negative-feedback-autoplay-video-ads/)
 
-<sub>Asked at: Google · Topic: analytical</sub>
+<sub>Company: Google · Topic: analytical</sub>
 
 ### Hangouts Got Polarized Play Store Reviews: Analyze Why
 
@@ -300,7 +300,7 @@ I would analyze the 1-star and 5-star reviews to identify key pain points and ap
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/hangouts-product-manager-feedback-analysis/)
 
-<sub>Asked at: Google · Topic: analytical</sub>
+<sub>Company: Google · Topic: analytical</sub>
 
 ### Horizon Worlds PM: Which Metrics Come First?
 
@@ -308,7 +308,7 @@ I would prioritize metrics that measure user engagement and retention, such as D
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/pm-horizon-worlds-metrics-prioritization/)
 
-<sub>Asked at: Meta (Facebook) · Topic: analytical</sub>
+<sub>Company: Meta (Facebook) · Topic: analytical</sub>
 
 ### How Can Stripe Use Data to Time Payment Retries?
 
@@ -316,7 +316,7 @@ Stripe can analyze historical transaction data, including timestamps and user be
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/stripe-data-transaction-retry-timing/)
 
-<sub>Asked at: Stripe · Topic: analytical</sub>
+<sub>Company: Stripe · Topic: analytical</sub>
 
 ### How Did You Measure Success for a Product You Built?
 
@@ -324,7 +324,7 @@ To evaluate product success, I first defined clear goals and KPIs, such as user 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/evaluating-product-success/)
 
-<sub>Asked at: Asana, LinkedIn · Topic: analytical</sub>
+<sub>Company: Asana, LinkedIn · Topic: analytical</sub>
 
 ### How Do You Define Success Metrics for a New Feature?
 
@@ -338,7 +338,7 @@ A product is successful if it meets or exceeds key performance indicators such a
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-success-indicators-analysis/)
 
-<sub>Asked at: Shopify · Topic: analytical</sub>
+<sub>Company: Shopify · Topic: analytical</sub>
 
 ### How Do You Know Your Mousetrap Is Better?
 
@@ -346,7 +346,7 @@ To evaluate if our mousetrap is better, I would compare measurable criteria such
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/mousetrap-effectiveness-evaluation/)
 
-<sub>Asked at: LinkedIn · Topic: analytical</sub>
+<sub>Company: LinkedIn · Topic: analytical</sub>
 
 ### How Do You Measure Success of Redfin's Hot Homes?
 
@@ -354,7 +354,7 @@ I would assess the success of Redfin's Hot Home feature by tracking metrics like
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/redfin-hot-home-success-criteria/)
 
-<sub>Asked at: Redfin · Topic: analytical</sub>
+<sub>Company: Redfin · Topic: analytical</sub>
 
 ### How Do You Measure the Success of a Product Launch?
 
@@ -362,7 +362,7 @@ To assess the success of a product launch, I focus on key metrics such as sales 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-launch-success-indicators/)
 
-<sub>Asked at: Microsoft · Topic: analytical</sub>
+<sub>Company: Microsoft · Topic: analytical</sub>
 
 ### How Do You Prioritize and Rank Advertisers?
 
@@ -370,7 +370,7 @@ I prioritize advertisers by evaluating their budget, campaign objectives, and al
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/advertiser-prioritization-methods/)
 
-<sub>Asked at: MasterClass · Topic: analytical</sub>
+<sub>Company: MasterClass · Topic: analytical</sub>
 
 ### How Does Airbnb's Pricing Model Work?
 
@@ -378,19 +378,19 @@ Airbnb uses a dynamic pricing model where hosts set base prices and can enable S
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/airbnb-pricing-model-analysis/)
 
-<sub>Asked at: LinkedIn · Topic: analytical</sub>
+<sub>Company: LinkedIn · Topic: analytical</sub>
 
 ### How Many Elevators Does a 100-Floor Building Need?
 
-The number of elevators needed for a 100-floor building depends on factors like occupancy, usage patterns, and elevator speed. For a commercial high-rise, typically 10 to 20 elevators are used, often grouped into zones to optimize efficiency and minimize wait times.
+About 50 for a 100-floor office tower, and more for a very large one. Real towers of that height show the range: 875 North Michigan Avenue in Chicago has 50 elevators, the Empire State Building has 73, and Willis Tower has 104. The number follows from the busiest five minutes of the morning.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/elevator-requirements-100-floor-building/)
 
-<sub>Asked at: Google · Topic: analytical</sub>
+<sub>Company: Google · Topic: analytical</sub>
 
 ### How Many Lane Stripes Are on the German Autobahn?
 
-It's not possible to give an exact number of lane divider stripes on the German autobahn, as it depends on the total length, number of lanes, and standard stripe spacing. The autobahn is thousands of kilometers long, so the number is extremely high. Estimating would require detailed data on all segments.
+About 1.8 million. The network is 13,200 kilometers long and has about 59,000 kilometers of lanes. Each side of the road has one dashed line fewer than it has lanes, which leaves 32,600 kilometers of dashed line. One stripe and one gap together take 18 meters.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/lane-divider-stripes-german-autobahn/)
 
@@ -400,7 +400,7 @@ To decide the number of self-checkout machines, I would analyze average customer
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/self-checkout-machines-factors/)
 
-<sub>Asked at: Google · Topic: analytical</sub>
+<sub>Company: Google · Topic: analytical</sub>
 
 ### How Much of Your Life Do You Spend at Traffic Lights?
 
@@ -408,7 +408,7 @@ Assuming a person drives from age 18 to 65 and spends about 10-30 minutes daily 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/traffic-intersection-time-analysis/)
 
-<sub>Asked at: Google · Topic: analytical</sub>
+<sub>Company: Google · Topic: analytical</sub>
 
 ### How Much Should Google Bid to Be Firefox's Default Search?
 
@@ -416,7 +416,7 @@ Google should evaluate the revenue generated from Firefox users, the risk of los
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-default-search-engine-bid/)
 
-<sub>Asked at: Google · Topic: analytical</sub>
+<sub>Company: Google · Topic: analytical</sub>
 
 ### How Much Should Wayfair Invest in Reviews?
 
@@ -424,7 +424,7 @@ Wayfair should invest in encouraging authentic customer reviews by improving pos
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/wayfair-invest-reviews-boost-sales/)
 
-<sub>Asked at: Wayfair · Topic: analytical</sub>
+<sub>Company: Wayfair · Topic: analytical</sub>
 
 ### How to A/B Test Product Announcement Emails
 
@@ -432,7 +432,7 @@ To A/B test product announcement emails, I create two versions that differ in a 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/ab-testing-product-emails/)
 
-<sub>Asked at: Capital One · Topic: analytical</sub>
+<sub>Company: Capital One · Topic: analytical</sub>
 
 ### How to Evaluate a Personalized News Feed
 
@@ -440,7 +440,7 @@ To evaluate a Personalized News Feed, I would track user engagement metrics like
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/evaluate-personalized-news-feed-effectiveness/)
 
-<sub>Asked at: Meta (Facebook) · Topic: analytical</sub>
+<sub>Company: Meta (Facebook) · Topic: analytical</sub>
 
 ### How to Measure a Social Sharing Feature
 
@@ -448,7 +448,7 @@ I would assess a social sharing feature by tracking metrics such as share rate, 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/assessing-social-sharing-effectiveness/)
 
-<sub>Asked at: Amazon · Topic: analytical</sub>
+<sub>Company: Amazon · Topic: analytical</sub>
 
 ### How Would Legalizing Marijuana Affect US Consumption?
 
@@ -456,7 +456,7 @@ Legalizing marijuana in the US would likely lead to an initial increase in consu
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/us-marijuana-legalization-consumption-impact/)
 
-<sub>Asked at: Scale AI · Topic: analytical</sub>
+<sub>Company: Scale AI · Topic: analytical</sub>
 
 ### How Would You 10x Google Pay Monetization?
 
@@ -464,7 +464,7 @@ To 10x Google Pay monetization, I would expand into new financial services like 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/boost-google-pay-monetization-strategies/)
 
-<sub>Asked at: Mixpanel · Topic: analytical</sub>
+<sub>Company: Mixpanel · Topic: analytical</sub>
 
 ### How Would You Choose Between Two Routing Algorithms?
 
@@ -472,7 +472,7 @@ I would compare the algorithms based on efficiency, scalability, and ability to 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/routing-algorithms-selection-criteria/)
 
-<sub>Asked at: Google · Topic: analytical</sub>
+<sub>Company: Google · Topic: analytical</sub>
 
 ### How Would You Collect Data From a Samsung.com Buyer?
 
@@ -480,7 +480,7 @@ I would use web analytics tools to track customer behavior during the purchase j
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/customer-data-gathering-methods/)
 
-<sub>Asked at: Samsung · Topic: analytical</sub>
+<sub>Company: Samsung · Topic: analytical</sub>
 
 ### How Would You Decide Ad Placement on Pinterest?
 
@@ -488,7 +488,7 @@ To determine ad placement on Pinterest, I would analyze user demographics, inter
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/ad-placement-factors-pinterest/)
 
-<sub>Asked at: Pinterest · Topic: analytical</sub>
+<sub>Company: Pinterest · Topic: analytical</sub>
 
 ### How Would You Define a "Good Investor" on Robinhood?
 
@@ -496,7 +496,7 @@ A good investor on Robinhood demonstrates discipline, maintains a diversified po
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/good-investor-characteristics-robinhood/)
 
-<sub>Asked at: Robinhood · Topic: analytical</sub>
+<sub>Company: Robinhood · Topic: analytical</sub>
 
 ### How Would You Demonetize YouTube Videos With Profanity?
 
@@ -504,7 +504,7 @@ I would enhance YouTube's automated detection systems using machine learning to 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/youtube-monetization-explicit-language/)
 
-<sub>Asked at: Youtube · Topic: analytical</sub>
+<sub>Company: Youtube · Topic: analytical</sub>
 
 ### How Would You Evaluate Spotify's Discover Weekly?
 
@@ -512,7 +512,7 @@ To evaluate Discover Weekly's effectiveness, I would analyze user engagement met
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/spotify-discover-weekly-effectiveness/)
 
-<sub>Asked at: Spotify · Topic: analytical</sub>
+<sub>Company: Spotify · Topic: analytical</sub>
 
 ### How Would You Fix Long Lines at an Amusement Park Ride?
 
@@ -520,7 +520,7 @@ I would implement a virtual queuing system so guests can reserve a spot in line 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/analytical-approach-queue-management/)
 
-<sub>Asked at: Microsoft · Topic: analytical</sub>
+<sub>Company: Microsoft · Topic: analytical</sub>
 
 ### How Would You Implement and A/B Test Dynamic Pricing?
 
@@ -528,7 +528,7 @@ I would analyze historical and real-time data to identify demand factors and bui
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/dynamic-pricing-ab-testing-approach/)
 
-<sub>Asked at: Lyft · Topic: analytical</sub>
+<sub>Company: Lyft · Topic: analytical</sub>
 
 ### How Would You Launch P2P Payments in a Chat App?
 
@@ -536,7 +536,7 @@ To launch P2P payments in a chat app, I would first assess user needs and compli
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/peer-to-peer-payments-chat-app/)
 
-<sub>Asked at: Google · Topic: analytical</sub>
+<sub>Company: Google · Topic: analytical</sub>
 
 ### How Would You Launch Surge Pricing for Lyft?
 
@@ -544,7 +544,7 @@ I would design a dynamic pricing algorithm that monitors real-time demand and dr
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/surge-pricing-strategy-lyft/)
 
-<sub>Asked at: Lyft · Topic: analytical</sub>
+<sub>Company: Lyft · Topic: analytical</sub>
 
 ### How Would You Measure Success for Facebook Videos?
 
@@ -552,7 +552,7 @@ I would assess Facebook Videos' success using metrics like total views, watch ti
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/assessing-success-facebook-videos/)
 
-<sub>Asked at: Meta (Facebook) · Topic: analytical</sub>
+<sub>Company: Meta (Facebook) · Topic: analytical</sub>
 
 ### How Would You Measure Success for Instagram Search?
 
@@ -560,7 +560,7 @@ I would evaluate Instagram search success by tracking quantitative metrics like 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/instagram-search-success-criteria/)
 
-<sub>Asked at: TikTok · Topic: analytical</sub>
+<sub>Company: TikTok · Topic: analytical</sub>
 
 ### How Would You Measure Success for LinkedIn Events?
 
@@ -568,7 +568,7 @@ To evaluate the success of LinkedIn events, I would focus on metrics like attend
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/evaluate-success-linkedin-events/)
 
-<sub>Asked at: LinkedIn · Topic: analytical</sub>
+<sub>Company: LinkedIn · Topic: analytical</sub>
 
 ### How Would You Measure Success for Medium?
 
@@ -576,7 +576,7 @@ To evaluate success for Medium, I would focus on metrics such as user engagement
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/evaluating-success-medium-criteria/)
 
-<sub>Asked at: Meta (Facebook) · Topic: analytical</sub>
+<sub>Company: Meta (Facebook) · Topic: analytical</sub>
 
 ### How Would You Measure Success for Snap Map?
 
@@ -584,7 +584,7 @@ To evaluate Snap Map's success, I would track user engagement metrics such as da
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/evaluating-snap-map-success/)
 
-<sub>Asked at: Snap · Topic: analytical</sub>
+<sub>Company: Snap · Topic: analytical</sub>
 
 ### How Would You Measure Success of a New VR Feature?
 
@@ -592,7 +592,7 @@ I would evaluate the success of a new VR feature by tracking user engagement met
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/evaluate-success-vr-feature/)
 
-<sub>Asked at: Google · Topic: analytical</sub>
+<sub>Company: Google · Topic: analytical</sub>
 
 ### How Would You Measure Uber Marketplace Performance?
 
@@ -600,7 +600,7 @@ I would evaluate Uber Marketplace performance for UberX by analyzing key metrics
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/evaluate-uber-marketplace-performance/)
 
-<sub>Asked at: Uber · Topic: analytical</sub>
+<sub>Company: Uber · Topic: analytical</sub>
 
 ### How Would You Price Insurance for Waymo?
 
@@ -608,7 +608,7 @@ I would use a data-driven risk assessment model that leverages Waymo's autonomou
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/insurance-pricing-assessment-waymo/)
 
-<sub>Asked at: Google · Topic: analytical</sub>
+<sub>Company: Google · Topic: analytical</sub>
 
 ### How Would You Tackle Misleading Videos on YouTube?
 
@@ -616,7 +616,7 @@ I would combine advanced AI to detect deceptive videos, strengthen community rep
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/deceptive-videos-youtube-solutions/)
 
-<sub>Asked at: Google, Youtube · Topic: analytical</sub>
+<sub>Company: Google, Youtube · Topic: analytical</sub>
 
 ### Increase Commented Posts in Facebook Groups: Metrics
 
@@ -624,7 +624,7 @@ Key metrics include comments per post, unique commenters, and engagement rate. T
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/boosting-comments-group-posts-strategies/)
 
-<sub>Asked at: Meta (Facebook) · Topic: analytical</sub>
+<sub>Company: Meta (Facebook) · Topic: analytical</sub>
 
 ### Increase FarmVille Monetization by 10–15%
 
@@ -632,7 +632,7 @@ To increase Farmville's monetization by 10-15%, I would introduce new in-app pur
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/boost-farmville-monetization-strategies/)
 
-<sub>Asked at: Zynga · Topic: analytical</sub>
+<sub>Company: Zynga · Topic: analytical</sub>
 
 ### Instagram Reels: Why Does Meta Invest, and Should It More?
 
@@ -640,7 +640,7 @@ Meta invests in Instagram Reels to capture the fast-growing short-form video mar
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-instagram-reels-strategy/)
 
-<sub>Asked at: Meta (Facebook) · Topic: analytical</sub>
+<sub>Company: Meta (Facebook) · Topic: analytical</sub>
 
 ### Issues Related to Linear Regression
 
@@ -648,7 +648,7 @@ Key issues in linear regression include multicollinearity, heteroscedasticity, s
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/issues-linear-regression-analysis/)
 
-<sub>Asked at: Amazon · Topic: analytical</sub>
+<sub>Company: Amazon · Topic: analytical</sub>
 
 ### Key KPIs for Yelp for Business and How to Prioritize Them
 
@@ -656,7 +656,7 @@ Key KPIs for Yelp Businesses include average review rating, number of reviews, r
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/yelp-business-kpis-priority-ranking/)
 
-<sub>Asked at: Yelp · Topic: analytical</sub>
+<sub>Company: Yelp · Topic: analytical</sub>
 
 ### Key Metrics for Photo Sharing on Facebook
 
@@ -664,7 +664,7 @@ Key metrics for Facebook photo sharing include number of photos uploaded, shares
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/key-metrics-photo-sharing-facebook/)
 
-<sub>Asked at: Meta (Facebook) · Topic: analytical</sub>
+<sub>Company: Meta (Facebook) · Topic: analytical</sub>
 
 ### Key Success Metrics for Google Sheets
 
@@ -672,7 +672,7 @@ Key metrics to assess Google Sheets' success include daily and monthly active us
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-sheets-success-metrics/)
 
-<sub>Asked at: Google · Topic: analytical</sub>
+<sub>Company: Google · Topic: analytical</sub>
 
 ### LinkedIn Live Video: How Would You Measure Success?
 
@@ -680,7 +680,7 @@ To assess the success of LinkedIn Live Video, I would track user engagement metr
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-linkedin-live-video-success/)
 
-<sub>Asked at: LinkedIn · Topic: analytical</sub>
+<sub>Company: LinkedIn · Topic: analytical</sub>
 
 ### LinkedIn Messages Aren't Working: How Do You Debug It?
 
@@ -688,7 +688,7 @@ I would first check if the LinkedIn messaging issue is user-specific or widespre
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/linkedin-messages-troubleshooting-steps/)
 
-<sub>Asked at: LinkedIn · Topic: analytical</sub>
+<sub>Company: LinkedIn · Topic: analytical</sub>
 
 ### Lyft PM: Design a Dashboard to Monitor the App
 
@@ -696,7 +696,7 @@ I would design a dashboard that tracks key metrics like daily active users, trip
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/lyft-product-manager-performance-dashboard/)
 
-<sub>Asked at: Google, Lyft · Topic: analytical</sub>
+<sub>Company: Google, Lyft · Topic: analytical</sub>
 
 ### Lyft Self-Driving Launch: Choose 10 Pickup Spots
 
@@ -704,7 +704,7 @@ I would analyze historical ride data to identify the most popular locations for 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/analytical-pickup-dropoff-points/)
 
-<sub>Asked at: Lyft · Topic: analytical</sub>
+<sub>Company: Lyft · Topic: analytical</sub>
 
 ### Lyft: Test a Longer-Wait, Lower-Fare Option
 
@@ -712,7 +712,7 @@ I would evaluate the longer-wait, lower-fare option using A/B testing to measure
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/lyft-opt-in-wait-times-lower-fares/)
 
-<sub>Asked at: Lyft · Topic: analytical</sub>
+<sub>Company: Lyft · Topic: analytical</sub>
 
 ### Match New Restaurant Records to an Existing Database
 
@@ -720,7 +720,7 @@ I would use a combination of blocking by location and fuzzy string matching on r
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/new-restaurant-database-alignment/)
 
-<sub>Asked at: Cyence · Topic: analytical</sub>
+<sub>Company: Cyence · Topic: analytical</sub>
 
 ### Measure Success of Admin Insights in Enterprise Messaging
 
@@ -734,7 +734,7 @@ I would define success as increased user trust and reduced impersonation. Key me
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/assessing-instagram-verified-users/)
 
-<sub>Asked at: Meta (Facebook), Instagram · Topic: analytical</sub>
+<sub>Company: Meta (Facebook), Instagram · Topic: analytical</sub>
 
 ### Measure the Impact of Data Insights for a B2B Client
 
@@ -742,7 +742,7 @@ I would assess the effectiveness of data insights by tracking whether clients ac
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/assessing-data-insights-b2b-clients/)
 
-<sub>Asked at: Amazon · Topic: analytical</sub>
+<sub>Company: Amazon · Topic: analytical</sub>
 
 ### Measure Your Feature's Success When Several Launch at Once
 
@@ -750,7 +750,7 @@ To assess my feature's success when several launch at once, I would define clear
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/assessing-feature-success-analytics/)
 
-<sub>Asked at: Age of Learning · Topic: analytical</sub>
+<sub>Company: Age of Learning · Topic: analytical</sub>
 
 ### Meta Campus: Cut the Bus Route or the Rideshare?
 
@@ -758,7 +758,7 @@ I would evaluate cost per user, usage frequency, employee satisfaction, and envi
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/meta-transportation-options-analysis/)
 
-<sub>Asked at: Meta (Facebook) · Topic: analytical</sub>
+<sub>Company: Meta (Facebook) · Topic: analytical</sub>
 
 ### Meta PM: Evaluate the "Report Ad" Feature
 
@@ -766,7 +766,7 @@ I would evaluate the 'Report Ad' feature by tracking metrics like report rate, a
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/evaluate-report-ad-effectiveness/)
 
-<sub>Asked at: Meta (Facebook) · Topic: analytical</sub>
+<sub>Company: Meta (Facebook) · Topic: analytical</sub>
 
 ### Meta PM: Goals for Blocking Inappropriate Ads
 
@@ -774,7 +774,7 @@ I would set objectives to reduce the number of inappropriate ads shown by improv
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-advertisement-objectives/)
 
-<sub>Asked at: Meta (Facebook) · Topic: analytical</sub>
+<sub>Company: Meta (Facebook) · Topic: analytical</sub>
 
 ### Meta PM: Key Metrics for Workplace Chat
 
@@ -782,7 +782,7 @@ I would monitor metrics such as Daily and Monthly Active Users, retention rate, 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-meta-workplace-chat-metrics/)
 
-<sub>Asked at: Meta (Facebook) · Topic: analytical</sub>
+<sub>Company: Meta (Facebook) · Topic: analytical</sub>
 
 ### Meta Workplace Chat: Goals and Success Metrics
 
@@ -790,7 +790,7 @@ Meta invested in Workplace Chat to expand into enterprise collaboration and leve
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/meta-workplace-chat-investment-analysis/)
 
-<sub>Asked at: Meta (Facebook) · Topic: analytical</sub>
+<sub>Company: Meta (Facebook) · Topic: analytical</sub>
 
 ### Metrics for a "Tinder for Musicians" Startup
 
@@ -798,7 +798,7 @@ To measure the success of a Tinder for Musicians platform, I would focus on user
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-metrics-success-music-platform/)
 
-<sub>Asked at: Google · Topic: analytical</sub>
+<sub>Company: Google · Topic: analytical</sub>
 
 ### Metrics for COVID-Related Google Searches
 
@@ -806,7 +806,7 @@ Key metrics for COVID-related Google searches include search volume to gauge pub
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-covid-search-metrics/)
 
-<sub>Asked at: Google · Topic: analytical</sub>
+<sub>Company: Google · Topic: analytical</sub>
 
 ### Metrics to Measure Customer Satisfaction at Robinhood
 
@@ -814,7 +814,7 @@ I would use Net Promoter Score to measure how likely users are to recommend Robi
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/customer-satisfaction-metrics-robinhood/)
 
-<sub>Asked at: Robinhood · Topic: analytical</sub>
+<sub>Company: Robinhood · Topic: analytical</sub>
 
 ### Most Important KPIs for an Adtech Platform
 
@@ -822,7 +822,7 @@ The most important KPIs for an adtech platform are click-through rate, conversio
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/adtech-platform-key-performance-indicators/)
 
-<sub>Asked at: Walmart Labs · Topic: analytical</sub>
+<sub>Company: Walmart Labs · Topic: analytical</sub>
 
 ### Netflix Podcasts Launched Six Months Ago: Measure Success
 
@@ -830,7 +830,7 @@ I would measure the success of Netflix Podcasts by tracking user engagement metr
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/evaluating-netflix-podcasts-success/)
 
-<sub>Asked at: Meta (Facebook) · Topic: analytical</sub>
+<sub>Company: Meta (Facebook) · Topic: analytical</sub>
 
 ### Netflix: 1M Paying Subscribers Aren't Watching. What Now?
 
@@ -838,7 +838,7 @@ First, analyze user data to identify patterns among inactive subscribers, such a
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/investigating-netflix-user-engagement/)
 
-<sub>Asked at: Google · Topic: analytical</sub>
+<sub>Company: Google · Topic: analytical</sub>
 
 ### New Merchants on Facebook vs Instagram: Which Is Better?
 
@@ -846,7 +846,7 @@ To show which platform is more effective for attracting new merchants, run compa
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/attracting-merchants-facebook-vs-instagram/)
 
-<sub>Asked at: Shopify · Topic: analytical</sub>
+<sub>Company: Shopify · Topic: analytical</sub>
 
 ### North Star Metric for a Delivery Company's COO
 
@@ -860,7 +860,7 @@ I would focus on simplifying the process for users to modify or cancel reservati
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/pm-open-table-post-booking-challenges/)
 
-<sub>Asked at: DoorDash · Topic: analytical</sub>
+<sub>Company: DoorDash · Topic: analytical</sub>
 
 ### Predict Delivery Times From Past Delivery Data
 
@@ -868,7 +868,7 @@ To estimate delivery times from past delivery data, I would clean and preprocess
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/estimate-delivery-times-dataset/)
 
-<sub>Asked at: Capital One · Topic: analytical</sub>
+<sub>Company: Capital One · Topic: analytical</sub>
 
 ### Project 25% Done With 85% of Budget Spent: What Next?
 
@@ -876,7 +876,7 @@ I would immediately analyze why the project has used 85% of its resources at onl
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/analytical-project-resource-management/)
 
-<sub>Asked at: Google Cloud (GCP) · Topic: analytical</sub>
+<sub>Company: Google Cloud (GCP) · Topic: analytical</sub>
 
 ### Reduce Serving Time at an Ice Cream Shop
 
@@ -884,7 +884,7 @@ To reduce serving time at an ice cream shop, I would streamline the order-taking
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/improve-serving-time-ice-cream-shop/)
 
-<sub>Asked at: Microsoft · Topic: analytical</sub>
+<sub>Company: Microsoft · Topic: analytical</sub>
 
 ### Set a Goal for Facebook Reactions and Measure It
 
@@ -892,7 +892,7 @@ To set a goal for Facebook reactions, I’d analyze historical data to establish
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/goal-setting-fb-reactions-assessment/)
 
-<sub>Asked at: Coinbase, Meta (Facebook) · Topic: analytical</sub>
+<sub>Company: Coinbase, Meta (Facebook) · Topic: analytical</sub>
 
 ### Share your background in statistics
 
@@ -900,7 +900,7 @@ I have a strong background in statistics from both academic and professional exp
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/statistics-background-interview/)
 
-<sub>Asked at: LinkedIn · Topic: analytical</sub>
+<sub>Company: LinkedIn · Topic: analytical</sub>
 
 ### Should Airbnb Require Professional Listing Photos?
 
@@ -908,7 +908,7 @@ Airbnb should not mandate professional photos for all listings, as it could crea
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/airbnb-professional-photographs-hosts/)
 
-<sub>Asked at: Lyft · Topic: analytical</sub>
+<sub>Company: Lyft · Topic: analytical</sub>
 
 ### Should Amazon Add Free Gift Wrapping to Prime?
 
@@ -916,7 +916,7 @@ I would analyze the cost of free gift wrapping versus the potential benefits, su
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/analytical-prime-gift-wrapping-costs/)
 
-<sub>Asked at: Amazon, Google · Topic: analytical</sub>
+<sub>Company: Amazon, Google · Topic: analytical</sub>
 
 ### Should Google Add "Ad Quality" to YouTube Videos?
 
@@ -924,7 +924,7 @@ Yes, Google should integrate Ad Quality into YouTube videos to improve user expe
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-ad-quality-youtube-integration/)
 
-<sub>Asked at: Google · Topic: analytical</sub>
+<sub>Company: Google · Topic: analytical</sub>
 
 ### Should Google Show Ads in Google Flights?
 
@@ -932,7 +932,7 @@ Google should only implement ads in Google Flights if they are highly relevant a
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-flights-advertisements-evaluation/)
 
-<sub>Asked at: Google · Topic: analytical</sub>
+<sub>Company: Google · Topic: analytical</sub>
 
 ### Should Netflix Promote Shows With Algorithms or Editors?
 
@@ -940,7 +940,7 @@ Netflix should combine algorithms and editorial decisions to promote its shows. 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/netflix-algorithms-vs-editorial-decisions/)
 
-<sub>Asked at: Plaid, Twitter · Topic: analytical</sub>
+<sub>Company: Plaid, Twitter · Topic: analytical</sub>
 
 ### Should You Start or Buy a Child Care Business?
 
@@ -954,7 +954,7 @@ To determine whether to launch a new song recommendation algorithm at Spotify, I
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-song-recommendation-criteria/)
 
-<sub>Asked at: Google · Topic: analytical</sub>
+<sub>Company: Google · Topic: analytical</sub>
 
 ### Spotify PM: Which Metrics Would You Prioritize?
 
@@ -962,7 +962,7 @@ I would prioritize metrics such as daily and monthly active users, user retentio
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-metrics-spotify/)
 
-<sub>Asked at: Google, Spotify · Topic: analytical</sub>
+<sub>Company: Google, Spotify · Topic: analytical</sub>
 
 ### Success Metrics for Ads in Facebook Reels
 
@@ -970,7 +970,7 @@ I would track key metrics such as impressions, click-through rate, conversion ra
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/facebook-reels-ads-success-metrics/)
 
-<sub>Asked at: Meta (Facebook) · Topic: analytical</sub>
+<sub>Company: Meta (Facebook) · Topic: analytical</sub>
 
 ### Target: Design a Promotion to Lift In-Store Revenue
 
@@ -978,7 +978,7 @@ I would review historical sales and margin data to select popular, high-margin i
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/promotional-strategy-in-store-revenue/)
 
-<sub>Asked at: DoorDash · Topic: analytical</sub>
+<sub>Company: DoorDash · Topic: analytical</sub>
 
 ### Tell Me About a Time You Used Data to Solve a Problem
 
@@ -986,7 +986,7 @@ I once analyzed customer support ticket data to identify a spike in complaints a
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/analytical-data-driven-problem-solving/)
 
-<sub>Asked at: ARM Holdings, Instacart · Topic: analytical</sub>
+<sub>Company: ARM Holdings, Instacart · Topic: analytical</sub>
 
 ### The Hardest Technical Bug You've Ever Debugged
 
@@ -994,7 +994,7 @@ While debugging a production outage, I traced a cascading failure to a subtle ra
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/analytical-technical-issue-troubleshooting/)
 
-<sub>Asked at: Meta (Facebook) · Topic: analytical</sub>
+<sub>Company: Meta (Facebook) · Topic: analytical</sub>
 
 ### Three Products You Started Using Recently: Monitor One
 
@@ -1002,7 +1002,7 @@ In the past three months, I started using Notion, Google Meet, and the Apple Wat
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/monitoring-user-engagement-products/)
 
-<sub>Asked at: Google · Topic: analytical</sub>
+<sub>Company: Google · Topic: analytical</sub>
 
 ### Trader Joe's Sales Drop Where Instacart Operates
 
@@ -1010,7 +1010,7 @@ To address sales drops where Instacart and Blue Apron operate, I would analyze c
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/project-manager-sales-strategy/)
 
-<sub>Asked at: Meta (Facebook) · Topic: analytical</sub>
+<sub>Company: Meta (Facebook) · Topic: analytical</sub>
 
 ### Uber Freight Before Launch: How Would You Validate It?
 
@@ -1018,7 +1018,7 @@ I would start by conducting market research and competitor analysis, then develo
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/project-management-viability-assessment/)
 
-<sub>Asked at: Uber · Topic: analytical</sub>
+<sub>Company: Uber · Topic: analytical</sub>
 
 ### Use Data to Improve Snap Camera Speed
 
@@ -1026,7 +1026,7 @@ Collect detailed metrics on camera launch, capture, and processing times from re
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/data-utilization-snap-engineering-camera-speed/)
 
-<sub>Asked at: Snap · Topic: analytical</sub>
+<sub>Company: Snap · Topic: analytical</sub>
 
 ### Walk Me Through a Complex Financial Model You Built
 
@@ -1040,7 +1040,7 @@ I define success metrics by first clarifying the project's objectives, then iden
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/success-metrics-definition-criteria/)
 
-<sub>Asked at: Match Group · Topic: analytical</sub>
+<sub>Company: Match Group · Topic: analytical</sub>
 
 ### What Is an Efficient Way to Sort a List of Numbers?
 
@@ -1048,15 +1048,15 @@ An efficient way to sort a list of numbers is to use Timsort, which is Python’
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/effective-method-sorting-numbers/)
 
-<sub>Asked at: Google · Topic: analytical</sub>
+<sub>Company: Google · Topic: analytical</sub>
 
 ### What key metrics are essential for DoorDash?
 
-Key metrics essential for DoorDash include Customer Acquisition Cost, Customer Lifetime Value, order fulfillment time, and partner retention rate. These metrics help measure growth, profitability, customer satisfaction, and the strength of business partnerships, all of which are critical for DoorDash's ongoing success.
+The key metric for DoorDash is Total Orders, because an order happens only when a customer, a restaurant and a Dasher are all served. Support it with Marketplace GOV, Net Revenue Margin and orders per customer. Watch late deliveries, cancellations and Dasher earnings, so that growth does not hurt any side.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/key-metrics-doordash-analytics/)
 
-<sub>Asked at: Google · Topic: analytical</sub>
+<sub>Company: Google · Topic: analytical</sub>
 
 ### What methods do you use to generate insights?
 
@@ -1064,7 +1064,7 @@ I start by clearly defining the problem and gathering relevant, high-quality dat
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/generate-insights-analytical-methods/)
 
-<sub>Asked at: TikTok · Topic: analytical</sub>
+<sub>Company: TikTok · Topic: analytical</sub>
 
 ### What should be the primary guiding metrics for Airbnb?
 
@@ -1072,7 +1072,7 @@ The main guiding metric for Airbnb should be the number of successful stays, as 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/primary-metrics-for-airbnb/)
 
-<sub>Asked at: Airbnb, Google · Topic: analytical</sub>
+<sub>Company: Airbnb, Google · Topic: analytical</sub>
 
 ### What Should Google Photos' North Star Metric Be?
 
@@ -1080,15 +1080,15 @@ The primary metric guiding Google Photos should be Weekly Active Users engaging 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-photos-primary-metric/)
 
-<sub>Asked at: Google · Topic: analytical</sub>
+<sub>Company: Google · Topic: analytical</sub>
 
 ### Which KPIs Would You Set for WhatsApp?
 
-I would set KPIs such as daily and monthly active users, user retention rates, message delivery speed, and Net Promoter Score. These metrics capture user engagement, product reliability, and customer satisfaction, which are crucial for evaluating WhatsApp’s performance and guiding improvements.
+I would put daily senders first: people whose message was delivered today. WhatsApp is a habit, so add messages per sender, retention after 30 days and the share of messages delivered within seconds. Conversations with businesses show the revenue. Spam reports, crashes and battery use are limits that must not get worse.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/whatsapp-kpis-evaluation-analytics/)
 
-<sub>Asked at: Meta (Facebook) · Topic: analytical</sub>
+<sub>Company: Meta (Facebook) · Topic: analytical</sub>
 
 ### Which Metrics Matter Most for an E-Commerce Store?
 
@@ -1096,7 +1096,7 @@ I would prioritize metrics such as conversion rate, average order value, and cus
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/ecommerce-product-manager-metrics/)
 
-<sub>Asked at: TikTok · Topic: analytical</sub>
+<sub>Company: TikTok · Topic: analytical</sub>
 
 ### Which Metrics Measure the Success of Google Ads?
 
@@ -1110,7 +1110,7 @@ Meta developed Rooms to strengthen user engagement and meet the demand for seaml
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-video-conferencing-rooms/)
 
-<sub>Asked at: Meta (Facebook) · Topic: analytical</sub>
+<sub>Company: Meta (Facebook) · Topic: analytical</sub>
 
 ### Yelp PM: How Would You Detect Fake Reviews?
 
@@ -1118,7 +1118,7 @@ I would use machine learning algorithms to flag suspicious reviews based on patt
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/identify-fraudulent-reviews-methods/)
 
-<sub>Asked at: LinkedIn · Topic: analytical</sub>
+<sub>Company: LinkedIn · Topic: analytical</sub>
 
 ### YouTube PM: Which Metrics Would You Prioritize?
 
@@ -1126,4 +1126,4 @@ I would focus on user engagement metrics like watch time, daily active users, an
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/youtube-product-manager-metrics/)
 
-<sub>Asked at: Google, Youtube · Topic: analytical</sub>
+<sub>Company: Google, Youtube · Topic: analytical</sub>

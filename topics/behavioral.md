@@ -2,7 +2,7 @@
 
 Behavioral questions about conflict, ownership, failure and leadership, and how to answer them with short, specific stories about your own work.
 
-**528 questions.** Each has a short answer here; the full page on Prepin has two sample answers and what the interviewer is checking. Browse them all on [Behavioral Interview Questions](https://prepin.ai/questions/topic/behavioral/).
+**528 questions.** Each has a short answer here; the full page on Prepin has longer sample answers and what the interviewer is checking. Browse them all on [Behavioral Interview Questions](https://prepin.ai/questions/topic/behavioral/).
 
 Practice them out loud with a free AI interviewer: [prepin.ai/ai-mock-interview](https://prepin.ai/ai-mock-interview/)
 
@@ -14,7 +14,7 @@ When a key team member unexpectedly left during a product launch, I quickly reas
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/important-decision-making-experience/)
 
-<sub>Asked at: Amazon · Topic: behavioral</sub>
+<sub>Company: Amazon · Topic: behavioral</sub>
 
 ### A Calculated Risk Where Acting Fast Was Critical (Amazon)
 
@@ -22,7 +22,7 @@ During a product launch, a critical bug was found hours before release. I quickl
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/calculated-risk-quick-decision/)
 
-<sub>Asked at: Amazon · Topic: behavioral</sub>
+<sub>Company: Amazon · Topic: behavioral</sub>
 
 ### A Calculated Risk You Took When Speed Mattered
 
@@ -30,7 +30,7 @@ When launching a new product, I noticed a competitor about to release a similar 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/calculated-risk-acting-quickly/)
 
-<sub>Asked at: Amazon · Topic: behavioral</sub>
+<sub>Company: Amazon · Topic: behavioral</sub>
 
 ### A Challenge You Faced and How You Overcame It (Workday)
 
@@ -38,7 +38,7 @@ I once managed a project where a key team member left unexpectedly, jeopardizing
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-challenge-overcoming-experience/)
 
-<sub>Asked at: Workday · Topic: behavioral</sub>
+<sub>Company: Workday · Topic: behavioral</sub>
 
 ### A Complex Problem You Solved, Step by Step (Amazon)
 
@@ -46,7 +46,7 @@ When our team faced a critical system outage, I led a root cause analysis, coord
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-complicated-issue-resolution/)
 
-<sub>Asked at: Amazon, GitHub · Topic: behavioral</sub>
+<sub>Company: Amazon, GitHub · Topic: behavioral</sub>
 
 ### A Customer Asked Something You Didn't Know: What Then?
 
@@ -54,7 +54,7 @@ When a customer asked about a product I wasn't familiar with, I admitted I didn'
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-customer-inquiry-response/)
 
-<sub>Asked at: Palo Alto Networks · Topic: behavioral</sub>
+<sub>Company: Palo Alto Networks · Topic: behavioral</sub>
 
 ### A Decision You Made Based on a Metric You Tracked
 
@@ -62,7 +62,7 @@ In my previous role, I noticed our customer satisfaction score was declining. I 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-decision-making-metrics/)
 
-<sub>Asked at: Amazon · Topic: behavioral</sub>
+<sub>Company: Amazon · Topic: behavioral</sub>
 
 ### A Developer Disagrees With Your UX Suggestions
 
@@ -70,7 +70,7 @@ When a developer disagrees with my UX suggestions, I listen to their concerns an
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-ux-suggestions-differing-opinion/)
 
-<sub>Asked at: Google · Topic: behavioral</sub>
+<sub>Company: Google · Topic: behavioral</sub>
 
 ### A Developer Isn't Testing Their Code: What Do You Do?
 
@@ -78,7 +78,7 @@ I would approach the developer privately to discuss the importance of testing an
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-developer-testing-issues/)
 
-<sub>Asked at: Google · Topic: behavioral</sub>
+<sub>Company: Google · Topic: behavioral</sub>
 
 ### A Difficult Customer Interaction and Its Outcome (Amazon)
 
@@ -86,7 +86,7 @@ A customer was upset after receiving a damaged product and waiting a long time f
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-customer-interaction-challenge/)
 
-<sub>Asked at: Amazon, Meta (Facebook) · Topic: behavioral</sub>
+<sub>Company: Amazon, Meta (Facebook) · Topic: behavioral</sub>
 
 ### A Difficult Project and Why It Was Hard (Amazon)
 
@@ -94,7 +94,7 @@ I led a team to deliver a new product on a tight deadline, facing challenges lik
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/difficult-project-challenges-interview/)
 
-<sub>Asked at: Amazon, Meta (Facebook) · Topic: behavioral</sub>
+<sub>Company: Amazon, Meta (Facebook) · Topic: behavioral</sub>
 
 ### A Difficult Situation With Your Design Partner (Airbnb)
 
@@ -102,7 +102,7 @@ I once disagreed with my design partner at Airbnb about prioritizing aesthetics 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-design-partner-challenges/)
 
-<sub>Asked at: Airbnb · Topic: behavioral</sub>
+<sub>Company: Airbnb · Topic: behavioral</sub>
 
 ### A Disagreement With Someone and What You Learned
 
@@ -110,7 +110,7 @@ I once disagreed with a teammate about the best way to approach a project deadli
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-disagreement-resolution-insights/)
 
-<sub>Asked at: Amazon, Asana, Better.com, Dropbox, Expedia, Meta (Facebook), Google, Microsoft, Rakuten, Slack · Topic: behavioral</sub>
+<sub>Company: Amazon, Asana, Better.com, Dropbox, Expedia, Meta (Facebook), Google, Microsoft, Rakuten, Slack · Topic: behavioral</sub>
 
 ### A Feature You Built Proactively, Without a Client Request
 
@@ -118,7 +118,7 @@ I noticed users struggled to organize their dashboards, so I proactively designe
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/proactive-product-development-experience/)
 
-<sub>Asked at: Lightbox · Topic: behavioral</sub>
+<sub>Company: Lightbox · Topic: behavioral</sub>
 
 ### A Feature You Launched and How You Got It Prioritized
 
@@ -126,7 +126,7 @@ I led the launch of a new analytics dashboard feature by gathering user feedback
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/feature-launch-prioritization-example/)
 
-<sub>Asked at: Cohere Health · Topic: behavioral</sub>
+<sub>Company: Cohere Health · Topic: behavioral</sub>
 
 ### A Goal That Seemed Impossible and How Your Team Reached It
 
@@ -134,7 +134,7 @@ Our team was tasked with launching a new product in half the usual time, which s
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-goal-achievement-strategies/)
 
-<sub>Asked at: Amazon · Topic: behavioral</sub>
+<sub>Company: Amazon · Topic: behavioral</sub>
 
 ### A Hidden Bug Is Raising Returns: How Do You Handle It?
 
@@ -142,7 +142,7 @@ I would quickly assemble a cross-functional team to assess the bug's impact, com
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/hidden-field-bug-customer-impact/)
 
-<sub>Asked at: Google · Topic: behavioral</sub>
+<sub>Company: Google · Topic: behavioral</sub>
 
 ### A Key Feature Breaks on Launch Day: What Do You Do?
 
@@ -150,7 +150,7 @@ I would quickly assess the malfunction, gather the technical team to triage the 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-product-launch-crisis-management/)
 
-<sub>Asked at: Google · Topic: behavioral</sub>
+<sub>Company: Google · Topic: behavioral</sub>
 
 ### A Lesson That Made You Better at Your Job
 
@@ -158,7 +158,7 @@ I once struggled with managing competing priorities, so I took a time management
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-performance-improvement-lessons/)
 
-<sub>Asked at: Amazon · Topic: behavioral</sub>
+<sub>Company: Amazon · Topic: behavioral</sub>
 
 ### A Major Disagreement With Your Manager or a Colleague
 
@@ -166,7 +166,7 @@ I once disagreed with my manager about deprioritizing a customer feedback featur
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-disagreement-manager-colleague/)
 
-<sub>Asked at: Amazon · Topic: behavioral</sub>
+<sub>Company: Amazon · Topic: behavioral</sub>
 
 ### A Major Flaw You Found Right Before a Big Release
 
@@ -174,7 +174,7 @@ Right before a major release at my previous company, I found a critical bug that
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-flaw-discovery-release/)
 
-<sub>Asked at: Google · Topic: behavioral</sub>
+<sub>Company: Google · Topic: behavioral</sub>
 
 ### A People Problem You Spent a Lot of Time On
 
@@ -182,7 +182,7 @@ I once spent several weeks mediating a conflict between two team members whose c
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-people-related-issue/)
 
-<sub>Asked at: Datadog · Topic: behavioral</sub>
+<sub>Company: Datadog · Topic: behavioral</sub>
 
 ### A Production Bug You Couldn't Fix With a Rollback
 
@@ -190,7 +190,7 @@ I once dealt with a production bug that couldn't be rolled back because it would
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-faulty-code-production/)
 
-<sub>Asked at: Hubspot · Topic: behavioral</sub>
+<sub>Company: Hubspot · Topic: behavioral</sub>
 
 ### A Program Manager Overseeing Staffing and Budget (Samsung)
 
@@ -198,7 +198,7 @@ I managed a cross-functional team of 20 for a product launch, allocating resourc
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/program-manager-staffing-budget-allocation/)
 
-<sub>Asked at: Samsung · Topic: behavioral</sub>
+<sub>Company: Samsung · Topic: behavioral</sub>
 
 ### A Project That Didn't Go as Planned (Google)
 
@@ -206,7 +206,7 @@ I once managed a software rollout that failed to meet user needs due to insuffic
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-project-failure-experience-2/)
 
-<sub>Asked at: Google · Topic: behavioral</sub>
+<sub>Company: Google · Topic: behavioral</sub>
 
 ### A Project That Started Small and Grew Big (Amazon)
 
@@ -214,7 +214,7 @@ I started a small pilot to automate a single report, but leadership saw its pote
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/small-scale-project-growth-example/)
 
-<sub>Asked at: Amazon · Topic: behavioral</sub>
+<sub>Company: Amazon · Topic: behavioral</sub>
 
 ### A Project You Delivered With No Budget or Resources
 
@@ -222,7 +222,7 @@ I once led a product launch with no budget by leveraging free online tools, nego
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-project-completion-without-resources/)
 
-<sub>Asked at: Amazon, Meta (Facebook) · Topic: behavioral</sub>
+<sub>Company: Amazon, Meta (Facebook) · Topic: behavioral</sub>
 
 ### A Project You Did That Wasn't on the Roadmap
 
@@ -230,7 +230,7 @@ I noticed recurring customer complaints about our onboarding process, even thoug
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-project-roadmap-shift/)
 
-<sub>Asked at: LinkedIn · Topic: behavioral</sub>
+<sub>Company: LinkedIn · Topic: behavioral</sub>
 
 ### A Project You Felt Strongly About (Meta)
 
@@ -238,7 +238,7 @@ I led a cross-team initiative to automate our reporting system, which I was pass
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-project-engagement-experience/)
 
-<sub>Asked at: Meta (Facebook) · Topic: behavioral</sub>
+<sub>Company: Meta (Facebook) · Topic: behavioral</sub>
 
 ### A Project You Managed From Start to Finish (Amazon)
 
@@ -246,7 +246,7 @@ I led a cross-functional team to launch a new internal tool, starting from requi
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/project-management-inception-completion/)
 
-<sub>Asked at: Amazon, Meta (Facebook) · Topic: behavioral</sub>
+<sub>Company: Amazon, Meta (Facebook) · Topic: behavioral</sub>
 
 ### A Project You're Proud of Delivering
 
@@ -254,7 +254,7 @@ I led a team to deliver a new customer management system on a tight three-month 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-proud-project-delivery/)
 
-<sub>Asked at: Qualtrics · Topic: behavioral</sub>
+<sub>Company: Qualtrics · Topic: behavioral</sub>
 
 ### A Successful Project and What You'd Do Differently
 
@@ -262,15 +262,15 @@ I led a team to launch a new analytics dashboard that improved client reporting 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/successful-project-experience-amazon/)
 
-<sub>Asked at: Amazon · Topic: behavioral</sub>
+<sub>Company: Amazon · Topic: behavioral</sub>
 
-### A Team Member Struggled With a Task: What Did You Do?
+### Tell Me About a Time You Helped a Struggling Teammate
 
 A teammate struggled to meet a tight deadline due to unfamiliarity with a new tool. I offered hands-on guidance and broke the task into smaller steps. With my support, they gained confidence and completed their part successfully, helping us deliver the project on time and strengthening our team's collaboration.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/team-member-challenges-task/)
 
-<sub>Asked at: Amazon · Topic: behavioral</sub>
+<sub>Company: Amazon · Topic: behavioral</sub>
 
 ### A Teammate Is Out Sick Right Before a Deadline
 
@@ -278,7 +278,7 @@ When a teammate was out sick right before a deadline, I quickly reassessed our p
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/team-member-sick-leave-impact/)
 
-<sub>Asked at: Google · Topic: behavioral</sub>
+<sub>Company: Google · Topic: behavioral</sub>
 
 ### A Teammate Isn't Being Inclusive: What Do You Do?
 
@@ -286,7 +286,7 @@ When I noticed a teammate excluding others in meetings, I spoke with them privat
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/teammate-inclusivity-diversity-steps/)
 
-<sub>Asked at: Google · Topic: behavioral</sub>
+<sub>Company: Google · Topic: behavioral</sub>
 
 ### A Teammate Who Kept Interrupting and Talking Over Others
 
@@ -294,7 +294,7 @@ In a team project, one member repeatedly interrupted others, stifling open discu
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-team-member-interruptions/)
 
-<sub>Asked at: Amazon · Topic: behavioral</sub>
+<sub>Company: Amazon · Topic: behavioral</sub>
 
 ### A Teammate's Actions Had Unexpected Results: Your Response
 
@@ -302,7 +302,7 @@ A teammate once implemented a major change without team input, causing unexpecte
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-teamwork-unforeseen-outcomes/)
 
-<sub>Asked at: Microsoft · Topic: behavioral</sub>
+<sub>Company: Microsoft · Topic: behavioral</sub>
 
 ### A Technical Challenge and Your Role in Solving It
 
@@ -310,7 +310,7 @@ I once led the migration of a legacy reporting tool to a modern cloud-based solu
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/technical-challenge-contributions-example/)
 
-<sub>Asked at: LinkedIn · Topic: behavioral</sub>
+<sub>Company: LinkedIn · Topic: behavioral</sub>
 
 ### A Technical Decision You Made and Its Impact (Amazon)
 
@@ -318,15 +318,15 @@ I once led a project where our API response times were slow due to inefficient d
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/technical-decision-project-impact/)
 
-<sub>Asked at: Amazon, Stripe · Topic: behavioral</sub>
+<sub>Company: Amazon, Stripe · Topic: behavioral</sub>
 
 ### A Technical Problem You Helped Solve in Your Current Role
 
-I helped resolve a critical bug in our deployment pipeline that was causing failed releases. I traced the issue to a misconfigured environment variable, corrected it, and implemented automated tests to prevent recurrence. Our deployment success rate improved, and the team could deliver updates more reliably.
+Choose a problem in which your own part is clear, even if others helped. Say what broke and who noticed it, how you narrowed down the cause, what you changed and how you keep it from coming back. Mention one wrong guess. It makes the story believable and shows how you think.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/technical-problem-solving-example/)
 
-<sub>Asked at: Google · Topic: behavioral</sub>
+<sub>Company: Google · Topic: behavioral</sub>
 
 ### A Time a Direct Report Gave You Negative Feedback
 
@@ -334,7 +334,7 @@ A direct report once told me my feedback in meetings was too vague, which left t
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/unfavorable-feedback-handling-experience/)
 
-<sub>Asked at: Airbnb, Amazon, Meta (Facebook) · Topic: behavioral</sub>
+<sub>Company: Airbnb, Amazon, Meta (Facebook) · Topic: behavioral</sub>
 
 ### A Time a Program Manager Helped With Budget and Staffing
 
@@ -342,7 +342,7 @@ I noticed our project was running over budget and our staffing was stretched thi
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/program-manager-budget-staffing/)
 
-<sub>Asked at: Amazon · Topic: behavioral</sub>
+<sub>Company: Amazon · Topic: behavioral</sub>
 
 ### A Time Stakeholders Disagreed With Your Change in Strategy
 
@@ -350,7 +350,7 @@ I once proposed shifting our product launch to allow for beta testing, which som
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-strategy-adjustment-stakeholder-disagreement/)
 
-<sub>Asked at: Amazon · Topic: behavioral</sub>
+<sub>Company: Amazon · Topic: behavioral</sub>
 
 ### A Time You Aligned Teams With Different Opinions
 
@@ -358,7 +358,7 @@ I once led a project where the marketing and engineering teams disagreed on prod
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-team-unity-differing-opinions/)
 
-<sub>Asked at: Google · Topic: behavioral</sub>
+<sub>Company: Google · Topic: behavioral</sub>
 
 ### A Time You Anticipated a Problem and Prevented It
 
@@ -366,7 +366,7 @@ While managing a cross-functional project, I noticed early signs of miscommunica
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-foresight-issue-resolution/)
 
-<sub>Asked at: Rakuten · Topic: behavioral</sub>
+<sub>Company: Rakuten · Topic: behavioral</sub>
 
 ### A Time You Balanced Short-Term Results and Long-Term Goals
 
@@ -374,7 +374,7 @@ As a team lead, I had to deliver a project on a tight deadline while also implem
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-balance-immediate-long-term-results/)
 
-<sub>Asked at: CVS · Topic: behavioral</sub>
+<sub>Company: CVS · Topic: behavioral</sub>
 
 ### A Time You Broke the Norm for a Customer (Amazon)
 
@@ -382,7 +382,7 @@ A customer was frustrated after multiple failed attempts to resolve her issue. A
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/defying-norms-customer-needs/)
 
-<sub>Asked at: Amazon · Topic: behavioral</sub>
+<sub>Company: Amazon · Topic: behavioral</sub>
 
 ### A Time You Brought Two Departments Together
 
@@ -390,7 +390,7 @@ I noticed friction between the sales and engineering teams over project prioriti
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-department-collaboration-experience/)
 
-<sub>Asked at: Rakuten · Topic: behavioral</sub>
+<sub>Company: Rakuten · Topic: behavioral</sub>
 
 ### A Time You Changed Project Direction at 70% Complete
 
@@ -398,7 +398,7 @@ When a client requested major changes to our nearly finished app, I quickly asse
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-project-strategy-adjustment/)
 
-<sub>Asked at: Amazon · Topic: behavioral</sub>
+<sub>Company: Amazon · Topic: behavioral</sub>
 
 ### A Time You Chose One of Several Possible Solutions
 
@@ -406,7 +406,7 @@ When my team faced a tight deadline after losing a key developer, I evaluated hi
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-decision-making-experience/)
 
-<sub>Asked at: Amazon · Topic: behavioral</sub>
+<sub>Company: Amazon · Topic: behavioral</sub>
 
 ### A Time You Convinced a Colleague to Do It Your Way
 
@@ -414,7 +414,7 @@ I convinced my colleague to try a phased rollout for a new software system by li
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-persuasion-colleague-approach/)
 
-<sub>Asked at: Amazon, TikTok · Topic: behavioral</sub>
+<sub>Company: Amazon, TikTok · Topic: behavioral</sub>
 
 ### A Time You Convinced Your Team of Your Proposal (Amazon)
 
@@ -422,7 +422,7 @@ I proposed switching to a more efficient project management tool, but my team wa
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-team-persuasion-experience/)
 
-<sub>Asked at: Amazon · Topic: behavioral</sub>
+<sub>Company: Amazon · Topic: behavioral</sub>
 
 ### A Time You Couldn't Meet a User Requirement
 
@@ -430,7 +430,7 @@ I once had a client request a feature that our system couldn't support without m
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-user-requirement-challenges/)
 
-<sub>Asked at: Amazon · Topic: behavioral</sub>
+<sub>Company: Amazon · Topic: behavioral</sub>
 
 ### A Time You Dealt With a Difficult Person at Work
 
@@ -438,7 +438,7 @@ I once worked with a colleague who often interrupted team meetings and dismissed
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/handling-challenging-workplace-individuals/)
 
-<sub>Asked at: Amazon, Dropbox, Meta (Facebook) · Topic: behavioral</sub>
+<sub>Company: Amazon, Dropbox, Meta (Facebook) · Topic: behavioral</sub>
 
 ### A Time You Defended a Solution Against Customer Pushback
 
@@ -446,7 +446,7 @@ I once proposed a cloud-based integration for a client who was hesitant due to s
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-advocating-solution-design/)
 
-<sub>Asked at: Salesforce · Topic: behavioral</sub>
+<sub>Company: Salesforce · Topic: behavioral</sub>
 
 ### A Time You Disagreed With Your Manager's Strong Opinion
 
@@ -454,7 +454,7 @@ I once disagreed with my manager about using a particular tool for a project. I 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-manager-different-viewpoint/)
 
-<sub>Asked at: Google · Topic: behavioral</sub>
+<sub>Company: Google · Topic: behavioral</sub>
 
 ### A Time You Dug Deep to Find the Root Cause (Amazon)
 
@@ -462,7 +462,7 @@ I once noticed a recurring drop in team productivity. I analyzed workflow data, 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-investigation-root-cause/)
 
-<sub>Asked at: Amazon · Topic: behavioral</sub>
+<sub>Company: Amazon · Topic: behavioral</sub>
 
 ### A Time You Exceeded a Customer's Expectations (Amazon)
 
@@ -470,7 +470,7 @@ A customer needed a product urgently due to a shipping error, so I coordinated w
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/customer-expectations-exceeded-experience/)
 
-<sub>Asked at: Amazon, Google · Topic: behavioral</sub>
+<sub>Company: Amazon, Google · Topic: behavioral</sub>
 
 ### A Time You Faced Technical and People Problems at Once
 
@@ -478,7 +478,7 @@ I once led a project to integrate a new API where the team struggled with the un
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-technical-interpersonal-challenges/)
 
-<sub>Asked at: Amazon, Google · Topic: behavioral</sub>
+<sub>Company: Amazon, Google · Topic: behavioral</sub>
 
 ### A Time You Failed to Sell an Idea to Leadership
 
@@ -486,7 +486,7 @@ I once proposed a new workflow automation to leadership, but I failed to address
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-idea-presentation-failure/)
 
-<sub>Asked at: Uber · Topic: behavioral</sub>
+<sub>Company: Uber · Topic: behavioral</sub>
 
 ### A Time You Found a Creative Solution to a Problem
 
@@ -494,7 +494,7 @@ When our team struggled with missed deadlines due to unclear priorities, I intro
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-creative-problem-solving/)
 
-<sub>Asked at: Amazon, Dropbox · Topic: behavioral</sub>
+<sub>Company: Amazon, Dropbox · Topic: behavioral</sub>
 
 ### A Time You Gave a Colleague Tough Feedback (Meta)
 
@@ -502,7 +502,7 @@ I once noticed a teammate missing key project deadlines, impacting our group. I 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/tough-feedback-colleague-experience/)
 
-<sub>Asked at: Meta (Facebook) · Topic: behavioral</sub>
+<sub>Company: Meta (Facebook) · Topic: behavioral</sub>
 
 ### A Time You Gave Bad Project News to the C-Suite
 
@@ -510,7 +510,7 @@ I once had to inform our C-suite that a critical vendor delay would push back ou
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-negative-project-update/)
 
-<sub>Asked at: LexisNexis · Topic: behavioral</sub>
+<sub>Company: LexisNexis · Topic: behavioral</sub>
 
 ### A Time You Got a Project Back on Track
 
@@ -518,7 +518,7 @@ I once managed a project that was falling behind due to unclear requirements and
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-project-steering-experience/)
 
-<sub>Asked at: LinkedIn · Topic: behavioral</sub>
+<sub>Company: LinkedIn · Topic: behavioral</sub>
 
 ### A Time You Had to Find the Real Cause of a Problem
 
@@ -526,7 +526,7 @@ I once noticed a recurring error in our data reports that was affecting decision
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-problem-solving-techniques/)
 
-<sub>Asked at: Amazon, Stripe · Topic: behavioral</sub>
+<sub>Company: Amazon, Stripe · Topic: behavioral</sub>
 
 ### A Time You Helped a Struggling Teammate (Amazon)
 
@@ -534,7 +534,7 @@ I noticed a teammate struggling with a complex data analysis task, so I offered 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-teamwork-assistance-experience/)
 
-<sub>Asked at: Amazon · Topic: behavioral</sub>
+<sub>Company: Amazon · Topic: behavioral</sub>
 
 ### A Time You Helped an Underperformer Improve (Amazon)
 
@@ -542,7 +542,7 @@ I noticed a teammate was missing deadlines, so I set up a one-on-one to understa
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/helping-underperforming-employee-improve/)
 
-<sub>Asked at: Amazon · Topic: behavioral</sub>
+<sub>Company: Amazon · Topic: behavioral</sub>
 
 ### A Time You Helped Both Your Project and Your Company
 
@@ -550,7 +550,7 @@ I noticed our project was missing a key feature important to another department,
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-action-benefit-project-company/)
 
-<sub>Asked at: Amazon · Topic: behavioral</sub>
+<sub>Company: Amazon · Topic: behavioral</sub>
 
 ### A Time You Helped Someone Succeed
 
@@ -558,7 +558,7 @@ I once mentored a new teammate struggling with our analytics tools, guiding them
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-support-achieving-goals/)
 
-<sub>Asked at: Microsoft · Topic: behavioral</sub>
+<sub>Company: Microsoft · Topic: behavioral</sub>
 
 ### A Time You Influenced a Colleague Who Disagreed (Amazon)
 
@@ -566,7 +566,7 @@ I once worked with a colleague who disagreed with my approach to a project timel
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-influencing-colleague-opinion/)
 
-<sub>Asked at: Amazon · Topic: behavioral</sub>
+<sub>Company: Amazon · Topic: behavioral</sub>
 
 ### A Time You Led Your Team Through a Major Change
 
@@ -574,7 +574,7 @@ When my team faced a major reorganization, I held regular meetings to clearly co
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-team-guidance-change/)
 
-<sub>Asked at: Indeed · Topic: behavioral</sub>
+<sub>Company: Indeed · Topic: behavioral</sub>
 
 ### A Time You Managed a Difficult Stakeholder
 
@@ -588,15 +588,15 @@ I once managed a project where a stakeholder was resistant to a new process. I l
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-stakeholder-management-experience/)
 
-<sub>Asked at: Amazon, Capital One, Coursera, Google, JP Morgan Chase · Topic: behavioral</sub>
+<sub>Company: Amazon, Capital One, Coursera, Google, JP Morgan Chase · Topic: behavioral</sub>
 
-### A Time You Missed a Deadline and How You Handled It
+### Tell Me About a Time You Missed a Deadline
 
 I once missed a project deadline due to unforeseen technical issues. I immediately informed my manager, proposed a new timeline, and worked overtime to deliver as soon as possible. I learned to build more buffer into future schedules and communicate risks earlier, which improved my project management skills.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-deadline-miss-handling/)
 
-<sub>Asked at: Amazon · Topic: behavioral</sub>
+<sub>Company: Amazon · Topic: behavioral</sub>
 
 ### A Time You Motivated a Team After a Setback (Amazon)
 
@@ -604,7 +604,7 @@ After a failed product launch, my team was demoralized. I led an open discussion
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/inspiring-team-after-setback/)
 
-<sub>Asked at: Amazon, Google · Topic: behavioral</sub>
+<sub>Company: Amazon, Google · Topic: behavioral</sub>
 
 ### A Time You Persuaded a Team That Disagreed (Google)
 
@@ -612,7 +612,7 @@ I once led a team split between two technical approaches for a project. I facili
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-team-persuasion-experience-1/)
 
-<sub>Asked at: Google, Peloton · Topic: behavioral</sub>
+<sub>Company: Google, Peloton · Topic: behavioral</sub>
 
 ### A Time You Persuaded Engineers to Build a Feature
 
@@ -620,7 +620,7 @@ At my last company, I convinced engineers to build a new reporting dashboard by 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-persuading-engineers-feature/)
 
-<sub>Asked at: Blend, Google · Topic: behavioral</sub>
+<sub>Company: Blend, Google · Topic: behavioral</sub>
 
 ### A Time You Played to Win, Did Right, Acted Entrepreneurial
 
@@ -628,7 +628,7 @@ While leading a student business competition team, I set an ambitious goal to wi
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-interview-victory-ethics-entrepreneurship/)
 
-<sub>Asked at: AstraZeneca · Topic: behavioral</sub>
+<sub>Company: AstraZeneca · Topic: behavioral</sub>
 
 ### A Time You Proposed an Unconventional Solution (Amazon)
 
@@ -636,7 +636,7 @@ In a previous role, our team struggled with project delays due to bottlenecks in
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-unconventional-solution-experience/)
 
-<sub>Asked at: Amazon · Topic: behavioral</sub>
+<sub>Company: Amazon · Topic: behavioral</sub>
 
 ### A Time You Pushed an Idea Through Despite Opposition
 
@@ -644,7 +644,7 @@ I once proposed switching our team's project management tool to a more efficient
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-opposition-successful-implementation/)
 
-<sub>Asked at: Google · Topic: behavioral</sub>
+<sub>Company: Google · Topic: behavioral</sub>
 
 ### A Time You Pushed Back on an Unreasonable Customer Request
 
@@ -652,7 +652,7 @@ A customer once demanded a refund well outside our policy window. I calmly expla
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-customer-request-handling/)
 
-<sub>Asked at: Amazon · Topic: behavioral</sub>
+<sub>Company: Amazon · Topic: behavioral</sub>
 
 ### A Time You Realized You Wouldn't Hit a Goal (Amazon)
 
@@ -660,7 +660,7 @@ Halfway through a major product launch, I realized we wouldn't meet our aggressi
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-goal-achievement-challenges/)
 
-<sub>Asked at: Amazon · Topic: behavioral</sub>
+<sub>Company: Amazon · Topic: behavioral</sub>
 
 ### A Time You Received Critical Feedback (Amazon)
 
@@ -668,7 +668,7 @@ When I was told my presentations were too detailed for non-technical colleagues,
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-critical-feedback-handling/)
 
-<sub>Asked at: Amazon, Meta (Facebook), Qualtrics, TikTok · Topic: behavioral</sub>
+<sub>Company: Amazon, Meta (Facebook), Qualtrics, TikTok · Topic: behavioral</sub>
 
 ### A Time You Received Tough News From a Colleague or Manager
 
@@ -676,7 +676,7 @@ When my manager told our team that a key project was canceled, I acknowledged my
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-challenging-news-experience/)
 
-<sub>Asked at: Amazon · Topic: behavioral</sub>
+<sub>Company: Amazon · Topic: behavioral</sub>
 
 ### A Time You Relied on Data and Were Wrong (Amazon)
 
@@ -684,7 +684,7 @@ I once launched a marketing campaign based on data showing high engagement in a 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/data-driven-decision-making-failure/)
 
-<sub>Asked at: Amazon, Google · Topic: behavioral</sub>
+<sub>Company: Amazon, Google · Topic: behavioral</sub>
 
 ### A Time You Simplified a Complex Problem for Other Teams
 
@@ -692,7 +692,7 @@ As a project manager, I led a cross-functional team to launch a new software too
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-simplifying-complex-issues/)
 
-<sub>Asked at: Amazon, Uber · Topic: behavioral</sub>
+<sub>Company: Amazon, Uber · Topic: behavioral</sub>
 
 ### A Time You Solved a Difficult Problem for a Client
 
@@ -700,7 +700,7 @@ A client once faced a critical outage due to a misconfigured API. I quickly diag
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-client-challenging-issue/)
 
-<sub>Asked at: Twilio · Topic: behavioral</sub>
+<sub>Company: Twilio · Topic: behavioral</sub>
 
 ### A Time You Solved a Problem Outside Your Team's Scope
 
@@ -708,7 +708,7 @@ When a cross-functional project stalled due to a data bottleneck outside my team
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-issue-resolution-experience/)
 
-<sub>Asked at: Amazon · Topic: behavioral</sub>
+<sub>Company: Amazon · Topic: behavioral</sub>
 
 ### A Time You Stepped Up as a Leader in a Tough Situation
 
@@ -716,7 +716,7 @@ When our team leader left unexpectedly during a critical project, I stepped up t
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-leadership-challenging-situation/)
 
-<sub>Asked at: Amazon, Meta (Facebook) · Topic: behavioral</sub>
+<sub>Company: Amazon, Meta (Facebook) · Topic: behavioral</sub>
 
 ### A Time You Struggled to Communicate With Key Stakeholders
 
@@ -724,7 +724,7 @@ I once struggled to align stakeholders from different departments on a project t
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/stakeholder-communication-challenges-alignment/)
 
-<sub>Asked at: Google · Topic: behavioral</sub>
+<sub>Company: Google · Topic: behavioral</sub>
 
 ### A Time You Took On a Major Responsibility Outside Work
 
@@ -732,7 +732,7 @@ I volunteered to lead a cross-departmental charity drive at my last job, organiz
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-external-responsibility-experience/)
 
-<sub>Asked at: Amazon · Topic: behavioral</sub>
+<sub>Company: Amazon · Topic: behavioral</sub>
 
 ### A Time You Took On Work Outside Your Job Description
 
@@ -740,7 +740,7 @@ When our team was short-staffed during a critical product launch, I volunteered 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-task-outside-responsibilities/)
 
-<sub>Asked at: Amazon · Topic: behavioral</sub>
+<sub>Company: Amazon · Topic: behavioral</sub>
 
 ### A Time You Traded Short-Term Pain for Long-Term Gain
 
@@ -748,7 +748,7 @@ When leading a team project, I chose to invest extra hours upfront to overhaul o
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/short-term-sacrifices-long-term-benefits/)
 
-<sub>Asked at: Amazon, AWS, Opendoor · Topic: behavioral</sub>
+<sub>Company: Amazon, AWS, Opendoor · Topic: behavioral</sub>
 
 ### A Time You Turned Down Extra Resources for a Project
 
@@ -756,7 +756,7 @@ During a tight project deadline at my last job, I was offered extra team members
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-declining-resources-project/)
 
-<sub>Asked at: Amazon · Topic: behavioral</sub>
+<sub>Company: Amazon · Topic: behavioral</sub>
 
 ### A Time You Used a Metric to Drive Change in Your Team
 
@@ -764,7 +764,7 @@ I noticed our team's project completion rate was lagging, so I tracked on-time d
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-metric-driven-change/)
 
-<sub>Asked at: Amazon · Topic: behavioral</sub>
+<sub>Company: Amazon · Topic: behavioral</sub>
 
 ### A Time You Used Analytical Skills to Solve a Hard Problem
 
@@ -772,7 +772,7 @@ I once tackled a spike in customer complaints by analyzing support ticket data a
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-analytical-problem-solving/)
 
-<sub>Asked at: Microsoft · Topic: behavioral</sub>
+<sub>Company: Microsoft · Topic: behavioral</sub>
 
 ### A Time You Used Customer Feedback to Innovate
 
@@ -780,7 +780,7 @@ I noticed several customers requesting a feature we hadn't considered, so I gath
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/customer-feedback-innovation-experience/)
 
-<sub>Asked at: Amazon, Blend · Topic: behavioral</sub>
+<sub>Company: Amazon, Blend · Topic: behavioral</sub>
 
 ### A Time You Used New Technology in Product Development
 
@@ -788,7 +788,7 @@ I led a team to integrate a machine learning-based recommendation engine into ou
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/latest-technologies-product-development/)
 
-<sub>Asked at: Dell, JP Morgan Chase · Topic: behavioral</sub>
+<sub>Company: Dell, JP Morgan Chase · Topic: behavioral</sub>
 
 ### A Time You Went Beyond Your Job Role (Airbnb)
 
@@ -796,7 +796,7 @@ When a key client faced a website outage after hours, I took the initiative to t
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/exceeding-job-expectations-experience/)
 
-<sub>Asked at: Airbnb, Better.com, Hubspot, Rakuten · Topic: behavioral</sub>
+<sub>Company: Airbnb, Better.com, Hubspot, Rakuten · Topic: behavioral</sub>
 
 ### A Time You Were Dissatisfied With the Status Quo
 
@@ -804,7 +804,7 @@ I noticed our team spent hours manually entering data, which often led to mistak
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/dissatisfaction-existing-situation/)
 
-<sub>Asked at: Amazon · Topic: behavioral</sub>
+<sub>Company: Amazon · Topic: behavioral</sub>
 
 ### A Time You Worked on a Project With a Tight Deadline
 
@@ -812,7 +812,7 @@ I once led a team to deliver a software update in just two weeks, half the usual
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-project-deadline-experience/)
 
-<sub>Asked at: Amazon, Google · Topic: behavioral</sub>
+<sub>Company: Amazon, Google · Topic: behavioral</sub>
 
 ### A Time You Worked With People Smarter Than You
 
@@ -820,7 +820,7 @@ I once recruited a developer who was more skilled in new technologies than I was
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-collaborating-with-smart-people/)
 
-<sub>Asked at: Amazon · Topic: behavioral</sub>
+<sub>Company: Amazon · Topic: behavioral</sub>
 
 ### A Time Your Actions Changed the Company's Direction
 
@@ -828,7 +828,7 @@ I noticed our team at Amazon was missing out on key automation opportunities, so
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-action-impact-organization/)
 
-<sub>Asked at: Amazon · Topic: behavioral</sub>
+<sub>Company: Amazon · Topic: behavioral</sub>
 
 ### A Time Your Analysis Didn't Produce the Expected Result
 
@@ -836,7 +836,7 @@ I once built a predictive model for customer churn that failed to match actual r
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-analysis-unexpected-results-insights/)
 
-<sub>Asked at: Better.com · Topic: behavioral</sub>
+<sub>Company: Better.com · Topic: behavioral</sub>
 
 ### A Time Your Feedback Helped a Colleague (Amazon)
 
@@ -844,7 +844,7 @@ I noticed a teammate struggling with a complex report, so I offered step-by-step
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/beneficial-feedback-colleague-experience/)
 
-<sub>Asked at: Amazon · Topic: behavioral</sub>
+<sub>Company: Amazon · Topic: behavioral</sub>
 
 ### A Time Your Manager Gave You Negative Feedback (Meta)
 
@@ -852,7 +852,7 @@ When my manager noted my project updates lacked clarity, I asked for specific ex
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/unfavorable-feedback-handling-strategies/)
 
-<sub>Asked at: Meta (Facebook) · Topic: behavioral</sub>
+<sub>Company: Meta (Facebook) · Topic: behavioral</sub>
 
 ### A Time Your Results Didn't Match Stakeholder Expectations
 
@@ -866,7 +866,7 @@ I once led a project where our initial rollout strategy was delayed by an unexpe
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-strategy-challenges-handling/)
 
-<sub>Asked at: Amazon · Topic: behavioral</sub>
+<sub>Company: Amazon · Topic: behavioral</sub>
 
 ### A User Insight That Changed Your Product
 
@@ -874,7 +874,7 @@ While developing a productivity app, I noticed through user analytics that many 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/user-insight-product-transformation/)
 
-<sub>Asked at: Google · Topic: behavioral</sub>
+<sub>Company: Google · Topic: behavioral</sub>
 
 ### Amazon Loop: Leadership Principles, Functional, System Design
 
@@ -882,7 +882,7 @@ I led a team through a challenging project by fostering open communication and r
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-leadership-principles-amazon/)
 
-<sub>Asked at: Amazon · Topic: behavioral</sub>
+<sub>Company: Amazon · Topic: behavioral</sub>
 
 ### An Engineer Is Underperforming: How Do You Handle It?
 
@@ -890,7 +890,7 @@ I would approach the engineer privately to understand any challenges they’re f
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-project-manager-team-contribution/)
 
-<sub>Asked at: Microsoft · Topic: behavioral</sub>
+<sub>Company: Microsoft · Topic: behavioral</sub>
 
 ### An Idea You Championed and How It Turned Out (Amazon)
 
@@ -898,7 +898,7 @@ I noticed our team struggled with inefficient manual reporting, so I proposed au
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-supporting-ideas-outcomes/)
 
-<sub>Asked at: Amazon, Asana, Meta (Facebook), Google, Polarr · Topic: behavioral</sub>
+<sub>Company: Amazon, Asana, Meta (Facebook), Google, Polarr · Topic: behavioral</sub>
 
 ### Another Team Is Building the Same Project: What Now?
 
@@ -906,7 +906,7 @@ When I learned another team was working on the same project, I immediately reach
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-project-management-collaboration/)
 
-<sub>Asked at: Google · Topic: behavioral</sub>
+<sub>Company: Google · Topic: behavioral</sub>
 
 ### As a Former Engineer, Do You Still Want to Code?
 
@@ -914,7 +914,7 @@ I still enjoy coding and find it valuable for staying connected to the technical
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/engineering-background-code-interest/)
 
-<sub>Asked at: Return Path · Topic: behavioral</sub>
+<sub>Company: Return Path · Topic: behavioral</sub>
 
 ### As a manager, how do you navigate trade-offs?
 
@@ -922,7 +922,7 @@ When faced with trade-offs, I gather input from my team, analyze the pros and co
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/manager-navigating-trade-offs/)
 
-<sub>Asked at: Amazon, Google, LinkedIn · Topic: behavioral</sub>
+<sub>Company: Amazon, Google, LinkedIn · Topic: behavioral</sub>
 
 ### Can you describe your most recent position to me?
 
@@ -930,7 +930,7 @@ In my most recent role as a Senior Data Analyst at a fintech company, I led a te
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/describe-recent-position-interview/)
 
-<sub>Asked at: Amazon, Google · Topic: behavioral</sub>
+<sub>Company: Amazon, Google · Topic: behavioral</sub>
 
 ### Can you describe your present position?
 
@@ -938,7 +938,7 @@ I currently lead a team of five software engineers at Tech Innovations, managing
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-interview-present-position/)
 
-<sub>Asked at: Meta (Facebook), Microsoft · Topic: behavioral</sub>
+<sub>Company: Meta (Facebook), Microsoft · Topic: behavioral</sub>
 
 ### Can You Perform Well in a High-Energy Environment?
 
@@ -946,7 +946,7 @@ I thrive in high-energy environments. At my previous job, I managed multiple pro
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/high-energy-settings-interview-tiktok/)
 
-<sub>Asked at: TikTok · Topic: behavioral</sub>
+<sub>Company: TikTok · Topic: behavioral</sub>
 
 ### Can you share details about your most recent job?
 
@@ -954,7 +954,7 @@ I was a Marketing Manager at XYZ Company, where I led digital campaigns and impl
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-job-experience-apple/)
 
-<sub>Asked at: Apple · Topic: behavioral</sub>
+<sub>Company: Apple · Topic: behavioral</sub>
 
 ### Can you share your experience in product management?
 
@@ -962,7 +962,7 @@ I have over six years of product management experience leading cross-functional 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-management-experience-interview/)
 
-<sub>Asked at: DoorDash, LinkedIn, TikTok · Topic: behavioral</sub>
+<sub>Company: DoorDash, LinkedIn, TikTok · Topic: behavioral</sub>
 
 ### Can you share your experience with RxJava?
 
@@ -970,7 +970,7 @@ I have used RxJava for over two years in five Android projects, mainly to manage
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-rxjava-experience/)
 
-<sub>Asked at: DoorDash · Topic: behavioral</sub>
+<sub>Company: DoorDash · Topic: behavioral</sub>
 
 ### CEO Wants to Ship a Feature Engineering Says Is Buggy
 
@@ -978,7 +978,7 @@ I would meet with the engineering team to understand their concerns, then commun
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-ceo-feature-launch-challenges/)
 
-<sub>Asked at: DoubleVerify · Topic: behavioral</sub>
+<sub>Company: DoubleVerify · Topic: behavioral</sub>
 
 ### Cisco PM: Explain Shipping Delays to a Customer
 
@@ -986,7 +986,7 @@ I proactively contacted the client to explain the supply chain delays, apologize
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-product-manager-supply-chain/)
 
-<sub>Asked at: Cisco · Topic: behavioral</sub>
+<sub>Company: Cisco · Topic: behavioral</sub>
 
 ### Could you share your experience with React?
 
@@ -994,7 +994,7 @@ I have three years of experience building scalable web apps with React, includin
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/react-experience-interview-question/)
 
-<sub>Asked at: Meta (Facebook) · Topic: behavioral</sub>
+<sub>Company: Meta (Facebook) · Topic: behavioral</sub>
 
 ### Create a job description for a manager in engineering
 
@@ -1002,7 +1002,7 @@ I create clear goals and expectations for my engineering team, ensuring projects
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/engineering-manager-job-description/)
 
-<sub>Asked at: Qualtrics · Topic: behavioral</sub>
+<sub>Company: Qualtrics · Topic: behavioral</sub>
 
 ### Create a product intended for group travel
 
@@ -1010,7 +1010,7 @@ I designed a mobile app called TripSync that lets group members collaboratively 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/group-travel-product-creation/)
 
-<sub>Asked at: Meta (Facebook) · Topic: behavioral</sub>
+<sub>Company: Meta (Facebook) · Topic: behavioral</sub>
 
 ### Current Trends and Challenges in Your ML Specialty
 
@@ -1018,7 +1018,7 @@ I have noticed a surge in the use of large language models and self-supervised l
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/machine-learning-trends-challenges/)
 
-<sub>Asked at: Google · Topic: behavioral</sub>
+<sub>Company: Google · Topic: behavioral</sub>
 
 ### Customer Goals vs Business Goals: A Time You Had to Choose
 
@@ -1032,7 +1032,7 @@ I developed a mobile scheduling app to help teams coordinate meetings more effic
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/software-application-development-interview/)
 
-<sub>Asked at: Apple · Topic: behavioral</sub>
+<sub>Company: Apple · Topic: behavioral</sub>
 
 ### Describe what a blockchain is to a five-year-old
 
@@ -1040,7 +1040,7 @@ I would say a blockchain is like a special notebook that everyone shares, where 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/blockchain-explained-for-kids/)
 
-<sub>Asked at: Microsoft · Topic: behavioral</sub>
+<sub>Company: Microsoft · Topic: behavioral</sub>
 
 ### Describe Your Ideal Team and Your Best Team
 
@@ -1048,7 +1048,7 @@ My ideal team blends diverse skills and experience levels, fostering open commun
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-perfect-team-vision/)
 
-<sub>Asked at: Amazon · Topic: behavioral</sub>
+<sub>Company: Amazon · Topic: behavioral</sub>
 
 ### Describe Your Work Over the Past Year
 
@@ -1056,7 +1056,7 @@ Over the past year, I worked as a Product Manager at Acme Corp, leading a team t
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/work-experience-past-year/)
 
-<sub>Asked at: Meta (Facebook) · Topic: behavioral</sub>
+<sub>Company: Meta (Facebook) · Topic: behavioral</sub>
 
 ### Design a Product That Helps Flightless Birds Navigate a City
 
@@ -1070,7 +1070,7 @@ I designed an email app for visually impaired users by focusing on voice control
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/email-application-visually-impaired/)
 
-<sub>Asked at: Microsoft · Topic: behavioral</sub>
+<sub>Company: Microsoft · Topic: behavioral</sub>
 
 ### Discuss a project in which you encountered a trade-off
 
@@ -1078,7 +1078,7 @@ While leading a website redesign, I had to choose between implementing advanced 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-project-trade-offs/)
 
-<sub>Asked at: Qualtrics · Topic: behavioral</sub>
+<sub>Company: Qualtrics · Topic: behavioral</sub>
 
 ### Discuss your highest and lowest performing team
 
@@ -1086,7 +1086,7 @@ My highest performing team was a group of five launching a marketing campaign; s
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-team-performance-discussion/)
 
-<sub>Asked at: Amazon · Topic: behavioral</sub>
+<sub>Company: Amazon · Topic: behavioral</sub>
 
 ### Engineers Lack Motivation Before a Launch: What Do You Do?
 
@@ -1094,7 +1094,7 @@ I would start by having open conversations with the team to understand their con
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-team-motivation-strategies/)
 
-<sub>Asked at: Mixpanel · Topic: behavioral</sub>
+<sub>Company: Mixpanel · Topic: behavioral</sub>
 
 ### Experiments You Ran on a Previous Product
 
@@ -1102,7 +1102,7 @@ I led an A/B test on a product's onboarding flow to reduce user drop-off. By sim
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-product-experiment-experiences/)
 
-<sub>Asked at: LinkedIn · Topic: behavioral</sub>
+<sub>Company: LinkedIn · Topic: behavioral</sub>
 
 ### Explain a particularly difficult project
 
@@ -1110,7 +1110,7 @@ I led a cross-functional team to deliver a new product under a tight deadline an
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/difficult-project-experience/)
 
-<sub>Asked at: Amazon, Apple, Capital One · Topic: behavioral</sub>
+<sub>Company: Amazon, Apple, Capital One · Topic: behavioral</sub>
 
 ### Explain a Project Manager's Job to Your Mom
 
@@ -1118,7 +1118,7 @@ I told my mom that a project manager is like the organizer of a big family event
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/project-manager-role-explained/)
 
-<sub>Asked at: Better.com · Topic: behavioral</sub>
+<sub>Company: Better.com · Topic: behavioral</sub>
 
 ### Explain a project you were involved in
 
@@ -1126,7 +1126,7 @@ I led a team to develop an internal dashboard that consolidated data from multip
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-project-involvement-example/)
 
-<sub>Asked at: Meta (Facebook), Google · Topic: behavioral</sub>
+<sub>Company: Meta (Facebook), Google · Topic: behavioral</sub>
 
 ### Explain a Technical Project to a Product Marketing Manager
 
@@ -1134,7 +1134,7 @@ I led the integration of a recommendation engine into our e-commerce platform, u
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/technical-project-description-interview/)
 
-<sub>Asked at: Walmart Labs · Topic: behavioral</sub>
+<sub>Company: Walmart Labs · Topic: behavioral</sub>
 
 ### Explain Agile Methodology and Its Core Principles
 
@@ -1142,7 +1142,7 @@ I implemented Agile methodology by leading daily stand-ups and two-week sprints,
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/agile-methodology-fundamental-principles/)
 
-<sub>Asked at: Expedia · Topic: behavioral</sub>
+<sub>Company: Expedia · Topic: behavioral</sub>
 
 ### Explain an experiment you carried out
 
@@ -1150,7 +1150,7 @@ I once ran an experiment to improve email open rates by testing different subjec
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-experiment-explanation/)
 
-<sub>Asked at: Yelp · Topic: behavioral</sub>
+<sub>Company: Yelp · Topic: behavioral</sub>
 
 ### Explain like I'm five: Prime numbers
 
@@ -1158,7 +1158,7 @@ When I explain prime numbers to a five-year-old, I say they're like special numb
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/prime-numbers-explained-simply/)
 
-<sub>Asked at: Coinbase · Topic: behavioral</sub>
+<sub>Company: Coinbase · Topic: behavioral</sub>
 
 ### Explain Machine Learning to a 5-Year-Old
 
@@ -1166,7 +1166,7 @@ I would say machine learning is like teaching a puppy new tricks. At first, the 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/machine-learning-explained-for-kids/)
 
-<sub>Asked at: Google · Topic: behavioral</sub>
+<sub>Company: Google · Topic: behavioral</sub>
 
 ### Explain Technical Requirements to Non-Technical Teams
 
@@ -1174,7 +1174,7 @@ I explain technical requirements to non-technical teams by using simple language
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/communicating-technical-requirements-non-technical-teams/)
 
-<sub>Asked at: Meta (Facebook) · Topic: behavioral</sub>
+<sub>Company: Meta (Facebook) · Topic: behavioral</sub>
 
 ### Explain What a Product Manager Does to a 4-Year-Old
 
@@ -1182,7 +1182,7 @@ I would say a product manager is like the leader when we build a big Lego set to
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-explained-to-child/)
 
-<sub>Asked at: Expedia · Topic: behavioral</sub>
+<sub>Company: Expedia · Topic: behavioral</sub>
 
 ### Five PM Traits: Your Biggest Strength and Weakness
 
@@ -1190,7 +1190,7 @@ My strongest trait is collaboration with engineering; I bridge technical and bus
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-pm-traits-strengths-challenges/)
 
-<sub>Asked at: Robinhood · Topic: behavioral</sub>
+<sub>Company: Robinhood · Topic: behavioral</sub>
 
 ### Getting Information From Someone Unresponsive
 
@@ -1198,7 +1198,7 @@ I once needed key input from a team member who wasn't replying to emails. I reac
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-communication-challenging-situations/)
 
-<sub>Asked at: Uber Eats · Topic: behavioral</sub>
+<sub>Company: Uber Eats · Topic: behavioral</sub>
 
 ### Getting Stakeholder Approval Despite a Conflict of Interest
 
@@ -1206,7 +1206,7 @@ I once managed a project where two stakeholders had conflicting interests regard
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/stakeholder-approval-conflict-interest/)
 
-<sub>Asked at: Qualtrics · Topic: behavioral</sub>
+<sub>Company: Qualtrics · Topic: behavioral</sub>
 
 ### Have You Ever Fired Someone for Poor Performance?
 
@@ -1214,7 +1214,7 @@ I once had to terminate an employee for consistently poor performance despite mu
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-termination-poor-performance/)
 
-<sub>Asked at: Meta (Facebook) · Topic: behavioral</sub>
+<sub>Company: Meta (Facebook) · Topic: behavioral</sub>
 
 ### Have you had experience in team management?
 
@@ -1222,7 +1222,7 @@ I managed a team of five developers during a product launch, focusing on clear c
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/team-management-experience-interview/)
 
-<sub>Asked at: DoorDash · Topic: behavioral</sub>
+<sub>Company: DoorDash · Topic: behavioral</sub>
 
 ### Have You Worked With an Outside Subject Matter Expert?
 
@@ -1236,7 +1236,7 @@ I regularly motivate my colleagues by openly recognizing their achievements and 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/encouraging-colleagues-behavioral-interview/)
 
-<sub>Asked at: Rakuten · Topic: behavioral</sub>
+<sub>Company: Rakuten · Topic: behavioral</sub>
 
 ### How Did You Convince Your Team on a Price Point?
 
@@ -1244,7 +1244,7 @@ I led my team through a data-driven discussion, presenting market research and c
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-team-price-point-convincing/)
 
-<sub>Asked at: Apple · Topic: behavioral</sub>
+<sub>Company: Apple · Topic: behavioral</sub>
 
 ### How Did You Earn Trust During a Major Strategy Change?
 
@@ -1252,7 +1252,7 @@ When our team faced a major strategy shift, I gained trust by transparently comm
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/gaining-trust-during-strategic-change/)
 
-<sub>Asked at: Amazon · Topic: behavioral</sub>
+<sub>Company: Amazon · Topic: behavioral</sub>
 
 ### How Did You Handle a Disagreement With Someone? (Amazon)
 
@@ -1260,7 +1260,7 @@ I once disagreed with a teammate about the best way to approach a client project
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-disagreement-resolution-strategy/)
 
-<sub>Asked at: Amazon, Apple, Uber Eats · Topic: behavioral</sub>
+<sub>Company: Amazon, Apple, Uber Eats · Topic: behavioral</sub>
 
 ### How Did You Handle Competing Priorities? (Mastercard)
 
@@ -1268,7 +1268,7 @@ I once managed two urgent client projects with overlapping deadlines. I prioriti
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-competing-responsibilities-management/)
 
-<sub>Asked at: Mastercard · Topic: behavioral</sub>
+<sub>Company: Mastercard · Topic: behavioral</sub>
 
 ### How Did You Know Your Positioning Worked?
 
@@ -1276,7 +1276,7 @@ I measured the success of my positioning by tracking key metrics like market sha
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/successful-positioning-insights/)
 
-<sub>Asked at: Shopify · Topic: behavioral</sub>
+<sub>Company: Shopify · Topic: behavioral</sub>
 
 ### How Did You Ship Products With Limited Resources?
 
@@ -1284,7 +1284,7 @@ In a previous role, I led a product launch with a small team and tight budget. I
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-resource-management-strategies/)
 
-<sub>Asked at: Meta (Facebook) · Topic: behavioral</sub>
+<sub>Company: Meta (Facebook) · Topic: behavioral</sub>
 
 ### How do you approach team management?
 
@@ -1292,7 +1292,7 @@ I emphasize clear communication and trust, setting goals together with my team a
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/team-management-approach-interview/)
 
-<sub>Asked at: Walmart Labs · Topic: behavioral</sub>
+<sub>Company: Walmart Labs · Topic: behavioral</sub>
 
 ### How Do You Balance Engineering Constraints and Customer Needs?
 
@@ -1300,7 +1300,7 @@ I balance engineering constraints and customer needs by actively listening to cl
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/engineering-constraints-customer-needs/)
 
-<sub>Asked at: Google · Topic: behavioral</sub>
+<sub>Company: Google · Topic: behavioral</sub>
 
 ### How Do You Build Credibility With a Team You Inherited?
 
@@ -1308,7 +1308,7 @@ When I inherit a team, I prioritize listening and learning about their strengths
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/establish-credibility-new-team-members/)
 
-<sub>Asked at: Amazon · Topic: behavioral</sub>
+<sub>Company: Amazon · Topic: behavioral</sub>
 
 ### How Do You Build Influence and Trust as a New Hire?
 
@@ -1316,7 +1316,7 @@ When I joined my last team, I made an effort to understand each person's role an
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/build-influence-gain-trust-new-employee/)
 
-<sub>Asked at: Samsung NEXT · Topic: behavioral</sub>
+<sub>Company: Samsung NEXT · Topic: behavioral</sub>
 
 ### How do you conduct market or user research?
 
@@ -1324,7 +1324,7 @@ I start by defining clear research objectives, then gather both qualitative and 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/conducting-market-user-research/)
 
-<sub>Asked at: Dell · Topic: behavioral</sub>
+<sub>Company: Dell · Topic: behavioral</sub>
 
 ### How Do You Deal With People Who Aren't Team Players?
 
@@ -1332,7 +1332,7 @@ I once worked with a team member who struggled to collaborate. I scheduled a one
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-team-collaboration-strategies/)
 
-<sub>Asked at: Google · Topic: behavioral</sub>
+<sub>Company: Google · Topic: behavioral</sub>
 
 ### How Do You Decide to Promote Someone to Manager?
 
@@ -1340,7 +1340,7 @@ I promote someone to manager after carefully evaluating their leadership potenti
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/promoting-managerial-position-approach/)
 
-<sub>Asked at: Meta (Facebook) · Topic: behavioral</sub>
+<sub>Company: Meta (Facebook) · Topic: behavioral</sub>
 
 ### How Do You Earn Your Team's Trust? (Amazon)
 
@@ -1348,7 +1348,7 @@ I gained my team's trust at my last job by being transparent about decisions, fo
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/gain-team-trust-steps/)
 
-<sub>Asked at: Amazon, Meta (Facebook) · Topic: behavioral</sub>
+<sub>Company: Amazon, Meta (Facebook) · Topic: behavioral</sub>
 
 ### How Do You Ensure the Quality of Your Code?
 
@@ -1356,7 +1356,7 @@ I ensure code quality by following style guides, writing unit tests, and using t
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/code-quality-assurance-measures/)
 
-<sub>Asked at: Apple · Topic: behavioral</sub>
+<sub>Company: Apple · Topic: behavioral</sub>
 
 ### How Do You Evaluate an Engineering Manager?
 
@@ -1364,7 +1364,7 @@ I evaluate an engineering manager by looking at their team's project delivery, q
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/engineering-manager-performance-evaluation/)
 
-<sub>Asked at: Coinbase · Topic: behavioral</sub>
+<sub>Company: Coinbase · Topic: behavioral</sub>
 
 ### How Do You Find and Fix Bugs in Your Code?
 
@@ -1372,7 +1372,7 @@ When I encounter a bug, I start by reproducing the issue and reviewing error log
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/bug-identification-fixing-methods/)
 
-<sub>Asked at: Apple · Topic: behavioral</sub>
+<sub>Company: Apple · Topic: behavioral</sub>
 
 ### How Do You Find Business Value in an Ambiguous Question?
 
@@ -1380,7 +1380,7 @@ When faced with a vague question, I break it down into specific, actionable comp
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/business-value-vague-questions/)
 
-<sub>Asked at: Walgreens · Topic: behavioral</sub>
+<sub>Company: Walgreens · Topic: behavioral</sub>
 
 ### How Do You Forecast Project Outcomes More Accurately?
 
@@ -1388,7 +1388,7 @@ I use a combination of historical project data and project management tools like
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/predicting-project-outcomes-accurately/)
 
-<sub>Asked at: Blend · Topic: behavioral</sub>
+<sub>Company: Blend · Topic: behavioral</sub>
 
 ### How Do You Get Your Team to Buy In to an Idea?
 
@@ -1396,7 +1396,7 @@ I unite my team by clearly communicating the vision, actively listening to their
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-team-unity-support/)
 
-<sub>Asked at: Meta (Facebook) · Topic: behavioral</sub>
+<sub>Company: Meta (Facebook) · Topic: behavioral</sub>
 
 ### How do you go about developing a product?
 
@@ -1404,7 +1404,7 @@ I start by identifying user needs through research, then define clear goals and 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-development-strategies/)
 
-<sub>Asked at: Opentable, Peloton · Topic: behavioral</sub>
+<sub>Company: Opentable, Peloton · Topic: behavioral</sub>
 
 ### How Do You Grow Your Team as a Solutions Architect Manager?
 
@@ -1412,7 +1412,7 @@ I begin by analyzing project demands and skill gaps, then strategically hire or 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/solution-architect-team-expansion-strategies/)
 
-<sub>Asked at: Amazon · Topic: behavioral</sub>
+<sub>Company: Amazon · Topic: behavioral</sub>
 
 ### How Do You Handle a New Requirement From a Stakeholder?
 
@@ -1420,7 +1420,7 @@ I start by meeting with the stakeholder to clarify the requirement and ensure I 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/stakeholder-requirement-approach/)
 
-<sub>Asked at: Walmart Labs · Topic: behavioral</sub>
+<sub>Company: Walmart Labs · Topic: behavioral</sub>
 
 ### How do you handle challenging conversations?
 
@@ -1428,7 +1428,7 @@ When I need to have a challenging conversation, I prepare by gathering facts and
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/challenging-conversations-handling-strategies/)
 
-<sub>Asked at: Amazon, Meta (Facebook) · Topic: behavioral</sub>
+<sub>Company: Amazon, Meta (Facebook) · Topic: behavioral</sub>
 
 ### How Do You Handle Conflict? (Meta)
 
@@ -1436,7 +1436,7 @@ I once resolved a conflict between two teammates with opposing ideas by meeting 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-conflict-resolution-example/)
 
-<sub>Asked at: Meta (Facebook) · Topic: behavioral</sub>
+<sub>Company: Meta (Facebook) · Topic: behavioral</sub>
 
 ### How Do You Handle Conflicting Customer Requests?
 
@@ -1444,7 +1444,7 @@ I prioritize customer requests by assessing urgency and impact, then communicate
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/managing-contradictory-customer-requests/)
 
-<sub>Asked at: Better.com, Gladly · Topic: behavioral</sub>
+<sub>Company: Better.com, Gladly · Topic: behavioral</sub>
 
 ### How Do You Handle Conflicting Product Requirements?
 
@@ -1452,7 +1452,7 @@ When faced with conflicting product requirements, I gather input from stakeholde
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/conflicting-product-requirements-resolution/)
 
-<sub>Asked at: Google · Topic: behavioral</sub>
+<sub>Company: Google · Topic: behavioral</sub>
 
 ### How Do You Handle Disagreeing With Your Manager?
 
@@ -1460,7 +1460,7 @@ When I disagreed with my manager on a project approach, I respectfully shared my
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-managing-differing-opinions/)
 
-<sub>Asked at: Microsoft · Topic: behavioral</sub>
+<sub>Company: Microsoft · Topic: behavioral</sub>
 
 ### How do you handle high achievers?
 
@@ -1468,7 +1468,7 @@ I identify what motivates high achievers on my team and provide them with challe
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-high-achievers-management/)
 
-<sub>Asked at: Amazon · Topic: behavioral</sub>
+<sub>Company: Amazon · Topic: behavioral</sub>
 
 ### How do you handle situations that are unclear?
 
@@ -1476,7 +1476,7 @@ When faced with unclear situations, I first identify what information is missing
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-handling-unclear-situations/)
 
-<sub>Asked at: Apple · Topic: behavioral</sub>
+<sub>Company: Apple · Topic: behavioral</sub>
 
 ### How Do You Handle Stress and Unrealistic Expectations?
 
@@ -1484,7 +1484,7 @@ When faced with stress and unrealistic expectations, I prioritize tasks and comm
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/manage-stress-pressure-expectations/)
 
-<sub>Asked at: Mastercard · Topic: behavioral</sub>
+<sub>Company: Mastercard · Topic: behavioral</sub>
 
 ### How Do You Improve Your Product Management Skills?
 
@@ -1492,7 +1492,7 @@ I regularly attend industry webinars and read product management books to stay u
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhance-product-management-skills/)
 
-<sub>Asked at: Capital One · Topic: behavioral</sub>
+<sub>Company: Capital One · Topic: behavioral</sub>
 
 ### How Do You Influence Without Authority?
 
@@ -1500,7 +1500,7 @@ I influenced a cross-functional team to adopt a new process by building relation
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/influence-without-authority/)
 
-<sub>Asked at: JP Morgan Chase · Topic: behavioral</sub>
+<sub>Company: JP Morgan Chase · Topic: behavioral</sub>
 
 ### How Do You Inspire a Team With a Product Vision?
 
@@ -1508,7 +1508,7 @@ I inspired my team by clearly articulating the product vision and connecting it 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/inspire-team-product-vision/)
 
-<sub>Asked at: Asana, Gladly · Topic: behavioral</sub>
+<sub>Company: Asana, Gladly · Topic: behavioral</sub>
 
 ### How Do You Learn a New Technology and Know You've Mastered It?
 
@@ -1516,7 +1516,7 @@ When I encounter new technology, I start by researching and experimenting with h
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-new-technology-mastery/)
 
-<sub>Asked at: Google · Topic: behavioral</sub>
+<sub>Company: Google · Topic: behavioral</sub>
 
 ### How do you manage a team that has diverse backgrounds?
 
@@ -1524,7 +1524,7 @@ I managed a multicultural team by encouraging open communication and organizing 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/diverse-team-management-strategies/)
 
-<sub>Asked at: Workday · Topic: behavioral</sub>
+<sub>Company: Workday · Topic: behavioral</sub>
 
 ### How Do You Manage Different Performance Levels on Your Team?
 
@@ -1532,7 +1532,7 @@ I managed different performance levels by holding regular one-on-ones to underst
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/performance-management-direct-reports/)
 
-<sub>Asked at: Waymo · Topic: behavioral</sub>
+<sub>Company: Waymo · Topic: behavioral</sub>
 
 ### How Do You Manage Junior vs Senior ICs Differently?
 
@@ -1540,7 +1540,7 @@ With junior ICs, I focus on hands-on guidance, regular feedback, and skill devel
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/working-with-junior-senior-contributors/)
 
-<sub>Asked at: Waymo · Topic: behavioral</sub>
+<sub>Company: Waymo · Topic: behavioral</sub>
 
 ### How Do You Manage Projects Under Pressure?
 
@@ -1548,7 +1548,7 @@ When managing projects under pressure, I break down tasks, prioritize critical i
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-project-management-under-pressure/)
 
-<sub>Asked at: Capital One · Topic: behavioral</sub>
+<sub>Company: Capital One · Topic: behavioral</sub>
 
 ### How Do You Manage Underperformers on Your Team?
 
@@ -1562,7 +1562,7 @@ I set clear, measurable goals for my team and hold regular check-ins to track pr
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/team-performance-overseeing-strategies/)
 
-<sub>Asked at: Meta (Facebook) · Topic: behavioral</sub>
+<sub>Company: Meta (Facebook) · Topic: behavioral</sub>
 
 ### How Do You Maximize Value on a Limited Budget?
 
@@ -1570,7 +1570,7 @@ I prioritize spending by identifying high-impact areas and negotiating with vend
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/budget-maximization-cost-reduction-strategies/)
 
-<sub>Asked at: Amazon · Topic: behavioral</sub>
+<sub>Company: Amazon · Topic: behavioral</sub>
 
 ### How Do You Measure the Success of a Project?
 
@@ -1578,7 +1578,7 @@ I measure project success by tracking if we deliver on time and within budget, w
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/project-success-assessment-criteria/)
 
-<sub>Asked at: Amazon, Google · Topic: behavioral</sub>
+<sub>Company: Amazon, Google · Topic: behavioral</sub>
 
 ### How Do You Mentor and Grow Your Engineering Team?
 
@@ -1586,7 +1586,7 @@ I regularly hold one-on-one meetings to understand each engineer’s goals and p
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/mentor-engineering-team-growth/)
 
-<sub>Asked at: Cointracker · Topic: behavioral</sub>
+<sub>Company: Cointracker · Topic: behavioral</sub>
 
 ### How Do You Mentor PMs Without Senior PMs on the Team?
 
@@ -1594,7 +1594,7 @@ I started by assessing each PM's strengths and gaps, then created tailored learn
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/mentorship-product-managers-team/)
 
-<sub>Asked at: Aetna · Topic: behavioral</sub>
+<sub>Company: Aetna · Topic: behavioral</sub>
 
 ### How Do You Motivate Your Team to Perform Better?
 
@@ -1602,7 +1602,7 @@ I regularly set clear goals for my team, provide ongoing feedback, and recognize
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/team-performance-enhancement-strategies/)
 
-<sub>Asked at: Amazon · Topic: behavioral</sub>
+<sub>Company: Amazon · Topic: behavioral</sub>
 
 ### How Do You Overcome Roadblocks?
 
@@ -1610,7 +1610,7 @@ When I encounter roadblocks, I first analyze the problem and consult with my tea
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/overcoming-obstacles-strategies/)
 
-<sub>Asked at: Amazon, JP Morgan Chase · Topic: behavioral</sub>
+<sub>Company: Amazon, JP Morgan Chase · Topic: behavioral</sub>
 
 ### How Do You Persuade Stakeholders Who Oppose Your Idea?
 
@@ -1618,7 +1618,7 @@ When stakeholders opposed my proposal for a new workflow system, I listened to t
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/persuading-stakeholders-opposing-proposal/)
 
-<sub>Asked at: Motorola, Huge · Topic: behavioral</sub>
+<sub>Company: Motorola, Huge · Topic: behavioral</sub>
 
 ### How Do You Plan Your Team's Composition?
 
@@ -1626,7 +1626,7 @@ I assess each team member’s strengths and skills, then assign roles that align
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-team-composition-planning/)
 
-<sub>Asked at: Walmart Labs · Topic: behavioral</sub>
+<sub>Company: Walmart Labs · Topic: behavioral</sub>
 
 ### How Do You Present an Idea to Senior Management?
 
@@ -1634,7 +1634,7 @@ I once presented a new workflow automation idea to senior management by focusing
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/presenting-ideas-to-senior-management/)
 
-<sub>Asked at: Google · Topic: behavioral</sub>
+<sub>Company: Google · Topic: behavioral</sub>
 
 ### How Do You Prioritize Customer Requests vs Planned Work?
 
@@ -1642,7 +1642,7 @@ I assess the urgency and business impact of each customer request, then communic
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/customer-request-prioritization-strategy/)
 
-<sub>Asked at: ARM Holdings · Topic: behavioral</sub>
+<sub>Company: ARM Holdings · Topic: behavioral</sub>
 
 ### How Do You Prioritize Features With Engineering?
 
@@ -1650,7 +1650,7 @@ I prioritize features by aligning them with business goals and user needs, using
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/feature-prioritization-criteria-engineering/)
 
-<sub>Asked at: LinkedIn · Topic: behavioral</sub>
+<sub>Company: LinkedIn · Topic: behavioral</sub>
 
 ### How Do You Prioritize Five Projects at Once?
 
@@ -1658,7 +1658,7 @@ I start by evaluating each project's goals, deadlines, and impact on company obj
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/project-prioritization-techniques/)
 
-<sub>Asked at: Amazon, Google · Topic: behavioral</sub>
+<sub>Company: Amazon, Google · Topic: behavioral</sub>
 
 ### How Do You Say No to Stakeholders?
 
@@ -1666,7 +1666,7 @@ When I need to decline a stakeholder request, I first listen to their needs, the
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/declining-requests-stakeholders-management/)
 
-<sub>Asked at: Netflix · Topic: behavioral</sub>
+<sub>Company: Netflix · Topic: behavioral</sub>
 
 ### How Do You Secure Resources or Funding for Your Product?
 
@@ -1674,7 +1674,7 @@ I analyze the resource requirements and build a compelling business case to pres
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/funding-strategies-product-development/)
 
-<sub>Asked at: Dell, Walmart Labs · Topic: behavioral</sub>
+<sub>Company: Dell, Walmart Labs · Topic: behavioral</sub>
 
 ### How Do You See Your Impact as an Engineering Manager?
 
@@ -1682,7 +1682,7 @@ I encourage my team to consider the broader impact of our work, such as reducing
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/influence-engineering-manager-role/)
 
-<sub>Asked at: Amazon · Topic: behavioral</sub>
+<sub>Company: Amazon · Topic: behavioral</sub>
 
 ### How Do You Set Goals for Your Engineering Team?
 
@@ -1696,7 +1696,7 @@ When I don't have tangible results yet, I focus on tracking progress toward mile
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-success-without-results/)
 
-<sub>Asked at: DoubleVerify · Topic: behavioral</sub>
+<sub>Company: DoubleVerify · Topic: behavioral</sub>
 
 ### How Do You Structure One-on-One Meetings?
 
@@ -1704,7 +1704,7 @@ I schedule weekly one-on-ones, always preparing an agenda and encouraging my rep
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/one-on-one-meeting-structure/)
 
-<sub>Asked at: Twitter · Topic: behavioral</sub>
+<sub>Company: Twitter · Topic: behavioral</sub>
 
 ### How Do You Think About Your Work's Impact on the World?
 
@@ -1712,7 +1712,7 @@ I regularly consider how my work as a software engineer impacts end users and th
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-reflecting-work-impact/)
 
-<sub>Asked at: Amazon · Topic: behavioral</sub>
+<sub>Company: Amazon · Topic: behavioral</sub>
 
 ### How Do You Work With a Designer on a Scrum Team?
 
@@ -1720,7 +1720,7 @@ I worked closely with our designer in daily scrum meetings to clarify requiremen
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/collaboration-designer-scrum-team/)
 
-<sub>Asked at: Blend, Yelp · Topic: behavioral</sub>
+<sub>Company: Blend, Yelp · Topic: behavioral</sub>
 
 ### How Do You Work With Developers and Designers?
 
@@ -1728,7 +1728,7 @@ I work closely with developers and designers by fostering open communication and
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-collaboration-developers-designers/)
 
-<sub>Asked at: Shopify · Topic: behavioral</sub>
+<sub>Company: Shopify · Topic: behavioral</sub>
 
 ### How Do You Work With Engineering Managers on the Roadmap?
 
@@ -1736,7 +1736,7 @@ I work closely with engineering managers by involving them early in user story c
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/collaborate-engineering-managers-user-stories/)
 
-<sub>Asked at: Qualtrics · Topic: behavioral</sub>
+<sub>Company: Qualtrics · Topic: behavioral</sub>
 
 ### How Do You Work With Product Marketing Across the Lifecycle?
 
@@ -1744,7 +1744,7 @@ I worked closely with product marketing from concept to end-of-life, sharing mar
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-marketing-lifecycle-engagement/)
 
-<sub>Asked at: Walmart Labs · Topic: behavioral</sub>
+<sub>Company: Walmart Labs · Topic: behavioral</sub>
 
 ### How Does Your Experience Make You a Strong PM?
 
@@ -1752,7 +1752,7 @@ In my previous role as a product owner, I led a cross-functional team to deliver
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-project-manager-experience/)
 
-<sub>Asked at: Meta (Facebook) · Topic: behavioral</sub>
+<sub>Company: Meta (Facebook) · Topic: behavioral</sub>
 
 ### How Have You Helped Your Team Succeed and Build a Brand?
 
@@ -1760,7 +1760,7 @@ I led my team in defining clear goals and organized regular meetings to track pr
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/team-support-success-brand-establishment/)
 
-<sub>Asked at: Waymo · Topic: behavioral</sub>
+<sub>Company: Waymo · Topic: behavioral</sub>
 
 ### How Have You Persuaded Others to Act?
 
@@ -1768,7 +1768,7 @@ I persuaded my team to adopt a new bug tracking process by demonstrating how unr
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/persuasion-techniques-behavioral-interview/)
 
-<sub>Asked at: Amazon, Dropbox · Topic: behavioral</sub>
+<sub>Company: Amazon, Dropbox · Topic: behavioral</sub>
 
 ### How Should Platform Teams and Feature Teams Work Together?
 
@@ -1776,7 +1776,7 @@ I fostered a close partnership between platform and feature teams by setting up 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/optimal-relationship-platform-feature-teams/)
 
-<sub>Asked at: New York Times · Topic: behavioral</sub>
+<sub>Company: New York Times · Topic: behavioral</sub>
 
 ### How to Balance Platform Work and New Features
 
@@ -1784,7 +1784,7 @@ I balance foundational engineering tasks and new feature development by assessin
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/foundational-engineering-vs-new-features/)
 
-<sub>Asked at: Robinhood · Topic: behavioral</sub>
+<sub>Company: Robinhood · Topic: behavioral</sub>
 
 ### How to Build and Present a Business Case for a Product
 
@@ -1792,7 +1792,7 @@ I start by researching the market, customer needs, and competition to define the
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/business-case-presentation-investment-review/)
 
-<sub>Asked at: Motorola · Topic: behavioral</sub>
+<sub>Company: Motorola · Topic: behavioral</sub>
 
 ### How will you establish objectives for your teams?
 
@@ -1800,7 +1800,7 @@ I establish team objectives by aligning them with company goals, involving team 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/establishing-team-objectives/)
 
-<sub>Asked at: Meta (Facebook), Nike, Plaid · Topic: behavioral</sub>
+<sub>Company: Meta (Facebook), Nike, Plaid · Topic: behavioral</sub>
 
 ### How Would You Approach Your First Day as a PM?
 
@@ -1820,7 +1820,7 @@ I would start by analyzing current product performance and market trends, then a
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-team-three-year-plan/)
 
-<sub>Asked at: Dropbox · Topic: behavioral</sub>
+<sub>Company: Dropbox · Topic: behavioral</sub>
 
 ### How Would You Describe the Culture of Your Past Teams?
 
@@ -1828,7 +1828,7 @@ I worked on a cross-functional team of eight where open communication and mutual
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/team-culture-characterization-interview/)
 
-<sub>Asked at: GitHub · Topic: behavioral</sub>
+<sub>Company: GitHub · Topic: behavioral</sub>
 
 ### How Would You Describe the Scope of the Problem You Solve?
 
@@ -1836,7 +1836,7 @@ I start by gathering input from all impacted teams to fully understand the probl
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-issue-description-dell/)
 
-<sub>Asked at: Dell · Topic: behavioral</sub>
+<sub>Company: Dell · Topic: behavioral</sub>
 
 ### How Would You Help a Teammate Feel More Comfortable?
 
@@ -1844,7 +1844,7 @@ I noticed a teammate seemed uncomfortable during meetings, so I reached out priv
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-team-inclusion-support/)
 
-<sub>Asked at: Google · Topic: behavioral</sub>
+<sub>Company: Google · Topic: behavioral</sub>
 
 ### How Would You Localize a Mobile App for a New Country?
 
@@ -1852,7 +1852,7 @@ I would start by analyzing market data to identify the country with the highest 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-mobile-app-localization-strategies/)
 
-<sub>Asked at: Google · Topic: behavioral</sub>
+<sub>Company: Google · Topic: behavioral</sub>
 
 ### How Would You Measure Success of Your Favorite Product?
 
@@ -1860,7 +1860,7 @@ I would start by defining clear KPIs like user adoption, customer satisfaction, 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/pmo-product-success-assessment/)
 
-<sub>Asked at: Expedia · Topic: behavioral</sub>
+<sub>Company: Expedia · Topic: behavioral</sub>
 
 ### How Would You Move a Legacy-System Client to the Cloud?
 
@@ -1868,7 +1868,7 @@ I start by analyzing the client's legacy system and understanding their goals fo
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/cloud-solution-client-collaboration/)
 
-<sub>Asked at: Microsoft · Topic: behavioral</sub>
+<sub>Company: Microsoft · Topic: behavioral</sub>
 
 ### How Would You Organize a Team of Seven PMs?
 
@@ -1876,7 +1876,7 @@ I would assess each PM's strengths and assign roles such as project lead, busine
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/organizing-pm-team-seven-members/)
 
-<sub>Asked at: Robinhood · Topic: behavioral</sub>
+<sub>Company: Robinhood · Topic: behavioral</sub>
 
 ### How Would You React to Competitors Shipping New Features?
 
@@ -1884,7 +1884,7 @@ When competitors launch new features, I analyze their impact and consult with cu
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-competitor-feature-reaction/)
 
-<sub>Asked at: LinkedIn · Topic: behavioral</sub>
+<sub>Company: LinkedIn · Topic: behavioral</sub>
 
 ### How Would You Resolve a Disagreement With a Coworker?
 
@@ -1898,7 +1898,7 @@ I would quickly assess the must-have features, consult with my team to repriorit
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-product-delivery-timeline/)
 
-<sub>Asked at: Tesla · Topic: behavioral</sub>
+<sub>Company: Tesla · Topic: behavioral</sub>
 
 ### How Would You Work With a Visually Impaired Teammate?
 
@@ -1906,7 +1906,7 @@ I collaborated with a visually impaired teammate by ensuring all project materia
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/collaborating-with-visually-impaired-teammate/)
 
-<sub>Asked at: Microsoft · Topic: behavioral</sub>
+<sub>Company: Microsoft · Topic: behavioral</sub>
 
 ### I was absent
 
@@ -1914,7 +1914,7 @@ I missed the quarterly team meeting due to a family emergency, but I promptly fo
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-interview-question-absent/)
 
-<sub>Asked at: Infosys, Netflix · Topic: behavioral</sub>
+<sub>Company: Infosys, Netflix · Topic: behavioral</sub>
 
 ### Ideas for Online Employee Engagement Activities
 
@@ -1922,7 +1922,7 @@ I organized virtual team-building games like online escape rooms and set up a we
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/employee-engagement-activities-online/)
 
-<sub>Asked at: Amazon · Topic: behavioral</sub>
+<sub>Company: Amazon · Topic: behavioral</sub>
 
 ### If You Were an Object That Floats, What Would You Be?
 
@@ -1930,7 +1930,7 @@ I would choose to be a kayak because it is agile and can navigate both calm and 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-interview-floating-object-choice/)
 
-<sub>Asked at: Google · Topic: behavioral</sub>
+<sub>Company: Google · Topic: behavioral</sub>
 
 ### If You Wrote a Book on Product Management: The Chapters
 
@@ -1938,7 +1938,7 @@ I would structure my book around chapters like Discovering Customer Needs, Build
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-management-book-chapter-titles/)
 
-<sub>Asked at: Asana · Topic: behavioral</sub>
+<sub>Company: Asana · Topic: behavioral</sub>
 
 ### In what ways do you promote diversity and inclusion?
 
@@ -1946,7 +1946,7 @@ I promote diversity and inclusion by encouraging open dialogue and ensuring ever
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/promoting-diversity-inclusion/)
 
-<sub>Asked at: DoorDash, Dropbox · Topic: behavioral</sub>
+<sub>Company: DoorDash, Dropbox · Topic: behavioral</sub>
 
 ### Introduce yourself
 
@@ -1954,7 +1954,7 @@ I'm a software engineer with 7 years of experience building scalable web applica
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-interview-introduce-yourself/)
 
-<sub>Asked at: Mobile.de · Topic: behavioral</sub>
+<sub>Company: Mobile.de · Topic: behavioral</sub>
 
 ### Manage a Project With Many Stakeholders and a Vague Goal
 
@@ -1962,7 +1962,7 @@ I start by meeting each stakeholder individually to understand their priorities 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/managing-project-stakeholders-ambiguity/)
 
-<sub>Asked at: Google · Topic: behavioral</sub>
+<sub>Company: Google · Topic: behavioral</sub>
 
 ### Persuade Stakeholders to Launch a LinkedIn Analytics Platform
 
@@ -1970,7 +1970,7 @@ I would start by identifying the key benefits a new analytics platform would bri
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-stakeholder-persuasion-analytics-launch/)
 
-<sub>Asked at: LinkedIn · Topic: behavioral</sub>
+<sub>Company: LinkedIn · Topic: behavioral</sub>
 
 ### Platform PM vs Feature PM: How Do the Roles Differ?
 
@@ -1978,7 +1978,7 @@ As a platform product manager, I focused on building scalable infrastructure and
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/platform-vs-feature-product-manager-responsibilities/)
 
-<sub>Asked at: New York Times · Topic: behavioral</sub>
+<sub>Company: New York Times · Topic: behavioral</sub>
 
 ### Please explain a system you are currently working on
 
@@ -1986,7 +1986,7 @@ I am currently working on a cloud-based order processing system that streamlines
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/current-system-project-explanation/)
 
-<sub>Asked at: Amazon · Topic: behavioral</sub>
+<sub>Company: Amazon · Topic: behavioral</sub>
 
 ### Please share some information about yourself
 
@@ -1994,7 +1994,7 @@ I am currently a project manager leading cross-functional teams to deliver softw
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-interview-self-introduction-1/)
 
-<sub>Asked at: HelloFresh · Topic: behavioral</sub>
+<sub>Company: HelloFresh · Topic: behavioral</sub>
 
 ### Please share some information about yourself
 
@@ -2002,7 +2002,7 @@ I am a software engineer with five years of experience building scalable web app
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-interview-self-introduction/)
 
-<sub>Asked at: Apple, Capital One, DoorDash, Meta (Facebook), Google, LinkedIn, Microsoft, Salesforce, Service Now, Uber, Visa · Topic: behavioral</sub>
+<sub>Company: Apple, Capital One, DoorDash, Meta (Facebook), Google, LinkedIn, Microsoft, Salesforce, Service Now, Uber, Visa · Topic: behavioral</sub>
 
 ### Please share your educational background with me
 
@@ -2010,7 +2010,7 @@ I earned my Bachelor’s degree in Information Technology from State University,
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-educational-background/)
 
-<sub>Asked at: LinkedIn · Topic: behavioral</sub>
+<sub>Company: LinkedIn · Topic: behavioral</sub>
 
 ### Please share your experience with Java
 
@@ -2018,7 +2018,7 @@ I have five years of experience developing Java applications, primarily using Sp
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/java-experience-interview-question/)
 
-<sub>Asked at: Canva · Topic: behavioral</sub>
+<sub>Company: Canva · Topic: behavioral</sub>
 
 ### Present a Complex Project You Managed End to End
 
@@ -2026,7 +2026,7 @@ I managed a full-scale CRM migration at my previous company, leading a cross-fun
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-project-management-presentation/)
 
-<sub>Asked at: Blend, Cisco, Service Now · Topic: behavioral</sub>
+<sub>Company: Blend, Cisco, Service Now · Topic: behavioral</sub>
 
 ### Product Manager vs Product Owner: What's the Difference?
 
@@ -2034,7 +2034,7 @@ I distinguish a product manager as the person who sets the product vision and lo
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-vs-product-owner/)
 
-<sub>Asked at: American Express · Topic: behavioral</sub>
+<sub>Company: American Express · Topic: behavioral</sub>
 
 ### Product Manager vs Project Manager vs Scrum Master
 
@@ -2042,7 +2042,7 @@ I clarified that a product manager defines the product vision and strategy, a pr
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-project-manager-scrum-master-differences/)
 
-<sub>Asked at: Capital One · Topic: behavioral</sub>
+<sub>Company: Capital One · Topic: behavioral</sub>
 
 ### Program Manager Budgeting and Staffing Example (Samsung)
 
@@ -2050,7 +2050,7 @@ On a recent project, our program manager worked closely with me to allocate the 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/program-manager-budgeting-staffing/)
 
-<sub>Asked at: Samsung · Topic: behavioral</sub>
+<sub>Company: Samsung · Topic: behavioral</sub>
 
 ### Project Manager vs Product Manager: What's the Difference?
 
@@ -2058,7 +2058,7 @@ I distinguish a project manager as someone who drives the execution of specific 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/project-manager-vs-product-manager/)
 
-<sub>Asked at: Motorola, TuSimple · Topic: behavioral</sub>
+<sub>Company: Motorola, TuSimple · Topic: behavioral</sub>
 
 ### Reasons to Choose Microsoft
 
@@ -2066,7 +2066,7 @@ I chose Microsoft because I admire its commitment to innovation and empowering p
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/reasons-to-choose-microsoft/)
 
-<sub>Asked at: Microsoft · Topic: behavioral</sub>
+<sub>Company: Microsoft · Topic: behavioral</sub>
 
 ### Security, Governance and Compliance Features You've Built
 
@@ -2074,7 +2074,7 @@ At my last job, I implemented multi-factor authentication and role-based access 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-security-governance-compliance/)
 
-<sub>Asked at: JP Morgan Chase · Topic: behavioral</sub>
+<sub>Company: JP Morgan Chase · Topic: behavioral</sub>
 
 ### Share an experience when the data let you down
 
@@ -2082,7 +2082,7 @@ I once relied on survey data to prioritize a product feature, but post-launch us
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-data-failure-experience/)
 
-<sub>Asked at: Match Group · Topic: behavioral</sub>
+<sub>Company: Match Group · Topic: behavioral</sub>
 
 ### Share an experience when you developed a process
 
@@ -2090,7 +2090,7 @@ At my previous company, I noticed our invoice approval process was slow and erro
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-process-development-experience/)
 
-<sub>Asked at: Amazon, Blend, Plaid · Topic: behavioral</sub>
+<sub>Company: Amazon, Blend, Plaid · Topic: behavioral</sub>
 
 ### Share an experience when you earned someone's trust
 
@@ -2098,7 +2098,7 @@ When I joined a new team, a colleague was hesitant to share project details due 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/earned-trust-experience-interview/)
 
-<sub>Asked at: Google, Microsoft · Topic: behavioral</sub>
+<sub>Company: Google, Microsoft · Topic: behavioral</sub>
 
 ### Share an experience when you encountered failure
 
@@ -2106,7 +2106,7 @@ I once underestimated the time needed for a key project deliverable, causing a d
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-failure-experience-interview/)
 
-<sub>Asked at: Palantir, Wayfair · Topic: behavioral</sub>
+<sub>Company: Palantir, Wayfair · Topic: behavioral</sub>
 
 ### Share an experience when you had to refuse someone
 
@@ -2114,7 +2114,7 @@ I once had to refuse a client's request to expedite a project because it would h
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-refusing-someone-experience/)
 
-<sub>Asked at: Slack · Topic: behavioral</sub>
+<sub>Company: Slack · Topic: behavioral</sub>
 
 ### Share an experience when you introduced a product
 
@@ -2122,7 +2122,7 @@ I led the launch of a new gaming feature at my previous company, overseeing mark
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/introducing-a-product-experience/)
 
-<sub>Asked at: Roblox · Topic: behavioral</sub>
+<sub>Company: Roblox · Topic: behavioral</sub>
 
 ### Share an experience when you made a mistake
 
@@ -2130,7 +2130,7 @@ I once underestimated the time needed for a code migration, which led to project
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-interview-mistake-experience/)
 
-<sub>Asked at: Amazon, Google · Topic: behavioral</sub>
+<sub>Company: Amazon, Google · Topic: behavioral</sub>
 
 ### Share an experience when you made an error
 
@@ -2138,7 +2138,7 @@ I once made an error in a client report by overlooking a key data point, which i
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/error-handling-experience-interview/)
 
-<sub>Asked at: Amazon, Asana, Capital One, Meta (Facebook), Robinhood, Walmart Labs · Topic: behavioral</sub>
+<sub>Company: Amazon, Asana, Capital One, Meta (Facebook), Robinhood, Walmart Labs · Topic: behavioral</sub>
 
 ### Share an experience when you set a higher standard
 
@@ -2146,7 +2146,7 @@ In my previous role, I noticed our team was consistently meeting but not exceedi
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/higher-standard-experience-interview/)
 
-<sub>Asked at: Amazon · Topic: behavioral</sub>
+<sub>Company: Amazon · Topic: behavioral</sub>
 
 ### Share an experience when your project did not succeed
 
@@ -2154,7 +2154,7 @@ I once led a project that missed its deadline due to underestimated complexity a
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-project-failure-experience/)
 
-<sub>Asked at: Meta (Facebook), Microsoft · Topic: behavioral</sub>
+<sub>Company: Meta (Facebook), Microsoft · Topic: behavioral</sub>
 
 ### Share an experience when your work faced criticism
 
@@ -2162,7 +2162,7 @@ When my code was reviewed for a major project, my manager pointed out inefficien
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-criticism-work-experience/)
 
-<sub>Asked at: Amazon · Topic: behavioral</sub>
+<sub>Company: Amazon · Topic: behavioral</sub>
 
 ### Share with me a skill that you have recently acquired
 
@@ -2170,7 +2170,7 @@ I recently learned how to use Power BI to create interactive dashboards. I took 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-skill-recently-acquired/)
 
-<sub>Asked at: Amazon · Topic: behavioral</sub>
+<sub>Company: Amazon · Topic: behavioral</sub>
 
 ### Share with me your biggest achievement
 
@@ -2178,7 +2178,7 @@ I led a project to streamline our onboarding process, reducing setup time by 30%
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/biggest-achievement-interview-question/)
 
-<sub>Asked at: Amazon, Apple, Microsoft, Plaid · Topic: behavioral</sub>
+<sub>Company: Amazon, Apple, Microsoft, Plaid · Topic: behavioral</sub>
 
 ### Share with me your most significant failure
 
@@ -2186,7 +2186,7 @@ In a previous role, I led a project that failed due to my assumption that everyo
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-significant-failure-examples/)
 
-<sub>Asked at: Amazon, DoorDash, Meesho, Microsoft, Qualtrics, Twitch · Topic: behavioral</sub>
+<sub>Company: Amazon, DoorDash, Meesho, Microsoft, Qualtrics, Twitch · Topic: behavioral</sub>
 
 ### Share Your Experience
 
@@ -2200,7 +2200,7 @@ I managed end-to-end e-commerce operations for a retail brand, optimizing produc
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/ecommerce-experience-interview-question/)
 
-<sub>Asked at: Walmart Labs · Topic: behavioral</sub>
+<sub>Company: Walmart Labs · Topic: behavioral</sub>
 
 ### Share your experience with machine learning
 
@@ -2208,7 +2208,7 @@ I developed a recommendation system using collaborative filtering and neural net
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/machine-learning-experience-interview/)
 
-<sub>Asked at: Amazon, Meta (Facebook), LinkedIn, Uber · Topic: behavioral</sub>
+<sub>Company: Amazon, Meta (Facebook), LinkedIn, Uber · Topic: behavioral</sub>
 
 ### Share your experience with TypeScript
 
@@ -2216,7 +2216,7 @@ I used TypeScript extensively to develop and maintain a large-scale web app, lev
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/typescript-experience-interview-question/)
 
-<sub>Asked at: Meta (Facebook) · Topic: behavioral</sub>
+<sub>Company: Meta (Facebook) · Topic: behavioral</sub>
 
 ### Share your experiences with PyTorch
 
@@ -2224,7 +2224,7 @@ I have used PyTorch for over two years in both academic and professional project
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/pytorch-experience-interview-amazon/)
 
-<sub>Asked at: Amazon · Topic: behavioral</sub>
+<sub>Company: Amazon · Topic: behavioral</sub>
 
 ### Shipping on Time vs Shipping the Right Features
 
@@ -2232,7 +2232,7 @@ When launching a new product at my previous job, I prioritized delivering the es
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-product-delivery-vs-features/)
 
-<sub>Asked at: Motorola · Topic: behavioral</sub>
+<sub>Company: Motorola · Topic: behavioral</sub>
 
 ### Short on Time and Context Before Shipping: What Do You Do?
 
@@ -2246,7 +2246,7 @@ I once led a project where a key stakeholder changed their requirements midway, 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-decision-change-project-lead/)
 
-<sub>Asked at: Blend · Topic: behavioral</sub>
+<sub>Company: Blend · Topic: behavioral</sub>
 
 ### Technical Challenges You Faced Running a Program (LinkedIn)
 
@@ -2254,7 +2254,7 @@ While leading a program to migrate legacy systems to the cloud, I faced issues w
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/technical-challenges-program-execution/)
 
-<sub>Asked at: LinkedIn · Topic: behavioral</sub>
+<sub>Company: LinkedIn · Topic: behavioral</sub>
 
 ### Tell Me About a Challenge You Faced in Sales
 
@@ -2262,7 +2262,7 @@ When I was tasked with selling a new software product to clients already using a
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/difficulty-in-sales-experience/)
 
-<sub>Asked at: Salesforce · Topic: behavioral</sub>
+<sub>Company: Salesforce · Topic: behavioral</sub>
 
 ### Tell Me About a Conflict With Your Manager (Amazon)
 
@@ -2270,7 +2270,7 @@ I once disagreed with my manager about the timeline for a product launch. I gath
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-conflict-with-manager/)
 
-<sub>Asked at: Amazon, Google, Uber, Gameberry Labs · Topic: behavioral</sub>
+<sub>Company: Amazon, Google, Uber, Gameberry Labs · Topic: behavioral</sub>
 
 ### Tell Me About a Conflict Within Your Team (Amazon)
 
@@ -2278,7 +2278,7 @@ I once managed a team where two members disagreed on project priorities, causing
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-team-conflict-experience/)
 
-<sub>Asked at: Amazon, Apple · Topic: behavioral</sub>
+<sub>Company: Amazon, Apple · Topic: behavioral</sub>
 
 ### Tell Me About a Creative Solution You Developed (Amazon)
 
@@ -2286,7 +2286,7 @@ When our team faced delays due to a manual reporting process, I automated the wo
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/creative-solution-challenge-experience/)
 
-<sub>Asked at: Amazon · Topic: behavioral</sub>
+<sub>Company: Amazon · Topic: behavioral</sub>
 
 ### Tell Me About a Data-Heavy Project You Worked On
 
@@ -2294,7 +2294,7 @@ I led a team project analyzing millions of user interactions to optimize product
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/data-heavy-project-experience/)
 
-<sub>Asked at: Google · Topic: behavioral</sub>
+<sub>Company: Google · Topic: behavioral</sub>
 
 ### Tell Me About a Decision You Made on Intuition
 
@@ -2302,7 +2302,7 @@ During a product launch at my previous job, I sensed that our current marketing 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/intuition-guided-decision-making/)
 
-<sub>Asked at: Amazon · Topic: behavioral</sub>
+<sub>Company: Amazon · Topic: behavioral</sub>
 
 ### Tell Me About a Decision You Made With Limited Data
 
@@ -2310,7 +2310,7 @@ When launching a new product with little market data, I gathered quick customer 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-decision-making-limited-data/)
 
-<sub>Asked at: Amazon, AWS · Topic: behavioral</sub>
+<sub>Company: Amazon, AWS · Topic: behavioral</sub>
 
 ### Tell Me About a Difficult Decision on a Project (Amazon)
 
@@ -2318,7 +2318,7 @@ During a product launch project, I discovered a critical bug close to release. I
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/difficult-decision-project-experience/)
 
-<sub>Asked at: Amazon, Dropbox · Topic: behavioral</sub>
+<sub>Company: Amazon, Dropbox · Topic: behavioral</sub>
 
 ### Tell Me About a Difficult Problem You Solved (Amazon)
 
@@ -2326,7 +2326,7 @@ When a key team member unexpectedly left during a critical project, I quickly re
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-challenging-issue-resolution/)
 
-<sub>Asked at: Amazon, Apple, Meta (Facebook), Rakuten, Snap · Topic: behavioral</sub>
+<sub>Company: Amazon, Apple, Meta (Facebook), Rakuten, Snap · Topic: behavioral</sub>
 
 ### Tell Me About a Disagreement With Engineers (Meta)
 
@@ -2334,7 +2334,7 @@ I once disagreed with engineers on whether to build a feature from scratch or us
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-engineer-disagreement-resolution/)
 
-<sub>Asked at: Meta (Facebook) · Topic: behavioral</sub>
+<sub>Company: Meta (Facebook) · Topic: behavioral</sub>
 
 ### Tell Me About a Feature You Owned End to End
 
@@ -2342,7 +2342,7 @@ I led the development of a new analytics dashboard feature, starting from gather
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/feature-development-project-leadership/)
 
-<sub>Asked at: Qualtrics · Topic: behavioral</sub>
+<sub>Company: Qualtrics · Topic: behavioral</sub>
 
 ### Tell Me About a Hard Roadmap Tradeoff You Made
 
@@ -2350,7 +2350,7 @@ I led a project where we had to choose between launching a new feature or fixing
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/trade-off-decision-roadmap/)
 
-<sub>Asked at: DocuSign, Google · Topic: behavioral</sub>
+<sub>Company: DocuSign, Google · Topic: behavioral</sub>
 
 ### Tell Me About a Major Project You Led
 
@@ -2358,7 +2358,7 @@ I led a cross-functional team to develop and launch a new cloud-based collaborat
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-project-direction-example/)
 
-<sub>Asked at: Dropbox, Google Cloud (GCP), JP Morgan Chase · Topic: behavioral</sub>
+<sub>Company: Dropbox, Google Cloud (GCP), JP Morgan Chase · Topic: behavioral</sub>
 
 ### Tell Me About a Mistake You Made and What You Learned
 
@@ -2366,7 +2366,7 @@ I once underestimated the time needed for a project task, which caused a deliver
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/mistake-lessons-learned-interview/)
 
-<sub>Asked at: Meta (Facebook) · Topic: behavioral</sub>
+<sub>Company: Meta (Facebook) · Topic: behavioral</sub>
 
 ### Tell Me About a Product Launch That Failed
 
@@ -2374,7 +2374,7 @@ I once led a product launch that failed because we underestimated market demand 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-launch-failure-experience/)
 
-<sub>Asked at: Capital One · Topic: behavioral</sub>
+<sub>Company: Capital One · Topic: behavioral</sub>
 
 ### Tell Me About a Project That Failed
 
@@ -2382,7 +2382,7 @@ I led a cross-team project to automate reporting, but we underestimated integrat
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-project-failure-experience-1/)
 
-<sub>Asked at: Expedia, Meta (Facebook) · Topic: behavioral</sub>
+<sub>Company: Expedia, Meta (Facebook) · Topic: behavioral</sub>
 
 ### Tell Me About a Project Where You Put the Customer First
 
@@ -2390,7 +2390,7 @@ I led a team to redesign our onboarding process after noticing customer confusio
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/customer-prioritization-project-example/)
 
-<sub>Asked at: Amazon · Topic: behavioral</sub>
+<sub>Company: Amazon · Topic: behavioral</sub>
 
 ### Tell Me About a Recent Project You Worked On
 
@@ -2398,7 +2398,7 @@ I recently led a team to build an automated reporting tool using Python and SQL,
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-recent-project-experience/)
 
-<sub>Asked at: DoorDash, Meta (Facebook), Snowflake · Topic: behavioral</sub>
+<sub>Company: DoorDash, Meta (Facebook), Snowflake · Topic: behavioral</sub>
 
 ### Tell Me About a Success You Had as a Product Manager
 
@@ -2406,7 +2406,7 @@ At my previous company, I led the launch of a new feature that addressed a major
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/success-as-product-manager/)
 
-<sub>Asked at: DoorDash · Topic: behavioral</sub>
+<sub>Company: DoorDash · Topic: behavioral</sub>
 
 ### Tell Me About a Time Data Guided Your Decision (Amazon)
 
@@ -2414,7 +2414,7 @@ At my previous job, I used monthly active users as our north star metric to meas
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-data-guiding-metric/)
 
-<sub>Asked at: Amazon · Topic: behavioral</sub>
+<sub>Company: Amazon · Topic: behavioral</sub>
 
 ### Tell Me About a Time You Anticipated a Customer's Need
 
@@ -2422,7 +2422,7 @@ While working as a sales associate, I noticed a customer comparing several lapto
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-customer-needs-prediction/)
 
-<sub>Asked at: Amazon · Topic: behavioral</sub>
+<sub>Company: Amazon · Topic: behavioral</sub>
 
 ### Tell Me About a Time You Automated a Task
 
@@ -2430,7 +2430,7 @@ I noticed our weekly sales reports took hours to compile manually, so I built an
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/automating-tasks-job-example/)
 
-<sub>Asked at: Slack · Topic: behavioral</sub>
+<sub>Company: Slack · Topic: behavioral</sub>
 
 ### Tell Me About a Time You Challenged the Status Quo
 
@@ -2438,7 +2438,7 @@ In my last job, I noticed our team spent too much time on manual reporting, so I
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/challenging-existing-norms-experience/)
 
-<sub>Asked at: Amazon, LinkedIn · Topic: behavioral</sub>
+<sub>Company: Amazon, LinkedIn · Topic: behavioral</sub>
 
 ### Tell Me About a Time You Changed Someone's Mind
 
@@ -2446,7 +2446,7 @@ During a team project, a colleague preferred a complex solution that risked dela
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-persuasion-experience/)
 
-<sub>Asked at: Asana, Meta (Facebook), Microsoft, Rakuten, Gladly · Topic: behavioral</sub>
+<sub>Company: Asana, Meta (Facebook), Microsoft, Rakuten, Gladly · Topic: behavioral</sub>
 
 ### Tell Me About a Time You Couldn't Keep a Commitment
 
@@ -2454,7 +2454,7 @@ I once missed a project deadline because I underestimated the time required for 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-commitment-failure-consequences/)
 
-<sub>Asked at: Amazon · Topic: behavioral</sub>
+<sub>Company: Amazon · Topic: behavioral</sub>
 
 ### Tell Me About a Time You Didn't Follow Through
 
@@ -2462,7 +2462,7 @@ I once missed a key project deadline because I underestimated the time required 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-failure-follow-through/)
 
-<sub>Asked at: Polarr · Topic: behavioral</sub>
+<sub>Company: Polarr · Topic: behavioral</sub>
 
 ### Tell Me About a Time You Didn't Reach Your Goal (Amazon)
 
@@ -2470,15 +2470,15 @@ I once led a team project aiming to launch a feature within two months, but unex
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-interview-objective-challenges/)
 
-<sub>Asked at: Amazon · Topic: behavioral</sub>
+<sub>Company: Amazon · Topic: behavioral</sub>
 
 ### Tell Me About a Time You Exceeded Customer Expectations
 
-A customer once received a damaged product just before a big event. I overnighted a replacement, included a handwritten apology, and followed up to ensure it arrived on time. The customer was thrilled, left a glowing review, and became a repeat client, showing the impact of going above and beyond.
+Choose a true story in which you noticed something the customer had not asked for and acted on it within your limits. Say what they expected, what you saw, what you did and what it changed. A small step, such as a call before a delivery fails, is more convincing than an expensive gift.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/exceeding-customer-expectations-example/)
 
-<sub>Asked at: Amazon · Topic: behavioral</sub>
+<sub>Company: Amazon · Topic: behavioral</sub>
 
 ### Tell Me About a Time You Failed (Microsoft)
 
@@ -2486,7 +2486,7 @@ At a previous job, I led a project that missed its deadline because I underestim
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-failure-experience-reflection/)
 
-<sub>Asked at: Microsoft · Topic: behavioral</sub>
+<sub>Company: Microsoft · Topic: behavioral</sub>
 
 ### Tell Me About a Time You Failed as a People Manager
 
@@ -2494,7 +2494,7 @@ I once failed to address a growing conflict between two team members, hoping it 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-failure-people-manager/)
 
-<sub>Asked at: Coinbase, Meta (Facebook) · Topic: behavioral</sub>
+<sub>Company: Coinbase, Meta (Facebook) · Topic: behavioral</sub>
 
 ### Tell Me About a Time You Failed at Work (Meta)
 
@@ -2502,7 +2502,7 @@ I once led a project that missed a key deadline due to my underestimating the co
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/failure-at-work-experience/)
 
-<sub>Asked at: Meta (Facebook) · Topic: behavioral</sub>
+<sub>Company: Meta (Facebook) · Topic: behavioral</sub>
 
 ### Tell Me About a Time You Gave Negative Feedback
 
@@ -2510,7 +2510,7 @@ I once had to give negative feedback to a teammate whose code quality was causin
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-negative-feedback-experience/)
 
-<sub>Asked at: Meta (Facebook), GitHub · Topic: behavioral</sub>
+<sub>Company: Meta (Facebook), GitHub · Topic: behavioral</sub>
 
 ### Tell Me About a Time You Gave Someone Tough Feedback
 
@@ -2518,7 +2518,7 @@ A teammate's reports often missed key data, impacting our project. I privately e
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-feedback-significant-instance/)
 
-<sub>Asked at: Dropbox · Topic: behavioral</sub>
+<sub>Company: Dropbox · Topic: behavioral</sub>
 
 ### Tell Me About a Time You Had to Fire Someone
 
@@ -2526,7 +2526,7 @@ I once had to terminate an employee after repeated performance issues despite mu
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/termination-experience-interview-question/)
 
-<sub>Asked at: Amazon · Topic: behavioral</sub>
+<sub>Company: Amazon · Topic: behavioral</sub>
 
 ### Tell Me About a Time You Had to Make a Quick Decision
 
@@ -2534,7 +2534,7 @@ When a key team member fell ill just before a major deadline, I quickly decided 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/swift-decision-making-experience/)
 
-<sub>Asked at: Amazon · Topic: behavioral</sub>
+<sub>Company: Amazon · Topic: behavioral</sub>
 
 ### Tell Me About a Time You Had to Think Creatively (Apple)
 
@@ -2542,7 +2542,7 @@ When our team faced declining engagement with a product launch, I proposed an in
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/creative-thinking-approach-experience/)
 
-<sub>Asked at: Apple · Topic: behavioral</sub>
+<sub>Company: Apple · Topic: behavioral</sub>
 
 ### Tell Me About a Time You Had Two Deadlines at Once
 
@@ -2550,7 +2550,7 @@ I once had to deliver a client report and prepare a team presentation on the sam
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-multiple-deadlines-management/)
 
-<sub>Asked at: Amazon · Topic: behavioral</sub>
+<sub>Company: Amazon · Topic: behavioral</sub>
 
 ### Tell Me About a Time You Handled a Conflict (DoorDash)
 
@@ -2558,7 +2558,7 @@ I once disagreed with a teammate about how to prioritize tasks for a product lau
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-conflict-resolution-experience/)
 
-<sub>Asked at: DoorDash, Google, Microsoft, Stripe · Topic: behavioral</sub>
+<sub>Company: DoorDash, Google, Microsoft, Stripe · Topic: behavioral</sub>
 
 ### Tell Me About a Time You Handled a Difficult Customer
 
@@ -2566,7 +2566,7 @@ I once helped a frustrated customer who received a damaged product. I listened p
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-challenging-customer-experience/)
 
-<sub>Asked at: Amazon, Stripe · Topic: behavioral</sub>
+<sub>Company: Amazon, Stripe · Topic: behavioral</sub>
 
 ### Tell Me About a Time You Handled Stress or Pressure
 
@@ -2574,7 +2574,7 @@ During a critical product launch at my previous job, unexpected technical issues
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/managing-stress-under-pressure/)
 
-<sub>Asked at: Amazon, Lattice · Topic: behavioral</sub>
+<sub>Company: Amazon, Lattice · Topic: behavioral</sub>
 
 ### Tell Me About a Time You Helped a Customer Decide
 
@@ -2582,7 +2582,7 @@ A customer was unsure which Kindle to buy, so I asked about their reading habits
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/customer-assistance-decision-making/)
 
-<sub>Asked at: Amazon · Topic: behavioral</sub>
+<sub>Company: Amazon · Topic: behavioral</sub>
 
 ### Tell Me About a Time You Helped Someone in Need
 
@@ -2596,7 +2596,7 @@ I noticed our team was spending hours manually compiling weekly reports, leading
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-complicated-process-experience/)
 
-<sub>Asked at: Amazon, Blend · Topic: behavioral</sub>
+<sub>Company: Amazon, Blend · Topic: behavioral</sub>
 
 ### Tell Me About a Time You Improved a Team's Workflow
 
@@ -2604,7 +2604,7 @@ I noticed our team's project updates were scattered across emails, causing confu
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-team-workflow-improvement/)
 
-<sub>Asked at: Redfin · Topic: behavioral</sub>
+<sub>Company: Redfin · Topic: behavioral</sub>
 
 ### Tell Me About a Time You Launched a Product
 
@@ -2612,7 +2612,7 @@ I led the launch of a new SaaS tool by identifying our target users, collaborati
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/introducing-product-to-market-experience/)
 
-<sub>Asked at: Amazon, Capital One, DoorDash, Google, Shopify · Topic: behavioral</sub>
+<sub>Company: Amazon, Capital One, DoorDash, Google, Shopify · Topic: behavioral</sub>
 
 ### Tell Me About a Time You Led a Team to a Goal
 
@@ -2620,7 +2620,7 @@ I led a cross-functional team to launch a new feature under a tight deadline by 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-team-guidance-accomplishing-goals/)
 
-<sub>Asked at: Immutable · Topic: behavioral</sub>
+<sub>Company: Immutable · Topic: behavioral</sub>
 
 ### Tell Me About a Time You Left Your Comfort Zone
 
@@ -2628,7 +2628,7 @@ When I was asked to lead a project using a programming language I hadn't worked 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-comfort-zone-experience/)
 
-<sub>Asked at: Amazon · Topic: behavioral</sub>
+<sub>Company: Amazon · Topic: behavioral</sub>
 
 ### Tell Me About a Time You Made a Mistake (Amazon)
 
@@ -2636,7 +2636,7 @@ I once missed a step in a project schedule, which delayed our timeline. I immedi
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-mistake-handling-experience/)
 
-<sub>Asked at: Amazon, Oracle · Topic: behavioral</sub>
+<sub>Company: Amazon, Oracle · Topic: behavioral</sub>
 
 ### Tell Me About a Time You Made a Prioritization Tradeoff
 
@@ -2650,7 +2650,7 @@ I once mediated between our marketing and engineering teams when they disagreed 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-team-mediation-example/)
 
-<sub>Asked at: Meta (Facebook) · Topic: behavioral</sub>
+<sub>Company: Meta (Facebook) · Topic: behavioral</sub>
 
 ### Tell Me About a Time You Missed a Deadline (Google)
 
@@ -2658,7 +2658,7 @@ In a previous role, I missed a project deadline due to unforeseen data delays fr
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-deadline-miss-experience/)
 
-<sub>Asked at: Google, MasterClass, Walmart Labs · Topic: behavioral</sub>
+<sub>Company: Google, MasterClass, Walmart Labs · Topic: behavioral</sub>
 
 ### Tell Me About a Time You Negotiated a Win-Win
 
@@ -2666,7 +2666,7 @@ I once negotiated a project timeline between two departments with conflicting pr
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/negotiation-mutually-beneficial-agreement/)
 
-<sub>Asked at: Amazon, Mastercard · Topic: behavioral</sub>
+<sub>Company: Amazon, Mastercard · Topic: behavioral</sub>
 
 ### Tell Me About a Time You Overcame a Challenge (Google)
 
@@ -2674,7 +2674,7 @@ When a critical team member left mid-project, I quickly reassigned tasks, stream
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-challenge-conquering-experience/)
 
-<sub>Asked at: Google · Topic: behavioral</sub>
+<sub>Company: Google · Topic: behavioral</sub>
 
 ### Tell Me About a Time You Redesigned a Process
 
@@ -2682,7 +2682,7 @@ I noticed our team's reporting process was slow and error-prone, so I introduced
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-process-revamp-experience/)
 
-<sub>Asked at: Amazon · Topic: behavioral</sub>
+<sub>Company: Amazon · Topic: behavioral</sub>
 
 ### Tell Me About a Time You Resolved a Disagreement
 
@@ -2690,15 +2690,15 @@ I once mediated a conflict between two teammates over task ownership by meeting 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-disagreement-resolution-experience/)
 
-<sub>Asked at: Amazon, Meta (Facebook) · Topic: behavioral</sub>
+<sub>Company: Amazon, Meta (Facebook) · Topic: behavioral</sub>
 
 ### Tell Me About a Time You Showed Googleyness
 
-I noticed our team was struggling to communicate effectively on a complex project, so I initiated a new collaborative workflow using shared documents and regular check-ins. This improved transparency and engagement, leading to us finishing the project ahead of schedule and with higher quality than expected.
+Googleyness is Google's word for how you work with others. Tell a story in which you helped a colleague without being asked, changed your mind after better evidence, or acted while the goal was unclear. Say what you did, what you gave up and what the team gained. Avoid stories in which only you were right.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/googliness-behavioral-interview-example/)
 
-<sub>Asked at: Google · Topic: behavioral</sub>
+<sub>Company: Google · Topic: behavioral</sub>
 
 ### Tell Me About a Time You Showed Leadership on a Team
 
@@ -2706,7 +2706,7 @@ I led a team of five to deliver a marketing project under a tight deadline. By a
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/team-collaboration-leadership-skills/)
 
-<sub>Asked at: Accenture, Apple · Topic: behavioral</sub>
+<sub>Company: Accenture, Apple · Topic: behavioral</sub>
 
 ### Tell Me About a Time You Solved a Complex Problem
 
@@ -2720,7 +2720,7 @@ When our main server was hit by malware, I quickly isolated the threat, coordina
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-difficult-problem-example/)
 
-<sub>Asked at: Amazon · Topic: behavioral</sub>
+<sub>Company: Amazon · Topic: behavioral</sub>
 
 ### Tell Me About a Time You Solved Customer Pain Points
 
@@ -2728,7 +2728,7 @@ I noticed customers were frustrated by our slow response times to support ticket
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/customer-pain-points-experience/)
 
-<sub>Asked at: Amazon · Topic: behavioral</sub>
+<sub>Company: Amazon · Topic: behavioral</sub>
 
 ### Tell Me About a Time You Taught Yourself a Skill
 
@@ -2736,7 +2736,7 @@ I needed to automate repetitive tasks at work, so I taught myself Python using o
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/self-taught-skill-experience/)
 
-<sub>Asked at: Amazon, Google, SiriusXM · Topic: behavioral</sub>
+<sub>Company: Amazon, Google, SiriusXM · Topic: behavioral</sub>
 
 ### Tell Me About a Time You Took a Leadership Role
 
@@ -2744,7 +2744,7 @@ During a crucial project at my previous job, I noticed our team was falling behi
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-leadership-experience/)
 
-<sub>Asked at: Rakuten · Topic: behavioral</sub>
+<sub>Company: Rakuten · Topic: behavioral</sub>
 
 ### Tell Me About a Time You Took an Idea to Launch
 
@@ -2752,7 +2752,7 @@ I noticed our onboarding process was confusing for new users, so I proposed crea
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-initiating-idea-launch/)
 
-<sub>Asked at: Google · Topic: behavioral</sub>
+<sub>Company: Google · Topic: behavioral</sub>
 
 ### Tell Me About a Time You Used Data to Make a Decision
 
@@ -2760,7 +2760,7 @@ I analyzed user engagement data to identify which game features were most popula
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/data-driven-decision-making-example/)
 
-<sub>Asked at: Jam City · Topic: behavioral</sub>
+<sub>Company: Jam City · Topic: behavioral</sub>
 
 ### Tell Me About a Time You Went Above and Beyond
 
@@ -2768,7 +2768,7 @@ I noticed our team was struggling to meet a tight deadline, so I volunteered to 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-interview-going-above-beyond/)
 
-<sub>Asked at: Amazon · Topic: behavioral</sub>
+<sub>Company: Amazon · Topic: behavioral</sub>
 
 ### Tell Me About a Time You Were Given Unrealistic OKRs
 
@@ -2776,7 +2776,7 @@ At my last job, I was assigned OKRs that required doubling our user base in two 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-unrealistic-okrs-experience/)
 
-<sub>Asked at: LexisNexis · Topic: behavioral</sub>
+<sub>Company: LexisNexis · Topic: behavioral</sub>
 
 ### Tell Me About a Time You Were Unhappy With Your Job
 
@@ -2784,7 +2784,7 @@ I once felt dissatisfied when my workload was much heavier than my teammates', w
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/dissatisfaction-job-experience-interview/)
 
-<sub>Asked at: Slack · Topic: behavioral</sub>
+<sub>Company: Slack · Topic: behavioral</sub>
 
 ### Tell Me About a Time You Worked With Insufficient Data
 
@@ -2798,7 +2798,7 @@ I once suggested automating a manual reporting process to save time, but my team
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-idea-suggestion-rejection/)
 
-<sub>Asked at: Amazon, Meta (Facebook) · Topic: behavioral</sub>
+<sub>Company: Amazon, Meta (Facebook) · Topic: behavioral</sub>
 
 ### Tell Me About a Time Your Principles Were Challenged
 
@@ -2806,7 +2806,7 @@ I once noticed a colleague manipulating sales data to meet targets, which confli
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-principles-challenged-experience/)
 
-<sub>Asked at: AstraZeneca · Topic: behavioral</sub>
+<sub>Company: AstraZeneca · Topic: behavioral</sub>
 
 ### Tell Me About a Tough Business Decision You Made
 
@@ -2814,7 +2814,7 @@ I once had to decide whether to discontinue an underperforming product or invest
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/tough-decision-business-context/)
 
-<sub>Asked at: Amazon, Rakuten · Topic: behavioral</sub>
+<sub>Company: Amazon, Rakuten · Topic: behavioral</sub>
 
 ### Tell Me About a Tough, Courageous Decision You Made
 
@@ -2822,7 +2822,7 @@ I once had to choose between reporting a costly mistake my team made or hiding i
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/challenging-courageous-decision-experience/)
 
-<sub>Asked at: Amazon · Topic: behavioral</sub>
+<sub>Company: Amazon · Topic: behavioral</sub>
 
 ### Tell Me About Technical Debt You Created
 
@@ -2830,7 +2830,7 @@ On a previous project, I chose to implement a quick workaround to meet a tight d
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/technical-debt-examples-repercussions/)
 
-<sub>Asked at: Robinhood · Topic: behavioral</sub>
+<sub>Company: Robinhood · Topic: behavioral</sub>
 
 ### Tell Me About Working on a Cross-Functional Team
 
@@ -2838,7 +2838,7 @@ I collaborated with designers, engineers, and marketers to launch a new product 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/collaborating-cross-functional-team/)
 
-<sub>Asked at: Apple, Unity · Topic: behavioral</sub>
+<sub>Company: Apple, Unity · Topic: behavioral</sub>
 
 ### The Biggest Organizational Challenge You've Faced
 
@@ -2846,7 +2846,7 @@ At my previous company, we faced a major challenge with cross-team miscommunicat
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/organizational-challenges-addressing/)
 
-<sub>Asked at: Coinbase · Topic: behavioral</sub>
+<sub>Company: Coinbase · Topic: behavioral</sub>
 
 ### The Hardest Challenges You've Faced Building a Product
 
@@ -2854,7 +2854,7 @@ I once led a product launch where a key vendor failed to deliver critical compon
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-challenges-solutions/)
 
-<sub>Asked at: JP Morgan Chase · Topic: behavioral</sub>
+<sub>Company: JP Morgan Chase · Topic: behavioral</sub>
 
 ### The Hardest Employee Situation You've Managed
 
@@ -2862,7 +2862,7 @@ I managed a conflict between two key team members by mediating a discussion and 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-challenging-employee-situations/)
 
-<sub>Asked at: Meta (Facebook) · Topic: behavioral</sub>
+<sub>Company: Meta (Facebook) · Topic: behavioral</sub>
 
 ### The Most Challenging Experience of Your Career (Amazon)
 
@@ -2870,7 +2870,7 @@ I once led a project that was behind schedule after a key team member left unexp
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-challenging-experience-response/)
 
-<sub>Asked at: Amazon · Topic: behavioral</sub>
+<sub>Company: Amazon · Topic: behavioral</sub>
 
 ### The Most Complex Product You've Built
 
@@ -2878,7 +2878,7 @@ I developed a scalable recommendation engine for an e-commerce platform, leading
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/intricate-product-creation-experience/)
 
-<sub>Asked at: Meta (Facebook), Google · Topic: behavioral</sub>
+<sub>Company: Meta (Facebook), Google · Topic: behavioral</sub>
 
 ### The Most Complex Project You've Worked On (Microsoft)
 
@@ -2886,7 +2886,7 @@ I led a cross-team initiative to migrate legacy data to a new cloud platform at 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-intricate-project-experience/)
 
-<sub>Asked at: Microsoft · Topic: behavioral</sub>
+<sub>Company: Microsoft · Topic: behavioral</sub>
 
 ### The Most Technical Project You've Managed (Google)
 
@@ -2894,7 +2894,7 @@ I managed a complex migration of our on-premise infrastructure to Google Cloud, 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/technical-project-management-experience/)
 
-<sub>Asked at: Google · Topic: behavioral</sub>
+<sub>Company: Google · Topic: behavioral</sub>
 
 ### The Most Technically Complex Project You've Worked On
 
@@ -2902,7 +2902,7 @@ I led the development of a real-time analytics platform that processed millions 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-technical-complex-projects/)
 
-<sub>Asked at: Meta (Facebook), Google · Topic: behavioral</sub>
+<sub>Company: Meta (Facebook), Google · Topic: behavioral</sub>
 
 ### Three Consumer Apps You Use Often and Why
 
@@ -2910,7 +2910,7 @@ I use Spotify daily for music because it helps me focus and relax with personali
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-consumer-app-usage/)
 
-<sub>Asked at: Dropbox · Topic: behavioral</sub>
+<sub>Company: Dropbox · Topic: behavioral</sub>
 
 ### Three Improvements for Your Favorite Product
 
@@ -2918,7 +2918,7 @@ I use Dropbox daily and would improve its file search speed, add built-in docume
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/three-improvements-preferred-product/)
 
-<sub>Asked at: Blend, Dropbox, Google · Topic: behavioral</sub>
+<sub>Company: Blend, Dropbox, Google · Topic: behavioral</sub>
 
 ### Top Skills a Project Manager Needs
 
@@ -2926,7 +2926,7 @@ I rely on strong leadership to motivate my team and keep projects on track, clea
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/project-manager-essential-skills/)
 
-<sub>Asked at: Microsoft · Topic: behavioral</sub>
+<sub>Company: Microsoft · Topic: behavioral</sub>
 
 ### Tough but Important Feedback You've Received (Amazon)
 
@@ -2934,7 +2934,7 @@ In a previous role, my manager told me I was too focused on perfecting details, 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/challenging-feedback-examples-interview/)
 
-<sub>Asked at: Amazon · Topic: behavioral</sub>
+<sub>Company: Amazon · Topic: behavioral</sub>
 
 ### Troubleshoot Video Streaming on an Amazon Fire Stick
 
@@ -2942,7 +2942,7 @@ I would first ask the customer about any error messages and check if other apps 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/amazon-fire-stick-video-streaming-issues/)
 
-<sub>Asked at: Amazon · Topic: behavioral</sub>
+<sub>Company: Amazon · Topic: behavioral</sub>
 
 ### Walk Me Through a Product or Feature You Launched
 
@@ -2950,7 +2950,7 @@ I led the launch of a new customer onboarding feature that streamlined sign-ups 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-launch-experience-interview-1/)
 
-<sub>Asked at: JP Morgan Chase, Shopify, Sony · Topic: behavioral</sub>
+<sub>Company: JP Morgan Chase, Shopify, Sony · Topic: behavioral</sub>
 
 ### What Accomplishment Are You Most Proud Of?
 
@@ -2958,7 +2958,7 @@ I am most proud of leading my team to deliver a complex data analytics project a
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-interview-achievement-pride/)
 
-<sub>Asked at: Databricks, Workday · Topic: behavioral</sub>
+<sub>Company: Databricks, Workday · Topic: behavioral</sub>
 
 ### What achievements in your career are you most proud of?
 
@@ -2966,7 +2966,7 @@ I am most proud of leading a cross-functional team to deliver a new analytics da
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/career-achievements-proud-of/)
 
-<sub>Asked at: Google, Mixpanel, Peloton, Twilio · Topic: behavioral</sub>
+<sub>Company: Google, Mixpanel, Peloton, Twilio · Topic: behavioral</sub>
 
 ### What activities do you enjoy in your free time?
 
@@ -2974,7 +2974,7 @@ I enjoy hiking on weekends, which helps me recharge and stay focused during the 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/free-time-activities-interview-question/)
 
-<sub>Asked at: ARM Holdings · Topic: behavioral</sub>
+<sub>Company: ARM Holdings · Topic: behavioral</sub>
 
 ### What Are a Product Manager's Main Responsibilities?
 
@@ -2982,7 +2982,7 @@ I focus on setting a clear product strategy, building and prioritizing the roadm
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-main-responsibilities/)
 
-<sub>Asked at: Motorola · Topic: behavioral</sub>
+<sub>Company: Motorola · Topic: behavioral</sub>
 
 ### What are the benefits of a Graduate Scheme?
 
@@ -2990,7 +2990,7 @@ I chose a Graduate Scheme because it offers structured training and the chance t
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/graduate-scheme-benefits-astrazeneca/)
 
-<sub>Asked at: AstraZeneca · Topic: behavioral</sub>
+<sub>Company: AstraZeneca · Topic: behavioral</sub>
 
 ### What are the fundamental principles of your product?
 
@@ -3004,7 +3004,7 @@ I highlighted that Java is object-oriented and runs on the JVM, making it great 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/java-vs-go-key-distinctions/)
 
-<sub>Asked at: Gameberry Labs · Topic: behavioral</sub>
+<sub>Company: Gameberry Labs · Topic: behavioral</sub>
 
 ### What are the steps to forming relationships?
 
@@ -3012,7 +3012,7 @@ I build relationships by listening actively, understanding individual needs, and
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/forming-relationships-steps/)
 
-<sub>Asked at: Disney · Topic: behavioral</sub>
+<sub>Company: Disney · Topic: behavioral</sub>
 
 ### What Are You Looking For in Your Next Role?
 
@@ -3020,7 +3020,7 @@ I am looking for a role where I can deepen my product management skills while co
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-interview-next-position/)
 
-<sub>Asked at: Stripe · Topic: behavioral</sub>
+<sub>Company: Stripe · Topic: behavioral</sub>
 
 ### What Are Your Career Goals and Aspirations?
 
@@ -3028,7 +3028,7 @@ I aspire to grow into leadership roles where I can drive innovation and mentor o
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/aspirations-professional-journey/)
 
-<sub>Asked at: Amazon · Topic: behavioral</sub>
+<sub>Company: Amazon · Topic: behavioral</sub>
 
 ### What are your principles regarding project management?
 
@@ -3036,7 +3036,7 @@ I prioritize transparency and clear communication to keep everyone aligned, and 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/project-management-principles-interview/)
 
-<sub>Asked at: LendingClub · Topic: behavioral</sub>
+<sub>Company: LendingClub · Topic: behavioral</sub>
 
 ### What are your professional aspirations?
 
@@ -3044,7 +3044,7 @@ I aspire to grow into a leadership role where I can mentor others and drive impa
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/professional-aspirations-interview-question/)
 
-<sub>Asked at: Asana, Zendesk · Topic: behavioral</sub>
+<sub>Company: Asana, Zendesk · Topic: behavioral</sub>
 
 ### What are your strengths and weaknesses?
 
@@ -3052,7 +3052,7 @@ One of my strengths is problem-solving; I quickly analyze issues and find effect
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/strengths-weaknesses-interview-questions/)
 
-<sub>Asked at: Meta (Facebook), Google, Mixpanel, Match Group · Topic: behavioral</sub>
+<sub>Company: Meta (Facebook), Google, Mixpanel, Match Group · Topic: behavioral</sub>
 
 ### What Are Your Strengths for This Role?
 
@@ -3060,15 +3060,15 @@ I am highly organized and excel at managing multiple priorities, which helped me
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/strengths-for-lexisnexis-position/)
 
-<sub>Asked at: LexisNexis · Topic: behavioral</sub>
+<sub>Company: LexisNexis · Topic: behavioral</sub>
 
 ### What Are Your Three Greatest Strengths and Weaknesses?
 
-My strengths are analytical thinking, multitasking, and clear communication. For example, I improved project completion rates by 15% by analyzing bottlenecks. My weaknesses include sometimes being overly self-critical and occasionally struggling with delegation, but I actively seek feedback and am learning to trust my team more.
+Choose three strengths that the job needs and prove each one with a short example. Choose three real weaknesses that do not block the job, and say what you do about each. Leave out "I am a perfectionist". Spend about two thirds of the time on strengths, and end with a weakness that has already improved.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/greatest-strengths-weaknesses-interview/)
 
-<sub>Asked at: Gusto, Qualtrics · Topic: behavioral</sub>
+<sub>Company: Gusto, Qualtrics · Topic: behavioral</sub>
 
 ### What Are Your Two Favorite Interview Questions to Ask?
 
@@ -3076,7 +3076,7 @@ I like to ask candidates to describe a time they solved a difficult problem at w
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/top-interview-questions-candidates/)
 
-<sub>Asked at: Google · Topic: behavioral</sub>
+<sub>Company: Google · Topic: behavioral</sub>
 
 ### What Are Your Weaknesses as a Product Manager?
 
@@ -3084,7 +3084,7 @@ One area I continue to improve is balancing my attention to detail with the need
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-shortcomings-addressing/)
 
-<sub>Asked at: Microsoft · Topic: behavioral</sub>
+<sub>Company: Microsoft · Topic: behavioral</sub>
 
 ### What aspects of Tinder's vision do you find appealing?
 
@@ -3092,7 +3092,7 @@ I appreciate Tinder's vision of making meaningful connections accessible to ever
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/tinder-vision-appealing-aspects/)
 
-<sub>Asked at: Tinder · Topic: behavioral</sub>
+<sub>Company: Tinder · Topic: behavioral</sub>
 
 ### What brings you fulfillment in your work?
 
@@ -3100,7 +3100,7 @@ I find fulfillment in my work when I can solve complex problems that have a real
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/fulfillment-in-work-interview-question/)
 
-<sub>Asked at: Blend · Topic: behavioral</sub>
+<sub>Company: Blend · Topic: behavioral</sub>
 
 ### What Challenges Do You Face in Your Current Role?
 
@@ -3120,7 +3120,7 @@ I thrive in a culture that values transparency and collaboration. In my last rol
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-culture-development-contribution/)
 
-<sub>Asked at: AtoB · Topic: behavioral</sub>
+<sub>Company: AtoB · Topic: behavioral</sub>
 
 ### What Did Being a Founder Teach You About Product Management?
 
@@ -3128,7 +3128,7 @@ As a founder, I learned to balance user needs with business goals by leading cro
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/founder-insights-effective-product-manager/)
 
-<sub>Asked at: Mobile.de · Topic: behavioral</sub>
+<sub>Company: Mobile.de · Topic: behavioral</sub>
 
 ### What Do You Do When a Product Won't Be Ready for Release?
 
@@ -3136,7 +3136,7 @@ When I realize a product won't be ready by the release date, I quickly assess th
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-product-release-delay/)
 
-<sub>Asked at: Opentable · Topic: behavioral</sub>
+<sub>Company: Opentable · Topic: behavioral</sub>
 
 ### What Do You Do When Your Team Is Slowing You Down?
 
@@ -3144,7 +3144,7 @@ When my team was slowing me down on a project, I initiated an open discussion to
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/team-hindering-progress-steps/)
 
-<sub>Asked at: Microsoft · Topic: behavioral</sub>
+<sub>Company: Microsoft · Topic: behavioral</sub>
 
 ### What Do You Enjoy Most About Being a TPM?
 
@@ -3152,7 +3152,7 @@ I love being a Technical Program Manager because I get to unite cross-functional
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/technical-program-manager-enjoyment/)
 
-<sub>Asked at: Apple · Topic: behavioral</sub>
+<sub>Company: Apple · Topic: behavioral</sub>
 
 ### What Do You Like and Dislike About Product Management?
 
@@ -3160,7 +3160,7 @@ I enjoy shaping a product’s vision and collaborating with diverse teams to sol
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-management-enjoy-unappealing-aspects/)
 
-<sub>Asked at: Google · Topic: behavioral</sub>
+<sub>Company: Google · Topic: behavioral</sub>
 
 ### What Do You Like and Dislike About Your Current Job?
 
@@ -3174,7 +3174,7 @@ I really value how the Netflix culture memo emphasizes freedom and responsibilit
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-culture-memo-appreciation/)
 
-<sub>Asked at: Netflix · Topic: behavioral</sub>
+<sub>Company: Netflix · Topic: behavioral</sub>
 
 ### What Do You Look For When Hiring a Team Manager?
 
@@ -3182,7 +3182,7 @@ I look for managers who communicate clearly and motivate their teams to achieve 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/qualities-recruiting-team-manager/)
 
-<sub>Asked at: Amazon, Meta (Facebook) · Topic: behavioral</sub>
+<sub>Company: Amazon, Meta (Facebook) · Topic: behavioral</sub>
 
 ### What do you seek in your next opportunity?
 
@@ -3190,7 +3190,7 @@ I am seeking a role where I can deepen my technical expertise while working with
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-interview-next-opportunity/)
 
-<sub>Asked at: Amazon · Topic: behavioral</sub>
+<sub>Company: Amazon · Topic: behavioral</sub>
 
 ### What Do Your Colleagues Think of You?
 
@@ -3198,7 +3198,7 @@ My colleagues often describe me as dependable and collaborative, always willing 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/colleagues-feedback-interview-question/)
 
-<sub>Asked at: Netflix · Topic: behavioral</sub>
+<sub>Company: Netflix · Topic: behavioral</sub>
 
 ### What Does Humility Mean to You? Give an Example
 
@@ -3212,7 +3212,7 @@ I start my day by reviewing project statuses and addressing urgent issues, then 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/tpm-daily-responsibilities-interview/)
 
-<sub>Asked at: Google · Topic: behavioral</sub>
+<sub>Company: Google · Topic: behavioral</sub>
 
 ### What draws you to the FinTech industry?
 
@@ -3220,7 +3220,7 @@ I am drawn to the FinTech industry because I love using technology to solve real
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/fintech-industry-motivation-interview/)
 
-<sub>Asked at: Capital One, Plaid, Robinhood · Topic: behavioral</sub>
+<sub>Company: Capital One, Plaid, Robinhood · Topic: behavioral</sub>
 
 ### What has been your experience with Scrum management?
 
@@ -3228,7 +3228,7 @@ I have managed several projects using Scrum, leading cross-functional teams thro
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/scrum-management-experience-interview/)
 
-<sub>Asked at: HBO · Topic: behavioral</sub>
+<sub>Company: HBO · Topic: behavioral</sub>
 
 ### What Idea Do You Use to Increase an Organization's Value?
 
@@ -3236,7 +3236,7 @@ I introduced a cross-functional collaboration platform in my previous role to br
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/enhancing-organizational-value-concepts/)
 
-<sub>Asked at: Workday · Topic: behavioral</sub>
+<sub>Company: Workday · Topic: behavioral</sub>
 
 ### What information do you have about Qualcomm?
 
@@ -3250,7 +3250,7 @@ I enjoyed the variety and fast pace of consulting, but I realized I wanted to fo
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/consulting-departure-reasons/)
 
-<sub>Asked at: Google · Topic: behavioral</sub>
+<sub>Company: Google · Topic: behavioral</sub>
 
 ### What is some recent criticism you have received?
 
@@ -3258,7 +3258,7 @@ After a project review, my manager noted that my emails sometimes lacked clarity
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/recent-criticism-interview-question/)
 
-<sub>Asked at: GitHub · Topic: behavioral</sub>
+<sub>Company: GitHub · Topic: behavioral</sub>
 
 ### What Is the Biggest Risk You've Ever Taken?
 
@@ -3266,7 +3266,7 @@ I proposed overhauling our team's workflow by implementing a new project managem
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-significant-risks-taken/)
 
-<sub>Asked at: Microsoft · Topic: behavioral</sub>
+<sub>Company: Microsoft · Topic: behavioral</sub>
 
 ### What Is the Hardest Part of Being a Product Manager?
 
@@ -3274,7 +3274,7 @@ Balancing conflicting stakeholder priorities has been the toughest part of being
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/most-difficult-aspect-product-manager/)
 
-<sub>Asked at: Booking.com · Topic: behavioral</sub>
+<sub>Company: Booking.com · Topic: behavioral</sub>
 
 ### What is the reason for blending?
 
@@ -3282,7 +3282,7 @@ I want to join Blend because I admire how the company simplifies financial servi
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/blending-reason-behavioral-interview/)
 
-<sub>Asked at: Blend · Topic: behavioral</sub>
+<sub>Company: Blend · Topic: behavioral</sub>
 
 ### What is the reason for choosing PMM?
 
@@ -3296,7 +3296,7 @@ I am passionate about product marketing because it allows me to combine my creat
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-marketing-importance/)
 
-<sub>Asked at: Shopify · Topic: behavioral</sub>
+<sub>Company: Shopify · Topic: behavioral</sub>
 
 ### What is your approach to collaborating with engineers?
 
@@ -3304,7 +3304,7 @@ I make it a priority to involve engineers early in project planning, actively se
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/collaborating-with-engineers-approach/)
 
-<sub>Asked at: Blend, LendingClub, Yelp · Topic: behavioral</sub>
+<sub>Company: Blend, LendingClub, Yelp · Topic: behavioral</sub>
 
 ### What is your approach to collaborating with marketing?
 
@@ -3312,7 +3312,7 @@ I work closely with marketing by sharing product insights and collaborating on m
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/collaborating-with-marketing-approach/)
 
-<sub>Asked at: LendingClub · Topic: behavioral</sub>
+<sub>Company: LendingClub · Topic: behavioral</sub>
 
 ### What is your approach to managing a team?
 
@@ -3320,7 +3320,7 @@ I manage teams by fostering open communication, setting clear goals, and recogni
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/team-management-approach-interview-1/)
 
-<sub>Asked at: NGINX · Topic: behavioral</sub>
+<sub>Company: NGINX · Topic: behavioral</sub>
 
 ### What is your approach to negotiating with vendors?
 
@@ -3328,7 +3328,7 @@ I approach vendor negotiations by thoroughly researching market rates and unders
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/negotiating-with-vendors-strategies/)
 
-<sub>Asked at: Airbnb, Square · Topic: behavioral</sub>
+<sub>Company: Airbnb, Square · Topic: behavioral</sub>
 
 ### What is your approach to Product Management?
 
@@ -3336,7 +3336,7 @@ I start by deeply understanding customer needs and aligning them with business g
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-management-approach-interview/)
 
-<sub>Asked at: Workday · Topic: behavioral</sub>
+<sub>Company: Workday · Topic: behavioral</sub>
 
 ### What Is Your Biggest Failure as a Product Manager?
 
@@ -3344,7 +3344,7 @@ At a previous company, I launched a product that didn’t gain traction because 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/greatest-failure-product-manager/)
 
-<sub>Asked at: Google, Qualtrics · Topic: behavioral</sub>
+<sub>Company: Google, Qualtrics · Topic: behavioral</sub>
 
 ### What is your daily routine like at your current company?
 
@@ -3352,7 +3352,7 @@ I start each day by reviewing emails and updating my to-do list, then lead a dai
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/daily-routine-palantir/)
 
-<sub>Asked at: Palantir · Topic: behavioral</sub>
+<sub>Company: Palantir · Topic: behavioral</sub>
 
 ### What Is Your Greatest Accomplishment and Why?
 
@@ -3360,7 +3360,7 @@ I led a cross-functional team to deliver a key product launch two weeks ahead of
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-achievement-significance/)
 
-<sub>Asked at: Amazon · Topic: behavioral</sub>
+<sub>Company: Amazon · Topic: behavioral</sub>
 
 ### What is your greatest accomplishment as a PM?
 
@@ -3368,7 +3368,7 @@ I led my team through a critical product launch with a tight deadline, overcomin
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/greatest-accomplishment-product-manager/)
 
-<sub>Asked at: Meta (Facebook) · Topic: behavioral</sub>
+<sub>Company: Meta (Facebook) · Topic: behavioral</sub>
 
 ### What Is Your Ideal Project Management Role?
 
@@ -3376,7 +3376,7 @@ I thrive in project management roles where I lead cross-functional teams to deli
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/perfect-project-management-position/)
 
-<sub>Asked at: LinkedIn · Topic: behavioral</sub>
+<sub>Company: LinkedIn · Topic: behavioral</sub>
 
 ### What Is Your Management Style? Give Examples
 
@@ -3384,7 +3384,7 @@ I focus on empowering my team through clear communication and trust. At my last 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/management-approach-examples/)
 
-<sub>Asked at: Airbnb, Spotify · Topic: behavioral</sub>
+<sub>Company: Airbnb, Spotify · Topic: behavioral</sub>
 
 ### What is your process for generating product ideas?
 
@@ -3392,7 +3392,7 @@ I start by identifying user pain points through data analysis and customer feedb
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-ideas-generation-process/)
 
-<sub>Asked at: Amazon, Microsoft · Topic: behavioral</sub>
+<sub>Company: Amazon, Microsoft · Topic: behavioral</sub>
 
 ### What is your process for hiring your team?
 
@@ -3400,7 +3400,7 @@ I start by defining the key skills and values needed for the role, then use stru
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/hiring-process-interview-questions/)
 
-<sub>Asked at: Airbnb, Robinhood, Square · Topic: behavioral</sub>
+<sub>Company: Airbnb, Robinhood, Square · Topic: behavioral</sub>
 
 ### What issue would you opt to address?
 
@@ -3408,7 +3408,7 @@ I would address the lack of diversity in tech by creating mentorship programs fo
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-interview-issue-address/)
 
-<sub>Asked at: Google · Topic: behavioral</sub>
+<sub>Company: Google · Topic: behavioral</sub>
 
 ### What Kind of People Do You Like to Work With?
 
@@ -3416,7 +3416,7 @@ I work best with people who are proactive, communicative, and open to feedback. 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/collaboration-preferences-interview-question/)
 
-<sub>Asked at: LinkedIn · Topic: behavioral</sub>
+<sub>Company: LinkedIn · Topic: behavioral</sub>
 
 ### What Makes a Great Product Manager?
 
@@ -3424,7 +3424,7 @@ I focus on deeply understanding customer needs and collaborating closely with cr
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/outstanding-product-manager-excellence/)
 
-<sub>Asked at: Microsoft · Topic: behavioral</sub>
+<sub>Company: Microsoft · Topic: behavioral</sub>
 
 ### What Makes a Great Project Manager?
 
@@ -3432,7 +3432,7 @@ I noticed that the most effective project managers I worked with always communic
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/effective-strategies-project-managers/)
 
-<sub>Asked at: Asana, LinkedIn · Topic: behavioral</sub>
+<sub>Company: Asana, LinkedIn · Topic: behavioral</sub>
 
 ### What makes AstraZeneca a compelling choice?
 
@@ -3440,7 +3440,7 @@ I am drawn to AstraZeneca's commitment to scientific innovation and improving pa
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/astrazeneca-compelling-choice/)
 
-<sub>Asked at: AstraZeneca · Topic: behavioral</sub>
+<sub>Company: AstraZeneca · Topic: behavioral</sub>
 
 ### What makes Cisco a preferred choice?
 
@@ -3448,7 +3448,7 @@ I am drawn to Cisco because of its leadership in networking innovation and its c
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/cisco-preferred-choice-reasons/)
 
-<sub>Asked at: Cisco · Topic: behavioral</sub>
+<sub>Company: Cisco · Topic: behavioral</sub>
 
 ### What makes Peloton a compelling choice?
 
@@ -3456,7 +3456,7 @@ I am drawn to Peloton because I thrive in environments that blend technology and
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/peloton-compelling-choice-reasons/)
 
-<sub>Asked at: Peloton · Topic: behavioral</sub>
+<sub>Company: Peloton · Topic: behavioral</sub>
 
 ### What makes Plaid a good choice?
 
@@ -3464,7 +3464,7 @@ I am drawn to Plaid because of its mission to make financial services more acces
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/plaid-good-choice-reasons/)
 
-<sub>Asked at: Plaid · Topic: behavioral</sub>
+<sub>Company: Plaid · Topic: behavioral</sub>
 
 ### What makes Robinhood a preferred choice?
 
@@ -3472,7 +3472,7 @@ I admire Robinhood's mission to democratize finance and make investing accessibl
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/robinhood-preferred-choice-reasons/)
 
-<sub>Asked at: Robinhood · Topic: behavioral</sub>
+<sub>Company: Robinhood · Topic: behavioral</sub>
 
 ### What makes Tesla a preferred choice?
 
@@ -3480,7 +3480,7 @@ I am drawn to Tesla because its mission to accelerate sustainable energy aligns 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-tesla-preferred-choice/)
 
-<sub>Asked at: Tesla · Topic: behavioral</sub>
+<sub>Company: Tesla · Topic: behavioral</sub>
 
 ### What makes you the ideal candidate for this position?
 
@@ -3488,7 +3488,7 @@ I am the ideal candidate because I have successfully led cross-functional teams 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/ideal-candidate-behavioral-interview/)
 
-<sub>Asked at: Google, HBO, Microsoft · Topic: behavioral</sub>
+<sub>Company: Google, HBO, Microsoft · Topic: behavioral</sub>
 
 ### What method do you use to prioritize?
 
@@ -3496,7 +3496,7 @@ I prioritize by assessing urgency and impact, often using the Eisenhower Matrix 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/prioritization-methods-interview-question/)
 
-<sub>Asked at: Amazon, Asana, Blend, Google, Google Cloud (GCP), JP Morgan Chase, Lightbox, Uber, Gladly · Topic: behavioral</sub>
+<sub>Company: Amazon, Asana, Blend, Google, Google Cloud (GCP), JP Morgan Chase, Lightbox, Uber, Gladly · Topic: behavioral</sub>
 
 ### What methods do you use to assess your team's success?
 
@@ -3504,7 +3504,7 @@ I assess my team's success by tracking key metrics like project delivery rates a
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/assessing-team-success-methods/)
 
-<sub>Asked at: GitHub · Topic: behavioral</sub>
+<sub>Company: GitHub · Topic: behavioral</sub>
 
 ### What methods do you use to collect feedback from users?
 
@@ -3512,7 +3512,7 @@ I use a mix of surveys, in-app feedback, and user interviews to gather insights.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/user-feedback-collection-methods/)
 
-<sub>Asked at: Remitly · Topic: behavioral</sub>
+<sub>Company: Remitly · Topic: behavioral</sub>
 
 ### What Metrics Would You Set for an Engineering Team?
 
@@ -3520,7 +3520,7 @@ I set metrics like deployment frequency, bug rates, and on-time delivery to ensu
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/engineering-team-collaboration-metrics/)
 
-<sub>Asked at: Stripe · Topic: behavioral</sub>
+<sub>Company: Stripe · Topic: behavioral</sub>
 
 ### What motivated you to select <College>?
 
@@ -3528,7 +3528,7 @@ I chose my college because its computer science program offered hands-on project
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/motivations-for-college-selection/)
 
-<sub>Asked at: Palantir · Topic: behavioral</sub>
+<sub>Company: Palantir · Topic: behavioral</sub>
 
 ### What motivates you to seek a position at Capital One?
 
@@ -3536,7 +3536,7 @@ I am motivated by Capital One's reputation for innovation and its focus on lever
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-interview-motivation-capital-one/)
 
-<sub>Asked at: Capital One · Topic: behavioral</sub>
+<sub>Company: Capital One · Topic: behavioral</sub>
 
 ### What motivates you to seek a position at Hubspot?
 
@@ -3544,7 +3544,7 @@ I am motivated to join HubSpot because I admire its culture of transparency and 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-interview-motivation-hubspot/)
 
-<sub>Asked at: Hubspot · Topic: behavioral</sub>
+<sub>Company: Hubspot · Topic: behavioral</sub>
 
 ### What motivates you to seek a position at LinkedIn?
 
@@ -3552,7 +3552,7 @@ I am inspired by LinkedIn’s mission to connect professionals and create econom
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-motivation-seeking-linkedin/)
 
-<sub>Asked at: LinkedIn · Topic: behavioral</sub>
+<sub>Company: LinkedIn · Topic: behavioral</sub>
 
 ### What motivates you to seek a position at Meta?
 
@@ -3560,7 +3560,7 @@ I am inspired by Meta's mission to connect people globally and its innovative wo
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/motivation-seeking-position-meta/)
 
-<sub>Asked at: Meta (Facebook) · Topic: behavioral</sub>
+<sub>Company: Meta (Facebook) · Topic: behavioral</sub>
 
 ### What motivates you to seek a position at Rivian?
 
@@ -3580,7 +3580,7 @@ I am excited to join Stripe because I admire your mission to increase the GDP of
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-motivation-seeking-stripe/)
 
-<sub>Asked at: Stripe · Topic: behavioral</sub>
+<sub>Company: Stripe · Topic: behavioral</sub>
 
 ### What motivates you to seek a position at Tinder?
 
@@ -3588,7 +3588,7 @@ I am motivated to join Tinder because I admire how it uses technology to connect
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-interview-motivation-tinder/)
 
-<sub>Asked at: Tinder · Topic: behavioral</sub>
+<sub>Company: Tinder · Topic: behavioral</sub>
 
 ### What motivates you to seek employment at Airbnb?
 
@@ -3596,7 +3596,7 @@ I am inspired by Airbnb's mission to create a sense of belonging and its innovat
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-interview-motivation-airbnb/)
 
-<sub>Asked at: Airbnb · Topic: behavioral</sub>
+<sub>Company: Airbnb · Topic: behavioral</sub>
 
 ### What motivates you to seek employment at Amazon?
 
@@ -3604,7 +3604,7 @@ I am motivated to work at Amazon because I admire its customer obsession and cul
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-amazon-job-motivation/)
 
-<sub>Asked at: Amazon · Topic: behavioral</sub>
+<sub>Company: Amazon · Topic: behavioral</sub>
 
 ### What motivates you to seek employment at Apple?
 
@@ -3612,7 +3612,7 @@ I have always admired Apple's impact on technology and design, so I pursued a pr
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/motivations-for-working-at-apple/)
 
-<sub>Asked at: Apple · Topic: behavioral</sub>
+<sub>Company: Apple · Topic: behavioral</sub>
 
 ### What motivates you to seek employment at Better?
 
@@ -3620,7 +3620,7 @@ I am inspired by Better's mission to simplify homeownership and use technology t
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-interview-motivation-better/)
 
-<sub>Asked at: Better.com · Topic: behavioral</sub>
+<sub>Company: Better.com · Topic: behavioral</sub>
 
 ### What motivates you to seek employment at DocuSign?
 
@@ -3628,7 +3628,7 @@ I am motivated to work at DocuSign because I admire your leadership in secure di
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-motivation-seeking-employment-docusign/)
 
-<sub>Asked at: DocuSign · Topic: behavioral</sub>
+<sub>Company: DocuSign · Topic: behavioral</sub>
 
 ### What motivates you to seek employment at Pinterest?
 
@@ -3636,7 +3636,7 @@ I am inspired by Pinterest’s mission to help people discover and pursue what t
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-motivation-seeking-employment-pinterest/)
 
-<sub>Asked at: Pinterest · Topic: behavioral</sub>
+<sub>Company: Pinterest · Topic: behavioral</sub>
 
 ### What motivates you to seek employment at this company?
 
@@ -3650,7 +3650,7 @@ I am motivated to join Amazon because I admire its culture of innovation and com
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/amazon-behavioral-motivation-question/)
 
-<sub>Asked at: Amazon · Topic: behavioral</sub>
+<sub>Company: Amazon · Topic: behavioral</sub>
 
 ### What prompted you to leave your previous position?
 
@@ -3658,7 +3658,7 @@ I left my previous position because, after several years of growth and learning,
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-interview-leaving-position/)
 
-<sub>Asked at: Capital One, Google, Grammarly, Stripe · Topic: behavioral</sub>
+<sub>Company: Capital One, Google, Grammarly, Stripe · Topic: behavioral</sub>
 
 ### What qualities contribute to a successful TPM?
 
@@ -3666,7 +3666,7 @@ I believe a successful TPM combines strong technical understanding with excellen
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/successful-tpm-qualities/)
 
-<sub>Asked at: Google · Topic: behavioral</sub>
+<sub>Company: Google · Topic: behavioral</sub>
 
 ### What qualities define an effective product manager?
 
@@ -3674,7 +3674,7 @@ I believe an effective product manager combines strong communication, strategic 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/effective-product-manager-qualities/)
 
-<sub>Asked at: Google, Google Cloud (GCP), JP Morgan Chase, LinkedIn · Topic: behavioral</sub>
+<sub>Company: Google, Google Cloud (GCP), JP Morgan Chase, LinkedIn · Topic: behavioral</sub>
 
 ### What qualities do you seek in a company you might join?
 
@@ -3682,7 +3682,7 @@ I look for a company that values collaboration and supports employee growth. In 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/qualities-to-seek-in-a-company/)
 
-<sub>Asked at: Blend · Topic: behavioral</sub>
+<sub>Company: Blend · Topic: behavioral</sub>
 
 ### What SCRUM terms do you know?
 
@@ -3690,15 +3690,15 @@ I am familiar with key SCRUM terms such as Product Owner, SCRUM Master, Sprint, 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/scrum-terms-knowledge-interview/)
 
-<sub>Asked at: Motorola · Topic: behavioral</sub>
+<sub>Company: Motorola · Topic: behavioral</sub>
 
 ### What sparked your interest in technology?
 
-My interest in technology began when I built my first computer as a teenager, amazed by how hardware and software worked together. This hands-on experience led me to study computer science, where I developed a passion for solving real-world problems with code. Now, I stay motivated by the constant innovation in the field.
+Tell one real moment, and then prove that the interest lasted. Say what you saw or built, what surprised you and what you have done with it since. Forty seconds are enough. The moment may be small, such as a spreadsheet that saved an hour. The line from that moment to this job is what counts.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/what-sparked-your-interest-technology/)
 
-<sub>Asked at: Google · Topic: behavioral</sub>
+<sub>Company: Google · Topic: behavioral</sub>
 
 ### What steps do you follow to develop a product roadmap?
 
@@ -3706,7 +3706,7 @@ I start by aligning the roadmap with company and product goals, then gather inpu
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-roadmap-development-steps/)
 
-<sub>Asked at: Google, Nest · Topic: behavioral</sub>
+<sub>Company: Google, Nest · Topic: behavioral</sub>
 
 ### What strategies do you use to expand your team?
 
@@ -3714,7 +3714,7 @@ I expand my team by first analyzing our workload and identifying skill gaps. I c
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/team-expansion-strategies-interview/)
 
-<sub>Asked at: Amazon · Topic: behavioral</sub>
+<sub>Company: Amazon · Topic: behavioral</sub>
 
 ### What strategies do you use to inspire your team?
 
@@ -3722,7 +3722,7 @@ I inspire my team by recognizing individual achievements and aligning tasks with
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/inspiring-team-strategies/)
 
-<sub>Asked at: Google, Tableau · Topic: behavioral</sub>
+<sub>Company: Google, Tableau · Topic: behavioral</sub>
 
 ### What Tools Do You Use for Requirements Mapping?
 
@@ -3730,7 +3730,7 @@ I use tools like Jira and Trello to track and update requirements, and supplemen
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-requirements-mapping-tools/)
 
-<sub>Asked at: JP Morgan Chase · Topic: behavioral</sub>
+<sub>Company: JP Morgan Chase · Topic: behavioral</sub>
 
 ### What type of project manager are you?
 
@@ -3738,7 +3738,7 @@ I am a collaborative and detail-oriented project manager who emphasizes clear co
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/what-type-of-project-manager/)
 
-<sub>Asked at: LendingClub · Topic: behavioral</sub>
+<sub>Company: LendingClub · Topic: behavioral</sub>
 
 ### What Was Your Favorite Team to Work With and Why?
 
@@ -3746,11 +3746,11 @@ I most enjoyed working with a cross-functional team during a company-wide softwa
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-team-collaboration-experience/)
 
-<sub>Asked at: Polarr · Topic: behavioral</sub>
+<sub>Company: Polarr · Topic: behavioral</sub>
 
 ### What were your responsibilities at your previous job?
 
-As a project coordinator at my previous job, I managed timelines, communicated with stakeholders, and ensured deliverables met quality standards. I streamlined our reporting process, which reduced project delays by 15%. My focus on clear communication and proactive problem-solving helped my team consistently meet tight deadlines.
+Name the three or four responsibilities that the new job also needs, and add the size of each: people, budget, customers or systems. Then give one result and a short link to the new role. Speak for about a minute. Do not read out your job description, and do not complain about the company.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/previous-job-responsibilities/)
 
@@ -3760,7 +3760,7 @@ I’m inspired when I can collaborate with a team to solve complex problems and 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/inspiring-and-discouraging-aspects-job/)
 
-<sub>Asked at: LendingClub · Topic: behavioral</sub>
+<sub>Company: LendingClub · Topic: behavioral</sub>
 
 ### What Would You Change About a Past Project and Why?
 
@@ -3768,7 +3768,7 @@ In a previous software project, I would have implemented more frequent user feed
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-project-alterations-reasons/)
 
-<sub>Asked at: Meta (Facebook) · Topic: behavioral</sub>
+<sub>Company: Meta (Facebook) · Topic: behavioral</sub>
 
 ### What Would You Change About a Process You Improved?
 
@@ -3776,7 +3776,7 @@ After streamlining our inventory tracking system, which cut errors by 30%, I rea
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-process-enhancement-changes/)
 
-<sub>Asked at: Amazon · Topic: behavioral</sub>
+<sub>Company: Amazon · Topic: behavioral</sub>
 
 ### What Would You Change About Your Current Company?
 
@@ -3784,7 +3784,7 @@ I would have taken more initiative to collaborate with teams outside my departme
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-experience-modifications-palantir/)
 
-<sub>Asked at: Palantir · Topic: behavioral</sub>
+<sub>Company: Palantir · Topic: behavioral</sub>
 
 ### What Would You Do About an Overpriced Drugstore Product?
 
@@ -3792,7 +3792,7 @@ I would first double-check the price for accuracy, then investigate the reasons 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-response-expensive-product/)
 
-<sub>Asked at: Google · Topic: behavioral</sub>
+<sub>Company: Google · Topic: behavioral</sub>
 
 ### What Would You Do Differently on Your Last Project?
 
@@ -3800,7 +3800,7 @@ In my last project, I would have scheduled more frequent check-ins with stakehol
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-project-reflection-improvements/)
 
-<sub>Asked at: Meta (Facebook) · Topic: behavioral</sub>
+<sub>Company: Meta (Facebook) · Topic: behavioral</sub>
 
 ### What Would You Do If You Could Do Anything?
 
@@ -3808,7 +3808,7 @@ If I could pursue anything, I would launch a platform that connects people with 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-career-pursuit-choices/)
 
-<sub>Asked at: Better.com · Topic: behavioral</sub>
+<sub>Company: Better.com · Topic: behavioral</sub>
 
 ### What Would Your Best Friend Say About You?
 
@@ -3816,7 +3816,7 @@ My best friend would say I am dependable and always willing to go the extra mile
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/best-friend-strengths-interview-question/)
 
-<sub>Asked at: AstraZeneca · Topic: behavioral</sub>
+<sub>Company: AstraZeneca · Topic: behavioral</sub>
 
 ### What Would Your Direct Reports Say You Should Improve?
 
@@ -3824,7 +3824,7 @@ My team once pointed out that I could improve by delegating more and trusting ot
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-reports-insights-improvement/)
 
-<sub>Asked at: Meta (Facebook) · Topic: behavioral</sub>
+<sub>Company: Meta (Facebook) · Topic: behavioral</sub>
 
 ### What Would Your Last Manager Say About You?
 
@@ -3832,7 +3832,7 @@ I consistently met deadlines and took initiative on projects, like when I organi
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-supervisor-feedback-interview/)
 
-<sub>Asked at: Better.com, Gusto · Topic: behavioral</sub>
+<sub>Company: Better.com, Gusto · Topic: behavioral</sub>
 
 ### What would your team say about you?
 
@@ -3840,7 +3840,7 @@ I consistently step up to help my teammates, especially during tight deadlines. 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-team-feedback-interview/)
 
-<sub>Asked at: Better.com, Meta (Facebook) · Topic: behavioral</sub>
+<sub>Company: Better.com, Meta (Facebook) · Topic: behavioral</sub>
 
 ### When a Team Member's Goals Conflict With Company Goals
 
@@ -3848,7 +3848,7 @@ I first listen to the team member's objectives to understand their perspective, 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-team-objectives-company-goals/)
 
-<sub>Asked at: GitHub · Topic: behavioral</sub>
+<sub>Company: GitHub · Topic: behavioral</sub>
 
 ### Where did you find out about this job opportunity?
 
@@ -3856,7 +3856,7 @@ I learned about this job from a friend who works at Google. She shared her posit
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/job-opportunity-source-interview/)
 
-<sub>Asked at: Google · Topic: behavioral</sub>
+<sub>Company: Google · Topic: behavioral</sub>
 
 ### Where Do You See Yourself in Five Years?
 
@@ -3864,7 +3864,7 @@ In five years, I see myself leading innovative projects that drive real impact f
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-interview-five-year-vision/)
 
-<sub>Asked at: Amazon, Apple, Meta (Facebook), Google, Yelp · Topic: behavioral</sub>
+<sub>Company: Amazon, Apple, Meta (Facebook), Google, Yelp · Topic: behavioral</sub>
 
 ### Which Company Is Best at Product Marketing?
 
@@ -3872,7 +3872,7 @@ I believe Apple excels at product marketing because they create a strong emotion
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/coda-product-marketing-excellence/)
 
-<sub>Asked at: Coda · Topic: behavioral</sub>
+<sub>Company: Coda · Topic: behavioral</sub>
 
 ### Which goals are not assessable through KPIs?
 
@@ -3880,7 +3880,7 @@ I once worked on improving team morale and fostering a culture of open communica
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-goals-not-assessable-kpis/)
 
-<sub>Asked at: Stripe · Topic: behavioral</sub>
+<sub>Company: Stripe · Topic: behavioral</sub>
 
 ### Which Product You Led Are You Most Proud Of?
 
@@ -3888,7 +3888,7 @@ I am most proud of leading the launch of our new ride-sharing feature, which inc
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-director-proud-achievements/)
 
-<sub>Asked at: Amazon, Cruise, Meta (Facebook), MasterClass, Uber · Topic: behavioral</sub>
+<sub>Company: Amazon, Cruise, Meta (Facebook), MasterClass, Uber · Topic: behavioral</sub>
 
 ### Which project are you the most proud of?
 
@@ -3896,7 +3896,7 @@ I am most proud of leading a team to automate our quality control system, which 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-proudest-projects-interview/)
 
-<sub>Asked at: Amazon, Atlassian, Dropbox, Uber, Gordian Software · Topic: behavioral</sub>
+<sub>Company: Amazon, Atlassian, Dropbox, Uber, Gordian Software · Topic: behavioral</sub>
 
 ### Which project have you dedicated the most time to?
 
@@ -3904,7 +3904,7 @@ I dedicated the most time to leading a cloud migration project for a major clien
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-project-time-dedication/)
 
-<sub>Asked at: Datadog · Topic: behavioral</sub>
+<sub>Company: Datadog · Topic: behavioral</sub>
 
 ### Who Is Your Best Employee and What Makes Them Great?
 
@@ -3912,7 +3912,7 @@ My top employee is Alex, who excels at problem-solving and teamwork. When we fac
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/top-employee-qualities-amazon/)
 
-<sub>Asked at: Amazon · Topic: behavioral</sub>
+<sub>Company: Amazon · Topic: behavioral</sub>
 
 ### Why Are One-on-Ones With Your Team Important?
 
@@ -3920,7 +3920,7 @@ I prioritize one-on-one meetings to build trust and understand each team member�
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/one-on-one-meetings-significance/)
 
-<sub>Asked at: Meta (Facebook) · Topic: behavioral</sub>
+<sub>Company: Meta (Facebook) · Topic: behavioral</sub>
 
 ### Why Are You a Good Fit for Microsoft's Mission?
 
@@ -3928,15 +3928,15 @@ I align with Microsoft's mission by consistently seeking ways to empower others 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-microsoft-mission-alignment/)
 
-<sub>Asked at: Microsoft · Topic: behavioral</sub>
+<sub>Company: Microsoft · Topic: behavioral</sub>
 
 ### Why Did You Become a Software Engineer?
 
-I became a software engineer because I love solving complex problems and building things that make a real impact. My interest started in high school when I created a basic app to help classmates organize study groups, and seeing it used motivated me to pursue this path. I continue to enjoy learning new technologies and tackling challenging projects.
+Give one honest reason, the moment you tested it and what keeps you in the job today. Good reasons are specific: you like finding causes, you want to see people use what you build, or you enjoy understanding a system step by step. Money may be one reason, but it should not be the only one.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/motivations-software-engineer-career/)
 
-<sub>Asked at: Palantir · Topic: behavioral</sub>
+<sub>Company: Palantir · Topic: behavioral</sub>
 
 ### Why Do You Want a Project Management Role at Facebook?
 
@@ -3944,7 +3944,7 @@ I am excited about a Project Management role at Facebook because I thrive in fas
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/project-management-facebook-interview/)
 
-<sub>Asked at: Meta (Facebook) · Topic: behavioral</sub>
+<sub>Company: Meta (Facebook) · Topic: behavioral</sub>
 
 ### Why Do You Want to Be a Hospital Administrator?
 
@@ -3958,7 +3958,7 @@ I want to be a product manager because I thrive at the intersection of technolog
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/motivations-for-product-manager-career/)
 
-<sub>Asked at: Notion · Topic: behavioral</sub>
+<sub>Company: Notion · Topic: behavioral</sub>
 
 ### Why Do You Want to Work at DoorDash?
 
@@ -3966,7 +3966,7 @@ I want to work at DoorDash because I admire your mission to empower local busine
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/motivation-to-work-at-doordash/)
 
-<sub>Asked at: DoorDash · Topic: behavioral</sub>
+<sub>Company: DoorDash · Topic: behavioral</sub>
 
 ### Why PlayStation? Motivation and Background Questions
 
@@ -3974,7 +3974,7 @@ I have always admired PlayStation for its innovative approach to gaming and its 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-playstation-appeal-background/)
 
-<sub>Asked at: PlayStation · Topic: behavioral</sub>
+<sub>Company: PlayStation · Topic: behavioral</sub>
 
 ### Why Prime Minister?
 
@@ -3982,7 +3982,7 @@ I want to be a product manager because I love connecting user needs with busines
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-interview-why-prime-minister/)
 
-<sub>Asked at: Asana, Duolingo, Meta (Facebook), Google, Klarna, LinkedIn, Microsoft, TikTok, Uber, Gladly · Topic: behavioral</sub>
+<sub>Company: Asana, Duolingo, Meta (Facebook), Google, Klarna, LinkedIn, Microsoft, TikTok, Uber, Gladly · Topic: behavioral</sub>
 
 ### Why Product Management? What Excites You Most?
 
@@ -3990,7 +3990,7 @@ I am motivated to be a Product Manager because I love turning customer insights 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-career-motivation/)
 
-<sub>Asked at: Microsoft · Topic: behavioral</sub>
+<sub>Company: Microsoft · Topic: behavioral</sub>
 
 ### Why Product Management? Why Is It the Right Fit for You?
 
@@ -3998,7 +3998,7 @@ I chose product management because I love working at the intersection of technol
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-interview-why-choose-pm/)
 
-<sub>Asked at: Microsoft · Topic: behavioral</sub>
+<sub>Company: Microsoft · Topic: behavioral</sub>
 
 ### Why Would a Company Use Person Accounts in Salesforce?
 
@@ -4006,7 +4006,7 @@ I used PersonAccounts at a previous company to manage our direct-to-consumer sal
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/salesforce-personaccounts-usage-reasons/)
 
-<sub>Asked at: Salesforce · Topic: behavioral</sub>
+<sub>Company: Salesforce · Topic: behavioral</sub>
 
 ### You and Another PM Strongly Disagree: What Do You Do?
 
@@ -4014,7 +4014,7 @@ When I disagreed with another project manager, I invited them to discuss our vie
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-project-manager-differing-viewpoints/)
 
-<sub>Asked at: Shopify · Topic: behavioral</sub>
+<sub>Company: Shopify · Topic: behavioral</sub>
 
 ### Your Best and Worst Performing Teams
 
@@ -4022,7 +4022,7 @@ My best team was a five-person group launching a new product; we communicated op
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/best-worst-team-performance/)
 
-<sub>Asked at: Amazon · Topic: behavioral</sub>
+<sub>Company: Amazon · Topic: behavioral</sub>
 
 ### Your Best Team and Your Worst Team (Amazon)
 
@@ -4030,7 +4030,7 @@ My best team was a small, motivated group where open communication and trust led
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/top-performing-least-successful-teams/)
 
-<sub>Asked at: Amazon · Topic: behavioral</sub>
+<sub>Company: Amazon · Topic: behavioral</sub>
 
 ### Your Biggest Challenge as a PM and How You Overcame It
 
@@ -4038,7 +4038,7 @@ I faced a major challenge when a project was derailed by sudden resource shortag
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-challenges-overcoming/)
 
-<sub>Asked at: Better.com, Google, Peloton, TikTok, Concentrix · Topic: behavioral</sub>
+<sub>Company: Better.com, Google, Peloton, TikTok, Concentrix · Topic: behavioral</sub>
 
 ### Your CTO Asks to Add Alexa to a Bank's Product Line
 
@@ -4046,7 +4046,7 @@ I would start by meeting with our technical team to understand the feasibility a
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-project-manager-alexa-integration/)
 
-<sub>Asked at: Capital One · Topic: behavioral</sub>
+<sub>Company: Capital One · Topic: behavioral</sub>
 
 ### Your Engineering Manager Says the Launch Must Slip
 
@@ -4054,7 +4054,7 @@ When my engineering manager informed me the launch had to slip, I asked for the 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-engineering-manager-launch-delay/)
 
-<sub>Asked at: Amazon, Peloton · Topic: behavioral</sub>
+<sub>Company: Amazon, Peloton · Topic: behavioral</sub>
 
 ### Your Experience Collaborating With Scientists
 
@@ -4062,7 +4062,7 @@ I worked closely with scientists on a pharmaceutical research project, ensuring 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/collaborating-with-scientists-experience/)
 
-<sub>Asked at: AstraZeneca · Topic: behavioral</sub>
+<sub>Company: AstraZeneca · Topic: behavioral</sub>
 
 ### Your Experience Taking a Product From Concept to Launch
 
@@ -4076,7 +4076,7 @@ I used AWS SageMaker to build and deploy a churn prediction model, leveraging it
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/aws-machine-learning-experience/)
 
-<sub>Asked at: DoorDash · Topic: behavioral</sub>
+<sub>Company: DoorDash · Topic: behavioral</sub>
 
 ### Your Experience With Computer Vision
 
@@ -4084,7 +4084,7 @@ I developed a computer vision system using OpenCV and TensorFlow to automate qua
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/computer-vision-experience-interview/)
 
-<sub>Asked at: Netflix, Scale AI · Topic: behavioral</sub>
+<sub>Company: Netflix, Scale AI · Topic: behavioral</sub>
 
 ### Your Experience With Data Collection and Aggregation Systems
 
@@ -4092,7 +4092,7 @@ I have managed data collection and aggregation using tools like SQL, Python, and
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/data-collection-aggregation-experience/)
 
-<sub>Asked at: HBO · Topic: behavioral</sub>
+<sub>Company: HBO · Topic: behavioral</sub>
 
 ### Your Experience With Natural Language Processing
 
@@ -4100,7 +4100,7 @@ I developed a text classification tool using Python, NLTK, and TensorFlow to ana
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-natural-language-processing-experience/)
 
-<sub>Asked at: Scale AI · Topic: behavioral</sub>
+<sub>Company: Scale AI · Topic: behavioral</sub>
 
 ### Your Experience With User Testing and Qualitative Data
 
@@ -4108,7 +4108,7 @@ I have led multiple user testing sessions, using tools like UserTesting and in-p
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/user-testing-experience-data-gathering/)
 
-<sub>Asked at: Yelp · Topic: behavioral</sub>
+<sub>Company: Yelp · Topic: behavioral</sub>
 
 ### Your Feature Hurts Another Team's Metrics: What Now?
 
@@ -4116,7 +4116,7 @@ When I realized my feature negatively affected another team's metrics, I met wit
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-impact-on-team-metrics/)
 
-<sub>Asked at: LinkedIn · Topic: behavioral</sub>
+<sub>Company: LinkedIn · Topic: behavioral</sub>
 
 ### Your Manager Didn't Support Your Project: What Did You Do?
 
@@ -4124,7 +4124,7 @@ My manager was initially unsupportive of a new automation tool I proposed due to
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-manager-support-challenges/)
 
-<sub>Asked at: Meta (Facebook) · Topic: behavioral</sub>
+<sub>Company: Meta (Facebook) · Topic: behavioral</sub>
 
 ### Your Most Challenging Project and How You Improved It
 
@@ -4132,7 +4132,7 @@ I led a cross-functional team to deliver a complex product with a tight deadline
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-challenging-project-enhancements/)
 
-<sub>Asked at: Microsoft · Topic: behavioral</sub>
+<sub>Company: Microsoft · Topic: behavioral</sub>
 
 ### Your Pre-Launch Presentation to the CEO Misses the Mark
 
@@ -4140,7 +4140,7 @@ I would stay calm, acknowledge the mismatch, and quickly clarify the CEO’s exp
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-ceo-presentation-strategy/)
 
-<sub>Asked at: Sony · Topic: behavioral</sub>
+<sub>Company: Sony · Topic: behavioral</sub>
 
 ### Your Role on Your Last Team and What You Want Next
 
@@ -4148,7 +4148,7 @@ I was the lead developer in a five-person team, responsible for delivering a maj
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-team-experience-job-seeking/)
 
-<sub>Asked at: Amazon · Topic: behavioral</sub>
+<sub>Company: Amazon · Topic: behavioral</sub>
 
 ### Your Strengths and Weaknesses as a Product Manager
 
@@ -4156,7 +4156,7 @@ One of my strengths as a product manager is building strong cross-functional rel
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/strengths-weaknesses-product-manager/)
 
-<sub>Asked at: Better.com, Microsoft, Peloton, Roblox · Topic: behavioral</sub>
+<sub>Company: Better.com, Microsoft, Peloton, Roblox · Topic: behavioral</sub>
 
 ### Your Team Isn't Innovating: How Would You Fix It?
 
@@ -4164,7 +4164,7 @@ I would start by meeting with the team to understand any barriers to innovation,
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-innovation-team-assessment/)
 
-<sub>Asked at: Google · Topic: behavioral</sub>
+<sub>Company: Google · Topic: behavioral</sub>
 
 ### Your Top Two Strengths and Biggest Weaknesses
 
@@ -4172,4 +4172,4 @@ My top strengths are analytical thinking and collaboration. For example, I impro
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/top-strengths-significant-weaknesses/)
 
-<sub>Asked at: 23andMe, LinkedIn · Topic: behavioral</sub>
+<sub>Company: 23andMe, LinkedIn · Topic: behavioral</sub>

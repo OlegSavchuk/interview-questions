@@ -1,8 +1,8 @@
 # JP Morgan Chase Interview Questions
 
-Interview questions reported at JP Morgan Chase, with short sample answers.
+Interview questions tagged JP Morgan Chase in Prepin's question bank, with short sample answers.
 
-**22 questions.** Each has a short answer here; the full page on Prepin has two sample answers and what the interviewer is checking. Browse them all on [JP Morgan Chase Interview Questions](https://prepin.ai/questions/company/jp-morgan-chase/).
+**22 questions.** Each has a short answer here; the full page on Prepin has longer sample answers and what the interviewer is checking. Browse them all on [JP Morgan Chase Interview Questions](https://prepin.ai/questions/company/jp-morgan-chase/).
 
 Practice them out loud with a free AI interviewer: [prepin.ai/ai-mock-interview](https://prepin.ai/ai-mock-interview/)
 
@@ -14,7 +14,7 @@ I once managed a project where a stakeholder was resistant to a new process. I l
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-stakeholder-management-experience/)
 
-<sub>Asked at: Amazon, Capital One, Coursera, Google, JP Morgan Chase · Topic: behavioral</sub>
+<sub>Company: Amazon, Capital One, Coursera, Google, JP Morgan Chase · Topic: behavioral</sub>
 
 ### A Time You Used New Technology in Product Development
 
@@ -22,7 +22,7 @@ I led a team to integrate a machine learning-based recommendation engine into ou
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/latest-technologies-product-development/)
 
-<sub>Asked at: Dell, JP Morgan Chase · Topic: behavioral</sub>
+<sub>Company: Dell, JP Morgan Chase · Topic: behavioral</sub>
 
 ### How Do You Build Your Product Strategy and Roadmap?
 
@@ -30,7 +30,7 @@ I build product strategy and roadmaps by aligning with business goals, conductin
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-strategy-roadmap-approach/)
 
-<sub>Asked at: JP Morgan Chase · Topic: product strategy</sub>
+<sub>Company: JP Morgan Chase · Topic: product strategy</sub>
 
 ### How Do You Decide Whether a Product Is Needed?
 
@@ -38,7 +38,7 @@ I assess product necessity by analyzing market data, customer feedback, and comp
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-assessment-criteria/)
 
-<sub>Asked at: JP Morgan Chase</sub>
+<sub>Company: JP Morgan Chase</sub>
 
 ### How Do You Influence Without Authority?
 
@@ -46,7 +46,7 @@ I influenced a cross-functional team to adopt a new process by building relation
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/influence-without-authority/)
 
-<sub>Asked at: JP Morgan Chase · Topic: behavioral</sub>
+<sub>Company: JP Morgan Chase · Topic: behavioral</sub>
 
 ### How Do You Measure Backlog Health?
 
@@ -54,7 +54,7 @@ I assess backlog health by tracking metrics like backlog size, item clarity, and
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/assessing-engineering-product-backlog/)
 
-<sub>Asked at: JP Morgan Chase</sub>
+<sub>Company: JP Morgan Chase</sub>
 
 ### How Do You Overcome Roadblocks?
 
@@ -62,7 +62,7 @@ When I encounter roadblocks, I first analyze the problem and consult with my tea
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/overcoming-obstacles-strategies/)
 
-<sub>Asked at: Amazon, JP Morgan Chase · Topic: behavioral</sub>
+<sub>Company: Amazon, JP Morgan Chase · Topic: behavioral</sub>
 
 ### JPMorgan PM: OKRs and Strategy for a DevSecOps Platform
 
@@ -70,15 +70,15 @@ I would define clear OKRs such as reducing deployment times by 30% and achieving
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/project-manager-okrs-devsecops/)
 
-<sub>Asked at: JP Morgan Chase · Topic: product strategy</sub>
+<sub>Company: JP Morgan Chase · Topic: product strategy</sub>
 
 ### LeetCode 1010: Pairs of Songs Divisible by 60
 
-To solve this, use a hash map or an array of size 60 to count remainders when each song length is divided by 60. For each song, check if there are previous songs with a complementary remainder so their sum is divisible by 60. This approach runs in O(n) time and efficiently counts valid pairs.
+Only the remainder of each song after division by 60 matters. Two songs match if their remainders add up to 60, or if both are 0. Go through the songs once, count the remainders you have seen, and add the number of earlier songs that complete the current one. This takes O(n) time and O(1) space.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/leetcode-song-pairs-divisible-by-60/)
 
-<sub>Asked at: JP Morgan Chase · Topic: algorithms</sub>
+<sub>Company: JP Morgan Chase · Topic: algorithms</sub>
 
 ### Predict Stock Trends From Reddit Comments
 
@@ -86,7 +86,7 @@ To predict stock trends from Reddit comments, I would collect relevant subreddit
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/machine-learning-stock-trend-prediction/)
 
-<sub>Asked at: JP Morgan Chase · Topic: system design</sub>
+<sub>Company: JP Morgan Chase · Topic: system design</sub>
 
 ### Security, Governance and Compliance Features You've Built
 
@@ -94,7 +94,7 @@ At my last job, I implemented multi-factor authentication and role-based access 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-security-governance-compliance/)
 
-<sub>Asked at: JP Morgan Chase · Topic: behavioral</sub>
+<sub>Company: JP Morgan Chase · Topic: behavioral</sub>
 
 ### Tell Me About a Major Project You Led
 
@@ -102,7 +102,7 @@ I led a cross-functional team to develop and launch a new cloud-based collaborat
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-project-direction-example/)
 
-<sub>Asked at: Dropbox, Google Cloud (GCP), JP Morgan Chase · Topic: behavioral</sub>
+<sub>Company: Dropbox, Google Cloud (GCP), JP Morgan Chase · Topic: behavioral</sub>
 
 ### The Hardest Challenges You've Faced Building a Product
 
@@ -110,7 +110,7 @@ I once led a product launch where a key vendor failed to deliver critical compon
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-challenges-solutions/)
 
-<sub>Asked at: JP Morgan Chase · Topic: behavioral</sub>
+<sub>Company: JP Morgan Chase · Topic: behavioral</sub>
 
 ### Walk Me Through a Product or Feature You Launched
 
@@ -118,7 +118,7 @@ I led the launch of a new customer onboarding feature that streamlined sign-ups 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-launch-experience-interview-1/)
 
-<sub>Asked at: JP Morgan Chase, Shopify, Sony · Topic: behavioral</sub>
+<sub>Company: JP Morgan Chase, Shopify, Sony · Topic: behavioral</sub>
 
 ### What is your approach to managing imbalanced data?
 
@@ -126,7 +126,7 @@ To manage imbalanced data, I use techniques like oversampling the minority class
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/imbalanced-data-management-approach/)
 
-<sub>Asked at: JP Morgan Chase · Topic: concept</sub>
+<sub>Company: JP Morgan Chase · Topic: concept</sub>
 
 ### What method do you use to prioritize?
 
@@ -134,7 +134,7 @@ I prioritize by assessing urgency and impact, often using the Eisenhower Matrix 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/prioritization-methods-interview-question/)
 
-<sub>Asked at: Amazon, Asana, Blend, Google, Google Cloud (GCP), JP Morgan Chase, Lightbox, Uber, Gladly · Topic: behavioral</sub>
+<sub>Company: Amazon, Asana, Blend, Google, Google Cloud (GCP), JP Morgan Chase, Lightbox, Uber, Gladly · Topic: behavioral</sub>
 
 ### What qualities define an effective product manager?
 
@@ -142,7 +142,7 @@ I believe an effective product manager combines strong communication, strategic 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/effective-product-manager-qualities/)
 
-<sub>Asked at: Google, Google Cloud (GCP), JP Morgan Chase, LinkedIn · Topic: behavioral</sub>
+<sub>Company: Google, Google Cloud (GCP), JP Morgan Chase, LinkedIn · Topic: behavioral</sub>
 
 ### What Tools Do You Use for Requirements Mapping?
 
@@ -150,7 +150,7 @@ I use tools like Jira and Trello to track and update requirements, and supplemen
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/behavioral-requirements-mapping-tools/)
 
-<sub>Asked at: JP Morgan Chase · Topic: behavioral</sub>
+<sub>Company: JP Morgan Chase · Topic: behavioral</sub>
 
 ### What Would You Advise a CIO About Cloud Migration?
 
@@ -158,7 +158,7 @@ Begin with a comprehensive assessment of current systems to determine the best-f
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/cio-cloud-migration-recommendations/)
 
-<sub>Asked at: JP Morgan Chase · Topic: technical</sub>
+<sub>Company: JP Morgan Chase · Topic: technical</sub>
 
 ### When would you suggest choosing Azure over AWS?
 
@@ -166,7 +166,7 @@ I would suggest choosing Azure over AWS when an organization is heavily invested
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/azure-vs-aws-when-to-choose/)
 
-<sub>Asked at: JP Morgan Chase · Topic: technical</sub>
+<sub>Company: JP Morgan Chase · Topic: technical</sub>
 
 ### Which KPIs Matter Most to You as a Product Manager?
 
@@ -174,7 +174,7 @@ I prioritize KPIs that align with the product's goals, such as revenue, user ret
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-manager-key-performance-indicators/)
 
-<sub>Asked at: JP Morgan Chase</sub>
+<sub>Company: JP Morgan Chase</sub>
 
 ### Which Metrics Do You Track After Deploying an ML Model?
 
@@ -182,4 +182,4 @@ After deploying a machine learning model, I track metrics like accuracy, precisi
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/metrics-tracking-machine-learning-deployment/)
 
-<sub>Asked at: JP Morgan Chase, Netflix · Topic: concept</sub>
+<sub>Company: JP Morgan Chase, Netflix · Topic: concept</sub>

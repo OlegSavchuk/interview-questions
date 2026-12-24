@@ -2,7 +2,7 @@
 
 Program sense questions from technical program manager interviews: plan work across teams, manage dependencies and risks, and keep delivery on track.
 
-**47 questions.** Each has a short answer here; the full page on Prepin has two sample answers and what the interviewer is checking. Browse them all on [Program Sense Interview Questions](https://prepin.ai/questions/topic/program-sense/).
+**47 questions.** Each has a short answer here; the full page on Prepin has longer sample answers and what the interviewer is checking. Browse them all on [Program Sense Interview Questions](https://prepin.ai/questions/topic/program-sense/).
 
 Practice them out loud with a free AI interviewer: [prepin.ai/ai-mock-interview](https://prepin.ai/ai-mock-interview/)
 
@@ -14,7 +14,7 @@ I would address the executive's concerns by outlining my track record managing l
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/customer-executive-first-impression/)
 
-<sub>Asked at: Google · Topic: program sense</sub>
+<sub>Company: Google · Topic: program sense</sub>
 
 ### A Project That Fell Short of the Client's Expectations
 
@@ -22,7 +22,7 @@ In a past project, our initial deliverable didn't meet the client's expectations
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/project-failure-client-expectations/)
 
-<sub>Asked at: Google · Topic: program sense</sub>
+<sub>Company: Google · Topic: program sense</sub>
 
 ### A Software Product That Gave You a Bad Experience
 
@@ -30,7 +30,7 @@ I recently had a negative experience with a note-taking app that frequently cras
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/negative-software-experience-user-feedback/)
 
-<sub>Asked at: Google · Topic: program sense</sub>
+<sub>Company: Google · Topic: program sense</sub>
 
 ### A Time You Aligned Stakeholders With Conflicting Priorities
 
@@ -38,7 +38,7 @@ When faced with conflicting stakeholder priorities, I first gathered input from 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/managing-conflicting-priorities-stakeholders/)
 
-<sub>Asked at: Meta (Facebook), Google, Microsoft, TikTok · Topic: program sense</sub>
+<sub>Company: Meta (Facebook), Google, Microsoft, TikTok · Topic: program sense</sub>
 
 ### A Time You Changed Your Team's Roadmap (Meta)
 
@@ -46,7 +46,7 @@ In a previous role, I noticed our team's roadmap was missing a key user segment.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/impact-team-roadmap-change-perspective/)
 
-<sub>Asked at: Meta (Facebook) · Topic: program sense</sub>
+<sub>Company: Meta (Facebook) · Topic: program sense</sub>
 
 ### A Time You Improved a Process's Efficiency (Meta)
 
@@ -54,7 +54,7 @@ I identified a bottleneck in our team's code review process that delayed release
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/process-improvement-efficiency-productivity/)
 
-<sub>Asked at: Meta (Facebook), Uber · Topic: program sense</sub>
+<sub>Company: Meta (Facebook), Uber · Topic: program sense</sub>
 
 ### A Time You Spotted an Opportunity and Got Buy-In
 
@@ -62,7 +62,7 @@ I noticed our team's workflow was slowed by unclear task ownership, so I propose
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/opportunity-recognition-group-support/)
 
-<sub>Asked at: Slack · Topic: program sense</sub>
+<sub>Company: Slack · Topic: program sense</sub>
 
 ### A Time Your Technical Judgment Changed a Program's Scope
 
@@ -70,7 +70,7 @@ During a large-scale migration project, I identified that our initial data pipel
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/technical-judgment-project-impact/)
 
-<sub>Asked at: Google · Topic: program sense</sub>
+<sub>Company: Google · Topic: program sense</sub>
 
 ### A Tough Negotiation With Senior Leaders and What You Learned
 
@@ -78,7 +78,7 @@ I once had to negotiate project priorities with senior leaders who wanted to shi
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/difficult-negotiation-senior-leaders/)
 
-<sub>Asked at: Meta (Facebook) · Topic: program sense</sub>
+<sub>Company: Meta (Facebook) · Topic: program sense</sub>
 
 ### Another Team's Resource Has No Time for Your Project
 
@@ -86,7 +86,7 @@ I would communicate with the other team's resource to understand their constrain
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/program-sense-team-contribution-issues/)
 
-<sub>Asked at: Google · Topic: program sense</sub>
+<sub>Company: Google · Topic: program sense</sub>
 
 ### Create a travel solution for Facebook employees
 
@@ -94,7 +94,7 @@ I would design a centralized travel management platform for Facebook employees, 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/travel-solution-facebook-employees/)
 
-<sub>Asked at: Meta (Facebook) · Topic: program sense</sub>
+<sub>Company: Meta (Facebook) · Topic: program sense</sub>
 
 ### Create TikTok for Seniors
 
@@ -102,7 +102,7 @@ To create TikTok for seniors, I would design a simplified interface with larger 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/create-tiktok-for-seniors/)
 
-<sub>Asked at: TikTok · Topic: program sense</sub>
+<sub>Company: TikTok · Topic: program sense</sub>
 
 ### Design a GDPR Program for Google Services
 
@@ -110,7 +110,7 @@ I would start by mapping all personal data flows across Google Services, then im
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/gdpr-program-approach-google/)
 
-<sub>Asked at: Google · Topic: program sense</sub>
+<sub>Company: Google · Topic: program sense</sub>
 
 ### Design a Program to Repair City Roads
 
@@ -118,7 +118,7 @@ I would create a system that gathers road condition data from sensors and public
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/city-roads-repair-program-steps/)
 
-<sub>Asked at: Google · Topic: program sense</sub>
+<sub>Company: Google · Topic: program sense</sub>
 
 ### Design an Executive Metrics Dashboard
 
@@ -126,7 +126,7 @@ I would start by identifying the most critical KPIs for executives, then design 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/executive-metrics-dashboard-approach/)
 
-<sub>Asked at: Dropbox · Topic: program sense</sub>
+<sub>Company: Dropbox · Topic: program sense</sub>
 
 ### Design Notification Recommendations for a News App
 
@@ -134,7 +134,7 @@ A news app gathers articles via APIs, stores user data, and uses machine learnin
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/news-app-notification-system/)
 
-<sub>Asked at: Google · Topic: program sense</sub>
+<sub>Company: Google · Topic: program sense</sub>
 
 ### Google PM: Help People Become Financially Savvy
 
@@ -142,7 +142,7 @@ I would create an AI-driven financial education platform that offers personalize
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/google-product-manager-financial-savvy/)
 
-<sub>Asked at: Google · Topic: program sense</sub>
+<sub>Company: Google · Topic: program sense</sub>
 
 ### Help a Driver Deliver 200+ Packages in 8 Hours
 
@@ -150,7 +150,7 @@ I would use route optimization software to plan the most efficient delivery path
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/delivery-driver-efficiency-200-packages/)
 
-<sub>Asked at: Amazon · Topic: program sense</sub>
+<sub>Company: Amazon · Topic: program sense</sub>
 
 ### How Do 15-Minute Delivery Apps Work?
 
@@ -158,7 +158,7 @@ I would use route optimization software to plan the most efficient delivery path
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/15-minute-rapid-delivery-apps/)
 
-<sub>Asked at: Google · Topic: program sense</sub>
+<sub>Company: Google · Topic: program sense</sub>
 
 ### How do you assess the effects of a shifting timeline?
 
@@ -166,7 +166,7 @@ To assess the effects of a shifting timeline, I first identify the cause and ana
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/assessing-shifting-timelines/)
 
-<sub>Asked at: Microsoft · Topic: program sense</sub>
+<sub>Company: Microsoft · Topic: program sense</sub>
 
 ### How Do You Choose and Improve a KPI for a System?
 
@@ -174,7 +174,7 @@ I determine a KPI by aligning it with the system's core objectives and user need
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/determining-kpi-system-development/)
 
-<sub>Asked at: Google · Topic: program sense</sub>
+<sub>Company: Google · Topic: program sense</sub>
 
 ### How Do You Create and Manage a Project Timeline?
 
@@ -182,15 +182,15 @@ Start by defining project goals and deliverables, then break down the work into 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/project-timeline-creation-steps/)
 
-<sub>Asked at: Dropbox · Topic: program sense</sub>
+<sub>Company: Dropbox · Topic: program sense</sub>
 
 ### How do you determine the priority of trade-offs?
 
-I determine the priority of trade-offs by evaluating project goals, stakeholder needs, and resource constraints. I weigh the impact of each option on overall success, consult with relevant team members, and choose the path that best aligns with business objectives and user value.
+I start with what cannot move: safety, the law or a fixed date. Then I compare the options on value for users, cost and how hard each one is to undo. Reversible choices go to the owner and happen quickly. Hard-to-reverse ones get data and a wider review. I write down the decision and when we will check it.
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/trade-offs-priority-determination/)
 
-<sub>Asked at: Slack · Topic: program sense</sub>
+<sub>Company: Slack · Topic: program sense</sub>
 
 ### How Do You Get Cross-Functional Teams to Collaborate?
 
@@ -198,7 +198,7 @@ To encourage collaboration among cross-functional teams, set a clear shared goal
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/cross-functional-team-collaboration-strategies/)
 
-<sub>Asked at: Slack · Topic: program sense</sub>
+<sub>Company: Slack · Topic: program sense</sub>
 
 ### How Do You Get Resources From Another Organization?
 
@@ -206,7 +206,7 @@ I would first identify the specific resources needed and clearly articulate the 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/project-resource-acquisition-strategies/)
 
-<sub>Asked at: Amazon · Topic: program sense</sub>
+<sub>Company: Amazon · Topic: program sense</sub>
 
 ### How Do You Identify and Manage Program Risk?
 
@@ -214,7 +214,7 @@ I identify program risks through risk assessments, team brainstorming, and stake
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/risk-management-methods-program/)
 
-<sub>Asked at: Slack · Topic: program sense</sub>
+<sub>Company: Slack · Topic: program sense</sub>
 
 ### How Do You Manage Dependencies Between Teams?
 
@@ -222,7 +222,7 @@ I manage dependencies between teams by mapping out all inter-team deliverables, 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/handling-dependencies-team-collaboration/)
 
-<sub>Asked at: Mastercard · Topic: program sense</sub>
+<sub>Company: Mastercard · Topic: program sense</sub>
 
 ### How Do You Measure the Success of a Program?
 
@@ -230,7 +230,7 @@ I would assess a program's effectiveness by first defining clear objectives, the
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/assessing-program-effectiveness-methods/)
 
-<sub>Asked at: Google · Topic: program sense</sub>
+<sub>Company: Google · Topic: program sense</sub>
 
 ### How Have You Managed Risk on a Project?
 
@@ -238,7 +238,7 @@ To manage risk in a project, I start by identifying potential issues early throu
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/project-risk-management-strategies/)
 
-<sub>Asked at: Amazon, Meta (Facebook), Google · Topic: program sense</sub>
+<sub>Company: Amazon, Meta (Facebook), Google · Topic: program sense</sub>
 
 ### How Would You Open a Restaurant on a Business Campus?
 
@@ -246,7 +246,7 @@ I would start by researching the preferences and habits of the business campus p
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/restaurant-business-campus-strategy/)
 
-<sub>Asked at: Google · Topic: program sense</sub>
+<sub>Company: Google · Topic: program sense</sub>
 
 ### How Would You Start a New Program From Scratch?
 
@@ -254,7 +254,7 @@ To start a new program from scratch, I clarify objectives and requirements with 
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/initiating-new-program-steps/)
 
-<sub>Asked at: Amazon, Slack · Topic: program sense</sub>
+<sub>Company: Amazon, Slack · Topic: program sense</sub>
 
 ### Improve Uber Pickups at Events With 10,000+ People
 
@@ -262,7 +262,7 @@ I would implement designated Uber pickup and drop-off zones near the event, supp
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/uber-pickup-dropoff-strategies-events/)
 
-<sub>Asked at: Uber · Topic: program sense</sub>
+<sub>Company: Uber · Topic: program sense</sub>
 
 ### Increase a Dev Team's Productivity by 25%
 
@@ -276,7 +276,7 @@ I would begin by researching tradespeople's workflow to identify pain points, th
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-development-tradespeople-meta/)
 
-<sub>Asked at: Meta (Facebook) · Topic: program sense</sub>
+<sub>Company: Meta (Facebook) · Topic: program sense</sub>
 
 ### Program Sense: Learning the System Users Rely On Daily
 
@@ -290,7 +290,7 @@ I would immediately analyze why 75% of resources have been used for only 25% com
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/project-management-resource-allocation/)
 
-<sub>Asked at: Google · Topic: program sense</sub>
+<sub>Company: Google · Topic: program sense</sub>
 
 ### Same Scope, Half the Timeline: How Do You Deliver?
 
@@ -298,7 +298,7 @@ I would immediately assess opportunities to parallelize workstreams, negotiate f
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/tpm-project-deliverables-timeline-reduction/)
 
-<sub>Asked at: LinkedIn · Topic: program sense</sub>
+<sub>Company: LinkedIn · Topic: program sense</sub>
 
 ### Share an experience when you made a strategic gamble
 
@@ -306,7 +306,7 @@ At my previous job, I advocated for reallocating 30% of our engineering resource
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/strategic-gamble-experience-interview/)
 
-<sub>Asked at: Meta (Facebook) · Topic: program sense</sub>
+<sub>Company: Meta (Facebook) · Topic: program sense</sub>
 
 ### Skill in programming
 
@@ -320,7 +320,7 @@ I led the development of a distributed data processing system that integrated mu
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/complex-program-management-approach/)
 
-<sub>Asked at: Google · Topic: program sense</sub>
+<sub>Company: Google · Topic: program sense</sub>
 
 ### Three Favorite Apps: How Would You Improve One?
 
@@ -328,7 +328,7 @@ My three favorite apps are Notion for its versatility, Spotify for music discove
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/favorite-apps-enhancement-strategies/)
 
-<sub>Asked at: Coinbase, Stripe · Topic: program sense</sub>
+<sub>Company: Coinbase, Stripe · Topic: program sense</sub>
 
 ### Walk Me Through a Program You Managed End to End
 
@@ -336,7 +336,7 @@ I managed an end-to-end rollout of a new CRM system, leading requirements gather
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/program-management-process-example/)
 
-<sub>Asked at: LinkedIn · Topic: program sense</sub>
+<sub>Company: LinkedIn · Topic: program sense</sub>
 
 ### What is the process for phasing out a project?
 
@@ -344,7 +344,7 @@ Phasing out a project involves confirming all deliverables are complete, notifyi
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/project-phasing-out-process/)
 
-<sub>Asked at: Dropbox · Topic: program sense</sub>
+<sub>Company: Dropbox · Topic: program sense</sub>
 
 ### What issues arise with Agile?
 
@@ -352,7 +352,7 @@ Common issues with Agile include lack of detailed planning, which can lead to un
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/agile-issues-challenges-google/)
 
-<sub>Asked at: Google · Topic: program sense</sub>
+<sub>Company: Google · Topic: program sense</sub>
 
 ### What steps should you take to develop a project plan?
 
@@ -360,7 +360,7 @@ First, define project goals and deliverables with stakeholders. Break the projec
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/project-plan-development-steps/)
 
-<sub>Asked at: Dropbox · Topic: program sense</sub>
+<sub>Company: Dropbox · Topic: program sense</sub>
 
 ### Which KPIs Show the Health of Your Project?
 
@@ -368,7 +368,7 @@ To assess project well-being, I would track KPIs such as schedule adherence, bud
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/key-performance-indicators-project-well-being/)
 
-<sub>Asked at: Dropbox · Topic: program sense</sub>
+<sub>Company: Dropbox · Topic: program sense</sub>
 
 ### Your Favorite Product: Improvements and How You'd Ship Them
 
@@ -376,4 +376,4 @@ My favorite product is Google Maps for its intuitive navigation and real-time up
 
 [Full sample answer and what the interviewer checks](https://prepin.ai/questions/product-preferences-enhancements-metrics/)
 
-<sub>Asked at: eBay · Topic: program sense</sub>
+<sub>Company: eBay · Topic: program sense</sub>
